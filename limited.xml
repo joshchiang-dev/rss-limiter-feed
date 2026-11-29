@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 29 Nov 2026 02:29:12 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会</title><link>https://wallstreetcn.com/articles/3786921</link><guid>53230320b771eee4dceae7f176782595cd1f4c4f9875bb0978fc43675da0d9b3</guid><pubDate>Sun, 29 Nov 2026 01:00:03 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 29 Nov 2026 02:59:13 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会</title><link>https://wallstreetcn.com/articles/3786921</link><guid>53230320b771eee4dceae7f176782595cd1f4c4f9875bb0978fc43675da0d9b3</guid><pubDate>Sun, 29 Nov 2026 01:00:03 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;见闻财经日历提醒下周重点关注：&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;首先是议息前的非农数据。&lt;/strong&gt; 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。&lt;/p&gt;
@@ -174,7 +174,50 @@
 
 这是美联储2026年度最后一次例行货币政策会议，将于12月9日下午公布利率决议、最新经济预测摘要（SEP）并召开新闻发布会。11月，部分美联储官员针对通胀反弹释放了可能加息的鹰派信号，市场高度关注此次会议的政策走向。
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？</title><link>https://wallstreetcn.com/articles/3786924</link><guid>c5eb58a25144dbc133e39634c6b53d21447c7caaaa0f935e34ac60d8296d7552</guid><pubDate>Sun, 29 Nov 2026 02:12:23 GMT</pubDate><description>&lt;p&gt;英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度GTC开发者大会发生罕见的“撞期”。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？</title><link>https://wallstreetcn.com/articles/3786925</link><guid>aa865d4d016d3d1234aba0473c89c90fa437ad3a32fffae0f4db13b4367d723e</guid><pubDate>Sun, 29 Nov 2026 02:31:20 GMT</pubDate><description>&lt;p&gt;美银在最新年度展望报告中警告，当前AI市场与1990年代末互联网泡沫的相似程度已从“有趣”升级为“惊人”，而历史上每一次重大技术浪潮最终都以大规模资产泡沫收场。&lt;/p&gt;
+&lt;p&gt;美银信贷团队指出，&lt;strong&gt;超大规模云计算企业（hyperscaler）的自由现金流预计将在2026年接近于零，2027年转为负1310亿美元，外部融资需求迫在眉睫。&lt;/strong&gt;与此同时，约2150亿美元的数据中心表外项目融资债务已悄然积聚，风险最终将通过保险和养老基金传导回公共市场。美银的核心判断是：&lt;strong&gt;AI信贷风险本质上是一种股权风险&lt;/strong&gt;——债券持有人的上行空间有限，而股票投资者已将多年AI增长预期计入价格，一旦增长落空，下跌空间远大于债券。&lt;/p&gt;
+&lt;p&gt;美银援引1998年LTCM危机的历史先例指出，彼时高收益债券利差在信贷危机后持续走阔，违约率上升，但纳斯达克指数此后仍上涨了18个月，随后才在接下来的18个月内吐回大部分涨幅。&lt;strong&gt;这意味着，即便信贷市场率先发出预警，股票市场的真正重定价可能仍需等待相当长的时间。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;LTCM危机指的是，1998年美国顶级对冲基金&lt;strong&gt;长期资本管理公司（Long-Term Capital Management，简称LTCM）&lt;/strong&gt;因极高杠杆与市场极端动荡而濒临破产，最终在美联储协调下由华尔街多家银行联合救助的重大金融事件。&lt;/p&gt;
+泡沫信号遍布，但核心指标尚未触发
+&lt;p&gt;美银股票衍生品团队负责人Benjamin Bowler在报告中列举了当前市场的多重异常：&lt;strong&gt;单只股票波动率接近互联网泡沫时期高点，但个股相关性却处于1990年代以来最低水平&lt;/strong&gt;，两者相互抵消，导致VIX指数未能如实反映市场内部的剧烈分化。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，2026年标普500成分股的已实现相关性为1995年以来最低，理论上应是主动选股的黄金时代，但实际跑赢标普500的基金比例却大幅萎缩。美银将此称为“&lt;strong&gt;理论上的选股天堂，实践中的噩梦”&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;美银的泡沫风险指标（BRI）在过去一年内相继在量子计算、核能、韩国股市、白银、存储芯片，乃至黄金、医疗保健和消费必需品等防御性板块亮起警报——后者正是美银此前所称的“像1999年一样狂欢……在可口可乐里”。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;然而，&lt;strong&gt;美银明确表示不建议现在卖出&lt;/strong&gt;，原因在于其核心泡沫检测指标尚未触发关键阈值。自2022年11月现代大语言模型时代开启以来，以纳斯达克指数衡量的美国核心AI资产，BRI读数始终未突破0.8。&lt;/p&gt;
+&lt;p&gt;美银追溯至1920年代的历史数据显示，&lt;strong&gt;过去百年间所有八大主要资产泡沫——包括1920年代道琼斯、1979年黄金、1980年代日经指数、1990年代纳斯达克、恒生中国企业指数、2008年原油、2017年比特币以及2020-21年生物科技——均在上涨途中突破了0.8，其中七个在顶部时仍处于该水平之上。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从估值角度看，&lt;strong&gt;2026年标普科技板块的远期市盈率约为28倍，而互联网泡沫顶峰时为68.2倍。&lt;/strong&gt;美银指出，当前AI交易实际上经历了估值压缩，纳斯达克盈利占标普500的比重已超过其相对价格表现，这与1990年代末价格与基本面严重背离的情形截然不同。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+“网景时刻”类比：若历史重演，峰值或在2028年5月
+&lt;p&gt;美银将纳斯达克综合指数自2022年11月30日ChatGPT发布以来的涨势，与1994年10月网景成立后的上涨路径进行对比，发现两者走势高度吻合。&lt;strong&gt;报告指出，若该历史规律延续，当前周期的峰值将出现在2028年5月前后。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美银同时指出，若以纳斯达克100指数为基准，1990年代的涨幅实际上超过了当前这轮行情，这意味着&lt;strong&gt;若相信这一类比，投资者目前所处的位置相当于1997年的市场，而1998年（LTCM危机）和2000年（泡沫破裂）的风险已在前方等候。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从更宏观的历史视角看，美银梳理了过去180年间每一次重大技术跃迁——&lt;strong&gt;1840年代英国铁路、1920年代美国、1980年代日本以及1990年代纳斯达克&lt;/strong&gt;——均以大规模资产泡沫告终，且每次峰值前均伴随某种形式的金融收紧：&lt;strong&gt;1844年铁路股份认购、1928年经纪贷款利率上调、1989年日本央行加息、1999年美联储加息。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此轮AI基础设施建设规模远超历史上任何一次技术浪潮。&lt;/strong&gt;布鲁金斯学会估计，2025年至2032年间AI建设投入将平均占美国GDP的约3.6%，总计约10.3万亿美元，相比之下铁路时代约为2.2%，互联网泡沫时期电信/光纤建设约为1.1%。美银据此得出结论：“深陷其中，难以避免一场崩溃。”&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+表外债务堆积，信贷风险向股市传导
+&lt;p&gt;美银信贷团队负责人Nitin Saksena在报告中详细拆解了AI信贷体系的内在脆弱性。&lt;strong&gt;核心问题在于现金流缺口：最大几家超大规模云计算企业的合并自由现金流预计将从2025年的约2040亿美元，降至2026年的接近于零，并在2027年转为约负1310亿美元。&lt;/strong&gt;这意味着史上最赚钱的一批企业即将沦为净借款方。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;美银指出，自2025年8月以来，项目融资已为数据中心筹集约2150亿美元债务，占总融资规模的约30%，且由超大规模云计算企业信用背书的SPV债券，票息比同一发行人的直接债券高出40至130个基点。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;这类表外融资工具存在多重隐患：&lt;strong&gt;股权缓冲薄弱、剩余价值往往依赖超大规模云计算企业信用背书，且存在期限错配——债务存续期往往超过其所融资芯片的经济寿命。&lt;/strong&gt;更关键的是，大量风险最终由私人投资者承担，并通过保险和养老基金形成向公共市场传导的通道。&lt;/p&gt;
+&lt;p&gt;美银还着重指出体系内部的循环性风险：超大规模云计算企业向AI公司进行股权投资（美银援引IMF数据估算约3000亿美元），这些AI公司再承诺向同一批投资者购买算力（约1.4万亿美元），债务则在此之上层层叠加（约6500亿美元）。&lt;strong&gt;这一结构在AI需求持续增长时运转正常，一旦需求停滞，“损失将集中爆发，而非通过单一违约逐步释放”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美银还警告，即便总体需求不下滑，一次“DeepSeek式冲击”——某家前沿实验室突然失去技术领先地位——也足以触发连锁反应，将损失直接传导至其超大规模云计算投资方和债权人。由于前沿实验室已在公开股票市场有所体现，这一最薄弱环节如今每天都在被市场定价。&lt;/p&gt;
+1998年剧本：债市先响警报，股市跌幅更深
+&lt;p&gt;美银最终将两条分析线索汇合，给出了最关键的历史类比。&lt;strong&gt;报告指出，互联网泡沫破裂遵循了相同的顺序：高收益债券利差从1998年LTCM危机起开始走阔，违约率随之上升，但纳斯达克100指数此后仍上涨了约18个月，才在随后的18个月内吐回大部分涨幅。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一时序对当前投资者构成双重困境：做空AI交易的投资者可能判断正确，却仍要承受长达一年半的亏损；做多的投资者则面临从“仍有上涨空间”到“泡沫破裂”可能极为迅速的风险。美银明确警告：“过早买入保护可能长期消耗资金。”&lt;/p&gt;
+&lt;p&gt;基于此，美银建议的对冲策略包括：廉价股票波动率工具、“回望式看跌期权”（随股价上涨自动上调行权价），以及AI相关股票篮子的看跌价差组合——后者的逻辑在于，鉴于体系内部的循环性，相关股票“届时可能同步下跌”。&lt;/p&gt;
+&lt;p&gt;美银的动量模型显示，&lt;strong&gt;基于此轮涨势的规模，标普500在一次重大回调中的跌幅约为22%，纳斯达克100约为28%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，&lt;a href="https://wallstreetcn.com/articles/3786819"&gt;华尔街见闻文章&lt;/a&gt;写道，美银策略师Michael Hartnett此前已分别为2027年标出6666点（崩溃情景）和8888点（泡沫情景）两个目标位，凸显出当前市场路径的高度不确定性。&lt;/p&gt;
+&lt;p&gt;美银在报告中以一句话概括了这一两难处境：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“AI繁荣尚未结束，历史将回望并看到一场重大AI泡沫，而我们已深陷其中，难以避免一场崩溃——因为宏观风险，例如财政可持续性，本身就依赖于AI的成功。”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？</title><link>https://wallstreetcn.com/articles/3786924</link><guid>c5eb58a25144dbc133e39634c6b53d21447c7caaaa0f935e34ac60d8296d7552</guid><pubDate>Sun, 29 Nov 2026 02:12:23 GMT</pubDate><description>&lt;p&gt;英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度GTC开发者大会发生罕见的“撞期”。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最新的日程冲突显示，在12月1日原定发表GTC主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在12月3日作为唯一证人出席参议院银行委员会的公开听证会。&lt;/strong&gt;受此影响，其主题演讲已被重新分配给公司副总裁Ian Buck，英伟达方面拒绝透露黄仁勋是否会亲自出席这场首次在美国首都举办的旗舰活动。&lt;/p&gt;
 &lt;p&gt;英伟达的处境是双线作战：一边要向客户、合作伙伴和供应商证明公司仍在定义AI的未来，一边要应对国会、监管机构、州级官员以及董事会的多重调查。12月3日的公开听证会，被市场视为重新定价美国AI政策风险的关键时点。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;市场正高度关注这一被韩国媒体称为“黄仁勋周”（11月30日至12月4日当周）的事件对投资者带来的直接冲击。&lt;/strong&gt;除了国会对英伟达出口及公司治理的审查外，资本市场正将焦点转向庞大AI资本支出的回报率，债券市场已初步显现对AI基础设施融资风险的担忧。据券商中国，美国商务部近期针对东南亚实体的出口管制收紧，已迫使&lt;a href="https://wallstreetcn.com/articles/3786768"&gt;英伟达暂停向四个东南亚国家&lt;/a&gt;发货，直接扰动了亚洲供应链。&lt;/p&gt;
@@ -307,4 +350,4 @@ GTC移师华盛顿，聚焦AI基础设施与物理AI
 &lt;p&gt;他在存储、Anthropic和资本开支上曾经早且正确，许多聪明人也认为方向没错。问题在于想法与损益表之间的一切。信中对“市场正在定价放缓”的回答是市场在收入上错了5倍、在算力价格上错了15倍、在标普500上错了约400家公司；对“你亏了65%”的回答是现在是基金历史上最好的机会。&lt;/p&gt;
 &lt;p&gt;信件在投资部分的结尾只给了一个不需要模型的目标价：&lt;strong&gt;“卢浮宫见。”&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;最后一张图显示，如果每年买入当年表现最好的AI股票并连续持有，收益是167倍——脚注确认这不是该基金的回报。一页一倍。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 市场主线正在切换，资金重回 AI 和成长</title><link>http://www.xueqiu.com/1481565998/419026261</link><guid>cc835491486399c3fea2274d4dbdf2708d34c4aa9b83fed24691b9ad788743a1</guid><pubDate>Sat, 28 Nov 2026 14:32:01 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;Metaphysicae&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;从通胀与流动性，到 AI、生产率与名义增长&lt;/b&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
