@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 30 Nov 2026 04:29:20 GMT</lastBuildDate><item><title>[华尔街见闻] 高盛：人形机器人2035年将出货650万台，车企造机器人有天然优势、自有产线就是“数据农场”</title><link>https://wallstreetcn.com/articles/3786963</link><guid>19b66f7fb1572698304bb7dd149949e27d45f006e0acb8b36ace2774d5ae5078</guid><pubDate>Mon, 30 Nov 2026 03:31:06 GMT</pubDate><description>&lt;p&gt;高盛认为，人形机器人行业正从技术验证走向真实生产力，中国仍将是全球最大的区域市场。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 30 Nov 2026 04:59:27 GMT</lastBuildDate><item><title>[华尔街见闻] 高盛：人形机器人2035年将出货650万台，车企造机器人有天然优势、自有产线就是“数据农场”</title><link>https://wallstreetcn.com/articles/3786963</link><guid>19b66f7fb1572698304bb7dd149949e27d45f006e0acb8b36ace2774d5ae5078</guid><pubDate>Mon, 30 Nov 2026 03:31:06 GMT</pubDate><description>&lt;p&gt;高盛认为，人形机器人行业正从技术验证走向真实生产力，中国仍将是全球最大的区域市场。&lt;/p&gt;
 &lt;p&gt;据追风交易台消息，高盛11月26日发布的《中国AI机器人入门：从数据工厂到商业规模，OEM竞争力图谱》报告，全球人形机器人出货量将从2026年的约7.5万台增至2030年的约89万台，&lt;strong&gt;2035年达到650万台，对应市场规模1380亿美元&lt;/strong&gt;。2026年至2030年的复合增速为64%。&lt;/p&gt;
 &lt;p&gt;中国市场方面仍是最大单一市场，但份额会自然回落。该行&lt;strong&gt;预计2030年出货约52.4万台，2035年约330万台，占全球出货量的51%。2025年这一比例超过90%。其中约77%满足国内需求，23%为净出口。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;更值得注意的是需求结构的变化。该行预计，科研、高等教育与AI数据工厂场景在中国需求中的占比将从2025年的约42%降至2035年的约5%；工业应用与商业消费场景合计将扩张至约240万台，占中国总需求的约95%。&lt;/p&gt;
@@ -66,23 +66,7 @@
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌DeepMind新帅：争夺AI前沿是“第一优先级”，AGI仍是“北极星”</title><link>https://wallstreetcn.com/articles/3786956</link><guid>f90b7c06b444c6cd592c77ae365b72ccd2a26b169d0e24b303a74f698064887e</guid><pubDate>Mon, 30 Nov 2026 01:56:02 GMT</pubDate><description>&lt;p&gt;近日，谷歌DeepMind新任CEO Koray Kavukcuoglu在接受英国《金融时报》采访时明确驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。&lt;/p&gt;
-&lt;p&gt;他表示：“AI可能是我们这个时代最重要的技术……处于前沿是零号优先级，谷歌正在执行，公司的关注点一直是前沿，这里从未有过任何犹豫。”&lt;/p&gt;
-&lt;p&gt;Kavukcuoglu同时也承认，实现通用人工智能（AGI）仍是整个实验室的“北极星”。&lt;/p&gt;
-&lt;p&gt;今年8月，联合创始人Demis Hassabis卸任DeepMind负责人，出任董事长兼Alphabet首席科学家，同时运营AI药物研发公司Isomorphic Labs。Koray Kavukcuoglu由此接棒，成为这家全球最知名AI实验室之一的新掌门。&lt;/p&gt;
-&lt;p&gt;这一讲话的背景是，在连续推出多款竞争力强劲的Gemini新模型后，谷歌正努力重新确立自己在AI竞赛中的领导地位。过去很长时间，谷歌在AI竞赛中被Anthropic和OpenAI先后甩在身后。&lt;/p&gt;
-&lt;p&gt;近期，谷歌密集发布了四款Gemini大语言模型——分别命名为Argon、Carbon、Hydrogen和Neon——目前已在行业权威基准测试中向市场领导者Anthropic发起正面挑战。&lt;/p&gt;
-AI能力跃升的背后：递归自我改进
-&lt;p&gt;在被问及DeepMind最近为何能力突飞猛进时，Kavukcuoglu将DeepMind近期能力的快速跃升，归因于递归自我改进（recursive self-improvement）技术的突破——即允许AI系统主动升级自身。他同时强调，谷歌永远不会完全放弃人类监督，以防失控的超级智能脱离掌控。&lt;/p&gt;
-&lt;p&gt;在新发布的模型中，他最为看好中端产品Neon。Neon在价格与性能之间达到“甜蜜点”，自本月发布以来，已在谷歌的Antigravity编程产品和Gemini消费者应用上双双创下客户使用量的单日历史新高。不过，Kavukcuoglu拒绝透露具体用户数量和市场份额数据：“现在下结论还为时尚早，但初步迹象非常强劲。人们会很快转向更好用的产品。”&lt;/p&gt;
-士气回升，剑指前沿
-&lt;p&gt;在内部，&lt;strong&gt;新模型的成功显著提振了研究团队士气。研究机构SemiAnalysis曾于今年8月发布报告，断言“Gemini已废……DeepMind不再是前沿实验室……其重返顶尖的概率已降至零”。&lt;/strong&gt;据报道，Gemini团队的研究人员将这份报告贴在桌边作为激励，并在本月重夺AI排行榜领先位置后要求对方公开道歉。&lt;/p&gt;
-&lt;p&gt;“这当然对大家有影响，我喜欢这种有点&amp;#x27;友好拌嘴&amp;#x27;的氛围，”Kavukcuoglu说。“但并不是说发生了什么大变化，我们突然就变好了。六七个月前，我们就看清了需要做什么投入，押下了正确的赌注……每一个都在慢慢开花结果。”&lt;/p&gt;
-&lt;p&gt;对于AGI的终极目标，他坦言目前“尚无具体定义”，但这一目标的指引意义从未动摇。在人才战略上，他强调：“我们最强的肌肉，是在人才上的投入，以及培育明星研究员。”&lt;/p&gt;
-&lt;p&gt;“我的信念是，我们拥有最强的研究团队，”Kavukcuoglu说，“我们也有最强的投入来支持AI、实现AI商业化，并从中获益……我100%确定，我们将定义这个前沿。”&lt;/p&gt;
-&lt;strong&gt;代价与压力并存&lt;/strong&gt;
-&lt;p&gt;此番反攻并非没有成本。上个月，Alphabet在单日内遭市值蒸发逾5000亿美元，起因是投资者对其今年2050亿美元AI支出计划感到担忧。多年来稳定&amp;quot;印钞&amp;quot;的谷歌，如今正在大量烧钱。外界同样担忧：AI的崛起正在蚕食谷歌搜索的核心广告收入，而新的营收来源尚未足以填补缺口。&lt;/p&gt;
-&lt;p&gt;面对这一局面，卡武克乔卢并不回避。他将谷歌的“全栈”AI战略——自研AI芯片、数据中心、基础模型、软件与产品全线自给——视为独特优势，并以“不是零和游戏，这些东西会相互叠加、相互促进”来形容内部各团队对算力和预算的竞争关系。他本人还兼任谷歌首席AI架构师，协调芯片设计、云端和核心产品团队，处理稀缺资源（尤其是自研TPU芯片）的分配矛盾。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板早盘跌2%之后急拉近3%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨0.8%，AI硬件侧大涨</title><link>https://wallstreetcn.com/articles/3786957</link><guid>0b0c6a6a96a1eeb367c2cd451c6250be4ba83fc8f2ddaaf6d72a42a6773ada27</guid><pubDate>Mon, 30 Nov 2026 04:02:40 GMT</pubDate><description>&lt;p&gt;11月30日，A股延续上周五的强势，早盘三大股指震荡上涨，盘初一度回落，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，午盘扩大涨幅，创业板涨超2%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板早盘跌2%之后急拉近3%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨0.8%，AI硬件侧大涨</title><link>https://wallstreetcn.com/articles/3786957</link><guid>0b0c6a6a96a1eeb367c2cd451c6250be4ba83fc8f2ddaaf6d72a42a6773ada27</guid><pubDate>Mon, 30 Nov 2026 04:02:40 GMT</pubDate><description>&lt;p&gt;11月30日，A股延续上周五的强势，早盘三大股指震荡上涨，盘初一度回落，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，午盘扩大涨幅，创业板涨超2%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。&lt;/p&gt;
 &lt;p&gt;消息面，11月27日，国常会专题研究资本市场投融资综合改革，明确“资本市场事关经济发展大局”，围绕稳市机制、分红回购、中长期资金入市、输入性风险防范等作出系统部署。这次国常会首次将资本市场定性为“事关经济发展大局”，并首次在官方通稿中点明“国家队”稳市作用，明确“进一步优化中央汇金公司的类‘平准基金’功能”。&lt;/p&gt;
 &lt;p&gt;港股高开之后回落，恒指、恒科指早盘双双收窄涨幅，恒科指一度翻绿，随后双双拉升，恒科指半日涨近0.8%，权重科网股分化，小米跌超4%，快手、哔哩哔哩等跌超1%，芯片、光纤、光模块等AI硬件侧再度上涨，兆易创新、澜起科技均涨10%。债市方面，国债期货集体大涨。商品方面，国内商品期货同样普涨。核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
@@ -139,25 +123,23 @@ AI能力跃升的背后：递归自我改进
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;恒指高开0.5%，报22808.02点；恒生科技指数涨1.14%。天数智芯、MINIMAX涨超4%，联想集团、智谱涨超3%，美团、华虹宏力涨超3%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Kospi大涨近4%！韩国“救市基金”确认扩容，规模倍数仍待定</title><link>https://wallstreetcn.com/articles/3786954</link><guid>85c96922673e639ac7bbef1b79e46538ace902914be108106cd5b00585a3f692</guid><pubDate>Mon, 30 Nov 2026 03:45:19 GMT</pubDate><description>&lt;p&gt;据路透社报道，11月30日周一，韩国金融服务委员会（FSC）在与本土金融机构开会后确认，将自即日起启动股票市场稳定基金的增资募集，并扩大基金规模。&lt;/p&gt;
-&lt;p&gt;这意味着此前“翻倍至约150亿美元”的市场传闻，已经从媒体消息升级为监管机构的正式决定——基金扩容量级得到官方确认，但具体扩容多少倍、最终总规模几何，官方通稿并未给出数字，仍待后续敲定。&lt;/p&gt;
-&lt;p&gt;韩国股市周一延续反弹。&lt;strong&gt;Kospi指数周一上涨近4%，此前上周五已涨4.3%，从上周创下的10个月低点连续两个交易日回升。&lt;/strong&gt;存储芯片制造商SK海力士与三星电子继续是指数上行的主要推手。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;从“传闻”到“决定”&lt;/strong&gt;
-&lt;p&gt;周一早些时候，彭博援引当地媒体消息称，五家大型金融机构正考虑增加出资承诺，将现有10.8万亿韩元（约81亿美元）的救市基金规模扩大约一倍，至约150亿美元。FSC当时仅确认将于周一召集金融机构代表、行业协会负责人及金融监管官员开会讨论该方案。这时的口径仍是“考虑中”“讨论中”。&lt;/p&gt;
-&lt;p&gt;当日晚间（首尔时间上午），路透报道称，FSC主席李亿远（Lee Eog-weon）在与本土金融机构会谈后表示，金融机构已同意立即启动证券市稳基金的增资募集，并进一步扩大其规模。这标志着扩容从“拟议”转为“已决”。&lt;/p&gt;
-&lt;p&gt;官方同时给出了基金规模的基准口径：现有规模为2020年新冠疫情冲击全球金融市场时安排的10.76万亿韩元（约80.7亿美元），按1美元兑1333.01韩元的汇率折算。这一口径与彭博报道中的10.8万亿韩元一致，但路透通稿没有确认“翻倍”或“150亿美元”这一具体目标。&lt;/p&gt;
-&lt;p&gt;李亿远表示：“政府和金融业界需要成为一支队伍，先发制人地应对，防止暂时的市场焦虑蔓延为过度的羊群行为。”&lt;/p&gt;
-&lt;p&gt;此次行动是在政府表态“若市场状况继续恶化，随时准备动用市场稳定基金”一周后落地的，目标是遏制基准股指的进一步下跌。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;市场对扩容能否有效托市看法不一。&lt;/strong&gt;Fibonacci Asset Management Global首席执行官Jung In Yun表示：“如果基金能在强制抛售达到高峰时开始买入，这一规模足以缓冲股市的急剧下跌。”他同时指出：“我最关注的是基金能以多快的速度采取行动，因为启动基金的条件仍在审议中。”&lt;/p&gt;
-&lt;p&gt;Eugene Investment &amp;amp; Securities分析师Huh Jae-Hwan认为，扩容是“好消息”，但他也警告称：“基金的影响不过是口头干预，因为它并不能消除市场对企业盈利的担忧，以及数据中心融资方面的不确定性。”&lt;/p&gt;
-&lt;strong&gt;AI狂热退潮，韩国市场已跌逾四成&lt;/strong&gt;
-&lt;p&gt;今年早些时候，AI热潮曾将韩国这个规模约3.2万亿美元的股票市场推上全球最热市场之列，散户疯狂买入杠杆产品。随后，这些仓位的平仓潮加剧了市场对全球AI基础设施建设可持续性疑虑的冲击，Kospi指数较峰值累计跌幅已超40%。&lt;/p&gt;
-&lt;p&gt;韩国总统李在明周日表示，有必要对市场的异常波动作出回应。他同时指出，考虑到韩国市场体量，基金能产生的“实质成果”可能有限，但短期内或有助于提振市场信心。&lt;/p&gt;
-&lt;p&gt;韩国政府同时宣布，将成立一个完全由私营部门专家组成的委员会，推动资本市场改革，总统将赋予该委员会重塑政府政策和监管规定的广泛权力。资本市场改革委员会将由Meritz Financial Group副董事长Kim Yong Beom担任主席。&lt;/p&gt;
-稳定基金曾三度入市，但多数最终未有实际买入
-&lt;p&gt;这并非韩国首次动用股市稳定基金。该基金此前曾于1990年、2003年和2008年入市平抑波动。2020年和2022年的市场动荡期间，当局也曾宣布启动准备，但最终未有实际买入。&lt;/p&gt;
-&lt;p&gt;目前，该基金的承诺规模约80亿美元，仅相当于Kospi总市值的约0.3%。若翻倍至150亿美元，占比仍然有限，这也是部分分析人士对其实际效果持保留态度的原因之一。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50</title><link>https://wallstreetcn.com/articles/3786955</link><guid>af3d046a8ca59fadbac721acd3c3e546d4e48afd3a96a319d9259e2839a9e3c8</guid><pubDate>Mon, 30 Nov 2026 01:30:45 GMT</pubDate><description>&lt;p&gt;11月30日，中国国家统计局公布的数据显示，11月份，制造业采购经理指数为49.4%，比上月上升0.1个百分点。其中，高技术制造业和装备制造业PMI分别为50.9%和50.3%，明显高于制造业总体水平，其中高技术制造业PMI已连续22个月位于扩张区间。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌DeepMind新帅：争夺AI前沿是“第一优先级”，AGI仍是“北极星”</title><link>https://wallstreetcn.com/articles/3786956</link><guid>f90b7c06b444c6cd592c77ae365b72ccd2a26b169d0e24b303a74f698064887e</guid><pubDate>Mon, 30 Nov 2026 01:56:02 GMT</pubDate><description>&lt;p&gt;近日，谷歌DeepMind新任CEO Koray Kavukcuoglu在接受英国《金融时报》采访时明确驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。&lt;/p&gt;
+&lt;p&gt;他表示：“AI可能是我们这个时代最重要的技术……处于前沿是零号优先级，谷歌正在执行，公司的关注点一直是前沿，这里从未有过任何犹豫。”&lt;/p&gt;
+&lt;p&gt;Kavukcuoglu同时也承认，实现通用人工智能（AGI）仍是整个实验室的“北极星”。&lt;/p&gt;
+&lt;p&gt;今年8月，联合创始人Demis Hassabis卸任DeepMind负责人，出任董事长兼Alphabet首席科学家，同时运营AI药物研发公司Isomorphic Labs。Koray Kavukcuoglu由此接棒，成为这家全球最知名AI实验室之一的新掌门。&lt;/p&gt;
+&lt;p&gt;这一讲话的背景是，在连续推出多款竞争力强劲的Gemini新模型后，谷歌正努力重新确立自己在AI竞赛中的领导地位。过去很长时间，谷歌在AI竞赛中被Anthropic和OpenAI先后甩在身后。&lt;/p&gt;
+&lt;p&gt;近期，谷歌密集发布了四款Gemini大语言模型——分别命名为Argon、Carbon、Hydrogen和Neon——目前已在行业权威基准测试中向市场领导者Anthropic发起正面挑战。&lt;/p&gt;
+AI能力跃升的背后：递归自我改进
+&lt;p&gt;在被问及DeepMind最近为何能力突飞猛进时，Kavukcuoglu将DeepMind近期能力的快速跃升，归因于递归自我改进（recursive self-improvement）技术的突破——即允许AI系统主动升级自身。他同时强调，谷歌永远不会完全放弃人类监督，以防失控的超级智能脱离掌控。&lt;/p&gt;
+&lt;p&gt;在新发布的模型中，他最为看好中端产品Neon。Neon在价格与性能之间达到“甜蜜点”，自本月发布以来，已在谷歌的Antigravity编程产品和Gemini消费者应用上双双创下客户使用量的单日历史新高。不过，Kavukcuoglu拒绝透露具体用户数量和市场份额数据：“现在下结论还为时尚早，但初步迹象非常强劲。人们会很快转向更好用的产品。”&lt;/p&gt;
+士气回升，剑指前沿
+&lt;p&gt;在内部，&lt;strong&gt;新模型的成功显著提振了研究团队士气。研究机构SemiAnalysis曾于今年8月发布报告，断言“Gemini已废……DeepMind不再是前沿实验室……其重返顶尖的概率已降至零”。&lt;/strong&gt;据报道，Gemini团队的研究人员将这份报告贴在桌边作为激励，并在本月重夺AI排行榜领先位置后要求对方公开道歉。&lt;/p&gt;
+&lt;p&gt;“这当然对大家有影响，我喜欢这种有点&amp;#x27;友好拌嘴&amp;#x27;的氛围，”Kavukcuoglu说。“但并不是说发生了什么大变化，我们突然就变好了。六七个月前，我们就看清了需要做什么投入，押下了正确的赌注……每一个都在慢慢开花结果。”&lt;/p&gt;
+&lt;p&gt;对于AGI的终极目标，他坦言目前“尚无具体定义”，但这一目标的指引意义从未动摇。在人才战略上，他强调：“我们最强的肌肉，是在人才上的投入，以及培育明星研究员。”&lt;/p&gt;
+&lt;p&gt;“我的信念是，我们拥有最强的研究团队，”Kavukcuoglu说，“我们也有最强的投入来支持AI、实现AI商业化，并从中获益……我100%确定，我们将定义这个前沿。”&lt;/p&gt;
+&lt;strong&gt;代价与压力并存&lt;/strong&gt;
+&lt;p&gt;此番反攻并非没有成本。上个月，Alphabet在单日内遭市值蒸发逾5000亿美元，起因是投资者对其今年2050亿美元AI支出计划感到担忧。多年来稳定&amp;quot;印钞&amp;quot;的谷歌，如今正在大量烧钱。外界同样担忧：AI的崛起正在蚕食谷歌搜索的核心广告收入，而新的营收来源尚未足以填补缺口。&lt;/p&gt;
+&lt;p&gt;面对这一局面，卡武克乔卢并不回避。他将谷歌的“全栈”AI战略——自研AI芯片、数据中心、基础模型、软件与产品全线自给——视为独特优势，并以“不是零和游戏，这些东西会相互叠加、相互促进”来形容内部各团队对算力和预算的竞争关系。他本人还兼任谷歌首席AI架构师，协调芯片设计、云端和核心产品团队，处理稀缺资源（尤其是自研TPU芯片）的分配矛盾。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50</title><link>https://wallstreetcn.com/articles/3786955</link><guid>af3d046a8ca59fadbac721acd3c3e546d4e48afd3a96a319d9259e2839a9e3c8</guid><pubDate>Mon, 30 Nov 2026 01:30:45 GMT</pubDate><description>&lt;p&gt;11月30日，中国国家统计局公布的数据显示，11月份，制造业采购经理指数为49.4%，比上月上升0.1个百分点。其中，高技术制造业和装备制造业PMI分别为50.9%和50.3%，明显高于制造业总体水平，其中高技术制造业PMI已连续22个月位于扩张区间。&lt;/p&gt;
 &lt;p&gt;国家统计局服务业调查中心首席统计师霍丽慧指出，受国际大宗商品价格下行等影响，制造业市场价格总体水平较上月下降，主要原材料购进价格指数和出厂价格指数分别为49.5%和46.3%，比上月下降7.3个和5.4个百分点。&lt;/p&gt;
 &lt;p&gt;与此同时，数据显示，非制造业商务活动指数为49.7%，与上月持平。霍丽慧表示，服务业业务活动预期指数为54.9%，持续高于临界点，表明多数企业对服务业未来市场发展保持信心。&lt;/p&gt;
 &lt;p&gt;整体来看，综合PMI产出指数为50.0%，比上月上升0.3个百分点，升至临界点。&lt;/p&gt;
@@ -298,7 +280,25 @@ AI焦虑：让人不敢动的“隐形力量”
 &lt;/blockquote&gt;
 &lt;p&gt;但报告同时提示了另一风险：如果低流动持续，工人在职业生涯中积累人力资本的速度将放缓，对个人工资增长和整体生产率都将产生可观影响。高盛援引的美联储早期研究显示，2009至2011年间，低流动每年拖累美国全要素生产率增速约0.5个百分点。&lt;/p&gt;
 &lt;p&gt;这里有一个内在的矛盾：整个AI叙事的核心是生产率的大幅提升，但正是对AI的恐惧，正在通过压制人员流动来拖累生产率。&lt;/p&gt;
-&lt;p&gt;关于劳动力市场的下一个数据节点将是12月4日公布的11月非农就业报告，随后是12月8日至9日的美联储议息会议。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 2027见闻历企业定制火热招募中！</title><link>https://wallstreetcn.com/articles/3786394</link><guid>48ce798618108169639990c09eaa56141dc8520eb17037a33a803bf3d284004b</guid><pubDate>Mon, 30 Nov 2026 00:48:06 GMT</pubDate><description>&lt;p&gt;&lt;br&gt;&lt;strong&gt;定制说明&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;关于劳动力市场的下一个数据节点将是12月4日公布的11月非农就业报告，随后是12月8日至9日的美联储议息会议。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Kospi大涨近4%！韩国“救市基金”确认扩容，规模倍数仍待定</title><link>https://wallstreetcn.com/articles/3786954</link><guid>85c96922673e639ac7bbef1b79e46538ace902914be108106cd5b00585a3f692</guid><pubDate>Mon, 30 Nov 2026 03:45:19 GMT</pubDate><description>&lt;p&gt;据路透社报道，11月30日周一，韩国金融服务委员会（FSC）在与本土金融机构开会后确认，将自即日起启动股票市场稳定基金的增资募集，并扩大基金规模。&lt;/p&gt;
+&lt;p&gt;这意味着此前“翻倍至约150亿美元”的市场传闻，已经从媒体消息升级为监管机构的正式决定——基金扩容量级得到官方确认，但具体扩容多少倍、最终总规模几何，官方通稿并未给出数字，仍待后续敲定。&lt;/p&gt;
+&lt;p&gt;韩国股市周一延续反弹。&lt;strong&gt;Kospi指数周一上涨近4%，此前上周五已涨4.3%，从上周创下的10个月低点连续两个交易日回升。&lt;/strong&gt;存储芯片制造商SK海力士与三星电子继续是指数上行的主要推手。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;strong&gt;从“传闻”到“决定”&lt;/strong&gt;
+&lt;p&gt;周一早些时候，彭博援引当地媒体消息称，五家大型金融机构正考虑增加出资承诺，将现有10.8万亿韩元（约81亿美元）的救市基金规模扩大约一倍，至约150亿美元。FSC当时仅确认将于周一召集金融机构代表、行业协会负责人及金融监管官员开会讨论该方案。这时的口径仍是“考虑中”“讨论中”。&lt;/p&gt;
+&lt;p&gt;当日晚间（首尔时间上午），路透报道称，FSC主席李亿远（Lee Eog-weon）在与本土金融机构会谈后表示，金融机构已同意立即启动证券市稳基金的增资募集，并进一步扩大其规模。这标志着扩容从“拟议”转为“已决”。&lt;/p&gt;
+&lt;p&gt;官方同时给出了基金规模的基准口径：现有规模为2020年新冠疫情冲击全球金融市场时安排的10.76万亿韩元（约80.7亿美元），按1美元兑1333.01韩元的汇率折算。这一口径与彭博报道中的10.8万亿韩元一致，但路透通稿没有确认“翻倍”或“150亿美元”这一具体目标。&lt;/p&gt;
+&lt;p&gt;李亿远表示：“政府和金融业界需要成为一支队伍，先发制人地应对，防止暂时的市场焦虑蔓延为过度的羊群行为。”&lt;/p&gt;
+&lt;p&gt;此次行动是在政府表态“若市场状况继续恶化，随时准备动用市场稳定基金”一周后落地的，目标是遏制基准股指的进一步下跌。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;市场对扩容能否有效托市看法不一。&lt;/strong&gt;Fibonacci Asset Management Global首席执行官Jung In Yun表示：“如果基金能在强制抛售达到高峰时开始买入，这一规模足以缓冲股市的急剧下跌。”他同时指出：“我最关注的是基金能以多快的速度采取行动，因为启动基金的条件仍在审议中。”&lt;/p&gt;
+&lt;p&gt;Eugene Investment &amp;amp; Securities分析师Huh Jae-Hwan认为，扩容是“好消息”，但他也警告称：“基金的影响不过是口头干预，因为它并不能消除市场对企业盈利的担忧，以及数据中心融资方面的不确定性。”&lt;/p&gt;
+&lt;strong&gt;AI狂热退潮，韩国市场已跌逾四成&lt;/strong&gt;
+&lt;p&gt;今年早些时候，AI热潮曾将韩国这个规模约3.2万亿美元的股票市场推上全球最热市场之列，散户疯狂买入杠杆产品。随后，这些仓位的平仓潮加剧了市场对全球AI基础设施建设可持续性疑虑的冲击，Kospi指数较峰值累计跌幅已超40%。&lt;/p&gt;
+&lt;p&gt;韩国总统李在明周日表示，有必要对市场的异常波动作出回应。他同时指出，考虑到韩国市场体量，基金能产生的“实质成果”可能有限，但短期内或有助于提振市场信心。&lt;/p&gt;
+&lt;p&gt;韩国政府同时宣布，将成立一个完全由私营部门专家组成的委员会，推动资本市场改革，总统将赋予该委员会重塑政府政策和监管规定的广泛权力。资本市场改革委员会将由Meritz Financial Group副董事长Kim Yong Beom担任主席。&lt;/p&gt;
+稳定基金曾三度入市，但多数最终未有实际买入
+&lt;p&gt;这并非韩国首次动用股市稳定基金。该基金此前曾于1990年、2003年和2008年入市平抑波动。2020年和2022年的市场动荡期间，当局也曾宣布启动准备，但最终未有实际买入。&lt;/p&gt;
+&lt;p&gt;目前，该基金的承诺规模约80亿美元，仅相当于Kospi总市值的约0.3%。若翻倍至150亿美元，占比仍然有限，这也是部分分析人士对其实际效果持保留态度的原因之一。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 2027见闻历企业定制火热招募中！</title><link>https://wallstreetcn.com/articles/3786394</link><guid>48ce798618108169639990c09eaa56141dc8520eb17037a33a803bf3d284004b</guid><pubDate>Mon, 30 Nov 2026 00:48:06 GMT</pubDate><description>&lt;p&gt;&lt;br&gt;&lt;strong&gt;定制说明&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;1. 联名定制50本起订，交付周期约1~2周，支持对公转账与发票。&lt;/p&gt;
 &lt;p&gt;2.轻度定制100本起订，交付周期约2–3周，支持对公转账与发票。&lt;/p&gt;
 &lt;p&gt;3.更多定制详情请扫下图二维码咨询（保存或转发图片打开扫码）&lt;/p&gt;
