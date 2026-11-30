@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 30 Nov 2026 21:29:14 GMT</lastBuildDate><item><title>[华尔街见闻] 零跑押注家庭第二辆车，争夺增购市场</title><link>https://wallstreetcn.com/articles/3787004</link><guid>ef3ad97bc52c3b2048bb30e392ed757ce9186a480f0d15ffc305e50f6131ec78</guid><pubDate>Mon, 30 Nov 2026 12:51:11 GMT</pubDate><description>&lt;p&gt;零跑正在同时争取家庭车库里的不同位置。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 30 Nov 2026 22:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] 零跑押注家庭第二辆车，争夺增购市场</title><link>https://wallstreetcn.com/articles/3787004</link><guid>ef3ad97bc52c3b2048bb30e392ed757ce9186a480f0d15ffc305e50f6131ec78</guid><pubDate>Mon, 30 Nov 2026 12:51:11 GMT</pubDate><description>&lt;p&gt;零跑正在同时争取家庭车库里的不同位置。&lt;/p&gt;
 &lt;p&gt;零跑汽车高级副总裁兼首席运营官徐军在近日广州车展上的媒体沟通会上向华尔街见闻等表示，“家里有大车，再添置一台精品车”将成为重要购车场景，Lafa和A系列正是围绕这一判断布局。&lt;/p&gt;
 &lt;p&gt;在广州车展上，零跑推出全新Lafa5官方指导价10.58万至13.18万元，限时优惠价10.28万至12.88万元。上市一周年，这款掀背车的全球累计销量已接近8万辆。国内改款之外，它还将以海外名称B05进入西班牙生产体系。&lt;/p&gt;
 &lt;p&gt;这些动作发生在零跑产品线快速扩张的阶段。公司既经营家庭用车，也进入更紧凑、更强调个人使用的市场，试图在不同用途之间扩大品牌覆盖。&lt;/p&gt;
@@ -172,35 +172,7 @@ AI交易退潮叠加美元走强，伦铜创2011年以来最大月跌
 &lt;p&gt;在经历数周的历史性逼空行情后，LME铝市场出现关键结构性反转信号。&lt;/p&gt;
 &lt;p&gt;11月30日，LME现货铝价自10月底以来首次微幅跌破12月期货价格，较一周前高达250美元/吨的现货溢价出现大幅回落。&lt;/p&gt;
 &lt;p&gt;这一变化表明，此前代表现货极度紧俏的“反向市场”（Backwardation）结构开始消退，远期曲线最前端已翻转为现货贴水、期货溢价的“升水”（Contango）形态。&lt;/p&gt;
-&lt;p&gt;这一结构转变源于LME上周采取的&lt;strong&gt;双重干预措施&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3786875"&gt;华尔街见闻提及&lt;/a&gt;，&lt;strong&gt;一方面&lt;/strong&gt;，交易所收紧了对持有大额铝头寸交易商的监管规则；&lt;strong&gt;另一方面&lt;/strong&gt;，加快了印尼一家新冶炼厂的交割品牌审批流程，从而有效缓解了交割端的流动性压力。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响</title><link>https://wallstreetcn.com/articles/3787017</link><guid>9872490519100ae0cad6de433ce1850ecc5a23027787080874e50e0713193125</guid><pubDate>Mon, 30 Nov 2026 21:24:43 GMT</pubDate><description>&lt;p&gt;Anthropic即将宣布一项重大密码学突破——其AI系统发现了破解ML-KEM加密算法的方法，而该标准正是美国政府为抵御量子计算威胁而力推的新一代加密基石。与此同时，Anthropic还宣布推迟下一代模型的训练计划，以提升安全标准。&lt;/p&gt;
-&lt;p&gt;据媒体报道，Anthropic预计将正式公布这一与后量子加密安全相关的发现。ML-KEM由美国国家标准与技术研究院（NIST）推广采用，广泛应用于从Signal到亚马逊、再到美国国家安全局在内的众多云服务商、VPN及通讯平台。&lt;/p&gt;
-&lt;p&gt;此次漏洞的曝光，意味着上述机构将不得不寻找替代方案以保障数据安全。&lt;/p&gt;
-&lt;p&gt;值得注意的是，这一突破的即时威胁有限——Anthropic发现的是一种量子算法，执行时需依赖量子计算机，而该技术目前尚未广泛普及。但从中长期来看，随着量子计算能力的持续演进，各方的应对窗口正在收窄。&lt;/p&gt;
-&lt;p&gt;加密市场方面，应用密码学家Nadim Kobeissi表示，Anthropic的研究成果虽然重要，但按照他目前掌握的信息，预计不会影响现阶段运行中的BTC和ETH。研究也不涉及RSA算法。&lt;/p&gt;
-&lt;p&gt;周一Anthropic收涨16%，创11月份稍早美国IPO以来最高收盘位；消息出台后，比特币日内跌幅一度扩大至3.2%，随后有所反弹。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-一次由AI驱动的密码学突破
-
-&lt;p&gt;据报道，Anthropic发现的算法针对的是ML-KEM加密标准。该标准的设计初衷，是在量子计算机能够攻破银行转账指令、外交电报及个人通讯等现有加密体系之后，继续保护这些信息的安全。&lt;/p&gt;
-&lt;p&gt;密码学家Nadim Kobeissi周一在X平台表示，他已获得该研究结果的副本。&amp;quot;是的，这非常重要，&amp;quot;他写道。&amp;quot;我真的不知道科学研究的进程将走向何方，因为就我所见，这一极为非凡的密码学成果，似乎完全是通过向Claude提问而发现的。&amp;quot;&lt;/p&gt;
-&lt;p&gt;知名理论计算机科学家Scott Aaronson表示，他对此次加密突破已知晓一段时间，并表示鉴于近期AI领域的进展，后续出现更多类似发现&amp;quot;非常合理&amp;quot;。&lt;/p&gt;
-&lt;p&gt;他同时指出，目前更为普遍使用的RSA加密尚未受到影响，但他警告称：&amp;quot;我们不知道还会出现什么。如果存在一种经典算法能破解RSA，我认为几乎可以肯定，AI将是发现它的那个力量。&amp;quot;&lt;/p&gt;
-
-漏洞影响深远，但即时冲击有限
-
-&lt;p&gt;此次破解对后量子加密生态的影响，主要体现在中长期的战略层面。Anthropic发现的算法属于量子算法，意味着在现实中部署它，仍需具备强大量子计算能力的硬件支撑——而这一条件目前尚不具备。&lt;/p&gt;
-&lt;p&gt;分析指出，Anthropic发现的算法在后量子时代仍可能难以部署，因此其突破的即时影响尚不明朗。影响很大程度上还取决于该漏洞是仅具理论意义，还是可被轻易改造为实际攻击手段。&lt;/p&gt;
-&lt;p&gt;然而，对于使用ML-KEM标准的云服务商、VPN提供商及通讯应用而言，这一消息意味着需要投入时间与成本寻找替代方案。外界对领先AI公司在近期一系列数学突破中究竟还掌握哪些未公开发现，也将随之产生更多担忧。&lt;/p&gt;
-
-推迟训练：Anthropic主动踩下刹车
-
-&lt;p&gt;在加密突破之外，Anthropic还宣布主动推迟下一代模型的预训练阶段，推迟时长至少六周，从原定的11月延至明年1月，主要目的是提升模型权重的安全防护水平及对齐质量。&lt;/p&gt;
-&lt;p&gt;CEO Dario Amodei在周一发布的博客文章中表示，公司需要在&amp;quot;对齐&amp;quot;——即确保AI遵循人类价值观与目标——方面取得更多进展，才会启动下一代模型的训练。&amp;quot;我们最近决定，训练下一代模型需要比当时更高标准的对齐与安全水平，&amp;quot;他写道。&lt;/p&gt;
-&lt;p&gt;Amodei将这一延迟定性为在竞争激烈的行业中&amp;quot;非常重大&amp;quot;的决定，并强调此举并非源于任何具体安全事件。&lt;/p&gt;
-&lt;p&gt;&amp;quot;在一场美国前沿AI公司之间差距很少超过几个月的竞赛中，六周的延迟是相当可观的，&amp;quot;他写道。&amp;quot;这次延迟并非由于任何安全事件或可信的安全威胁——我们是主动为之，以践行更高的安全标准。&amp;quot;&lt;/p&gt;
-&lt;p&gt;他同时表示，若届时对安全进展仍不满意，延迟时间将进一步延长。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹</title><link>https://wallstreetcn.com/articles/3786999</link><guid>8b84f8740bb6aa1491d852c4964ba20f30962f19b8383d566282767d0a9ae062</guid><pubDate>Mon, 30 Nov 2026 12:10:03 GMT</pubDate><description>&lt;p&gt;亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。&lt;strong&gt;这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一结构转变源于LME上周采取的&lt;strong&gt;双重干预措施&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3786875"&gt;华尔街见闻提及&lt;/a&gt;，&lt;strong&gt;一方面&lt;/strong&gt;，交易所收紧了对持有大额铝头寸交易商的监管规则；&lt;strong&gt;另一方面&lt;/strong&gt;，加快了印尼一家新冶炼厂的交割品牌审批流程，从而有效缓解了交割端的流动性压力。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹</title><link>https://wallstreetcn.com/articles/3786999</link><guid>8b84f8740bb6aa1491d852c4964ba20f30962f19b8383d566282767d0a9ae062</guid><pubDate>Mon, 30 Nov 2026 12:10:03 GMT</pubDate><description>&lt;p&gt;亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。&lt;strong&gt;这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;亚马逊CEO Andy Jassy在上月的财报电话会上首次明确表态，&lt;strong&gt;公司将启动一项数十亿美元规模的业务，向其他企业出售自研AI芯片。&lt;/strong&gt;此前，高管们对这一计划只是暗示。亚马逊创始人Jeff Bezos认为，这项新业务有望成为亚马逊的&lt;strong&gt;“第四大支柱”&lt;/strong&gt;，与Prime会员、在线商城和AWS并列。&lt;/p&gt;
 &lt;p&gt;负责芯片与AI模型业务的Peter DeSantis在媒体采访中表示，&lt;strong&gt;Bezos“可能只是把我们一直低调在说的事情大声说了出来”。&lt;/strong&gt;亚马逊预计，首批芯片将于2027年底交付客户自有数据中心；届时，其现有芯片业务规模可能从Jassy所说的约500亿美元年化水平翻倍至1000亿美元。&lt;/p&gt;
 &lt;p&gt;这一表态直接指向英伟达的核心腹地。目前英伟达凭借CUDA软件生态牢牢掌控AI芯片市场，而亚马逊的挑战在于：客户是否愿意为省钱而承担迁移成本与性能风险。据彭博报道，AWS年度re:Invent大会将于本周一开幕，亚马逊预计将披露更多芯片与模型进展。&lt;/p&gt;
@@ -226,7 +198,27 @@ AI交易退潮叠加美元走强，伦铜创2011年以来最大月跌
 &lt;p&gt;为让亚马逊AI硬件变得不可或缺，Bshara和Diamant的技术团队正在测试Trainium在非AWS建设的数据中心中的表现，并确保其能与各类网络设备通信。DeSantis近期还请回曾帮助搭建AWS企业业务的Mike Clayville，负责制定销售策略。&lt;/p&gt;
 &lt;p&gt;DeSantis表示，初期计划销售开箱即用的Trainium系统，因为多数大客户偏好无需自行调试的硬件。此后可能跟进Graviton CPU的销售。&lt;/p&gt;
 &lt;p&gt;在模型层面，亚马逊已放弃此前急于推出模型“插旗”的做法，转而聚焦客户未来几年的需求，并考虑提供让客户掌控数据的开放权重模型。Nova系列模型此前在标准基准测试中表现尚可，但据知情人士称，部分在一年冲刺期内赶工的模型在真实任务中吃力，未能广泛流行，也未进入模型排行榜。&lt;/p&gt;
-&lt;p&gt;“我们认为我们的时刻即将到来，”DeSantis说。对投资者而言，问题在于这个时刻能否在英伟达的护城河彻底合拢之前到来。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从Leopold长信谈谈AI的认知差与投资边界</title><link>http://www.xueqiu.com/5332385101/419131800</link><guid>e8cc1a53a9ced82f7f11547ac80c8990f704452a1c6447b06943f2ee042aec54</guid><pubDate>Mon, 30 Nov 2026 10:13:40 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;周五美股迎来全面修复。标普500收涨1.60%，全周四个交易日累涨5.6%，创去年4月以来最大单周涨幅；纳指收涨2.31%，存储与光通信领涨，闪迪涨15.96%，Coherent涨14.07%，美光、Lumentum均涨超7%，A家反弹10.98%，英伟达微涨0.80%。&lt;/p&gt;</description></item><item><title>[今日雪球] 怎么看近期金铜价格的下跌（20261129）</title><link>http://www.xueqiu.com/2828641690/419114155</link><guid>fb870e5c22face5f49c0632b2664f010b1df71250af70591aecabc326469005d</guid><pubDate>Mon, 30 Nov 2026 09:32:09 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;阿果产业视角&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;p&gt;上图是今年几个主要金属的价格走势图（为方便比较，我把年初第一天的价格都归一化为100），年初至今黄金、银、铜、铝价格涨跌幅分别为-18%、-43%、-6%、-10%，价格表现最差的是白银，铜是表现较好的。&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI提议为超级智能设定能力上限，要求保障措施先行</title><link>https://wallstreetcn.com/articles/3787023</link><guid>8f27f987589b88d8ecfca07b874ffc57f2fb99f829dfb9a58ec0294d8a71b0fb</guid><pubDate>Mon, 30 Nov 2026 19:51:09 GMT</pubDate><description>&lt;p&gt;OpenAI联合创始人Sam Altman与Greg Brockman提出对AI的超级智能水平设定上限，并要求在突破每一个能力阈值之前，必须证明已具备充分的保障措施。&lt;/p&gt;
+&lt;p&gt;“我们认为我们的时刻即将到来，”DeSantis说。对投资者而言，问题在于这个时刻能否在英伟达的护城河彻底合拢之前到来。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦</title><link>https://wallstreetcn.com/articles/3787026</link><guid>e358e0a773695ab72d871061ff7d29fa341ff82c86c8f0d8bcee2785fc0bcb92</guid><pubDate>Mon, 30 Nov 2026 21:09:25 GMT</pubDate><description>&lt;p&gt;SpaceX计划在其德克萨斯州星际基地（Starbase）的超算设施引入Bloom Energy Corp.的燃料电池系统，总装机容量相当于逾四座传统核电站，这一尚未公开披露的合作关系由此首次浮出水面。&lt;/p&gt;
+&lt;p&gt;据彭博，&lt;strong&gt;SpaceX于11月13日向德克萨斯州环境质量委员会提交的空气质量许可申请显示，该设施Bloom Energy燃料电池的装机容量约为4.3吉瓦，相当于四座传统核反应堆的发电能力。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;SpaceX在申请中披露，该数据中心的用途是为其计划中的Starmind轨道数据中心卫星网络训练人工智能模型。&lt;/strong&gt;上周，美国联邦通信委员会（FCC）已批准SpaceX为Starmind项目发射100万颗卫星。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这份许可申请标志着Elon Musk旗下太空探索公司与Bloom Energy之间合作关系的首次公开披露。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美股尾盘消息出台后，Bloom Energy股价拉升，收涨18%，盘后继续涨超7%。SpaceX收涨3.24%，盘后小幅下跌0.77%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+燃料电池提供低噪、低排放供电方案
+
+&lt;p&gt;Bloom Energy将其燃料电池定位为比传统发电系统更清洁、更安静的供电解决方案。&lt;/p&gt;
+&lt;p&gt;其设备以天然气为燃料，但通过化学反应而非燃烧方式发电，Bloom Energy表示这使其耗水量更低，与燃气轮机相比产生的空气污染和噪音也更少。&lt;/p&gt;
+&lt;p&gt;对于此类超大规模计算设施而言，能源供给方式的选择至关重要。&lt;/p&gt;
+&lt;p&gt;传统燃气轮机在噪音、排放及选址方面面临来自周边社区的阻力，Bloom Energy的技术路线因此具备一定竞争优势。&lt;/p&gt;
+
+卫星网络训练场景驱动算力需求
+
+&lt;p&gt;SpaceX在申请中明确说明，该数据中心的核心功能是为Starmind项目提供AI模型训练算力。&lt;/p&gt;
+&lt;p&gt;Starmind是SpaceX规划中的轨道数据中心卫星网络，FCC已于近期授权其发射100万颗卫星。&lt;/p&gt;
+&lt;p&gt;4.3吉瓦的供电规模凸显了AI训练对算力及电力基础设施的极端需求，也折射出大型科技与太空企业在能源保障方面面临的共同挑战。&lt;/p&gt;
+&lt;p&gt;这一体量的项目在能源获取、环境合规及社区关系等层面，均可能引发监管机构与投资者的持续关注。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI提议为超级智能设定能力上限，要求保障措施先行</title><link>https://wallstreetcn.com/articles/3787023</link><guid>8f27f987589b88d8ecfca07b874ffc57f2fb99f829dfb9a58ec0294d8a71b0fb</guid><pubDate>Mon, 30 Nov 2026 19:51:09 GMT</pubDate><description>&lt;p&gt;OpenAI联合创始人Sam Altman与Greg Brockman提出对AI的超级智能水平设定上限，并要求在突破每一个能力阈值之前，必须证明已具备充分的保障措施。&lt;/p&gt;
 &lt;p&gt;11月30日，OpenAI联合创始人Sam Altman与Greg Brockman联合发文《People must remain in control of the future》，提出&lt;strong&gt;应对超级智能的能力相对于人类的程度设定不断演进的限制，并要求AI开发商在突破特定能力阈值前提供充分保障措施证明。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;根据这份声明，OpenAI认为，&lt;strong&gt;即便是经过完美对齐的AI系统，一旦其能力远超人类理解范围，也可能超出人类控制。&lt;/strong&gt;公司明确表示：&lt;/p&gt;
@@ -297,33 +289,7 @@ AI服务器需求升温，高端MLCC产能利用率逼近满载
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端</title><link>https://wallstreetcn.com/articles/3787022</link><guid>bc5450b35eb0e23ab2282abd36f1916de0323c94fdbde6ba83ae8298755537db</guid><pubDate>Mon, 30 Nov 2026 18:58:47 GMT</pubDate><description>&lt;p&gt;伊拉克与沙特阿拉伯围绕石油产能评估的分歧，将欧佩克+联盟内部的深层矛盾推至台前。&lt;/p&gt;
-&lt;p&gt;周一，路透社消息人士披露伊拉克正考虑暂停乃至退出欧佩克成员资格后，&lt;strong&gt;伊拉克石油部随即发表声明予以否认，称相关报道&amp;quot;不能反映欧佩克近期部长级会议的实际情况和结果&amp;quot;，并强调其在产能评估问题上的立场&amp;quot;纯属技术性&amp;quot;，不构成与沙特的争端。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这场风波源于周日欧佩克+会议上的僵局——由于伊拉克阻止通过产能评估，各方未能就2027年产出政策达成共识。&lt;/p&gt;
-&lt;p&gt;伊拉克副总理Mohsen al-Mandalawi周一表示，&lt;strong&gt;该国正寻求将石油生产配额提升至每日590万桶。伊拉克方面认为，欧佩克对其产能的初步评估值——每日490万桶——过低，并在会前向沙特提出提高配额的请求。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据一名与会的伊拉克高级能源官员透露，沙特官员拒绝了这一请求。&lt;/strong&gt;与此同时，沙特能源大臣阿卜杜勒-阿齐兹亲王（Prince Abdulaziz bin Salman）周一另行表态，称&amp;quot;欧佩克不会解体&amp;quot;，强调成员国之间的合作对于稳定全球油市至关重要。&lt;/p&gt;
-&lt;p&gt;周一，布伦特原油期货小幅震荡，截至发稿上涨0.01%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-配额之争由来已久
-
-&lt;p&gt;产能评估是此次欧佩克+会议的核心争议，其结果将直接决定各成员国明年的产出上限。&lt;/p&gt;
-&lt;p&gt;伊拉克对初步评估数字提出异议，坚持认为490万桶/日的评估低估了其实际产能，并要求将配额上调至590万桶/日。&lt;/p&gt;
-&lt;p&gt;据路透社早前报道，伊拉克与欧佩克的这场谈判在周日会议前已进入白热化阶段。高级能源官员于上周四专门召开内部会议，讨论对欧佩克提出更高配额申请的策略，并探讨了若谈判失败是否暂停成员资格的选项。&lt;/p&gt;
-&lt;p&gt;会议结束后，伊拉克官员随即致电沙特能源高层，直接施压争取更高配额，遭到拒绝。&lt;/p&gt;
-
-退出讨论折射内部分歧
-
-&lt;p&gt;据三名知情人士向路透社透露，伊拉克在上述谈判碰壁后，内部出现了关于是否退出欧佩克的讨论，其中一名伊拉克高级能源官员表示，暂停成员资格是倾向性选项。&lt;/p&gt;
-&lt;p&gt;这场讨论在伊拉克的政治和能源决策层引发了明显分歧。&lt;/p&gt;
-&lt;p&gt;部分官员认为，欧佩克的产量限制压缩了伊拉克充分发挥产能增长潜力、最大化财政收入的空间；另一部分官员——包括石油部和国家石油销售公司的官员——则主张留在组织内，认为欧佩克成员资格赋予伊拉克参与全球油价政策制定的话语权，并有助于通过协调供应来支撑油价。&lt;/p&gt;
-&lt;p&gt;伊拉克与欧佩克的渊源颇深——1960年欧佩克正是在伊拉克成立，伊拉克是创始成员之一。&lt;/p&gt;
-
-联盟整体承压
-
-&lt;p&gt;此次伊拉克与沙特的配额冲突并非欧佩克+面临的唯一挑战。&lt;/p&gt;
-&lt;p&gt;据路透社报道，伊朗局势与来自华盛顿的压力已在联盟内部制造裂痕，使得各方就2027年产出政策达成共识的难度进一步加大。&lt;/p&gt;
-&lt;p&gt;周日的会议最终未能就若干关键议题作出决定，2027年的产量路线图因此仍不明朗。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 土耳其净外储告急，央行变相加息300基点，黄金储备再受关注</title><link>https://wallstreetcn.com/articles/3787008</link><guid>09190855f407986864c2570fac9bc673bcbaa633fd97e200d8bc502600e9f360</guid><pubDate>Mon, 30 Nov 2026 13:46:36 GMT</pubDate><description>&lt;p&gt;土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 土耳其净外储告急，央行变相加息300基点，黄金储备再受关注</title><link>https://wallstreetcn.com/articles/3787008</link><guid>09190855f407986864c2570fac9bc673bcbaa633fd97e200d8bc502600e9f360</guid><pubDate>Mon, 30 Nov 2026 13:46:36 GMT</pubDate><description>&lt;p&gt;土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。&lt;/p&gt;
 &lt;p&gt;上周四，&lt;strong&gt;土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。&lt;/strong&gt;整个过程没有会议，没有投票，没有声明。&lt;strong&gt;原本押注12月10日央行降息100基点的交易员，已几乎全面撤回相关押注。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;高盛土耳其经济学家Clemens Grafe在研究报告中指出，TCMB净外汇资产（扣除掉期后）已于11月25日跌破零，而今年1月29日这一数字还高达821亿美元，&lt;strong&gt;至上周三已变为负7亿美元&lt;/strong&gt;。与此同时，里拉周五收盘创历史新低，报50.75兑1美元，年内累计贬值近20%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -359,4 +325,45 @@ AI服务器需求升温，高端MLCC产能利用率逼近满载
 &lt;p&gt;乐观的解读来自高盛：&lt;strong&gt;若本地居民至少贡献了一半的储备损耗，那么这本质上是一个土耳其故事——土耳其储户对土耳其丑闻和失时降息的反应，未必会向外蔓延。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;较为悲观的解读则指向更广泛的结构性风险。据彭博报道，就在8月底，以里拉为代表、票息高达40%的美元融资套利交易，还处于2008年以来最长连胜纪录之中。这些头寸的全部逻辑，建立在央行能够将里拉贬值控制在足够缓慢、使套利收益得以兑现的前提之上——而这一承诺的支撑，正是外汇储备。如今储备已为负值。&lt;/p&gt;
 &lt;p&gt;在美联储加息、美元强势回归、油价高企、垃圾债年内最大幅度走阔的背景下，每一个新兴市场交易台都应当追问：还有哪些高息货币，正在用借来的美元维持汇率爬行贬值，同时将安全垫按1月金价计算？&lt;/p&gt;
-&lt;p&gt;上一次土耳其净储备转负，是2023年5月，彼时触底于负44亿美元。数周后，埃尔多安召回Simsek，放弃汇率防线，里拉单日暴跌7%。此次情形有所不同，但教训足够清晰：管理式贬值能维持多久，取决于美元还剩多少。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 银行占比直逼65%？一文看懂红利指数调整真相（11.30）</title><link>http://www.xueqiu.com/9391624441/419148923</link><guid>e05073d30e6d6f7f157f44040e48b4fa59b93bacabe9fdf1d42e58b538fd6357</guid><pubDate>Mon, 30 Nov 2026 10:13:45 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;六亿居士&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;p&gt;上周五，市场又一次出现了记忆深刻的惊天逆转。&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;上一次土耳其净储备转负，是2023年5月，彼时触底于负44亿美元。数周后，埃尔多安召回Simsek，放弃汇率防线，里拉单日暴跌7%。此次情形有所不同，但教训足够清晰：管理式贬值能维持多久，取决于美元还剩多少。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 小车卖出规模之后，萤火虫寻找利润空间</title><link>https://wallstreetcn.com/articles/3787003</link><guid>66838a3e3b8102c2765a5c4d0aeda8b88725b9d0b7fdd1485ae4a61369756185</guid><pubDate>Mon, 30 Nov 2026 12:45:27 GMT</pubDate><description>&lt;p&gt;萤火虫正在尝试延长一款车的生意。&lt;/p&gt;
+&lt;p&gt;萤火虫在广州车展期间宣布，完成第10万辆交付。萤火虫品牌营销负责人、NIO Life业务负责人浦洋在沟通会上向华尔街见闻等透露，萤火虫“并不是一个毛利很好的产品”。与此同时，他提出要长期打磨这款车，继续拓展设计和衍生版本。&lt;/p&gt;
+&lt;p&gt;围绕现有车型，萤火虫也展开一系列产品动作，第七款特别版“片刻流金”登上展台，咖啡车、移动DJ车等改装作品集中展示，halo寻光系列首款车型“栖息地”则在此前亮相挪威。&lt;/p&gt;
+&lt;p&gt;品牌持续增加设计版本和使用场景，也开始将这些产品带到海外。&lt;/p&gt;
+&lt;p&gt;这些动作共同指向一个经营问题，在不持续增加全新车型的情况下，如何让同一款车覆盖更多消费者，并保持销售活力。&lt;/p&gt;
+&lt;p&gt;这对萤火虫已经具有现实意义。今年10月，品牌交付7738辆，占蔚来集团当月交付量的约22.6%。随着规模扩大，它对集团的贡献也需要从交付数量进一步延伸到经营收益。&lt;/p&gt;
+&lt;p&gt;眼下萤火虫正在解决的，不只是如何把小车卖出去，还有如何让已有的工程、设计和品牌投入产生更长久的回报。&lt;/p&gt;
+01 一款车的多种卖法
+&lt;p&gt;萤火虫对用户的认识，正在改变其产品经营方式。&lt;/p&gt;
+&lt;p&gt;浦洋介绍，团队曾经设想过年轻人的第一辆车、大学毕业后的第一辆车，但实际购买者远比这些标签复杂。在山东济宁，他遇到的部分消费者购买的是家庭第三辆车；在合肥，也有用户将其作为家庭女主人的第一辆车。&lt;/p&gt;
+&lt;p&gt;不同人群选择同一款产品，背后的理由并不完全相同。有人需要补充家庭已有车辆，有人主要用于个人通勤，也有人更重视设计。年龄和收入可以解释一部分需求，却不足以决定一款车的全部市场。&lt;/p&gt;
+&lt;p&gt;“我们放弃了用用户画像指导工作”，浦洋说，团队转而通过每一个限量版、每一次改装和不同的美学设计，回应具体的生活方式。&lt;/p&gt;
+&lt;p&gt;这一调整的商业含义，是围绕同一款基础车型提供更多选择，减少对单一客群的依赖。产品不必为每一种需求重新开发，消费者也不必接受完全相同的表达。&lt;/p&gt;
+&lt;p&gt;近期的上市动作，已经将这种思路变成产品结构。7月，萤火虫推出halo寻光系列及首款车型“栖息地”，整车售价13.33万元。11月，“片刻流金”特别版上市，整车售价13.58万元起，限量333辆，主要差异包括车色、拉花、内饰配色和刺绣工艺。&lt;/p&gt;
+&lt;p&gt;以往，车企通常用电池容量、动力性能和配置数量划分版本。萤火虫则在这些差异之外，增加了设计这一价格维度。消费者可以为整体风格选择一个版本，而不只是逐项比较配置。&lt;/p&gt;
+&lt;p&gt;这给精品小车提供了改善产品结构的可能。沿用基础车型，可以复用整车开发成果；通过设计形成区别，则有机会覆盖不同的支付意愿。特别版自身规模有限，但也可以测试消费者对颜色、材料和工艺的接受程度，为后续产品提供依据。&lt;/p&gt;
+&lt;p&gt;萤火虫的更新也不只发生在外观。10月，品牌推出60kWh电池版本，CLTC续航达到560公里，并提供老用户升级安排。设计版本扩大审美选择，续航升级则扩大使用范围，两者承担不同的销售任务。&lt;/p&gt;
+&lt;p&gt;对于小车，增加使用范围尤其重要。消费者可以接受紧凑的尺寸，却仍然希望它兼顾日常通勤、周末出行和偶尔跨城。基础能力决定产品能否进入备选名单，设计和个性才有机会影响最终选择。&lt;/p&gt;
+&lt;p&gt;改装则把一部分更分散的需求放到交付之后完成。&lt;/p&gt;
+&lt;p&gt;浦洋透露，萤火虫已与改装主理人在设计、工程实现和推广上合作，其中一位主理人已经改装过五六百辆萤火虫。广州车展上的咖啡车和移动DJ车，也来自品牌与生活方式品牌、改装主理人的合作。&lt;/p&gt;
+&lt;p&gt;这类合作让厂家能够展示更多用途，又不必把每一个方案都变成工厂生产的版本。对于车主而言，基础车型保持一致，并不妨碍交付后的个性化选择。&lt;/p&gt;
+&lt;p&gt;但改装越深入，工程支持就越重要。浦洋提到，一些看似简单的设计也会受到耐久标准限制，例如汽车内饰刺绣需要应对多年使用中的磨损和褪色。厂家参与的价值，恰恰在于把创意转化为可以长期使用的产品。&lt;/p&gt;
+&lt;p&gt;特别版、续航升级和改装由此形成分工，即基础能力扩大需求范围，设计版本形成价格和风格差异，交付后的改装承接更个人化的要求。&lt;/p&gt;
+&lt;p&gt;萤火虫要验证的，是这种组合能否持续增加订单，而不必每次都依靠全新车型重新打开市场。&lt;/p&gt;
+02 被重塑的品牌
+&lt;p&gt;十万辆交付为萤火虫带来的另一项资产，是已经进入真实生活的车辆和用户关系。&lt;/p&gt;
+&lt;p&gt;新品牌初期，需要花费大量资源解释自己是谁、产品有什么区别。随着车辆增加，消费者的判断开始更多来自实际接触、身边车主和使用体验。产品经营因此从上市时的集中传播，延伸到交付后的持续积累。&lt;/p&gt;
+&lt;p&gt;这也是浦洋希望长期打磨同一款车的原因。这种方法的价值，在于后续版本可以继承已有认知。&lt;/p&gt;
+&lt;p&gt;基础车型保持辨识度，新的版本增加用途，前期投入的设计、工程和用户口碑便能服务更多销售周期。对于车型数量较少的品牌，这比不断重新建立产品认知更有连续性。&lt;/p&gt;
+&lt;p&gt;萤火虫能够利用蔚来的既有体系，也为这种长期经营提供了条件。&lt;/p&gt;
+&lt;p&gt;浦洋表示，萤火虫的销售网络跟随蔚来渗透，蔚来强势的地区，萤火虫通常也更强。他在介绍济宁市场时，具体谈到了当地门店位置、服务体验和补能条件。&lt;/p&gt;
+&lt;p&gt;由此可见，即使品牌强调设计和生活方式，扩大销售仍然需要看车、试驾、维修和补能等环节共同支撑。&lt;/p&gt;
+&lt;p&gt;从集团看，萤火虫增加了蔚来服务不同用途的能力。主品牌、乐道和萤火虫分别覆盖不同的产品需求，一个家庭购买多人出行车辆之后，仍可能增购一辆个人通勤车。多品牌的价值，也因此不只是覆盖不同价位，还包括承接同一家庭的不同购车任务。&lt;/p&gt;
+&lt;p&gt;这种联系已经进入销售安排。“片刻流金”上市权益包括面向蔚来、乐道和萤火虫老用户的复购积分奖励。已有用户关系提供了产品接触机会，而车型之间的用途差异，则决定这种机会能否转化为新增订单。&lt;/p&gt;
+&lt;p&gt;产品升级也可以延续这种关系。60kWh电池为老用户提供升级选择，使部分使用能力可以在交付后继续改善。车主不必等到整车置换，才重新与厂家发生交易和服务联系。&lt;/p&gt;
+&lt;p&gt;改装社区则增加了产品反馈的来源。用户提出方案，专业玩家完成部分改装，企业从真实使用中识别更普遍的需求。浦洋提到，品牌会在设计和工程实现上支持专业改装者。这种合作既能扩大产品用途，也能帮助厂家判断哪些需求值得进入后续正式版本。&lt;/p&gt;
+&lt;p&gt;海外市场进一步扩大了同一产品的经营空间。&lt;/p&gt;
+&lt;p&gt;11月，“栖息地”亮相挪威；据浦洋介绍，萤火虫在泰国开设了独立门店，在欧洲通过直营与当地合作伙伴等方式推进。品牌输出的内容，已经从基础车型延伸到设计版本和当地运营。&lt;/p&gt;
+&lt;p&gt;对小车而言，全球销售有助于扩大研发投入对应的销量基础。同一款车在不同市场可以承担不同任务，但仍然共享较多工程成果。设计识别保持一致，当地销售和服务因市场调整，是萤火虫继续扩大规模的一条路径。&lt;/p&gt;
+&lt;p&gt;这些投入最终也要服务集团经营。2026年第二季度，蔚来营收321.37亿元，整车毛利率18.5%，净亏损5.28亿元，调整净利润为2610万元。集团盈利仍在改善，萤火虫需要通过产品复用、用户积累和市场扩展提高投入效率。&lt;/p&gt;
+&lt;p&gt;个性化的价值，不仅在于能否卖出特别版，也在于能否提高基础车型的吸引力，让一套产品投入覆盖更多用户、更长时间和更多市场。十万辆之后，这些持续积累将决定萤火虫能成为多大的一门生意。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
