@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 05:59:24 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 06:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据科技媒体The Information 11月30日报道，&lt;strong&gt;美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得美国政府批准。&lt;/strong&gt;新规的覆盖门槛为：持有超过700块H200芯片或超过300块英伟达Blackwell芯片的数据中心均受约束。规则还具有追溯效力，已签约但尚未启用的合同同样受到约束，令相关各方在短期内陷入合同处置困境。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;GPU租赁价格的下行幅度超出市场预期。&lt;/strong&gt;据报道，&lt;strong&gt;一位推理服务商高管介绍，过去数周内，部分英伟达最高端服务器芯片多年期合同的租金报价，已较此前下跌30%至40%。&lt;/strong&gt;旧金山推理服务提供商Featherless AI的CEO Eugene Cheah表示，他近期以比2024年10月均价低最多20%的价格，成功谈妥了B200和B300芯片三至五年的租约。计算市场平台Ornn的数据显示，11月8日至24日期间，英伟达B200按需租赁的每芯片每小时费率下滑8.8%。SemiAnalysis的数据也显示近期同类芯片定价持续下行。&lt;/p&gt;
 新规触发供应积压，服务器制造商开始主动让利
@@ -368,39 +368,7 @@ OpenAI响应：超级智能须有能力边界
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 特朗普媒体集团遭“逼债”！紧急抛售比特币填补10亿美元债务窟窿</title><link>https://wallstreetcn.com/articles/3787050</link><guid>c75631ad0ee05d744b3d394fd8f47bf1136ae93a82093a5cb9cb6c6185702442</guid><pubDate>Tue, 01 Dec 2026 03:14:03 GMT</pubDate><description>&lt;p&gt;特朗普家族旗下特朗普媒体与科技集团（TMTG，旗下拥有社交平台Truth Social）被迫抛售比特币、新增抵押借款，以偿还去年为搭建“比特币储备”策略而发行的近10亿美元可转债。债权人要求提前按面值兑付，让这家持续亏损的公司在其加密资产战略上被迫收缩。&lt;/p&gt;
-&lt;p&gt;12月1日，据英国《金融时报》报道，特朗普媒体与科技集团于本周一宣布，已回购5月发行的剩余8.835亿美元可转债。贷款人要求在本月底前完成偿还，公司因此动用了约4.5亿美元以其比特币持仓为抵押的新借款，同时使用现金并卖出一部分加密资产。&lt;/p&gt;
-&lt;p&gt;这些可转债为零息债，原定2028年5月到期，转换价为每股34.72美元。但特朗普媒体与科技集团股价持续走低，转债早已深度价外，贷款人将债券换成股票几乎无利可图，要求按面值提前赎回也就成了更理性的选择。&lt;/p&gt;
-&lt;p&gt;该集团披露，此次还款资金来自三个渠道：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;以持有的比特币作为抵押，新借入约4.5亿美元；&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;动用公司现有现金；&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;出售部分加密货币资产。&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;这一操作意味着，特朗普媒体与科技集团不得不打破此前“尽量保住比特币”的承诺。&lt;/p&gt;
-&lt;p&gt;该集团临时首席执行官Kevin McGurn此前曾表示，希望“尽可能保留我们的比特币”。但本周一，他的口风明显转变，表示公司“将积极寻找机会，将未受限制的比特币转换为现金，以支持合并后的业务运营。”&lt;/p&gt;
-账面压力有多大？
-&lt;p&gt;从财务数据来看，特朗普媒体与科技集团的处境并不宽裕。&lt;/p&gt;
-&lt;p&gt;截至第三季度末，公司拥有约&lt;strong&gt;3.95亿美元&lt;/strong&gt;的现金及短期可用资产。其加密货币持仓在9月30日估值约为&lt;strong&gt;17亿美元&lt;/strong&gt;，但其中大部分当时受到各类限制，并非可随时动用。&lt;/p&gt;
-&lt;p&gt;此外，公司前九个月亏损达&lt;strong&gt;2.34亿美元&lt;/strong&gt;，是一家持续亏损的企业。&lt;/p&gt;
-&lt;p&gt;本月早些时候，特朗普媒体与科技集团已以折价方式提前偿还了&lt;strong&gt;1亿美元&lt;/strong&gt;的可转换票据，此次大规模还款是在此基础上的进一步清偿。&lt;/p&gt;
-&lt;p&gt;债权人之所以选择强制还款，而非等待转股，原因在于：这批票据原本设定的转股价为每股&lt;strong&gt;34.72美元&lt;/strong&gt;，而特朗普媒体与科技集团股价持续下跌，持有人将票据转换为股票已严重&amp;quot;价外&amp;quot;，继续持有毫无吸引力，不如直接要求还款。这批零息票据原本到期日为&lt;strong&gt;2028年5月&lt;/strong&gt;。&lt;/p&gt;
-比特币下跌，加密帝国承压
-&lt;p&gt;特朗普媒体与科技集团的比特币策略，是特朗普家族更大加密货币布局的一部分。&lt;/p&gt;
-&lt;p&gt;报道援引数据称，这一更广泛的加密帝国去年为特朗普总统带来了超过&lt;strong&gt;10亿美元&lt;/strong&gt;的收益。但自今年1月以来，比特币价格已累计下跌约&lt;strong&gt;30%&lt;/strong&gt;，令相关资产大幅缩水，整个布局正承受压力。&lt;/p&gt;
-&lt;p&gt;另一个特朗普家族支持的加密项目也未能幸免。世界自由金融（World Liberty Financial）发行的WLFI代币，将特朗普三个儿子列为联合创始人，并将美国总统本人列为“荣誉联合创始人”。根据CoinMarketCap数据，该代币本周一报价&lt;strong&gt;0.013美元&lt;/strong&gt;，过去一周内已暴跌&lt;strong&gt;69%&lt;/strong&gt;。&lt;/p&gt;
-并购投票在即，时机敏感
-&lt;p&gt;债权人此时选择强制要求还款，时机颇为微妙。&lt;/p&gt;
-&lt;p&gt;特朗普媒体与科技集团目前正竭力推动与亏损核聚变企业TAE Technologies的合并交易，并计划在&lt;strong&gt;12月14日&lt;/strong&gt;召开股东投票。为争取股东支持，公司计划花费最多相当于其季度营收&lt;strong&gt;四倍&lt;/strong&gt;的资金用于游说。&lt;/p&gt;
-&lt;p&gt;与此同时，特朗普媒体与科技集团今年10月初还向TAE追加贷款&lt;strong&gt;1亿美元&lt;/strong&gt;，使其对这家核聚变公司的贷款总额达到&lt;strong&gt;3亿美元&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;此次大规模债务偿还，将进一步考验特朗普媒体与科技集团在并购投票前夕的资产负债表。&lt;/p&gt;
-&lt;p&gt;为拓宽收入来源，特朗普媒体与科技集团今年还开始向交易员出售对特朗普总统Truth Social帖子的“超快速访问”权限，收费最高达每月&lt;strong&gt;10万美元&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现</title><link>https://wallstreetcn.com/articles/3787025</link><guid>323834db2b57c96965fe0d420b3ed6751d8c913a2d8863efdc95e66457ff1ee5</guid><pubDate>Mon, 30 Nov 2026 21:19:02 GMT</pubDate><description>&lt;p&gt;11月全球大宗商品市场遭遇显著抛售，能源与基本金属板块普遍承压，创下年内最差月度表现之一。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现</title><link>https://wallstreetcn.com/articles/3787025</link><guid>323834db2b57c96965fe0d420b3ed6751d8c913a2d8863efdc95e66457ff1ee5</guid><pubDate>Mon, 30 Nov 2026 21:19:02 GMT</pubDate><description>&lt;p&gt;11月全球大宗商品市场遭遇显著抛售，能源与基本金属板块普遍承压，创下年内最差月度表现之一。&lt;/p&gt;
 &lt;p&gt;原油市场出现6月以来的首次月度下跌，WTI原油期货主力合约单月累计下跌18.2%，报82.74美元/桶，布伦特原油单月跌幅亦达到18%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;中东原油出口的持续恢复及全球供应过剩预期，正在逐步抵消地缘冲突带来的风险溢价。&lt;/strong&gt;&lt;/p&gt;
@@ -468,4 +436,17 @@ AI交易退潮叠加美元走强，伦铜创2011年以来最大月跌
 &lt;/blockquote&gt;
 &lt;p&gt;Robinhood与同业的竞赛并非孤例。近年来，为满足全球投资者对美股不断增长的交易需求，各大券商和交易所纷纷延长交易时段。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Cboe Global Markets近期已扩大了部分单一股票及ETF挂钩期权的交易时段。纽约证券交易所和纳斯达克则计划于12月初推出23/5交易。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，从加密货币到永续期货，持续交易资产近年来的兴起，也给华尔街施加了压力，推动美股市场向同类模式靠拢。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;与此同时，从加密货币到永续期货，持续交易资产近年来的兴起，也给华尔街施加了压力，推动美股市场向同类模式靠拢。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 右派赢得西班牙大选，高盛：财政整顿前景趋于乐观，股债有望重新定价</title><link>https://wallstreetcn.com/articles/3787009</link><guid>abb0772a2031f908a3ca598e8b57089f9d45714f01ec2647ee73fc55cdea4afa</guid><pubDate>Mon, 30 Nov 2026 22:45:39 GMT</pubDate><description>&lt;p&gt;西班牙大选结果落定，社会党执政时代宣告终结。保守派人民党与极右翼Vox党合计获得议会多数席位，为右翼联合执政铺平道路。市场预期新政府将推动财政整合、调整政策方向，但分析人士认为，短期经济走势难以出现明显变化。&lt;/p&gt;
+&lt;p&gt;西班牙首相佩德罗·桑切斯（Pedro Sánchez）在社会党选举失利后宣布辞去党总书记职务。保守派人民党与极右翼Vox党合计赢得186个席位，超过众议院176席的多数门槛，人民党领袖Alberto Núñez Feijóo预计将出任新首相。&lt;/p&gt;
+&lt;p&gt;高盛高级欧洲经济学家Filippo Taddei预计，&lt;strong&gt;新政府有望推动西班牙通过自2023年以来首份新年度预算，时间可能在明年2月，同时维持财政克制，并逐步增加国防开支。&lt;/strong&gt;高盛预计，2027年西班牙财政赤字将占GDP的约2.5%。不过，ING经济学家Pablo Muylle指出，既有支出承诺和有限的财政空间意味着，近期经济前景不会发生实质变化，新预算的影响可能要到2027年以后才逐步显现。&lt;/p&gt;
+&lt;p&gt;市场反应相对温和。大选结果公布后，西班牙IBEX 35指数早盘一度上涨1.5%，随后涨幅收窄至0.14%；10年期国债收益率小幅升至4.29%，但与德国国债的利差收窄至约54个基点，创两个月低点。富兰克林邓普顿和先锋集团均维持西班牙债券超配立场。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+政权交接在即，财政调整短期难见成效
+&lt;p&gt;桑切斯辞去党内职务后，仍将以看守首相身份继续履职，直至继任者正式就任。新议会定于12月23日召开，随后将启动与国王费利佩六世的磋商程序，并正式提名首相候选人。考虑到联合谈判和组阁程序存在不确定性，权力交接可能延续至明年1月。&lt;/p&gt;
+&lt;p&gt;预算立法将是新政府上台后的重要任务。由于桑切斯政府自2023年大选获胜以来始终未能通过新预算，西班牙目前仍沿用2023年财政预算。看守政府无权提交新的预算草案，新政府则需要获得足够的议会支持，才能推动2027年预算获批。&lt;/p&gt;
+&lt;p&gt;ING经济学家Pablo Muylle认为，&lt;strong&gt;新政府可能逐步调整经济政策，但短期内难以对增长产生明显影响。其原因在于，既有支出承诺限制了财政调整空间，新政策从制定到落地也需要时间。&lt;/strong&gt;ING预计，随着欧盟复苏资金带来的增长提振逐渐减弱，西班牙2027年经济增速将放缓至1.9%。&lt;/p&gt;
+&lt;p&gt;财政政策方面，ING指出，西班牙整体支出水平较低，大规模削减开支的空间有限；若实施永久性减税，则必须配套落实规模相当的持续性收入来源。此外，欧盟委员会预计西班牙2027年财政赤字将收窄至GDP的2.2%，欧盟财政框架也将限制新政府扩大支出的空间。&lt;/p&gt;
+高盛：右翼执政或推动财政整合，西班牙国债有望重估
+&lt;p&gt;高盛高级欧洲经济学家Filippo Taddei梳理了1990年代中期以来西班牙历次大选后的财政走势，发现选举后通常伴随财政收紧，全球金融危机、欧债危机期间以及2018年是主要例外。其中，中右翼政府执政与选后财政整合的关联尤其明显，2011年是例外。&lt;/p&gt;
+&lt;p&gt;对于新政府的政策方向，&lt;strong&gt;高盛预计，调整重点将集中在三个方面：财税政策取向、防务支出路径以及结构性改革优先级。&lt;/strong&gt;不过，具体政策安排仍取决于联合执政协议，现阶段尚未完全明确。&lt;/p&gt;
+&lt;p&gt;债券市场方面，高盛认为，11月29日大选形成明确议会多数，为西班牙建立具备预算通过能力的政府创造了条件，西班牙国债（Bonos）有望因此获得重新定价。&lt;strong&gt;高盛利率策略师预计，2027年全年西班牙10年期国债与德国国债的利差将维持在45个基点左右，西班牙有望继续成为欧洲股票和债券市场中表现相对突出的市场。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
