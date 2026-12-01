@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 04:59:13 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 05:59:24 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据科技媒体The Information 11月30日报道，&lt;strong&gt;美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得美国政府批准。&lt;/strong&gt;新规的覆盖门槛为：持有超过700块H200芯片或超过300块英伟达Blackwell芯片的数据中心均受约束。规则还具有追溯效力，已签约但尚未启用的合同同样受到约束，令相关各方在短期内陷入合同处置困境。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;GPU租赁价格的下行幅度超出市场预期。&lt;/strong&gt;据报道，&lt;strong&gt;一位推理服务商高管介绍，过去数周内，部分英伟达最高端服务器芯片多年期合同的租金报价，已较此前下跌30%至40%。&lt;/strong&gt;旧金山推理服务提供商Featherless AI的CEO Eugene Cheah表示，他近期以比2024年10月均价低最多20%的价格，成功谈妥了B200和B300芯片三至五年的租约。计算市场平台Ornn的数据显示，11月8日至24日期间，英伟达B200按需租赁的每芯片每小时费率下滑8.8%。SemiAnalysis的数据也显示近期同类芯片定价持续下行。&lt;/p&gt;
 新规触发供应积压，服务器制造商开始主动让利
@@ -99,24 +99,7 @@ ARR传言：11月收入或超预期
 更大的市场背景：超卖反弹中的选择性布局
 &lt;p&gt;Anthropic的反弹并非孤立事件，而是发生在科技股整体修复的窗口中。&lt;/p&gt;
 &lt;p&gt;分析师Jeff Pu在其分析中将这波行情定性为“超跌修复”。他指出，AI相关股票自10月6日SOX指数双顶以来遭到重挫，但从定位和估值来看，这轮下跌已有超调迹象。他建议对估值被过度压缩的标的进行选择性布局，重点关注一年期市盈率低于20倍的个股，并点名博通、鸿海等。&lt;/p&gt;
-&lt;p&gt;从更长周期看，Jeff Pu对AI行业保持审慎，认为2025至2026年资本开支的大幅提升与2021至2022年的情形类似，行业正进入周期后段，东南亚库存、数据中心延期、新云计算公司审查以及资本开支放缓等压力将在2027年逐步显现。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Cursor改名Grok Build，SpaceX整合AI编程</title><link>https://wallstreetcn.com/articles/3787047</link><guid>9279b6c0a16d697b7025a4605797cda590dc7476b7c17a63bd6b08df51f10175</guid><pubDate>Tue, 01 Dec 2026 02:29:11 GMT</pubDate><description>&lt;p&gt;SpaceX周一（11月30日）宣布，&lt;strong&gt;将把Cursor并入Grok Build品牌，统一旗下AI编程产品。&lt;/strong&gt;这是SpaceX在8月完成对Cursor收购后，对AI编程业务进行的首次品牌整合。&lt;/p&gt;
-&lt;p&gt;据Business Insider报道，原Cursor工程负责人Andrew Milich在社交平台X上发布的视频公告中表示，合并后的团队“不只是给产品改名，而是要把它做得更好”，&lt;strong&gt;第一步就是“从零重写，聚焦性能”&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;产品层面，Cursor的品牌标识与第三方模型均予保留。&lt;/strong&gt;据公告，现有功能、进行中的AI编程会话以及云端智能体将继续正常运行，用户无需放弃Anthropic或Google的模型。Milich称，&lt;strong&gt;模型选择是Cursor的核心方向之一，公司将继续加码。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;同步推出的还有重新设计的Agents Window。&lt;/strong&gt;原Cursor CEO Michael Truell表示，这一用于与编程智能体协作的界面响应速度提升至原来的三倍，在用户于不同AI助手的长时间对话之间切换时尤为明显。该界面已于11月30日进入公开测试，并将在未来数周内正式发布。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;此次整合的起点是今年4月的合作。&lt;/strong&gt;SpaceX当时向Cursor开放算力基础设施，用于训练更先进的模型，并获得收购选择权。该交易于8月14日完成，隐含股权估值达600亿美元。&lt;/p&gt;
-品牌统一，产品不“清零”
-&lt;p&gt;此次改名的核心是把Cursor与SpaceX已有的AI编程产品归入Grok Build这一名称之下。但公告明确，整合并不意味着推倒重来。&lt;/p&gt;
-&lt;p&gt;Cursor的标识继续保留，第三方模型同样不受影响。现有功能、正在进行的AI编程会话以及云端智能体均照常运行，用户仍可使用Anthropic和Google提供的模型。&lt;/p&gt;
-&lt;p&gt;Milich在视频中强调，团队合并后的首要动作是重写产品，重点放在性能上；同时，模型选择作为Cursor的核心方向之一，将继续得到强化。&lt;/p&gt;
-Agents Window重做，Projects支持多人协作
-&lt;p&gt;&lt;strong&gt;配合品牌整合，SpaceX推出了重新设计的Agents Window，即用户与编程智能体交互的界面。&lt;/strong&gt;据Truell介绍，新界面响应速度提升至原来的三倍，尤其在用户于不同AI助手的长时间对话之间来回切换时表现更为明显。&lt;/p&gt;
-&lt;p&gt;协作能力同步扩展。Milich表示，Projects现已支持多人协作，工程师、设计人员和产品人员可以在同一个项目内共同构建。&lt;/p&gt;
-&lt;p&gt;新界面已于11月30日开放公开测试，用户可先行试用，正式版本将在未来数周内推出。&lt;/p&gt;
-人事落定，两位创始人留任
-&lt;p&gt;&lt;strong&gt;整合后的人事安排已在公告和公开资料中明确。&lt;/strong&gt;Milich此前的职务是Cursor工程负责人，目前在SpaceX的头衔为“member of technical staff”；Truell此前担任Cursor CEO，其在LinkedIn上的职务标注为“AI products”。&lt;/p&gt;
-&lt;p&gt;两人共同出现在X发布的视频公告中，对外说明此次品牌整合与产品更新。&lt;/p&gt;
-&lt;p&gt;SpaceX与Cursor的关系始于今年4月的算力协议。根据该协议，SpaceX向这家AI编程初创公司开放其计算基础设施，供其训练更先进的模型，同时取得收购Cursor的选择权。&lt;/p&gt;
-&lt;p&gt;这一选择权在8月14日行使完毕，交易以600亿美元的隐含股权估值完成。收购完成后，Cursor被纳入SpaceX体系，双方团队合并运作。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年</title><link>https://wallstreetcn.com/articles/3787031</link><guid>16013651d2d498d4ce06c32f192403960f80249e683880754bc714c550582f7c</guid><pubDate>Mon, 30 Nov 2026 23:06:43 GMT</pubDate><description>&lt;p&gt;英伟达宣布携手四家基础设施合作伙伴，在以色列建设AI工厂，计划部署超过20万颗GPU，相关算力设施将分阶段上线，建设周期延续至2030年。&lt;/p&gt;
+&lt;p&gt;从更长周期看，Jeff Pu对AI行业保持审慎，认为2025至2026年资本开支的大幅提升与2021至2022年的情形类似，行业正进入周期后段，东南亚库存、数据中心延期、新云计算公司审查以及资本开支放缓等压力将在2027年逐步显现。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年</title><link>https://wallstreetcn.com/articles/3787031</link><guid>16013651d2d498d4ce06c32f192403960f80249e683880754bc714c550582f7c</guid><pubDate>Mon, 30 Nov 2026 23:06:43 GMT</pubDate><description>&lt;p&gt;英伟达宣布携手四家基础设施合作伙伴，在以色列建设AI工厂，计划部署超过20万颗GPU，相关算力设施将分阶段上线，建设周期延续至2030年。&lt;/p&gt;
 &lt;p&gt;英伟达11月30日发布公告称，Crusoe、Highrise AI、Nebius和SDS AI将共同参与这一项目，部署英伟达Blackwell和Rubin架构GPU，并配套Grace和Vera CPU、高速网络设备及软件。项目建设已经启动，未来将为当地初创企业、大型企业、研究机构和AI实验室提供本地化算力，支持大规模AI模型训练与推理。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;这项计划不仅涉及GPU的大规模部署，也包括从计算、网络到电力和冷却系统的整体基础设施建设。英伟达正通过其DSX全栈AI平台，将这些数据中心打造为面向AI训练和推理的“AI工厂”。&lt;/p&gt;
@@ -173,7 +156,24 @@ Blackwell与Rubin并行，英伟达提供从芯片到网络的完整平台
 
 &lt;p&gt;此番调整的另一层背景在于，它打破了美股历史上最强的季节性规律。&lt;/p&gt;
 &lt;p&gt;彭博数据显示，自2000年以来，11月是标普500指数平均表现最好的月份，月均涨幅达2.1%。本月股指的大幅下挫，是对这一历史规律的显著背离。&lt;/p&gt;
-&lt;p&gt;周一盘中，标普500指数上涨0.6%，部分多头借机买入科技股。不过，市场能否就此确立底部，仍有赖于AI支出前景、宏观经济走向及资金流动结构的进一步明朗。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Anthropic、OpenAI掌门人罕见同声：推迟模型训练、设定能力上限</title><link>https://wallstreetcn.com/articles/3787034</link><guid>f50c38ce882fb72c1ddd22e65a91aca14265eb4a68d2c7977e04a24175dd0b67</guid><pubDate>Tue, 01 Dec 2026 00:03:44 GMT</pubDate><description>&lt;p&gt;Anthropic和OpenAI两家人工智能巨头的高管相继发声，呼吁立法者和行业对AI开发加以约束，并主张赋予美国政府暂停危险模型研发的权力。&lt;/p&gt;
+&lt;p&gt;周一盘中，标普500指数上涨0.6%，部分多头借机买入科技股。不过，市场能否就此确立底部，仍有赖于AI支出前景、宏观经济走向及资金流动结构的进一步明朗。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Cursor改名Grok Build，SpaceX整合AI编程</title><link>https://wallstreetcn.com/articles/3787047</link><guid>9279b6c0a16d697b7025a4605797cda590dc7476b7c17a63bd6b08df51f10175</guid><pubDate>Tue, 01 Dec 2026 02:29:11 GMT</pubDate><description>&lt;p&gt;SpaceX周一（11月30日）宣布，&lt;strong&gt;将把Cursor并入Grok Build品牌，统一旗下AI编程产品。&lt;/strong&gt;这是SpaceX在8月完成对Cursor收购后，对AI编程业务进行的首次品牌整合。&lt;/p&gt;
+&lt;p&gt;据Business Insider报道，原Cursor工程负责人Andrew Milich在社交平台X上发布的视频公告中表示，合并后的团队“不只是给产品改名，而是要把它做得更好”，&lt;strong&gt;第一步就是“从零重写，聚焦性能”&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;产品层面，Cursor的品牌标识与第三方模型均予保留。&lt;/strong&gt;据公告，现有功能、进行中的AI编程会话以及云端智能体将继续正常运行，用户无需放弃Anthropic或Google的模型。Milich称，&lt;strong&gt;模型选择是Cursor的核心方向之一，公司将继续加码。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;同步推出的还有重新设计的Agents Window。&lt;/strong&gt;原Cursor CEO Michael Truell表示，这一用于与编程智能体协作的界面响应速度提升至原来的三倍，在用户于不同AI助手的长时间对话之间切换时尤为明显。该界面已于11月30日进入公开测试，并将在未来数周内正式发布。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此次整合的起点是今年4月的合作。&lt;/strong&gt;SpaceX当时向Cursor开放算力基础设施，用于训练更先进的模型，并获得收购选择权。该交易于8月14日完成，隐含股权估值达600亿美元。&lt;/p&gt;
+品牌统一，产品不“清零”
+&lt;p&gt;此次改名的核心是把Cursor与SpaceX已有的AI编程产品归入Grok Build这一名称之下。但公告明确，整合并不意味着推倒重来。&lt;/p&gt;
+&lt;p&gt;Cursor的标识继续保留，第三方模型同样不受影响。现有功能、正在进行的AI编程会话以及云端智能体均照常运行，用户仍可使用Anthropic和Google提供的模型。&lt;/p&gt;
+&lt;p&gt;Milich在视频中强调，团队合并后的首要动作是重写产品，重点放在性能上；同时，模型选择作为Cursor的核心方向之一，将继续得到强化。&lt;/p&gt;
+Agents Window重做，Projects支持多人协作
+&lt;p&gt;&lt;strong&gt;配合品牌整合，SpaceX推出了重新设计的Agents Window，即用户与编程智能体交互的界面。&lt;/strong&gt;据Truell介绍，新界面响应速度提升至原来的三倍，尤其在用户于不同AI助手的长时间对话之间来回切换时表现更为明显。&lt;/p&gt;
+&lt;p&gt;协作能力同步扩展。Milich表示，Projects现已支持多人协作，工程师、设计人员和产品人员可以在同一个项目内共同构建。&lt;/p&gt;
+&lt;p&gt;新界面已于11月30日开放公开测试，用户可先行试用，正式版本将在未来数周内推出。&lt;/p&gt;
+人事落定，两位创始人留任
+&lt;p&gt;&lt;strong&gt;整合后的人事安排已在公告和公开资料中明确。&lt;/strong&gt;Milich此前的职务是Cursor工程负责人，目前在SpaceX的头衔为“member of technical staff”；Truell此前担任Cursor CEO，其在LinkedIn上的职务标注为“AI products”。&lt;/p&gt;
+&lt;p&gt;两人共同出现在X发布的视频公告中，对外说明此次品牌整合与产品更新。&lt;/p&gt;
+&lt;p&gt;SpaceX与Cursor的关系始于今年4月的算力协议。根据该协议，SpaceX向这家AI编程初创公司开放其计算基础设施，供其训练更先进的模型，同时取得收购Cursor的选择权。&lt;/p&gt;
+&lt;p&gt;这一选择权在8月14日行使完毕，交易以600亿美元的隐含股权估值完成。收购完成后，Cursor被纳入SpaceX体系，双方团队合并运作。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Anthropic、OpenAI掌门人罕见同声：推迟模型训练、设定能力上限</title><link>https://wallstreetcn.com/articles/3787034</link><guid>f50c38ce882fb72c1ddd22e65a91aca14265eb4a68d2c7977e04a24175dd0b67</guid><pubDate>Tue, 01 Dec 2026 00:03:44 GMT</pubDate><description>&lt;p&gt;Anthropic和OpenAI两家人工智能巨头的高管相继发声，呼吁立法者和行业对AI开发加以约束，并主张赋予美国政府暂停危险模型研发的权力。&lt;/p&gt;
 &lt;p&gt;Anthropic首席执行官Dario Amodei周一表示，该公司已将一款新AI模型的预训练工作至少推迟六周，以完善安全机制。他在一篇措辞广泛的文章中明确提出AI安全立法优先议程，包括要求开发商开展风险评估、允许外部评估机构进驻AI企业，以及授权政府暂停任何强大到难以控制的模型的研发工作。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787023"&gt;华尔街见闻提及&lt;/a&gt;，随后OpenAI首席执行官Sam Altman与联合创始人Greg Brockman发表联合文章，主张对超级智能的能力设定上限，警告&amp;quot;某些远超我们理解范畴的事物，也可能超出我们的控制&amp;quot;。&lt;/p&gt;
 &lt;p&gt;这是两家公司在警告AI技术风险后，时隔数月再度公开向监管机构施压。与此同时，Anthropic宣布已主动推迟一款新模型的预训练，以强化安全防护。&lt;/p&gt;
