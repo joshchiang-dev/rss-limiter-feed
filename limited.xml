@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 04:29:27 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 04:59:13 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据科技媒体The Information 11月30日报道，&lt;strong&gt;美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得美国政府批准。&lt;/strong&gt;新规的覆盖门槛为：持有超过700块H200芯片或超过300块英伟达Blackwell芯片的数据中心均受约束。规则还具有追溯效力，已签约但尚未启用的合同同样受到约束，令相关各方在短期内陷入合同处置困境。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;GPU租赁价格的下行幅度超出市场预期。&lt;/strong&gt;据报道，&lt;strong&gt;一位推理服务商高管介绍，过去数周内，部分英伟达最高端服务器芯片多年期合同的租金报价，已较此前下跌30%至40%。&lt;/strong&gt;旧金山推理服务提供商Featherless AI的CEO Eugene Cheah表示，他近期以比2024年10月均价低最多20%的价格，成功谈妥了B200和B300芯片三至五年的租约。计算市场平台Ornn的数据显示，11月8日至24日期间，英伟达B200按需租赁的每芯片每小时费率下滑8.8%。SemiAnalysis的数据也显示近期同类芯片定价持续下行。&lt;/p&gt;
 新规触发供应积压，服务器制造商开始主动让利
@@ -444,16 +444,28 @@ AI交易退潮叠加美元走强，伦铜创2011年以来最大月跌
 &lt;p&gt;在经历数周的历史性逼空行情后，LME铝市场出现关键结构性反转信号。&lt;/p&gt;
 &lt;p&gt;11月30日，LME现货铝价自10月底以来首次微幅跌破12月期货价格，较一周前高达250美元/吨的现货溢价出现大幅回落。&lt;/p&gt;
 &lt;p&gt;这一变化表明，此前代表现货极度紧俏的“反向市场”（Backwardation）结构开始消退，远期曲线最前端已翻转为现货贴水、期货溢价的“升水”（Contango）形态。&lt;/p&gt;
-&lt;p&gt;这一结构转变源于LME上周采取的&lt;strong&gt;双重干预措施&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3786875"&gt;华尔街见闻提及&lt;/a&gt;，&lt;strong&gt;一方面&lt;/strong&gt;，交易所收紧了对持有大额铝头寸交易商的监管规则；&lt;strong&gt;另一方面&lt;/strong&gt;，加快了印尼一家新冶炼厂的交割品牌审批流程，从而有效缓解了交割端的流动性压力。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 中国11月RatingDog制造业PMI为51.6，连续12个月站上荣枯线，企业信心创七个月新高</title><link>https://wallstreetcn.com/articles/3787044</link><guid>56b495fc826a28ba266702bb48bb0fea6663482ac35a150de8b0a93e432c96cd</guid><pubDate>Tue, 01 Dec 2026 01:45:25 GMT</pubDate><description>&lt;p&gt;RatingDog中国制造业采购经理人指数（PMI）11月录得51.6，较10月的52.0下滑0.4个百分点，为三个月低点。尽管如此，该指数已连续12个月站上荣枯线，创下2021年中以来最长扩张纪录。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;新订单增速降至8月以来最低，海外订单增速为四个月来最慢。与此同时，企业用工规模5月以来首度下降，出厂价格连续第二个月下调，且降幅为2025年7月以来最大。企业对未来一年的产出增长保持乐观，信心升至七个月高点。&lt;/p&gt;
-订单增速放缓
-&lt;p&gt;11月新订单继续增长，但扩张步伐放缓至8月以来最慢，今年以来处于较低区间。这一增长序列已持续整整一年半，支撑因素包括新品推出、业务开发成效以及潜在需求的改善。&lt;strong&gt;出口订单连续第五个月实现增长，&lt;/strong&gt;然整体仅呈边际增长。&lt;/p&gt;
-&lt;p&gt;产出方面表现相对稳健，增速与10月基本持平，企业表示正积极消化现有及新增订单。在手订单积压增速则首度放缓——这是四个月来的第一次，显示产能压力有所缓解。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;企业的采购活动在11月提速至2月以来最快。&lt;/strong&gt;企业一方面为满足生产需求而增加购买，另一方面也借助成本涨幅收窄的窗口期补充安全库存。受此推动，原材料库存连续第12个月增长，增速位于2025年8月以来的较高水平。&lt;/p&gt;
-&lt;p&gt;供应链方面，供应商交货期连续第二个月小幅缩短，整体运转继续改善。&lt;/p&gt;
-出厂价格跌至逾一年最低
-&lt;p&gt;产能压力减轻直接反映在用工层面。&lt;strong&gt;11月制造业就业人数出现5月以来首次下降，&lt;/strong&gt;为近一年来降速最快的一次。Yao Yu表示，员工离职与主动裁员共同导致了薪资名册的缩减，受影响最明显的是中间品和消费品行业，投资品类企业则小幅增加了用工。&lt;/p&gt;
-&lt;p&gt;价格端，&lt;strong&gt;投入成本连续第17个月上涨，但通胀速度连续第二个月放缓，为年内最低水平。&lt;/strong&gt;油料及燃料价格上涨，而铜和猪肉等部分大宗商品价格有所回落。&lt;/p&gt;
-&lt;p&gt;受成本压力减轻及激烈市场竞争双重驱动，制造商连续第二个月下调出厂价格，降幅为2025年7月以来最大。Yao Yu指出，这在一定程度上反映出企业正加大促销力度，以争夺新订单。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;未来产出指数继续站上50荣枯线，企业对未来一年的产出增长保持乐观，信心升至七个月高点。&lt;/strong&gt;企业对客户需求前景、新品推出、政府政策支持及业务扩张计划持积极态度。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;这一结构转变源于LME上周采取的&lt;strong&gt;双重干预措施&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3786875"&gt;华尔街见闻提及&lt;/a&gt;，&lt;strong&gt;一方面&lt;/strong&gt;，交易所收紧了对持有大额铝头寸交易商的监管规则；&lt;strong&gt;另一方面&lt;/strong&gt;，加快了印尼一家新冶炼厂的交割品牌审批流程，从而有效缓解了交割端的流动性压力。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 明年1月起，美股可以周末交易了！Robinhood开启“7×24”小时交易</title><link>https://wallstreetcn.com/articles/3787035</link><guid>39e948e37b8a870fd116b04a1b54fcb9771a0eaeef6b53b82c4e08b0fec7ffec</guid><pubDate>Tue, 01 Dec 2026 00:03:16 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;Robinhood Markets计划于明年1月起允许用户在周末交易美股&lt;/strong&gt;，美股“7×24”交易时代即将拉开帷幕。&lt;/p&gt;
+&lt;p&gt;据华尔街日报11月30日报道，知情人士透露，Robinhood将联手另类交易系统Bruce Markets，将交易时段扩展至整个周末，即&lt;strong&gt;从纽约时间周五晚8点持续至周一凌晨4点&lt;/strong&gt;。Bruce的周末交易系统预计于12月9日上线，Robinhood随后将先让员工进行内部测试。&lt;/p&gt;
+&lt;p&gt;初始阶段用户仅能交易部分股票和ETF，且&lt;strong&gt;只能使用“限价订单”&lt;/strong&gt;。这是继2023年推出24/5交易之后，Robinhood向全时段交易迈出的又一步。自推出以来，24/5交易已累计吸引超过&lt;strong&gt;3000亿美元&lt;/strong&gt;的交易量。&lt;/p&gt;
+&lt;p&gt;隔夜交易的快速推进，正值一个被多重事件反复冲击的市况，包括中东局势的变化、贸易争端，以及围绕英伟达CEO黄仁勋婚外情丑闻的扰动。报道称，持续交易能力的扩张，正在成为券商竞争的新战场。&lt;/p&gt;
+交易细节：周末时段、限价订单与渐进式扩张
+&lt;p&gt;据报道，知情人士透露，Robinhood正与为隔夜交易提供支持的另类交易系统Bruce Markets合作，在其平台上实现延长交易时段。&lt;/p&gt;
+&lt;p&gt;扩大后的周末交易时段为：&lt;strong&gt;从纽约时间周五晚8点，一直持续到周一凌晨4点&lt;/strong&gt;。相比之下，Robinhood目前的24/5交易安排为每周日晚8点至周五晚8点。&lt;/p&gt;
+&lt;p&gt;Bruce已于今年早些时候向美国证券监管机构申请延长交易时段的批准，其周末交易计划预计将于&lt;strong&gt;12月9日&lt;/strong&gt;向前推进。据知情人士称，在Bruce的周末系统上线后，Robinhood计划先让员工对周末交易进行测试。&lt;/p&gt;
+&lt;p&gt;知情人士表示，&lt;strong&gt;初期用户只能交易部分股票和ETF&lt;/strong&gt;。另据其中一位知情人士称，与已有的隔夜交易规则一致，Robinhood在新时段内将只允许“限价订单”，即投资者需设定买入或卖出的最高和最低价格。&lt;/p&gt;
+&lt;p&gt;值得注意的是，Robinhood未来有可能大幅扩展周末交易的标的范围。公司首席经纪官Steve Quirk此前在休斯敦举行的Hood Summit上表示，Robinhood的目标是&lt;strong&gt;最终让所有当前可在工作日常规时段交易的资产，都能在周末交易&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;Hood Summit是Robinhood面向重度用户举办的年度大会，该公司正是在今年9月的这场活动上首次披露了将于明年推出周末交易的消息。&lt;/p&gt;
+从24/5到周末：数据背后的需求扩张
+&lt;p&gt;Robinhood对延长交易时段的布局由来已久。2023年，该公司推出了股票和ETF的&lt;strong&gt;24/5交易&lt;/strong&gt;，交易时间为每周日晚8点至周五晚8点，覆盖了除周六之外的几乎全部时段。&lt;/p&gt;
+&lt;p&gt;这一产品迅速获得市场认可。&lt;strong&gt;自推出以来，24/5交易已累计吸引超过3000亿美元的交易量&lt;/strong&gt;，验证了投资者对非常规时段交易的真实需求。&lt;/p&gt;
+&lt;p&gt;即将到来的周末交易，将填补这最后一块时间空白。一旦明年1月如期落地，从周五晚8点到周一凌晨4点，Robinhood用户将实现真正的“7×24”不间断交易，美股市场的运转方式也将随之改写。&lt;/p&gt;
+交易体验之争：便利与风险的两面
+&lt;p&gt;不过，报道也指出，围绕全时段交易的争议始终存在。批评者认为，&lt;strong&gt;隔夜时段成交稀薄，可能使市场容易出现剧烈价格波动&lt;/strong&gt;；而无休止的交易入口，对那些本不该频繁操作持仓的投资者而言，反而有害。&lt;/p&gt;
+&lt;p&gt;支持者则认为，更多的交易机会让投资者能够&lt;strong&gt;更快地对新闻周期做出反应&lt;/strong&gt;，从而对自己的资金拥有更多掌控权。&lt;/p&gt;
+&lt;p&gt;Bruce首席执行官Jason Wallach在Hood Summit上的表态颇具代表性：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“&lt;strong&gt;市场是7×24的，并不意味着你需要在一天中的每一秒都交易。新闻已经成为一种全天候、快速分发的产品，机会就在那里。&lt;/strong&gt;”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Robinhood与同业的竞赛并非孤例。近年来，为满足全球投资者对美股不断增长的交易需求，各大券商和交易所纷纷延长交易时段。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cboe Global Markets近期已扩大了部分单一股票及ETF挂钩期权的交易时段。纽约证券交易所和纳斯达克则计划于12月初推出23/5交易。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，从加密货币到永续期货，持续交易资产近年来的兴起，也给华尔街施加了压力，推动美股市场向同类模式靠拢。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
