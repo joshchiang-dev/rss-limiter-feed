@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 02:59:16 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 01 Dec 2026 03:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] 出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title><link>https://wallstreetcn.com/articles/3787038</link><guid>80eef43ef0c39b8759a62bf034a90af4dd348895845d3e7a8a13e69281a64386</guid><pubDate>Tue, 01 Dec 2026 00:46:32 GMT</pubDate><description>&lt;p&gt;英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场，&lt;strong&gt;部分多年期租赁合同的报价在数周内骤降30%至40%&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据科技媒体The Information 11月30日报道，&lt;strong&gt;美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得美国政府批准。&lt;/strong&gt;新规的覆盖门槛为：持有超过700块H200芯片或超过300块英伟达Blackwell芯片的数据中心均受约束。规则还具有追溯效力，已签约但尚未启用的合同同样受到约束，令相关各方在短期内陷入合同处置困境。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;GPU租赁价格的下行幅度超出市场预期。&lt;/strong&gt;据报道，&lt;strong&gt;一位推理服务商高管介绍，过去数周内，部分英伟达最高端服务器芯片多年期合同的租金报价，已较此前下跌30%至40%。&lt;/strong&gt;旧金山推理服务提供商Featherless AI的CEO Eugene Cheah表示，他近期以比2024年10月均价低最多20%的价格，成功谈妥了B200和B300芯片三至五年的租约。计算市场平台Ornn的数据显示，11月8日至24日期间，英伟达B200按需租赁的每芯片每小时费率下滑8.8%。SemiAnalysis的数据也显示近期同类芯片定价持续下行。&lt;/p&gt;
 新规触发供应积压，服务器制造商开始主动让利
@@ -116,44 +116,7 @@ Agents Window重做，Projects支持多人协作
 &lt;p&gt;&lt;strong&gt;整合后的人事安排已在公告和公开资料中明确。&lt;/strong&gt;Milich此前的职务是Cursor工程负责人，目前在SpaceX的头衔为“member of technical staff”；Truell此前担任Cursor CEO，其在LinkedIn上的职务标注为“AI products”。&lt;/p&gt;
 &lt;p&gt;两人共同出现在X发布的视频公告中，对外说明此次品牌整合与产品更新。&lt;/p&gt;
 &lt;p&gt;SpaceX与Cursor的关系始于今年4月的算力协议。根据该协议，SpaceX向这家AI编程初创公司开放其计算基础设施，供其训练更先进的模型，同时取得收购Cursor的选择权。&lt;/p&gt;
-&lt;p&gt;这一选择权在8月14日行使完毕，交易以600亿美元的隐含股权估值完成。收购完成后，Cursor被纳入SpaceX体系，双方团队合并运作。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Anthropic、OpenAI掌门人罕见同声：推迟模型训练、设定能力上限</title><link>https://wallstreetcn.com/articles/3787034</link><guid>f50c38ce882fb72c1ddd22e65a91aca14265eb4a68d2c7977e04a24175dd0b67</guid><pubDate>Tue, 01 Dec 2026 00:03:44 GMT</pubDate><description>&lt;p&gt;Anthropic和OpenAI两家人工智能巨头的高管相继发声，呼吁立法者和行业对AI开发加以约束，并主张赋予美国政府暂停危险模型研发的权力。&lt;/p&gt;
-&lt;p&gt;Anthropic首席执行官Dario Amodei周一表示，该公司已将一款新AI模型的预训练工作至少推迟六周，以完善安全机制。他在一篇措辞广泛的文章中明确提出AI安全立法优先议程，包括要求开发商开展风险评估、允许外部评估机构进驻AI企业，以及授权政府暂停任何强大到难以控制的模型的研发工作。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787023"&gt;华尔街见闻提及&lt;/a&gt;，随后OpenAI首席执行官Sam Altman与联合创始人Greg Brockman发表联合文章，主张对超级智能的能力设定上限，警告&amp;quot;某些远超我们理解范畴的事物，也可能超出我们的控制&amp;quot;。&lt;/p&gt;
-&lt;p&gt;这是两家公司在警告AI技术风险后，时隔数月再度公开向监管机构施压。与此同时，Anthropic宣布已主动推迟一款新模型的预训练，以强化安全防护。&lt;/p&gt;
-&lt;p&gt;上述表态产生了市场反响。Anthropic股价周一上涨逾10%，从上周的跌势中明显反弹。这一动态也因Anthropic近期完成史上规模最大的IPO而备受关注。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;在更广泛的背景下，据路透社援引三位知情人士的消息，Anthropic正计划就后量子加密安全问题发布相关公告，外界此前已有猜测称顶尖AI实验室的模型在数学领域取得突破，可能动摇部分加密技术的安全基础。&lt;/p&gt;
-
-Amodei的立法主张：风险评估与政府干预权
-
-&lt;p&gt;在周一发布的文章中，Amodei为美国立法者列出了一份具体的AI安全立法清单。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;核心内容包括&lt;/strong&gt;：强制AI开发商进行风险评估；允许独立评估机构嵌入企业内部开展工作；以及赋予政府权力，对任何&amp;quot;已强大到难以遏制&amp;quot;的模型暂停其研发进程。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Amodei还提出，国会应要求AI开发商在使用最新模型训练下一代版本前，强制设置60至90天的等待期。&lt;/strong&gt;这一主张的核心逻辑在于防范技术出现自我迭代并脱离人类控制的风险。他在文章中写道：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;一切都在加速，AI正在一个又一个领域超越人类。这使得核心取舍更加尖锐，路径也更加曲折。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;就Anthropic自身而言，Amodei表示公司已决定将一款新AI模型的预训练推迟至少六周，以改善安全防护，并暗示若安全与安保进展不符合预期，还可能进一步延期。他说：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;在一场美国前沿AI公司之间差距很少超过几个月的竞争中，六周的推迟是非常可观的。&lt;/p&gt;
-&lt;/blockquote&gt;
-
-OpenAI响应：超级智能须有能力边界
-
-&lt;p&gt;OpenAI方面的Sam Altman与Greg Brockman也以联合文章的形式加入这场讨论。&lt;/p&gt;
-&lt;p&gt;两人强调，超级智能的能力必须相对于人类设置上限，并&lt;strong&gt;警告即便AI系统与人类价值观高度对齐，其潜在能力也可能超出人类的驾驭范围。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;声明提出两项原则，构成其行业标准框架的基础。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第一项原则&lt;/strong&gt;是对超级智能相对于人类的智能水平设定动态上限。OpenAI认为，这一上限可随安全、安保与对齐技术的可信度提升以及人类自身能力的增长而不断调整。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第二项原则&lt;/strong&gt;是将进一步研发的资格与安全证明挂钩——开发商必须在突破连续能力阈值之前，证明已具备充分的保障措施。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;共同标准需兼容不同技术路线，同时减少被第三方滥用的空间，并保持适用的一致性。&lt;/strong&gt;对于第一个能力阈值，OpenAI建议将重点放在模型的可监控性上，原因是随着模型能力增强，对其实施监控的难度也在持续上升。&lt;/p&gt;
-&lt;p&gt;这是继OpenAI此前就AI技术风险发出警告后，该公司高管层再度公开表态。&lt;strong&gt;就时间节点而言，两篇文章均发布于OpenAI旗下ChatGPT引发当前AI热潮整整四年之际。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;此后四年间，AI技术已从生成简短回复，演进至处理网络安全漏洞识别和破解长期悬而未决的数学难题等复杂任务。&lt;/p&gt;
-
-芯片出口管制：Amodei为立法背书
-
-&lt;p&gt;在监管议题上，Amodei还公开支持旨在收紧美国先进技术出口限制的法案，涉及对象包括英伟达的AI芯片。&lt;/p&gt;
-&lt;p&gt;具体而言，&lt;strong&gt;Amodei背书的措施包括&lt;/strong&gt;：要求对海外销售的英伟达AI芯片实施更严格的追踪；对英伟达旗下更先进的Blackwell系列芯片对外销售实施为期18个月的禁令。&lt;/p&gt;
-&lt;p&gt;上述提案目前正在国会谈判中，议员们讨论将其纳入年底前必须通过的国防授权法案。&lt;/p&gt;
-&lt;p&gt;值得注意的是，Amodei重申这一立场的时间节点，恰在英伟达首席执行官黄仁勋将赴国会山向三个众议院委员会进行秘密简报的前一天。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年</title><link>https://wallstreetcn.com/articles/3787031</link><guid>16013651d2d498d4ce06c32f192403960f80249e683880754bc714c550582f7c</guid><pubDate>Mon, 30 Nov 2026 23:06:43 GMT</pubDate><description>&lt;p&gt;英伟达宣布携手四家基础设施合作伙伴，在以色列建设AI工厂，计划部署超过20万颗GPU，相关算力设施将分阶段上线，建设周期延续至2030年。&lt;/p&gt;
+&lt;p&gt;这一选择权在8月14日行使完毕，交易以600亿美元的隐含股权估值完成。收购完成后，Cursor被纳入SpaceX体系，双方团队合并运作。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年</title><link>https://wallstreetcn.com/articles/3787031</link><guid>16013651d2d498d4ce06c32f192403960f80249e683880754bc714c550582f7c</guid><pubDate>Mon, 30 Nov 2026 23:06:43 GMT</pubDate><description>&lt;p&gt;英伟达宣布携手四家基础设施合作伙伴，在以色列建设AI工厂，计划部署超过20万颗GPU，相关算力设施将分阶段上线，建设周期延续至2030年。&lt;/p&gt;
 &lt;p&gt;英伟达11月30日发布公告称，Crusoe、Highrise AI、Nebius和SDS AI将共同参与这一项目，部署英伟达Blackwell和Rubin架构GPU，并配套Grace和Vera CPU、高速网络设备及软件。项目建设已经启动，未来将为当地初创企业、大型企业、研究机构和AI实验室提供本地化算力，支持大规模AI模型训练与推理。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;这项计划不仅涉及GPU的大规模部署，也包括从计算、网络到电力和冷却系统的整体基础设施建设。英伟达正通过其DSX全栈AI平台，将这些数据中心打造为面向AI训练和推理的“AI工厂”。&lt;/p&gt;
@@ -210,7 +173,76 @@ Blackwell与Rubin并行，英伟达提供从芯片到网络的完整平台
 
 &lt;p&gt;此番调整的另一层背景在于，它打破了美股历史上最强的季节性规律。&lt;/p&gt;
 &lt;p&gt;彭博数据显示，自2000年以来，11月是标普500指数平均表现最好的月份，月均涨幅达2.1%。本月股指的大幅下挫，是对这一历史规律的显著背离。&lt;/p&gt;
-&lt;p&gt;周一盘中，标普500指数上涨0.6%，部分多头借机买入科技股。不过，市场能否就此确立底部，仍有赖于AI支出前景、宏观经济走向及资金流动结构的进一步明朗。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大指数集体低开，创业板跌1%，网络安全爆发，物理AI集体调整，恒科指跌超2%，康方生物暴涨30%</title><link>https://wallstreetcn.com/articles/3787043</link><guid>eff8cda4d398ff32c534d84d2a513e06523a26e86ed721e5513eca6914de10f8</guid><pubDate>Tue, 01 Dec 2026 02:29:01 GMT</pubDate><description>&lt;p&gt;12月1日，A股早盘低开，三大股指盘初集体下跌，创业板跌超1%，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前，生物科技板块逆势上涨，疫苗、合成生物、干细胞等概念股拉升，网络安全爆发。&lt;/p&gt;
+&lt;p&gt;周一盘中，标普500指数上涨0.6%，部分多头借机买入科技股。不过，市场能否就此确立底部，仍有赖于AI支出前景、宏观经济走向及资金流动结构的进一步明朗。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Anthropic、OpenAI掌门人罕见同声：推迟模型训练、设定能力上限</title><link>https://wallstreetcn.com/articles/3787034</link><guid>f50c38ce882fb72c1ddd22e65a91aca14265eb4a68d2c7977e04a24175dd0b67</guid><pubDate>Tue, 01 Dec 2026 00:03:44 GMT</pubDate><description>&lt;p&gt;Anthropic和OpenAI两家人工智能巨头的高管相继发声，呼吁立法者和行业对AI开发加以约束，并主张赋予美国政府暂停危险模型研发的权力。&lt;/p&gt;
+&lt;p&gt;Anthropic首席执行官Dario Amodei周一表示，该公司已将一款新AI模型的预训练工作至少推迟六周，以完善安全机制。他在一篇措辞广泛的文章中明确提出AI安全立法优先议程，包括要求开发商开展风险评估、允许外部评估机构进驻AI企业，以及授权政府暂停任何强大到难以控制的模型的研发工作。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787023"&gt;华尔街见闻提及&lt;/a&gt;，随后OpenAI首席执行官Sam Altman与联合创始人Greg Brockman发表联合文章，主张对超级智能的能力设定上限，警告&amp;quot;某些远超我们理解范畴的事物，也可能超出我们的控制&amp;quot;。&lt;/p&gt;
+&lt;p&gt;这是两家公司在警告AI技术风险后，时隔数月再度公开向监管机构施压。与此同时，Anthropic宣布已主动推迟一款新模型的预训练，以强化安全防护。&lt;/p&gt;
+&lt;p&gt;上述表态产生了市场反响。Anthropic股价周一上涨逾10%，从上周的跌势中明显反弹。这一动态也因Anthropic近期完成史上规模最大的IPO而备受关注。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;在更广泛的背景下，据路透社援引三位知情人士的消息，Anthropic正计划就后量子加密安全问题发布相关公告，外界此前已有猜测称顶尖AI实验室的模型在数学领域取得突破，可能动摇部分加密技术的安全基础。&lt;/p&gt;
+
+Amodei的立法主张：风险评估与政府干预权
+
+&lt;p&gt;在周一发布的文章中，Amodei为美国立法者列出了一份具体的AI安全立法清单。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心内容包括&lt;/strong&gt;：强制AI开发商进行风险评估；允许独立评估机构嵌入企业内部开展工作；以及赋予政府权力，对任何&amp;quot;已强大到难以遏制&amp;quot;的模型暂停其研发进程。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Amodei还提出，国会应要求AI开发商在使用最新模型训练下一代版本前，强制设置60至90天的等待期。&lt;/strong&gt;这一主张的核心逻辑在于防范技术出现自我迭代并脱离人类控制的风险。他在文章中写道：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;一切都在加速，AI正在一个又一个领域超越人类。这使得核心取舍更加尖锐，路径也更加曲折。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;就Anthropic自身而言，Amodei表示公司已决定将一款新AI模型的预训练推迟至少六周，以改善安全防护，并暗示若安全与安保进展不符合预期，还可能进一步延期。他说：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;在一场美国前沿AI公司之间差距很少超过几个月的竞争中，六周的推迟是非常可观的。&lt;/p&gt;
+&lt;/blockquote&gt;
+
+OpenAI响应：超级智能须有能力边界
+
+&lt;p&gt;OpenAI方面的Sam Altman与Greg Brockman也以联合文章的形式加入这场讨论。&lt;/p&gt;
+&lt;p&gt;两人强调，超级智能的能力必须相对于人类设置上限，并&lt;strong&gt;警告即便AI系统与人类价值观高度对齐，其潜在能力也可能超出人类的驾驭范围。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;声明提出两项原则，构成其行业标准框架的基础。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第一项原则&lt;/strong&gt;是对超级智能相对于人类的智能水平设定动态上限。OpenAI认为，这一上限可随安全、安保与对齐技术的可信度提升以及人类自身能力的增长而不断调整。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第二项原则&lt;/strong&gt;是将进一步研发的资格与安全证明挂钩——开发商必须在突破连续能力阈值之前，证明已具备充分的保障措施。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;共同标准需兼容不同技术路线，同时减少被第三方滥用的空间，并保持适用的一致性。&lt;/strong&gt;对于第一个能力阈值，OpenAI建议将重点放在模型的可监控性上，原因是随着模型能力增强，对其实施监控的难度也在持续上升。&lt;/p&gt;
+&lt;p&gt;这是继OpenAI此前就AI技术风险发出警告后，该公司高管层再度公开表态。&lt;strong&gt;就时间节点而言，两篇文章均发布于OpenAI旗下ChatGPT引发当前AI热潮整整四年之际。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;此后四年间，AI技术已从生成简短回复，演进至处理网络安全漏洞识别和破解长期悬而未决的数学难题等复杂任务。&lt;/p&gt;
+
+芯片出口管制：Amodei为立法背书
+
+&lt;p&gt;在监管议题上，Amodei还公开支持旨在收紧美国先进技术出口限制的法案，涉及对象包括英伟达的AI芯片。&lt;/p&gt;
+&lt;p&gt;具体而言，&lt;strong&gt;Amodei背书的措施包括&lt;/strong&gt;：要求对海外销售的英伟达AI芯片实施更严格的追踪；对英伟达旗下更先进的Blackwell系列芯片对外销售实施为期18个月的禁令。&lt;/p&gt;
+&lt;p&gt;上述提案目前正在国会谈判中，议员们讨论将其纳入年底前必须通过的国防授权法案。&lt;/p&gt;
+&lt;p&gt;值得注意的是，Amodei重申这一立场的时间节点，恰在英伟达首席执行官黄仁勋将赴国会山向三个众议院委员会进行秘密简报的前一天。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 特朗普媒体集团遭“逼债”！紧急抛售比特币填补10亿美元债务窟窿</title><link>https://wallstreetcn.com/articles/3787050</link><guid>c75631ad0ee05d744b3d394fd8f47bf1136ae93a82093a5cb9cb6c6185702442</guid><pubDate>Tue, 01 Dec 2026 03:14:03 GMT</pubDate><description>&lt;p&gt;特朗普家族旗下特朗普媒体与科技集团（TMTG，旗下拥有社交平台Truth Social）被迫抛售比特币、新增抵押借款，以偿还去年为搭建“比特币储备”策略而发行的近10亿美元可转债。债权人要求提前按面值兑付，让这家持续亏损的公司在其加密资产战略上被迫收缩。&lt;/p&gt;
+&lt;p&gt;12月1日，据英国《金融时报》报道，特朗普媒体与科技集团于本周一宣布，已回购5月发行的剩余8.835亿美元可转债。贷款人要求在本月底前完成偿还，公司因此动用了约4.5亿美元以其比特币持仓为抵押的新借款，同时使用现金并卖出一部分加密资产。&lt;/p&gt;
+&lt;p&gt;这些可转债为零息债，原定2028年5月到期，转换价为每股34.72美元。但特朗普媒体与科技集团股价持续走低，转债早已深度价外，贷款人将债券换成股票几乎无利可图，要求按面值提前赎回也就成了更理性的选择。&lt;/p&gt;
+&lt;p&gt;该集团披露，此次还款资金来自三个渠道：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;以持有的比特币作为抵押，新借入约4.5亿美元；&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;动用公司现有现金；&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;出售部分加密货币资产。&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;这一操作意味着，特朗普媒体与科技集团不得不打破此前“尽量保住比特币”的承诺。&lt;/p&gt;
+&lt;p&gt;该集团临时首席执行官Kevin McGurn此前曾表示，希望“尽可能保留我们的比特币”。但本周一，他的口风明显转变，表示公司“将积极寻找机会，将未受限制的比特币转换为现金，以支持合并后的业务运营。”&lt;/p&gt;
+账面压力有多大？
+&lt;p&gt;从财务数据来看，特朗普媒体与科技集团的处境并不宽裕。&lt;/p&gt;
+&lt;p&gt;截至第三季度末，公司拥有约&lt;strong&gt;3.95亿美元&lt;/strong&gt;的现金及短期可用资产。其加密货币持仓在9月30日估值约为&lt;strong&gt;17亿美元&lt;/strong&gt;，但其中大部分当时受到各类限制，并非可随时动用。&lt;/p&gt;
+&lt;p&gt;此外，公司前九个月亏损达&lt;strong&gt;2.34亿美元&lt;/strong&gt;，是一家持续亏损的企业。&lt;/p&gt;
+&lt;p&gt;本月早些时候，特朗普媒体与科技集团已以折价方式提前偿还了&lt;strong&gt;1亿美元&lt;/strong&gt;的可转换票据，此次大规模还款是在此基础上的进一步清偿。&lt;/p&gt;
+&lt;p&gt;债权人之所以选择强制还款，而非等待转股，原因在于：这批票据原本设定的转股价为每股&lt;strong&gt;34.72美元&lt;/strong&gt;，而特朗普媒体与科技集团股价持续下跌，持有人将票据转换为股票已严重&amp;quot;价外&amp;quot;，继续持有毫无吸引力，不如直接要求还款。这批零息票据原本到期日为&lt;strong&gt;2028年5月&lt;/strong&gt;。&lt;/p&gt;
+比特币下跌，加密帝国承压
+&lt;p&gt;特朗普媒体与科技集团的比特币策略，是特朗普家族更大加密货币布局的一部分。&lt;/p&gt;
+&lt;p&gt;报道援引数据称，这一更广泛的加密帝国去年为特朗普总统带来了超过&lt;strong&gt;10亿美元&lt;/strong&gt;的收益。但自今年1月以来，比特币价格已累计下跌约&lt;strong&gt;30%&lt;/strong&gt;，令相关资产大幅缩水，整个布局正承受压力。&lt;/p&gt;
+&lt;p&gt;另一个特朗普家族支持的加密项目也未能幸免。世界自由金融（World Liberty Financial）发行的WLFI代币，将特朗普三个儿子列为联合创始人，并将美国总统本人列为“荣誉联合创始人”。根据CoinMarketCap数据，该代币本周一报价&lt;strong&gt;0.013美元&lt;/strong&gt;，过去一周内已暴跌&lt;strong&gt;69%&lt;/strong&gt;。&lt;/p&gt;
+并购投票在即，时机敏感
+&lt;p&gt;债权人此时选择强制要求还款，时机颇为微妙。&lt;/p&gt;
+&lt;p&gt;特朗普媒体与科技集团目前正竭力推动与亏损核聚变企业TAE Technologies的合并交易，并计划在&lt;strong&gt;12月14日&lt;/strong&gt;召开股东投票。为争取股东支持，公司计划花费最多相当于其季度营收&lt;strong&gt;四倍&lt;/strong&gt;的资金用于游说。&lt;/p&gt;
+&lt;p&gt;与此同时，特朗普媒体与科技集团今年10月初还向TAE追加贷款&lt;strong&gt;1亿美元&lt;/strong&gt;，使其对这家核聚变公司的贷款总额达到&lt;strong&gt;3亿美元&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;此次大规模债务偿还，将进一步考验特朗普媒体与科技集团在并购投票前夕的资产负债表。&lt;/p&gt;
+&lt;p&gt;为拓宽收入来源，特朗普媒体与科技集团今年还开始向交易员出售对特朗普总统Truth Social帖子的“超快速访问”权限，收费最高达每月&lt;strong&gt;10万美元&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大指数集体低开，创业板跌1%，网络安全爆发，物理AI集体调整，恒科指跌超2%，康方生物暴涨30%</title><link>https://wallstreetcn.com/articles/3787043</link><guid>eff8cda4d398ff32c534d84d2a513e06523a26e86ed721e5513eca6914de10f8</guid><pubDate>Tue, 01 Dec 2026 02:29:01 GMT</pubDate><description>&lt;p&gt;12月1日，A股早盘低开，三大股指盘初集体下跌，创业板跌超1%，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前，生物科技板块逆势上涨，疫苗、合成生物、干细胞等概念股拉升，网络安全爆发。&lt;/p&gt;
 &lt;p&gt;港股低开低走，恒科指、恒指盘初均跌超1%，恒科指跌近2%，权重科网股普遍下跌，阿里、美团、京东、小米等跌幅居前。芯片股延续反弹，华虹宏力、兆易创新涨4%。恒生生物科技指数冲高回落，涨幅收窄至1%以内，康方生物大涨30%，此前公司抗肿瘤药物披露临床数据好于预期。&lt;/p&gt;
 &lt;p&gt;债市方面，国债期货集体反弹。商品方面，国内商品期货多数下跌，基本金属纷纷下跌。核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
@@ -248,31 +280,7 @@ Blackwell与Rubin并行，英伟达提供从芯片到网络的完整平台
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;恒指低开1.14%，报22640.95点；恒生科技指数跌1.91%。地平线机器人跌超4%，京东健康、哔哩哔哩跌超3%。康方生物涨近15%，花旗称肿瘤药物依沃西临床数据好于预期。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 明年1月起，美股可以周末交易了！Robinhood开启“7×24”小时交易</title><link>https://wallstreetcn.com/articles/3787035</link><guid>39e948e37b8a870fd116b04a1b54fcb9771a0eaeef6b53b82c4e08b0fec7ffec</guid><pubDate>Tue, 01 Dec 2026 00:03:16 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;Robinhood Markets计划于明年1月起允许用户在周末交易美股&lt;/strong&gt;，美股“7×24”交易时代即将拉开帷幕。&lt;/p&gt;
-&lt;p&gt;据华尔街日报11月30日报道，知情人士透露，Robinhood将联手另类交易系统Bruce Markets，将交易时段扩展至整个周末，即&lt;strong&gt;从纽约时间周五晚8点持续至周一凌晨4点&lt;/strong&gt;。Bruce的周末交易系统预计于12月9日上线，Robinhood随后将先让员工进行内部测试。&lt;/p&gt;
-&lt;p&gt;初始阶段用户仅能交易部分股票和ETF，且&lt;strong&gt;只能使用“限价订单”&lt;/strong&gt;。这是继2023年推出24/5交易之后，Robinhood向全时段交易迈出的又一步。自推出以来，24/5交易已累计吸引超过&lt;strong&gt;3000亿美元&lt;/strong&gt;的交易量。&lt;/p&gt;
-&lt;p&gt;隔夜交易的快速推进，正值一个被多重事件反复冲击的市况，包括中东局势的变化、贸易争端，以及围绕英伟达CEO黄仁勋婚外情丑闻的扰动。报道称，持续交易能力的扩张，正在成为券商竞争的新战场。&lt;/p&gt;
-交易细节：周末时段、限价订单与渐进式扩张
-&lt;p&gt;据报道，知情人士透露，Robinhood正与为隔夜交易提供支持的另类交易系统Bruce Markets合作，在其平台上实现延长交易时段。&lt;/p&gt;
-&lt;p&gt;扩大后的周末交易时段为：&lt;strong&gt;从纽约时间周五晚8点，一直持续到周一凌晨4点&lt;/strong&gt;。相比之下，Robinhood目前的24/5交易安排为每周日晚8点至周五晚8点。&lt;/p&gt;
-&lt;p&gt;Bruce已于今年早些时候向美国证券监管机构申请延长交易时段的批准，其周末交易计划预计将于&lt;strong&gt;12月9日&lt;/strong&gt;向前推进。据知情人士称，在Bruce的周末系统上线后，Robinhood计划先让员工对周末交易进行测试。&lt;/p&gt;
-&lt;p&gt;知情人士表示，&lt;strong&gt;初期用户只能交易部分股票和ETF&lt;/strong&gt;。另据其中一位知情人士称，与已有的隔夜交易规则一致，Robinhood在新时段内将只允许“限价订单”，即投资者需设定买入或卖出的最高和最低价格。&lt;/p&gt;
-&lt;p&gt;值得注意的是，Robinhood未来有可能大幅扩展周末交易的标的范围。公司首席经纪官Steve Quirk此前在休斯敦举行的Hood Summit上表示，Robinhood的目标是&lt;strong&gt;最终让所有当前可在工作日常规时段交易的资产，都能在周末交易&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;Hood Summit是Robinhood面向重度用户举办的年度大会，该公司正是在今年9月的这场活动上首次披露了将于明年推出周末交易的消息。&lt;/p&gt;
-从24/5到周末：数据背后的需求扩张
-&lt;p&gt;Robinhood对延长交易时段的布局由来已久。2023年，该公司推出了股票和ETF的&lt;strong&gt;24/5交易&lt;/strong&gt;，交易时间为每周日晚8点至周五晚8点，覆盖了除周六之外的几乎全部时段。&lt;/p&gt;
-&lt;p&gt;这一产品迅速获得市场认可。&lt;strong&gt;自推出以来，24/5交易已累计吸引超过3000亿美元的交易量&lt;/strong&gt;，验证了投资者对非常规时段交易的真实需求。&lt;/p&gt;
-&lt;p&gt;即将到来的周末交易，将填补这最后一块时间空白。一旦明年1月如期落地，从周五晚8点到周一凌晨4点，Robinhood用户将实现真正的“7×24”不间断交易，美股市场的运转方式也将随之改写。&lt;/p&gt;
-交易体验之争：便利与风险的两面
-&lt;p&gt;不过，报道也指出，围绕全时段交易的争议始终存在。批评者认为，&lt;strong&gt;隔夜时段成交稀薄，可能使市场容易出现剧烈价格波动&lt;/strong&gt;；而无休止的交易入口，对那些本不该频繁操作持仓的投资者而言，反而有害。&lt;/p&gt;
-&lt;p&gt;支持者则认为，更多的交易机会让投资者能够&lt;strong&gt;更快地对新闻周期做出反应&lt;/strong&gt;，从而对自己的资金拥有更多掌控权。&lt;/p&gt;
-&lt;p&gt;Bruce首席执行官Jason Wallach在Hood Summit上的表态颇具代表性：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“&lt;strong&gt;市场是7×24的，并不意味着你需要在一天中的每一秒都交易。新闻已经成为一种全天候、快速分发的产品，机会就在那里。&lt;/strong&gt;”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Robinhood与同业的竞赛并非孤例。近年来，为满足全球投资者对美股不断增长的交易需求，各大券商和交易所纷纷延长交易时段。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Cboe Global Markets近期已扩大了部分单一股票及ETF挂钩期权的交易时段。纽约证券交易所和纳斯达克则计划于12月初推出23/5交易。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，从加密货币到永续期货，持续交易资产近年来的兴起，也给华尔街施加了压力，推动美股市场向同类模式靠拢。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI芯片的“2028周期”：供给放量、需求下修、融资忧虑与技术演进</title><link>https://wallstreetcn.com/articles/3787042</link><guid>cdd9a3bb87c7a6e892271a9ba444bb148bf114a5523ef0876ed695c8fea9e395</guid><pubDate>Tue, 01 Dec 2026 02:52:17 GMT</pubDate><description>&lt;p&gt;野村证券认为，AI芯片行业真正需要警惕的风险正在指向2028年，届时新增芯片产能可能超过已经得到确认的数据中心需求，融资成本上升、政策限制和技术瓶颈也可能同时影响行业扩张。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI芯片的“2028周期”：供给放量、需求下修、融资忧虑与技术演进</title><link>https://wallstreetcn.com/articles/3787042</link><guid>cdd9a3bb87c7a6e892271a9ba444bb148bf114a5523ef0876ed695c8fea9e395</guid><pubDate>Tue, 01 Dec 2026 02:52:17 GMT</pubDate><description>&lt;p&gt;野村证券认为，AI芯片行业真正需要警惕的风险正在指向2028年，届时新增芯片产能可能超过已经得到确认的数据中心需求，融资成本上升、政策限制和技术瓶颈也可能同时影响行业扩张。&lt;/p&gt;
 &lt;p&gt;追风交易台消息，12月1日，野村证券Aaron Jeng团队研报预计，&lt;strong&gt;2027年AI芯片和硬件供应链仍将面临普遍短缺，但2028年可能出现供需关系逆转。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;按照其测算，&lt;strong&gt;2028年芯片对应的实际机架供应能力约为51吉瓦，而已经确认的数据中心新增需求只有28吉瓦。&lt;/strong&gt;虽然潜在需求仍可能达到80吉瓦，但大量项目尚未落实，供需缺口能否兑现，取决于数据中心建设和融资进展。&lt;/p&gt;
 &lt;p&gt;（算力供需预测）&lt;/p&gt;
