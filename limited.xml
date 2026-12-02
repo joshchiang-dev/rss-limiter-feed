@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 02 Dec 2026 18:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距</title><link>https://wallstreetcn.com/articles/3787173</link><guid>f94eaeb719ae65a7c78629ffffb2394a6d706706c5ded70c0ea452fe164b0edf</guid><pubDate>Wed, 02 Dec 2026 08:00:19 GMT</pubDate><description>&lt;p&gt;12月2日，A股三大指数集体飘红，&lt;strong&gt;华为昇腾概念成为盘面最大亮点&lt;/strong&gt;，常山北明5连板，拓维信息、荣联科技、恒为科技等多股涨停，国产算力产业链集体走强。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 02 Dec 2026 19:29:10 GMT</lastBuildDate><item><title>[华尔街见闻] DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距</title><link>https://wallstreetcn.com/articles/3787173</link><guid>f94eaeb719ae65a7c78629ffffb2394a6d706706c5ded70c0ea452fe164b0edf</guid><pubDate>Wed, 02 Dec 2026 08:00:19 GMT</pubDate><description>&lt;p&gt;12月2日，A股三大指数集体飘红，&lt;strong&gt;华为昇腾概念成为盘面最大亮点&lt;/strong&gt;，常山北明5连板，拓维信息、荣联科技、恒为科技等多股涨停，国产算力产业链集体走强。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;板块走强背后，DeepSeek开源昇腾平台生产级推理代码成为重要催化剂。&lt;/strong&gt;12月1日，DeepSeek更新开源推理框架DeepInfer，首次披露昇腾950DT在DeepSeek V4.1 Flash线上真实流量下的运行数据与性能表现，表明国产算力已开始承接头部模型的实际推理需求。&lt;/p&gt;
 &lt;p&gt;华泰证券12月2日发布动态点评认为，&lt;strong&gt;此次更新为国产算力生产部署提供了公开验证，也为评估昇腾在真实业务场景中的推理能力提供了重要依据。&lt;/strong&gt;不过，分口径测算显示，昇腾在低并发场景下已接近对照平台，但随着并发增加，单卡吞吐效率仍存在明显差距。&lt;/p&gt;
@@ -103,21 +103,7 @@
 &lt;p&gt;赛力斯先试了促销。7月中旬，问界给老款M8开出至高6.6万元的限时购车权益，包含辅助驾驶功能包、购置税补贴等。到8月，M8零售仍降至1435辆。新M8在9月30日开启预售，11月13日上市。10月仅售720辆，正处在新旧款交替期，但在消费者能预订新款之前，老款就已大幅下降。&lt;/p&gt;
 &lt;p&gt;这次赛力斯为M8改款投入15亿元，全系升级800V平台，起售价定在37.98万元，比初代高了2万元。一块电池就能看出今天的竞争。新M8增程四驱版选装75.4千瓦时电池后，CLTC纯电续航可达432公里。理想L8入门版标配72.7千瓦时电池，同口径续航就有430公里。对平时用电通勤、偶尔加油跑长途的家庭，问界选装大电池后能给到的续航，对手已经做成了标配。&lt;/p&gt;
 &lt;p&gt;据赛力斯披露，新M8上市72小时大定超过1.1万辆，11月已启动大规模交付。这批订单陆续交车，有望缓解换款期的销量下滑。&lt;/p&gt;
-&lt;p&gt;更难补的是换款前就丢掉的份额。40万元的预算如今有了更多去处，首销过后，能争取到原本打算买别家车的家庭的数据，决定了M8能给问界补回多少销量。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI拟在软银系数据中心部署300兆瓦自研芯片，加速摆脱英伟达依赖！</title><link>https://wallstreetcn.com/articles/3787166</link><guid>7ef02e75d85d61743c9dd12866db304008d707a6a74c8d0087cb4a05aa9ec8a1</guid><pubDate>Wed, 02 Dec 2026 07:24:10 GMT</pubDate><description>&lt;p&gt;OpenAI正推动自研芯片从设计走向规模化部署，试图削弱对英伟达GPU的依赖。据《The Information》周二援引知情人士报道，&lt;strong&gt;OpenAI正就在软银旗下SB Energy的一处数据中心安装约300兆瓦其自研Jalapeno定制芯片展开谈判。&lt;/strong&gt;若交易落地，这将成为定制AI芯片挑战GPU定价权的重要一步。&lt;/p&gt;
-&lt;p&gt;报道称，SB Energy正与贷款方洽谈借入数十亿美元用于建设该设施，讨论中的利率处于十几个百分点的高位区间，远高于投资级基础设施债务利率。两家公司尚未宣布达成协议，设施的具体位置、租赁价格和芯片投产日期均未披露。&lt;/p&gt;
-&lt;p&gt;谈判涉及的站点位于德克萨斯州，由SB Energy为OpenAI开发，规划容量达1.2吉瓦。报道还称，博通正在考虑为该交易提供部分信用支持，但其具体角色目前尚不明朗。&lt;/p&gt;
-&lt;p&gt;按现有安排，建设债务由SB Energy而非OpenAI承担，OpenAI以租户身份支付租金。&lt;strong&gt;这可能部分缓解投资者对OpenAI财务状况的担忧&lt;/strong&gt;——本周早些时候有报道称，OpenAI今年预计亏损450亿美元，远超此前预期的250亿美元。&lt;/p&gt;
-
-Jalapeno：九个月流片的推理芯片
-
-&lt;p&gt;&lt;strong&gt;Jalapeno于今年6月发布，由OpenAI与博通合作设计，定位为执行推理任务的定制芯片。&lt;/strong&gt;据OpenAI当月的公告，该芯片从设计到流片耗时九个月，OpenAI参与了部分设计与优化工作，工程样品测试了包括GPT-5.2-Codex-Spark在内的工作负载。OpenAI称，该芯片在早期测试中性能远超目前领先的芯片，但此后对具体性能指标鲜有披露。&lt;/p&gt;
-&lt;p&gt;OpenAI曾表示将在今年年底开始初步部署Jalapeno，并指定微软为数据中心合作伙伴。此次与SB Energy的谈判表明，其部署范围并不限于单一合作方。&lt;/p&gt;
-
-软银系的深度绑定
-
-&lt;p&gt;SB Energy由软银控股，而软银是OpenAI最大投资者之一，OpenAI本身也投资了SB Energy。除芯片部署外，OpenAI还选择SB Energy在德克萨斯州米拉姆县建设和运营其计划中的1.2吉瓦数据中心园区。Jalapeno专属数据中心的建立，预计将进一步加深OpenAI与软银集团之间的联系。&lt;/p&gt;
-&lt;p&gt;此次交易的两条风险线索值得投资者关注。其一是融资成本：十几个百分点区间的借贷利率，意味着该园区的资本开支压力显著高于常规基础设施项目。其二是芯片性能：Jalapeno的实际表现尚未得到公开验证，能否支撑OpenAI的推理负载仍待观察。&lt;/p&gt;
-&lt;p&gt;若项目顺利推进，其市场影响可能外溢至芯片供应链。财联社报道指出，该合作有望增强定制AI芯片的市场吸引力，从而对包括英伟达在内的GPU供应商的定价权构成压力。周二美股交易中，博通收涨5.41%，软银集团股价下跌3.09%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 福特将结束德国整车生产，借力雷诺、吉利重整欧洲业务</title><link>https://wallstreetcn.com/articles/3787207</link><guid>fc4bb6e5d19178eeaf9b8bac8de93338133530f668ea47747744655ac92593a3</guid><pubDate>Wed, 02 Dec 2026 14:15:57 GMT</pubDate><description>&lt;p&gt;福特正在重新安排欧洲的生产版图。&lt;/p&gt;
+&lt;p&gt;更难补的是换款前就丢掉的份额。40万元的预算如今有了更多去处，首销过后，能争取到原本打算买别家车的家庭的数据，决定了M8能给问界补回多少销量。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 福特将结束德国整车生产，借力雷诺、吉利重整欧洲业务</title><link>https://wallstreetcn.com/articles/3787207</link><guid>fc4bb6e5d19178eeaf9b8bac8de93338133530f668ea47747744655ac92593a3</guid><pubDate>Wed, 02 Dec 2026 14:15:57 GMT</pubDate><description>&lt;p&gt;福特正在重新安排欧洲的生产版图。&lt;/p&gt;
 &lt;p&gt;当地时间12月1日，福特宣布，将于2028年6月停止德国科隆Niehl工厂的整车生产，涉及约2300个岗位，主要集中在车辆装配及相关行政部门。该厂的零部件生产将继续，当地工程开发、零部件配送和销售业务也将保留。&lt;/p&gt;
 &lt;p&gt;福特欧洲总裁Jim Baumbick在公告中表示，公司欧洲乘用车业务已亏损超过十年。福特经评估认为，无法在科隆Niehl工厂实现整车生产盈利。&lt;/p&gt;
 &lt;p&gt;公告同时指出，生产成本与市场竞争共同影响了此次决定。高昂的人工、能源、材料及监管合规成本，增加了在德国制造汽车的负担，来自中国车企的竞争也在加剧。&lt;/p&gt;
@@ -218,7 +204,25 @@ Jalapeno：九个月流片的推理芯片
 &lt;p&gt;——2006年，捐赠誓言（The Giving Pledge）&lt;/p&gt;
 &lt;strong&gt;25. 一个人最好的资产就是自己&lt;/strong&gt;
 &lt;p&gt;“你最好的投资就是投资自己，没有任何投资能与之相提并论。”&lt;/p&gt;
-&lt;p&gt;——2013年，《佐治亚理工学院校友杂志》&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化</title><link>https://wallstreetcn.com/articles/3787211</link><guid>cef41e8043c9f0096b3fe01b715c5e6497e2af94384802bfb9fa509fe36ca2e2</guid><pubDate>Wed, 02 Dec 2026 15:45:55 GMT</pubDate><description>&lt;p&gt;英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。&lt;/p&gt;
+&lt;p&gt;——2013年，《佐治亚理工学院校友杂志》&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 京东个人智能体JoyAI App公测，履约网络如何带来差异化体验</title><link>https://wallstreetcn.com/articles/3787172</link><guid>41e210518acd643cfd947e3bf7e3ef81af39e699140cac233b82c22e150f3f79</guid><pubDate>Wed, 02 Dec 2026 07:44:16 GMT</pubDate><description>&lt;p&gt;12月1日，京东集团（&lt;a href="http://09618.HK"&gt;09618.HK&lt;/a&gt;）宣布旗下个人AI智能体JoyAI App开启邀请制公测，公测期间用户凭邀请码体验，也可使用网页版。安卓版已上架应用市场，iOS版仍在审核中。&lt;/p&gt;
+&lt;p&gt;京东介绍，这款产品的定位是“能办事的AI分身”，具备四类能力。&lt;/p&gt;
+&lt;p&gt;代下单覆盖购物、外卖、机票酒店等场景，智能体完成商品搜索和凑单后由用户确认购买；代打电话可完成订座、预约、传话并反馈结果；数字分身之间可以互相传话、确认时间；产品同时记录用户习惯和偏好，提供个性化提醒。&lt;/p&gt;
+&lt;p&gt;官方称，JoyAI已接入京东零售、物流、健康、外卖、家政、酒旅、养车等业务场景，外部接入滴滴、瑞幸咖啡、麦当劳、微信读书等第三方服务，底层为京东自研JoyAI大模型。&lt;/p&gt;
+&lt;p&gt;公开信息显示，京东今年1月成立变色龙业务部，承接JoyAI App、JoyInside、数字人等AI产品的研发与商业化。&lt;/p&gt;
+&lt;p&gt;据第一财经报道，变色龙此前以项目组形态运作，负责包括JoyAI App在内的多模态产品开发，升级为业务部后，部门规模与层级未披露。&lt;/p&gt;
+&lt;p&gt;JoyInside为附身智能平台，面向家电家居、玩具、机器人等硬件厂商输出京东大模型的交互能力，官方称合作品牌已超过200家。&lt;/p&gt;
+&lt;p&gt;这是京东AI应用矩阵中最新面向个人用户开放的产品。京东11月17日发布的三季报显示，第三季度研发开支同比增长36.9%至77亿元，研发费用率由1.9%升至2.5%，管理层在电话会上称正在增加AI相关研发。同期营销开支同比下降26.2%至155亿元，公司称主要与新业务推广支出优化有关。&lt;/p&gt;
+&lt;p&gt;品牌沿革上，京东2025年7月在大模型品牌言犀基础上升级出JoyAI，覆盖基座模型与数字人、附身智能等应用。&lt;/p&gt;
+&lt;p&gt;JoyAI App本体并非新品，10月15日京东11.11启动发布会上已亮相，当时主打实时视频购物，本次公测升级为分身形态。&lt;/p&gt;
+&lt;p&gt;近期，各家大厂陆续发布个人智能体。11月24日，字节跳动旗下豆包的个人AI助理小豆开启邀请制公测，已公布每月68元至500元的三档订阅定价。11月25日，阿里千问App内的个人智能体千问Go全面开放免费代打电话，依托淘宝、支付宝、飞猪等阿里系服务执行任务。&lt;/p&gt;
+&lt;p&gt;三家产品的差异体现在执行落点上。小豆的购物推荐主要限抖音商城，千问Go依托淘宝、支付宝、飞猪等阿里系服务，JoyAI接入的京东业务中，外卖、家政等场景包含线下履约环节，官方称这些业务的落地依托自营供应链和数十万一线员工。&lt;/p&gt;
+&lt;p&gt;京东做个人智能体的差异化，主要体现在自营供应链和线下履约网络。完成下单只是任务的一环，后续还可能涉及配送、安装和售后，京东在部分自营业务中对这些环节具备直接管理能力，智能体由此有机会从交易入口延伸到履约环节。&lt;/p&gt;
+&lt;p&gt;不过重履约在提供保障的同时，也可能带来执行成本。&lt;/p&gt;
+&lt;p&gt;家政预约、上门维修这类服务，需要协调服务区域、人员档期和订单状态，执行链条比线上交易更长，异常情况也更复杂。智能体理解出错和线下履约失败，在用户视角下体验是近似的，一次落空的预约就可能影响对整个产品的信任。&lt;/p&gt;
+&lt;p&gt;目前，JoyAI App处于公测阶段，代打电话的授权范围和责任归属、第三方服务的接入方式有待进一步检验。京东现有的供应链资源如何转化为稳定、可追踪的执行能力，需要在公测过程中进一步验证。&lt;/p&gt;
+&lt;p&gt;商业化方面，目前JoyAI未公布收费安排。&lt;/p&gt;
+&lt;p&gt;从用户长期体验来看，以办事为卖点的个人智能体，多接几项任务带来的体验优化，未必大于做好一项高频任务。&lt;/p&gt;
+&lt;p&gt;除了接入服务数量，个人智能体的竞争力还体现在复杂任务的端到端完成率，比如下单之后能否继续完成安装预约和进度跟踪。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化</title><link>https://wallstreetcn.com/articles/3787211</link><guid>cef41e8043c9f0096b3fe01b715c5e6497e2af94384802bfb9fa509fe36ca2e2</guid><pubDate>Wed, 02 Dec 2026 15:45:55 GMT</pubDate><description>&lt;p&gt;英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。&lt;/p&gt;
 &lt;p&gt;联盟于12月2日宣布了这一消息。&lt;strong&gt;英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全运营架构，重点聚焦智能体安全。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;对市场而言，这意味着安全软件与AI基础设施两条赛道的结合正在加速。企业客户在选择安全平台与AI模型时需要一套可验证的治理规则，而联盟试图提供这类标准的统一参照。&lt;/p&gt;
 &lt;p&gt;目前，该联盟尚未公布具体的技术规范发布时间表或成员扩展计划。&lt;/p&gt;
@@ -239,25 +243,7 @@ Jalapeno：九个月流片的推理芯片
 &lt;p&gt;这条消息的直接财务影响有限，因为联盟本身并非商业实体，也不涉及订单或营收指引。但其指向的产业趋势值得关注。&lt;/p&gt;
 &lt;p&gt;其一，安全运营的预算结构可能变化。智能体治理、权限管理与人工审批环节将成为企业采购安全平台时的硬性评估项，而不再只是锦上添花的特性。&lt;/p&gt;
 &lt;p&gt;其二，开放架构的推进有利于多供应商共存。模型可替换与工具互操作如果落地，企业换用不同AI供应商的迁移成本将下降，这对单一平台形成议价约束。&lt;/p&gt;
-&lt;p&gt;其三，英伟达借此把影响力从算力层延伸至安全运营的架构层。其在参考设计与部署指南上的话语权，可能影响企业构建智能体防御体系时的技术路径选择。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 京东个人智能体JoyAI App公测，履约网络如何带来差异化体验</title><link>https://wallstreetcn.com/articles/3787172</link><guid>41e210518acd643cfd947e3bf7e3ef81af39e699140cac233b82c22e150f3f79</guid><pubDate>Wed, 02 Dec 2026 07:44:16 GMT</pubDate><description>&lt;p&gt;12月1日，京东集团（&lt;a href="http://09618.HK"&gt;09618.HK&lt;/a&gt;）宣布旗下个人AI智能体JoyAI App开启邀请制公测，公测期间用户凭邀请码体验，也可使用网页版。安卓版已上架应用市场，iOS版仍在审核中。&lt;/p&gt;
-&lt;p&gt;京东介绍，这款产品的定位是“能办事的AI分身”，具备四类能力。&lt;/p&gt;
-&lt;p&gt;代下单覆盖购物、外卖、机票酒店等场景，智能体完成商品搜索和凑单后由用户确认购买；代打电话可完成订座、预约、传话并反馈结果；数字分身之间可以互相传话、确认时间；产品同时记录用户习惯和偏好，提供个性化提醒。&lt;/p&gt;
-&lt;p&gt;官方称，JoyAI已接入京东零售、物流、健康、外卖、家政、酒旅、养车等业务场景，外部接入滴滴、瑞幸咖啡、麦当劳、微信读书等第三方服务，底层为京东自研JoyAI大模型。&lt;/p&gt;
-&lt;p&gt;公开信息显示，京东今年1月成立变色龙业务部，承接JoyAI App、JoyInside、数字人等AI产品的研发与商业化。&lt;/p&gt;
-&lt;p&gt;据第一财经报道，变色龙此前以项目组形态运作，负责包括JoyAI App在内的多模态产品开发，升级为业务部后，部门规模与层级未披露。&lt;/p&gt;
-&lt;p&gt;JoyInside为附身智能平台，面向家电家居、玩具、机器人等硬件厂商输出京东大模型的交互能力，官方称合作品牌已超过200家。&lt;/p&gt;
-&lt;p&gt;这是京东AI应用矩阵中最新面向个人用户开放的产品。京东11月17日发布的三季报显示，第三季度研发开支同比增长36.9%至77亿元，研发费用率由1.9%升至2.5%，管理层在电话会上称正在增加AI相关研发。同期营销开支同比下降26.2%至155亿元，公司称主要与新业务推广支出优化有关。&lt;/p&gt;
-&lt;p&gt;品牌沿革上，京东2025年7月在大模型品牌言犀基础上升级出JoyAI，覆盖基座模型与数字人、附身智能等应用。&lt;/p&gt;
-&lt;p&gt;JoyAI App本体并非新品，10月15日京东11.11启动发布会上已亮相，当时主打实时视频购物，本次公测升级为分身形态。&lt;/p&gt;
-&lt;p&gt;近期，各家大厂陆续发布个人智能体。11月24日，字节跳动旗下豆包的个人AI助理小豆开启邀请制公测，已公布每月68元至500元的三档订阅定价。11月25日，阿里千问App内的个人智能体千问Go全面开放免费代打电话，依托淘宝、支付宝、飞猪等阿里系服务执行任务。&lt;/p&gt;
-&lt;p&gt;三家产品的差异体现在执行落点上。小豆的购物推荐主要限抖音商城，千问Go依托淘宝、支付宝、飞猪等阿里系服务，JoyAI接入的京东业务中，外卖、家政等场景包含线下履约环节，官方称这些业务的落地依托自营供应链和数十万一线员工。&lt;/p&gt;
-&lt;p&gt;京东做个人智能体的差异化，主要体现在自营供应链和线下履约网络。完成下单只是任务的一环，后续还可能涉及配送、安装和售后，京东在部分自营业务中对这些环节具备直接管理能力，智能体由此有机会从交易入口延伸到履约环节。&lt;/p&gt;
-&lt;p&gt;不过重履约在提供保障的同时，也可能带来执行成本。&lt;/p&gt;
-&lt;p&gt;家政预约、上门维修这类服务，需要协调服务区域、人员档期和订单状态，执行链条比线上交易更长，异常情况也更复杂。智能体理解出错和线下履约失败，在用户视角下体验是近似的，一次落空的预约就可能影响对整个产品的信任。&lt;/p&gt;
-&lt;p&gt;目前，JoyAI App处于公测阶段，代打电话的授权范围和责任归属、第三方服务的接入方式有待进一步检验。京东现有的供应链资源如何转化为稳定、可追踪的执行能力，需要在公测过程中进一步验证。&lt;/p&gt;
-&lt;p&gt;商业化方面，目前JoyAI未公布收费安排。&lt;/p&gt;
-&lt;p&gt;从用户长期体验来看，以办事为卖点的个人智能体，多接几项任务带来的体验优化，未必大于做好一项高频任务。&lt;/p&gt;
-&lt;p&gt;除了接入服务数量，个人智能体的竞争力还体现在复杂任务的端到端完成率，比如下单之后能否继续完成安装预约和进度跟踪。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国11月ADP就业人数增长7.6万人低于预期，10月数据大幅下修</title><link>https://wallstreetcn.com/articles/3787201</link><guid>5fd851067c2b976bfa24dc9954243bc05d3e96300ae2ad2314d204a6d37e0c42</guid><pubDate>Wed, 02 Dec 2026 13:15:19 GMT</pubDate><description>&lt;p&gt;美国私营部门就业增长动能持续减弱。&lt;/p&gt;
+&lt;p&gt;其三，英伟达借此把影响力从算力层延伸至安全运营的架构层。其在参考设计与部署指南上的话语权，可能影响企业构建智能体防御体系时的技术路径选择。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国11月ADP就业人数增长7.6万人低于预期，10月数据大幅下修</title><link>https://wallstreetcn.com/articles/3787201</link><guid>5fd851067c2b976bfa24dc9954243bc05d3e96300ae2ad2314d204a6d37e0c42</guid><pubDate>Wed, 02 Dec 2026 13:15:19 GMT</pubDate><description>&lt;p&gt;美国私营部门就业增长动能持续减弱。&lt;/p&gt;
 &lt;p&gt;11月ADP私营就业报告显示，&lt;strong&gt;当月新增就业岗位7.6万个，略低于彭博调查经济学家预期的8万个，而10月数据被大幅下修至6.7万个，较初值8.6万缩水逾两成。&lt;/strong&gt;就业市场仍在扩张，但增速放缓、结构高度集中于医疗和教育及建筑两个行业，构成当前美国劳动力市场最突出的特征。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;数据发布前一日，&lt;strong&gt;JOLTS职位空缺报告大幅超出预期，职位空缺数升至774万，创2024年5月以来最高，甚至高于华尔街最高预测值。&lt;/strong&gt;强劲的空缺数据与疲软的ADP就业数据形成反差，市场普遍将其解读为“低招聘、低裁员”的格局：企业持续发布岗位，但并不急于填补。&lt;/p&gt;
@@ -289,171 +275,7 @@ AI应用加深，白领岗位承压、建筑用工受益
 
 &lt;p&gt;ADP数据与JOLTS数据的背离，指向同一个判断：企业保留现有员工，同时维持岗位发布，但对实际招聘保持谨慎。这种“低招聘、低裁员”的组合，既解释了空缺数的居高不下，也解释了新增就业的持续放缓。&lt;/p&gt;
 &lt;p&gt;对美联储而言，一个“遵循熟悉剧本”的劳动力市场，为其维持现有政策立场提供了空间。周五的非农就业报告将成为验证这一判断的关键节点，市场将重点关注新增就业是否如高盛预期般低于共识，以及行业集中度是否进一步加剧。&lt;/p&gt;
-&lt;p&gt;剧本或许熟悉，但参演者正在逐月减少。若高盛的AI追踪判断成立，白领岗位的回流前景并不乐观。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从英伟达GTC与Cerebras联手谈谈算力生态扩张</title><link>http://www.xueqiu.com/5332385101/419464926</link><guid>2bde8256aa87f542f6f453b0f8cb0dfc330814ea9f8651231110927119bb58fd</guid><pubDate>Wed, 02 Dec 2026 10:00:33 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;昨晚美股科技延续修复，纳指收涨1.31%，费半涨4.71%。英伟达涨2.7%录得近两个月来首个三连涨；存储与光通信继续走强，美光涨5.96%，Coherent涨9.52%；而与英伟达官宣合作的Cerebras单日上涨17.29%。&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI一年顶过去三五年！投出OpenAI、Cursor的大佬：多数AI公司未来12-18个月该卖掉了</title><link>https://wallstreetcn.com/articles/3787162</link><guid>7fa990dda3fe57aead35db7bd469fac75286c011f539159fc9e5b869fb4e7f63</guid><pubDate>Wed, 02 Dec 2026 07:24:02 GMT</pubDate><description>&lt;p&gt;在硅谷，提起最早押注AI浪潮的投资人，&lt;strong&gt;Elad Gil&lt;/strong&gt;是绕不开的名字。&lt;/p&gt;
-&lt;p&gt;从早期的 OpenAI、Anthropic，到 Perplexity、Harvey、Cursor、Cognition 以及防务科技公司 Anduril，他几乎踩中了这一轮技术跃迁中的关键节点。&lt;/p&gt;
-&lt;p&gt;近日，Elad Gil 再次做客播客 &lt;em&gt;Sourcery&lt;/em&gt;，与主持人 Molly 聊透了过去一年 AI 世界的剧变、早期估值的疯狂膨胀、万亿美元甚至更高量级的商业逻辑、尚未被填满的产业空白，以及为什么他认为&lt;strong&gt;大多数&lt;/strong&gt;&lt;strong&gt; AI &lt;/strong&gt;&lt;strong&gt;创业公司在未来&lt;/strong&gt;&lt;strong&gt; 12 &lt;/strong&gt;&lt;strong&gt;到&lt;/strong&gt;&lt;strong&gt; 18 &lt;/strong&gt;&lt;strong&gt;个月内就该认真考虑退出&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;以下是本次长谈的核心洞察与干货整理。&lt;/p&gt;
-
-
-
-
-估值涨了10倍，AI 正在经历“间断平衡”
-
-
-
-&lt;p&gt;Elad Gil 坦言，过去一年的变化堪称历史级：不仅两家从零起步的公司迅速迈向万亿美元市值俱乐部，模型能力与落地的指数级跃迁也彻底改写了行业节奏——比如去年底新一代 Claude 模型点燃的编程与 Agent 浪潮，在不到一年里就催生了大量协同工具与新应用形态。&lt;/p&gt;
-&lt;p&gt;在他看来，&lt;strong&gt;AI &lt;/strong&gt;&lt;strong&gt;领域的一年，大约相当于传统科技周期里的三到五年&lt;/strong&gt;。如果借用演化生物学中的“间断平衡（Punctuated Equilibrium）”概念，过去几年正是物种大爆发的阶段，而接下来必然会走向整合与淘汰，留下真正能活下来的“物种”。&lt;/p&gt;
-&lt;p&gt;但这种狂飙也带来了估值与预期的错位：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;早期价格翻了&lt;/strong&gt;&lt;strong&gt;10&lt;/strong&gt;&lt;strong&gt;倍&lt;/strong&gt;：2022 年前后，一个非常聪明的人拿着想法在 Pre-Seed 轮可能拿 100 万美元、估值 1000 万美元（或 2000 万美元）；如今，往往只有三个人、一个想法，就能按 &lt;strong&gt;1&lt;/strong&gt;&lt;strong&gt;亿到&lt;/strong&gt;&lt;strong&gt;2&lt;/strong&gt;&lt;strong&gt;亿美元&lt;/strong&gt; 估值拿 1000 万甚至 2000 万美元，甚至出现多轮叠加、直接冲到 5 亿乃至 10 亿美元估值的现象。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;市场规模不等于落地速度&lt;/strong&gt;：传统软件市场常以 10 倍高毛利营收作为估值锚点，如今 4 个月大的公司拿 10 亿美元估值，意味着市场默认其中一部分会成长为千亿甚至万亿美元巨头。但数字世界天然容易形成“闭环”（写代码—测试—反馈模型），而生物、材料科学等物理世界存在实验与数据生成周期，必须逐步向计算机模拟（in silico）闭环演进，节奏不会完全一样。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;谈及外界热议的“万亿甚至更高市值”，Elad Gil 认为，未来十年出现 10 万亿、20 万亿美元级别的公司并非天方夜谭（他盛赞马斯克是“几百年一遇”的创始人），但估值最终要落回营收、现金流与占 GDP 的比重。AI 既可能替代或扩展部分劳动力、把蛋糕做大，也面临社会购买力与结构上限的拷问。&lt;/p&gt;
-
-
-
-哪些赛道跑出来了，哪些空白还在等破局？
-
-
-
-&lt;p&gt;回顾四五年前绘制的 AI 技术栈图谱（算力与数据中心、基础模型、基础设施、B2B/B2C 应用），Elad Gil 表示既有命中，也有落空：&lt;/p&gt;
-
-
-
-
-&lt;p&gt;&lt;strong&gt;维度&lt;/strong&gt;&lt;strong&gt;/&lt;/strong&gt;&lt;strong&gt;赛道&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;&lt;strong&gt;现状与观察&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;&lt;strong&gt;代表案例&lt;/strong&gt;&lt;strong&gt; / &lt;/strong&gt;&lt;strong&gt;动向&lt;/strong&gt;&lt;/p&gt;
-
-
-
-
-
-
-&lt;p&gt;&lt;strong&gt;基础模型与算力&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;头部实验室推进极快，内部前沿进展往往领先外部工程界数月&lt;/p&gt;
-
-
-&lt;p&gt;OpenAI、Anthropic&lt;/p&gt;
-
-
-
-
-&lt;p&gt;&lt;strong&gt;垂直应用（已起势）&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;编程、法律、客服等方向跑出强产品&lt;/p&gt;
-
-
-&lt;p&gt;Cursor、Cognition、Harvey、Decagon&lt;/p&gt;
-
-
-
-
-&lt;p&gt;&lt;strong&gt;AI &lt;/strong&gt;&lt;strong&gt;驱动的并购整合&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;用 AI 改造传统服务型公司，通过roll-up/私有化提升效率&lt;/p&gt;
-
-
-&lt;p&gt;Long Lake、Ithaca&lt;/p&gt;
-
-
-
-
-&lt;p&gt;&lt;strong&gt;网络安全（起势中）&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;此前预期来得更早，近期开始明显抬头，可能形成寡头格局&lt;/p&gt;
-
-
-&lt;p&gt;近期刚投出一家未公开披露的早期公司&lt;/p&gt;
-
-
-
-
-&lt;p&gt;&lt;strong&gt;生物与个性化医疗&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;数据积累与模型结合正在打开新窗口，极具潜力&lt;/p&gt;
-
-
-&lt;p&gt;GitLab 创始人 Sid 抗癌中的数据与模型实践&lt;/p&gt;
-
-
-
-
-&lt;p&gt;&lt;strong&gt;制造业与能源基建&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;供应链回流/冗余、电网与发电配套随数据中心扩张而受关注&lt;/p&gt;
-
-
-&lt;p&gt;关注制造、稀土磁材与电力基建等方向&lt;/p&gt;
-
-
-
-
-&lt;p&gt;Elad Gil 特别提到一个认知修正：&lt;strong&gt;过去他容易默认很多市场最终是&lt;/strong&gt;&lt;strong&gt;“&lt;/strong&gt;&lt;strong&gt;赢家通吃&lt;/strong&gt;&lt;strong&gt;”&lt;/strong&gt;&lt;strong&gt;的单寡头，但现实中大量市场其实是寡头竞争（&lt;/strong&gt;&lt;strong&gt;Oligopoly&lt;/strong&gt;&lt;strong&gt;）&lt;/strong&gt;，就像支付、制药或算力受限阶段的模型实验室，往往是多强并存。同时，防务科技早已从早期的“争议/冷门”走向主流共识，成为维护安全与秩序的重要组成部分。&lt;/p&gt;
-&lt;p&gt;关于 &lt;strong&gt;RSI&lt;/strong&gt;&lt;strong&gt;（递归自我改进）&lt;/strong&gt;，他指出如今模型公司内部已有相当比例的代码由 AI 生成，实验假设也越来越多地由 AI 参与提出；当算力与模型的结合进一步深化，研发效率与迭代速度将持续加快。&lt;/p&gt;
-
-
-
-为什么说多数 AI 公司未来 12-18 个月该考虑退出？
-
-
-
-&lt;p&gt;针对他此前引发讨论的观点——&lt;strong&gt;大多数&lt;/strong&gt;&lt;strong&gt; AI &lt;/strong&gt;&lt;strong&gt;公司应该在未来&lt;/strong&gt;&lt;strong&gt; 12 &lt;/strong&gt;&lt;strong&gt;到&lt;/strong&gt;&lt;strong&gt; 18 &lt;/strong&gt;&lt;strong&gt;个月内考虑退出（&lt;/strong&gt;&lt;strong&gt;Exit&lt;/strong&gt;&lt;strong&gt;）&lt;/strong&gt;，Elad Gil 进一步解释了背后的逻辑：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;周期与幸存者偏差&lt;/strong&gt;：回顾上世纪 90 年代末大量 IPO 的互联网公司，如今存活下来的寥寥无几，很多当年拒绝收购、最终归零或贱卖的案例历历在目。对多数公司而言，存在一个价值最大化的窗口期，而 AI 节奏极快，当下到未来一年多可能是不少公司的关键节点。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;把&lt;/strong&gt;&lt;strong&gt;“&lt;/strong&gt;&lt;strong&gt;评估退出&lt;/strong&gt;&lt;strong&gt;”&lt;/strong&gt;&lt;strong&gt;变成公司治理常态&lt;/strong&gt;：借鉴 Ben Horowitz 提出的“定期董事会讨论出售”机制，在 AI 时代甚至可以每半年审视一次——不是盲目卖身，而是剥离情绪，客观判断是否已经提前透支了未来几年的预期、竞争格局是否恶化，或者并入大平台能否更快触达数十亿用户。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;避开卖身时的常见误区&lt;/strong&gt;：不仅要看报价数字，还要看买方是谁、是否具备高成长性、股票归属与留任周期（若因磨合不佳提前离开，可能折损大量潜在收益）。当然，极少数具备世代级潜力的公司（如早期的 Google、Meta）则属于例外。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-
-
-
-好创始人与“跨周期创业者”的区别是什么？
-
-
-
-&lt;p&gt;Elad Gil 观察到，早期 AI 浪潮吸引了一批极度敏锐、行动力极强的创业者，但随着市场热度升高、“赚快钱”的模仿者也随之增多，而独立创业的真实难度远高于外界想象。&lt;/p&gt;
-&lt;p&gt;在他看来，优秀的 AI 创始人通常具备这些特质：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;极强的求胜欲与说服力&lt;/strong&gt;：无论是拉拢顶尖人才、融资还是拿首批客户，表达清晰简练、不拖泥带水往往更具杀伤力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;深挖本质而非停留在表面&lt;/strong&gt;：不满足于讲漂亮故事，而是追问底层驱动力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;极高的执行与交付速度&lt;/strong&gt;：能快速做出原型和真实产品，用结果说话，而非空谈概念。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;识人与组局能力&lt;/strong&gt;：懂得发现同类，在高质量的人才圈层中互相激发。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;而那些能够穿越多个技术周期、拥有“第二曲线甚至第三曲线”的&lt;strong&gt;世代级创业者&lt;/strong&gt;（如 Marc Andreessen、Sam Altman 等），往往能在时代转换时持续保持好奇、重塑自我并不断押注大问题。&lt;/p&gt;
-&lt;p&gt;聊到最后，两人也顺带聊了硅谷的“AI 精神紧绷感”与人机交互的微妙变化——当人们每天花大量时间与聊天机器人对话，语气、表达甚至思维习惯都会在潜移默化中被“印刻”。&lt;/p&gt;
-&lt;p&gt;但 Elad Gil 整体依然保持务实与前瞻：下一阶段，随着模型能力继续跃升并向更多物理与产业场景渗透，真正的变革才刚刚拉开序幕。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;本文来自微信公众号&lt;/strong&gt;「&lt;strong&gt;&lt;a href="https://mp.weixin.qq.com/s/k_z796yasqZpB5fOXah5Cg"&gt;AI原生Lab&lt;/a&gt;&lt;/strong&gt;」&lt;strong&gt;，持续拆解真实AI落地案例，分享企业AI实践与方法论。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 科创50午后拉升涨近2%，算力芯片爆发，“宁王”跌超3%，恒科指跌超1%，新能源汽车股集体调整</title><link>https://wallstreetcn.com/articles/3787149</link><guid>89250e65fbc81dc5682468a1eae554ca94648a057a30467b4d6709e7ad505e36</guid><pubDate>Wed, 02 Dec 2026 08:20:52 GMT</pubDate><description>&lt;p&gt;今天午后，算力芯片爆发，燧原科技20CM涨停，沐曦股份、寒武纪等涨幅居前，消息称，腾讯、阿里、字节将英伟达预算转向国内芯片。这也带动了光通信、光模块、电路板等算力硬件产业链概念股的拉升。&lt;/p&gt;
+&lt;p&gt;剧本或许熟悉，但参演者正在逐月减少。若高盛的AI追踪判断成立，白领岗位的回流前景并不乐观。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从英伟达GTC与Cerebras联手谈谈算力生态扩张</title><link>http://www.xueqiu.com/5332385101/419464926</link><guid>2bde8256aa87f542f6f453b0f8cb0dfc330814ea9f8651231110927119bb58fd</guid><pubDate>Wed, 02 Dec 2026 10:00:33 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;昨晚美股科技延续修复，纳指收涨1.31%，费半涨4.71%。英伟达涨2.7%录得近两个月来首个三连涨；存储与光通信继续走强，美光涨5.96%，Coherent涨9.52%；而与英伟达官宣合作的Cerebras单日上涨17.29%。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 科创50午后拉升涨近2%，算力芯片爆发，“宁王”跌超3%，恒科指跌超1%，新能源汽车股集体调整</title><link>https://wallstreetcn.com/articles/3787149</link><guid>89250e65fbc81dc5682468a1eae554ca94648a057a30467b4d6709e7ad505e36</guid><pubDate>Wed, 02 Dec 2026 08:20:52 GMT</pubDate><description>&lt;p&gt;今天午后，算力芯片爆发，燧原科技20CM涨停，沐曦股份、寒武纪等涨幅居前，消息称，腾讯、阿里、字节将英伟达预算转向国内芯片。这也带动了光通信、光模块、电路板等算力硬件产业链概念股的拉升。&lt;/p&gt;
 &lt;p&gt;12月2日，A股全天宽幅震荡，三大指数早盘冲高、盘中跳水、午盘拉升，午后维持震荡上涨势头，收盘集体收涨。科创综指、科创50大幅拉升，其中科创50自11月低点反弹逾20%，迈向技术性牛市。算力芯片爆发，太空算力、AI安全、卫星互联网等概念股集体大涨，贵金属、稀土、医药、煤炭等陷入调整。创业板权重股宁德时代跌超3%，拖累创业板走势。&lt;/p&gt;
 &lt;p&gt;港股全天维持弱势震荡，恒指、恒科指双双下跌，恒科指盘中跌近2%，权重科网股局部走高，小米、京东、腾讯、阿里等下跌。光模块、芯片、光纤等科技股局部反弹。宁德时代港股跟随港股新能源汽车股同样下挫，&lt;a href="https://wallstreetcn.com/articles/3787157"&gt;比亚迪、蔚来分别创10个月和3个月来最大盘中跌幅&lt;/a&gt;，宁德时代H股尾盘跌幅收窄至近2%。&lt;/p&gt;
 &lt;p&gt;债市方面，国债期货震荡分化。商品方面，国内商品期货多数上涨。&lt;/p&gt;
@@ -501,4 +323,132 @@ AI应用加深，白领岗位承压、建筑用工受益
 &lt;p&gt;当地时间12月1日，OpenAI正式推出GPT-6.2 Cyber，称其具备&amp;quot;前所未有的网络安全能力&amp;quot;，且词元使用效率更高。配套的是渠道与补贴——作为与亚马逊AWS拓展合作的一部分，OpenAI为关键服务领域的网络安全场景提供最高2500万美元的AWS信用额度支持，单个客户上限5万美元，有效期至2027年3月31日，客户可通过OpenAI API、Codex与Bedrock提前体验。摩根大通已作为早期采用者，在Bedrock上调用这批模型开展红队与渗透测试。&lt;/p&gt;
 &lt;p&gt;Anthropic于11月30日发布四篇论文，披露一个未公开的Claude模型发现了量子准多项式时间算法，可攻击部分Ring-LWE与Module-LWE问题——而后两者正是ML-KEM与ML-DSA这两项NIST后量子密码标准的数学根基。同日，由斯坦福、麻省理工、约翰霍普金斯等机构21位密码学家在11月组建的&amp;quot;密码学事件审查小组&amp;quot;给出初步评估，对现有体系释放的是偏正面的信号。也就是说，市场交易的并不是&amp;quot;密码体系已被攻破&amp;quot;，而是&amp;quot;升级窗口可能比预想的更短&amp;quot;。&lt;/p&gt;
 &lt;p&gt;在12月1日的AWS re:Invent大会上，CrowdStrike宣布扩大与AWS的数十亿美元级战略合作，其在AWS Marketplace的累计销售额已突破50亿美元。&lt;/p&gt;
-&lt;p&gt;山西证券认为，&amp;quot;现有加密体系受现实影响可控，但相关研究已触及数学理论基础；随着AI工程提速，传统公钥密码升级窗口可能收窄，密码敏捷性的重要性提升，企业安全预算有望继续扩张。&amp;quot;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] “商业模式”是价值投资的唯一解吗？</title><link>http://www.xueqiu.com/7368170779/419501779</link><guid>41ee316625cfa47c87ab6e17e145a2b1b09746d3b9d33f88aa02a92409e626ba</guid><pubDate>Wed, 02 Dec 2026 10:00:47 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;浩然斯坦&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;逛雪球久了，总能感受到一股对 “商业模式” 近乎宗教式的追捧。&lt;br&gt;“商业模式不行的公司，再便宜也碰不得”“好生意贵点没关系，估值不重要”，类似的说法几乎成了某些人的政治正确。在这套叙事里，商业模式是价值投资的第一过滤器 —— 护城河不够宽、生意属性不够好的企业，哪怕财务再扎实、估值再低，也入不了他们的法眼。&lt;br&gt;顺着这套逻辑往下推，格雷厄姆的 “捡烟蒂” 成了早已过时的老古董，施洛斯分散买入低价股的策略被归为 “投机式价值”，仿佛只有抱紧顶级商业模式的公司长期持有，才配叫 “正宗” 的价值投资。&lt;br&gt;几位所谓 “大师” 持这套观点也就罢了，偏偏一大批人云亦云的跟风者，既拿不出像样的投资业绩，也没有成体系的独立思考，整日拿着这套说辞到处指点江山、聒噪不休，有些令人生厌。&lt;br&gt;&lt;b&gt;一、先正本清源：价值投资的定义从来不是 “商业模式优先”&lt;/b&gt;&lt;br&gt;这类论述的第一个逻辑漏洞，是窄化了价值投资的定义 —— 把 “巴菲特后期 / 费雪派的优质企业投资”，等同于全部价值投资，再以此为标尺否定其他流派。&lt;br&gt;价值投资的底层共识，从格雷厄姆开山起就只有一个：投资决策基于 “企业内在价值” 与 “市场价格” 的差异，以安全边际为核心风控，追求本金安全与合理回报。&lt;br&gt;商业模式，只是评估内在价值的维度之一，而不是价值投资的准入门槛；&lt;br&gt;“买得便宜” 本质是用价格的安全边际，来覆盖基本面的不确定性，这本身就是价值投资最本源的风控手段，而非不是什么“不看基本面的投机”。&lt;br&gt;格雷厄姆在《聪明的投资者》中从未将 “商业模式优秀” 作为投资的前置条件，反而反复强调：“投资的核心不是找到最好的企业，而是找到价格足够安全的标的”。他提出的净流动资产价值法（Net-Net）、低 PE/PB 选股，都是以 “价格偏离资产价值的幅度” 为过滤器，这是价值投资的原点，买的便宜并不是什么 “旁门左道”。&lt;br&gt;&lt;b&gt;二、格雷厄姆、施洛斯的 “买便宜”，从来不是 “数据好看就行”&lt;/b&gt;&lt;br&gt;很多人对此有一种稻草人谬误：把“买的便宜”策略歪曲成 “只看数据、不看基本面”，再加以否定。&lt;br&gt;事实上，格雷厄姆和施洛斯的体系，从来不是 “数据好看就买”，他们是有一套用资产价格和财务安全覆盖商业模式风险的完整逻辑：&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;山西证券认为，&amp;quot;现有加密体系受现实影响可控，但相关研究已触及数学理论基础；随着AI工程提速，传统公钥密码升级窗口可能收窄，密码敏捷性的重要性提升，企业安全预算有望继续扩张。&amp;quot;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI投资浪潮降温？华尔街预计：2027年美国经济增速将放缓至1.9%-2.5%</title><link>https://wallstreetcn.com/articles/3787195</link><guid>9744f7bbd765c3a6f98dbeddf3a82741efa12fde52d1ea761abf921571b3f6f0</guid><pubDate>Wed, 02 Dec 2026 11:59:13 GMT</pubDate><description>&lt;p&gt;华尔街对美国经济的乐观预期正在降温。尽管经济学家普遍预计2027年美国经济仍将保持增长，但随着AI相关商业投资逐步越过增速峰值，经济增长的主要动力可能减弱，GDP增速也将随之放缓。&lt;/p&gt;
+&lt;p&gt;12月2日，据彭博报道，&lt;strong&gt;摩根大通、美国银行和摩根士丹利的经济学家预计，2027年美国GDP增速将在1.9%至2.5%之间，低于今年预期的2.6%。不过，机构并不认为AI投资将出现断崖式下滑，基准情景仍是投资增速回归常态，而非整个投资周期逆转。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;摩根大通经济学家Michael Feroli团队在报告中写道：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“当经济只靠一台引擎飞行时，对这台引擎运转状况的担忧会被放大。不过，我们预计2027年AI相关支出只会出现良性放缓。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;经济增长放缓与通胀黏性并存，也意味着美联储的政策空间仍然有限。&lt;strong&gt;多数经济学家预计，美联储未来四个月内将加息两到三次，随后在2027年下半年转入观望。&lt;/strong&gt;与此同时，AI投资一旦出现超预期下滑，也可能通过股市、消费和就业等渠道放大经济下行风险。&lt;/p&gt;
+AI投资增速见顶，经济增长失去部分动力
+&lt;p&gt;2027年美国经济增长放缓的核心原因，是AI相关商业投资可能越过增速峰值。过去一段时间，数据中心、算力基础设施等AI相关支出为美国经济提供了重要支撑，但随着投资浪潮逐步成熟，相关支出增速预计将低于2026年。&lt;/p&gt;
+&lt;p&gt;这并不意味着AI投资周期结束，而是其对经济增长的边际贡献可能减弱。摩根大通认为，AI支出放缓本身并不足以引发经济衰退，但当经济越来越依赖这一增长引擎时，任何投资预期的变化都可能被市场放大。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;美国银行经济学家Aditya Bhave团队进一步提示了AI投资的双向风险：如果AI资本开支继续保持两位数增长，可能推高需求、工资和通胀；但如果投资突然崩塌，股市、消费和劳动力市场都将受到冲击，经济衰退风险随之上升。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI投资的影响还将通过财富效应传导至消费。如果AI相关股票估值大幅下跌，企业融资环境可能收紧，进而压缩资本开支；与此同时，高收入群体的股票财富缩水，也可能削弱其消费意愿。由于这部分人群的支出是当前美国消费韧性的重要来源，资产价格下跌的冲击可能超出科技行业本身。&lt;/p&gt;
+消费与就业仍有韧性，但经济分化持续
+&lt;p&gt;在基准情景下，经济学家预计2027年美国消费增速将略有放缓，但整体仍具韧性。不过，&lt;strong&gt;消费表现可能继续呈现明显分化，即“K型经济”延续：股市上涨带来的财富效应支撑高收入家庭支出，而中低收入家庭则面临福利削减、能源成本向其他商品和服务价格传导，以及融资成本偏高等压力。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;劳动力市场同样预计保持温和。就业增长可能继续低迷，但移民减少也压低了维持失业率稳定所需的新增就业人数，即所谓的“盈亏平衡就业增幅”。因此，新增就业疲弱并不必然意味着失业率明显上升。&lt;/p&gt;
+&lt;p&gt;AI对就业市场的冲击则可能尚需时间显现。&lt;strong&gt;高盛首席美国经济学家David Mericle认为，AI加速替代劳动力的影响至少要到2028年才会更加明显。这意味着，2027年劳动力市场的主要压力仍可能来自经济增长放缓，而非AI大规模取代就业岗位。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;其他增长支撑也在减弱。财政方面，《One Big Beautiful Bill Act》减税措施的提振效应将逐步消退，部分社会福利支出削减开始生效；住房市场则继续受到接近7%的按揭利率压制，购房负担能力不足、存量房主换房意愿低迷，也限制了建筑活动。&lt;/p&gt;
+通胀仍高于目标，美联储加息后转入观望
+&lt;p&gt;经济增长放缓并不意味着美联储能够迅速转向宽松。通胀仍是2027年货币政策的主要约束。&lt;strong&gt;经济学家预计，2027年第四季度核心个人消费支出（PCE）价格指数同比涨幅将在2.4%至2.7%之间，仍高于美联储2%的长期目标。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;多数经济学家预计，美联储将在未来四个月内加息两到三次，随后于2027年下半年暂停行动。届时，能源价格回落有望缓解整体通胀压力，但核心通胀仍可能维持在目标水平之上。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根士丹利经济学家Michael Gapen团队认为，金融条件收紧、对利率敏感的AI投资以及供给因素对经济增长的支撑，共同支持美联储采取有节制的加息路径，而非激进收紧政策主动压制经济。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;财政和政治因素也可能改变这一政策路径。随着减税刺激效应减弱、福利支出削减开始生效，财政对经济的支持力度预计下降。不过，民主党在上月选举中赢得国会两院控制权后，部分支出削减措施可能被推迟或逆转，具体影响仍有待观察。&lt;/p&gt;
+&lt;p&gt;总体来看，华尔街对2027年美国经济的基准判断并非衰退，而是增长动能从AI投资驱动的高位逐步回归常态。真正值得关注的是，AI资本开支能否维持增长、股市财富效应能否支撑消费，以及通胀能否在经济减速的同时进一步回落。这三者将共同决定美国经济能否实现温和降速，而不陷入更深的下行周期。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 实测阿里Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做</title><link>https://wallstreetcn.com/articles/3787197</link><guid>1d0ead13a7819a331b7d137d9c7691706a23e6aa32d718686dc647d349b8924d</guid><pubDate>Wed, 02 Dec 2026 12:02:53 GMT</pubDate><description>&lt;p&gt;我想了很久，关于该怎么写这篇文章的开头。&lt;/p&gt;
+&lt;p&gt;因为如果单纯从功能上来看，Qoder这次带来的&lt;strong&gt;多Agent协作、云端虚拟机、7×24小时在线&lt;/strong&gt;，对于经常关注或者折腾AI Agent的人来说，或许都不是什么陌生的概念。&lt;/p&gt;
+&lt;p&gt;但有时候，一款产品好不好用，往往就是一种很直接的感受。&lt;/p&gt;
+&lt;p&gt;这次内测Qoder，&lt;strong&gt;我最大的感觉就是：舒适&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;举个例子，我平时用Codex和DeepSeek Harness比较多。遇到一个稍微复杂点的开发任务，经常需要先开个会话写需求文档，再开一个会话负责开发，然后让另一个会话检查代码、测试功能，最后&lt;strong&gt;拿着测试报告回到开发会话中继续迭代&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;之所以这么做，一方面是为了减少过长的上下文对模型判断的干扰，另一方面，让一个没有参与前期开发的Agent来审查代码，也更有机会从不同角度发现问题。&lt;/p&gt;
+&lt;p&gt;这么做当然可以，但问题是，&lt;strong&gt;我成了几个AI之间的“传话筒”&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;而新版本的Qoder，就是为了解决这个尴尬的问题。&lt;/p&gt;
+&lt;p&gt;今天，&lt;strong&gt;在阿里云“码上 2027”大会上，Qoder发布了QBot及Forge模式&lt;/strong&gt;，分别从智能体团队协作和软件研发全流程两个层面，进一步优化人与AI的协作方式。&lt;/p&gt;
+&lt;p&gt;其中，QBot能够7×24小时在线、自主工作，用户可以通过自然语言为不同Bot设定岗位和职责，让它们相互委派任务、交接成果，&lt;strong&gt;组成一支“不知疲倦、目标导向”的AI团队&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;而Forge模式则&lt;strong&gt;覆盖从计划、设计、编码、测试到合并的软件研发全流程&lt;/strong&gt;，人负责定义目标，智能体负责推进任务，&lt;strong&gt;不仅让一个环节变快，更要让整个任务能够端到端交付&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;据Qoder现场公布的对比测试数据，使用Forge模式后，&lt;strong&gt;端到端自主交付率从36%提升至65%，单任务会话轮次则从5.5降至2.5&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;为了探一探这支AI团队的“底”，我在实测的时候给它安排了几个任务，包括开发3D积木拼装游戏、物理机关游戏、全球旅行探索平台，以及组建一个AI编辑部。&lt;/p&gt;
+&lt;p&gt;整个实测过程中，最让我感到惊喜和舒适的，是&lt;strong&gt;几个QBot之间的协作状态&lt;/strong&gt;。它们交流速度非常快，多条工作线并行交叉，却又井然有序。&lt;/p&gt;
+&lt;p&gt;看着一条条消息在不同Bot之间流转，恍惚间，我真有种&lt;strong&gt;在看一群真实员工交流、工作的感觉，&lt;/strong&gt;而我可以随时参与讨论、调整方向，也可以暂时离开，让它们继续推进工作。&lt;/p&gt;
+&lt;strong&gt;&lt;em&gt;01. &lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;为了游戏开发互相“挑刺”，&lt;/strong&gt;&lt;strong&gt;几个QBot反复较劲&lt;/strong&gt;
+&lt;p&gt;实测过程中，我陆续给自己创建了十余个QBot，包括UI相关产品经理、美工、35岁老前端等等，这些QBot都排列在左侧，我们还可以将一些QBot置顶，并且查看和操控每个QBot的独立云端虚拟机。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;QBot的创建和培育真的非常简单，不需要多复杂的配置，通过对话就可以逐步培养它，甚至当用户给它起名字之后，它就能够&lt;strong&gt;据此形成初步的角色定位&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;此外，&lt;strong&gt;QBot移动端与PC端的体验几乎是无缝衔接的&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;比如，这次出差，我在飞机起飞前给几个QBot交代了任务，等飞机落地后再打开手机，有些任务已经完成了。&lt;/p&gt;
+&lt;p&gt;移动端还会不断弹出不同QBot发来的消息，无论是在地铁上还是出租车上，我都可以随时查看工作进度、调整工作安排。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;忽然就感觉自己像个老板，人已失联，但AI团队还在给我打工&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;当然，更有意思的是，这些&lt;strong&gt;QBot真的可以相互派活，甚至相互“挑刺”&lt;/strong&gt;，当用户启用团队任务后，主QBot会&lt;strong&gt;主动发消息给其他的QBot邀请协作&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;比如我们的第一个测试任务，是让Qoder开发一款类似乐高玩具的3D积木拼装游戏。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;第一遍开发完成后，整体上是可以玩的状态，但我觉得有些地方不太精细，比如积木之间存在缝隙、积木种类太少等。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;随后，我让维护与迭代产品经理这个QBot上接手项目，并指定设计师、测试、挑刺的、Bug修复大师等QBot协作对游戏进行精修。&lt;/p&gt;
+&lt;p&gt;效果立竿见影，除了零件库从5种积木扩展至22种零件外，&lt;strong&gt;几个QBot还发现了不少第一版被忽略的问题&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;比如，删除底部支撑砖后，悬空的积木可以正常保存，却无法重新插入，以及保存的作品打不开等等问题。&lt;/p&gt;
+&lt;p&gt;随后，几个QBot还围绕相机位置、积木光照、文字对比度等细节进行了多轮修改和量化验收。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;可以看到，从实现基本功能到精细化迭代，&lt;strong&gt;不同QBot从各自的专业视角在打磨同一个产品&lt;/strong&gt;，在不断的执行、沟通、再执行的循环中去完成任务，&lt;strong&gt;整体看下来非常像真实的员工在彼此沟通&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;第二个游戏的开发过程更加有趣。我要求QBot开发一款3D物理沙盒游戏，玩家利用斜坡、多米诺骨牌、跷跷板等道具设计连锁机关，让小球经过一系列真实的物理反应，最终落入终点容器。&lt;/p&gt;
+&lt;p&gt;第一轮代码写完后，负责独立测试的QBot发现了一个相当离谱的问题：把核心机关删掉，小球反而能更快通关。&lt;/p&gt;
+&lt;p&gt;于是，测试QBot直接不予通过，并由协调者将问题交给修复QBot处理。&lt;/p&gt;
+&lt;p&gt;第二轮测试时，“挑刺的”又发现，小球可以从关闭的机关门侧面绕过去。到了第三轮，测试QBot通过调整小球的初始速度发现，小球还可以从门顶飞过去。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;几个QBot就这样围绕一颗小球反复较劲&lt;/strong&gt;。最终，修Bug的QBot提高了屏障、封堵门顶，游戏在第四轮独立验收中终于通过了测试。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;有意思的是，从头到尾，&lt;strong&gt;开发一侧的55项单元测试和40项端到端测试始终全部通过&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;这也表明，代码通过测试，并不代表产品就真的符合用户需求。&lt;/p&gt;
+&lt;p&gt;这也是我平时习惯让一个独立Agent检查另一个Agent所写代码的原因。&lt;/p&gt;
+&lt;strong&gt;&lt;em&gt;02. &lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;产品经理、美工、程序员齐活，&lt;/strong&gt;&lt;strong&gt;打造旅游星图、AI编辑部&lt;/strong&gt;
+&lt;p&gt;做完前面的开发测试后，我在想，如果进一步&lt;strong&gt;明确不同QBot的专业岗位&lt;/strong&gt;，让它们像一个真正的产品团队一样分工协作，又会是什么样的体验？&lt;/p&gt;
+&lt;p&gt;于是这次，我让&lt;strong&gt;UI相关产品经理、美工和35岁老前端这三个QBot&lt;/strong&gt;合作，开发一个全球旅行探索平台。&lt;/p&gt;
+&lt;p&gt;网站的核心是一颗可以自由旋转的3D地球，用户可以点击景点，查看旅行信息，以及酒店、航班、向导等模拟服务。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;过程中，尽管前端的27项自测全部通过，产品经理和美工还是发现了10项功能及一些视觉问题，&lt;strong&gt;并将项目“无情地”退回修改&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;整体来看，几个QBot之间的分工、任务依赖和成果交接，都处理得比较有条理。&lt;/p&gt;
+&lt;p&gt;作为一名科技行业编辑，我自然也想让QBot尝试处理一下我的日常工作。&lt;/p&gt;
+&lt;p&gt;于是，我又创建了主编、热点监测编辑、科技作者几个QBot，让它们&lt;strong&gt;完成从热点监测、选题提报到文章撰写的流程&lt;/strong&gt;，同时安排产品经理和设计师，为这个编辑部开发一套选题管理平台。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;热点监测编辑、主编、作者各司其职，随后作者很快交付了初稿，&lt;strong&gt;却被主编“打了回来”&lt;/strong&gt;，原因是是时间存在错误，对用户付费和产品留存的分析也不够充分。&lt;/p&gt;
+&lt;p&gt;作为一个时常经历稿件返工的小编，看到两个QBot之间上演这一幕，那真是相当熟悉感了。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;此外，包含热点监测、选题管理、稿件管理和团队工作台的Newsroom平台也开发完成，值得注意的是，QBot并没有选择在云端开发，而是在本地环境搭建了网页，充分体现了端云智能协同的开发方式。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;整体实测下来，QBot给我带来了不小的惊喜。不同Agent能够从各自的专业视角发现问题，通过相互反馈、修正和验证，&lt;strong&gt;减少单一Agent在开发过程中可能出现的自我判断偏差&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;更重要的是，虽然项目依然需要多轮迭代，但我不再需要频繁介入其中，充当几个Agent之间的传话筒。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;03. &lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;纵向打通研发全流程，&lt;/strong&gt;&lt;strong&gt;横向拓展专业场景，&lt;/strong&gt;&lt;strong&gt;Qoder的两条进化路线&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在今天的阿里云“码上 2027”大会上，&lt;strong&gt;阿里云智能集团资深副总裁、公共云事业部总裁刘伟光&lt;/strong&gt;展示了一组数据：在AI Coding场景中，&lt;strong&gt;约60%的问题可以通过模型能力解决，其余40%则与工程化能力有关&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;AI能够放大生产力，但也可能放大错误和偏差。因此，从编程提速到真正转化为企业生产力，还需要模型、工程化、Agent基础设施及企业转型路径的共同支撑。&lt;/p&gt;
+&lt;p&gt;关于AI Coding进一步提效的空间，&lt;strong&gt;Qoder产品线总裁丁宇&lt;/strong&gt;提出了三个方向：&lt;strong&gt;用好个人效率工具、重塑企业智能工作流、使用主动式智能&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;首先，当编码时间被大幅压缩，&lt;strong&gt;需求定义和结果验证就成为了新的瓶颈&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;为此，Qoder推出了Forge模式，&lt;strong&gt;将Agent的能力从编码延伸至软件研发全生命周期&lt;/strong&gt;，具备流程可配置、模型可选择、结果可验证三大特点。&lt;/p&gt;
+&lt;p&gt;人负责定义目标，Agent自主规划并推进研发流程。用户还可以为不同环节配置不同的模型，在交付质量与执行成本之间取得平衡。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;其次，个人提效并不意味着组织提效。目前AI在企业规模化落地仍面临三大挑战：&lt;strong&gt;工作流融合、上下文碎片化、智能体分散化&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;对此，Qoder采取了双向集成的方式，一方面将企业已有的IM、研发工具、知识文档等接入Qoder，另一方面将智能体嵌入企业现有的OA、DevOps等工作流，&lt;strong&gt;尽可能减少企业引入AI所带来的改造成本&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;针对企业数据安全及合规问题&lt;/strong&gt;，丁宇在接受采访时提到，Qoder还提供了独立沙箱，以及将Agent上下文和运行环境保留在企业内网的解决方案。&lt;/p&gt;
+&lt;p&gt;最后，当工具和工作流都到位后，&lt;strong&gt;人的精力和注意力自然成为了新的瓶颈&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;这也是Qoder推出QBot的原因。通过持久运行的云端Harness、事件驱动的多Agent系统，以及预置工具和独立云电脑，QBot能够从被动响应用户需求，&lt;strong&gt;转向围绕长期目标主动发现并执行任务&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;当接受采访时聊到多Agent协作，丁宇尤其强调了角色定位、能力边界和上下文隔离，不建议用户为同一个Bot赋予多重身份，否则容易产生超出职责范围的行为及额外的Token消耗。&lt;/p&gt;
+&lt;p&gt;而支撑上述产品能力的，是Qoder统一的底层技术内核。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Qoder主应用、IDE、CLI、QoderWake、Cloud Agents等产品共用一套Harness&lt;/strong&gt;，涵盖上下文、记忆、工具、执行、评测及反馈等能力，实现多端实践反哺底座、一次升级全系受益。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，Qoder还在持续进行模型与Harness的联合设计，丁宇在采访中提到，&lt;strong&gt;Qoder的目标是打造最强的多模型Harness&lt;/strong&gt;，其工程能力在与千问大模型的深度合作及联合优化过程中得到了打磨，并进一步适配不同模型。&lt;/p&gt;
+&lt;p&gt;根据现场公布的对比评测结果，在DeepSWE v1.1评测中，&lt;strong&gt;Qoder Harness搭配Qwen4-Max及DeepSeek-V4.1-Flash分别取得75.7%和74.2%的成绩&lt;/strong&gt;，在各自的对比测试中均位列第一。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;值得关注的是， Qodert还希望&lt;strong&gt;将Coding能力泛化至工业设计、视频制作、生物医药、科学研究&lt;/strong&gt;等专业场景。&lt;/p&gt;
+&lt;p&gt;丁宇在采访中提到，专业工具本身具有较高的使用门槛，而Agent恰恰擅长工具调用及编排。Qoder希望&lt;strong&gt;通过强大的Agent调用成熟的专业工具，改变人使用工具的方式&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;不过，场景泛化也对Agent的任务处理效率提出了新的要求。丁宇透露，Coding场景的单任务Token消耗可达办公场景的30到50倍以上。&lt;/p&gt;
+&lt;p&gt;对此，Qoder引入了决策模型来识别用户意图，并取消了原有的Coding模式和通用模式，&lt;strong&gt;由系统智能路由不同复杂程度的工作流，避免简单任务产生不必要的工具调用和深度思考&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;在生态层面，Qoder也通过Agent SDK、Qoder Cloud Agents、开源Qwen Code三种方式开放了底层能力，并于今天正式发布合作伙伴计划。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;丁宇在接受采访时提到，未来Agent将无处不在，但并不一定集中在同一款产品中。因此，&lt;strong&gt;Qoder希望通过开放Harness，让Agent能力能够被拆解、组装和集成&lt;/strong&gt;，由生态伙伴进一步适配各类专业场景。&lt;/p&gt;
+&lt;p&gt;从做深研发到场景泛化，Qoder的思路逐渐清晰：纵向打通完整的工作流程，横向拓展更多专业领域，并通过统一的Harness和开放生态，让Coding成为各类专业工作中的基础能力。&lt;/p&gt;
+&lt;strong&gt;&lt;em&gt;04.&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;结语：AI Coding产品竞争，&lt;/strong&gt;&lt;strong&gt;从编程能力走向交付生产力&lt;/strong&gt;
+&lt;p&gt;自从OpenClaw爆火以来，培养自己的Agent、组建自己的AI团队，一直是不少用户的愿望，&lt;strong&gt;但Agent的配置、培养和管理仍存在一定门槛&lt;/strong&gt;，最终大多数人还是回到了单一会话的交互模式。&lt;/p&gt;
+&lt;p&gt;QBot此次带来的变化，是&lt;strong&gt;将多Agent协作做成了一项用户可以直接使用的原生产品能力&lt;/strong&gt;，让普通用户也能&lt;strong&gt;轻松组织一支有明确分工、能够自主协作的AI团队&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;当然，在上下文管理和协作模式等方面，QBot仍有进一步优化的空间。&lt;/p&gt;
+&lt;p&gt;从产业角度来看，随着模型能力不断提升，AI Coding产品之间的竞争也在从代码生成能力，&lt;strong&gt;向工作流编排、工程化交付及组织协同能力延伸&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;如何降低人使用AI、管理AI的成本，并将不断增长的智能体能力转化为实际生产力，不仅关系到个人用户的体验，也将影响AI在企业及更多专业场景中的落地效率。&lt;/p&gt;
+&lt;p&gt;本文来源：&lt;a href="https://mp.weixin.qq.com/s/SXEyNgguZXBdovmfAQeXYg"&gt;智东西&lt;/a&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] “商业模式”是价值投资的唯一解吗？</title><link>http://www.xueqiu.com/7368170779/419501779</link><guid>41ee316625cfa47c87ab6e17e145a2b1b09746d3b9d33f88aa02a92409e626ba</guid><pubDate>Wed, 02 Dec 2026 10:00:47 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;浩然斯坦&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;逛雪球久了，总能感受到一股对 “商业模式” 近乎宗教式的追捧。&lt;br&gt;“商业模式不行的公司，再便宜也碰不得”“好生意贵点没关系，估值不重要”，类似的说法几乎成了某些人的政治正确。在这套叙事里，商业模式是价值投资的第一过滤器 —— 护城河不够宽、生意属性不够好的企业，哪怕财务再扎实、估值再低，也入不了他们的法眼。&lt;br&gt;顺着这套逻辑往下推，格雷厄姆的 “捡烟蒂” 成了早已过时的老古董，施洛斯分散买入低价股的策略被归为 “投机式价值”，仿佛只有抱紧顶级商业模式的公司长期持有，才配叫 “正宗” 的价值投资。&lt;br&gt;几位所谓 “大师” 持这套观点也就罢了，偏偏一大批人云亦云的跟风者，既拿不出像样的投资业绩，也没有成体系的独立思考，整日拿着这套说辞到处指点江山、聒噪不休，有些令人生厌。&lt;br&gt;&lt;b&gt;一、先正本清源：价值投资的定义从来不是 “商业模式优先”&lt;/b&gt;&lt;br&gt;这类论述的第一个逻辑漏洞，是窄化了价值投资的定义 —— 把 “巴菲特后期 / 费雪派的优质企业投资”，等同于全部价值投资，再以此为标尺否定其他流派。&lt;br&gt;价值投资的底层共识，从格雷厄姆开山起就只有一个：投资决策基于 “企业内在价值” 与 “市场价格” 的差异，以安全边际为核心风控，追求本金安全与合理回报。&lt;br&gt;商业模式，只是评估内在价值的维度之一，而不是价值投资的准入门槛；&lt;br&gt;“买得便宜” 本质是用价格的安全边际，来覆盖基本面的不确定性，这本身就是价值投资最本源的风控手段，而非不是什么“不看基本面的投机”。&lt;br&gt;格雷厄姆在《聪明的投资者》中从未将 “商业模式优秀” 作为投资的前置条件，反而反复强调：“投资的核心不是找到最好的企业，而是找到价格足够安全的标的”。他提出的净流动资产价值法（Net-Net）、低 PE/PB 选股，都是以 “价格偏离资产价值的幅度” 为过滤器，这是价值投资的原点，买的便宜并不是什么 “旁门左道”。&lt;br&gt;&lt;b&gt;二、格雷厄姆、施洛斯的 “买便宜”，从来不是 “数据好看就行”&lt;/b&gt;&lt;br&gt;很多人对此有一种稻草人谬误：把“买的便宜”策略歪曲成 “只看数据、不看基本面”，再加以否定。&lt;br&gt;事实上，格雷厄姆和施洛斯的体系，从来不是 “数据好看就买”，他们是有一套用资产价格和财务安全覆盖商业模式风险的完整逻辑：&lt;/p&gt;</description></item></channel></rss>
