@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 02 Dec 2026 10:29:18 GMT</lastBuildDate><item><title>[华尔街见闻] DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距</title><link>https://wallstreetcn.com/articles/3787173</link><guid>f94eaeb719ae65a7c78629ffffb2394a6d706706c5ded70c0ea452fe164b0edf</guid><pubDate>Wed, 02 Dec 2026 08:00:19 GMT</pubDate><description>&lt;p&gt;12月2日，A股三大指数集体飘红，&lt;strong&gt;华为昇腾概念成为盘面最大亮点&lt;/strong&gt;，常山北明5连板，拓维信息、荣联科技、恒为科技等多股涨停，国产算力产业链集体走强。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 02 Dec 2026 10:59:11 GMT</lastBuildDate><item><title>[华尔街见闻] DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距</title><link>https://wallstreetcn.com/articles/3787173</link><guid>f94eaeb719ae65a7c78629ffffb2394a6d706706c5ded70c0ea452fe164b0edf</guid><pubDate>Wed, 02 Dec 2026 08:00:19 GMT</pubDate><description>&lt;p&gt;12月2日，A股三大指数集体飘红，&lt;strong&gt;华为昇腾概念成为盘面最大亮点&lt;/strong&gt;，常山北明5连板，拓维信息、荣联科技、恒为科技等多股涨停，国产算力产业链集体走强。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;板块走强背后，DeepSeek开源昇腾平台生产级推理代码成为重要催化剂。&lt;/strong&gt;12月1日，DeepSeek更新开源推理框架DeepInfer，首次披露昇腾950DT在DeepSeek V4.1 Flash线上真实流量下的运行数据与性能表现，表明国产算力已开始承接头部模型的实际推理需求。&lt;/p&gt;
 &lt;p&gt;华泰证券12月2日发布动态点评认为，&lt;strong&gt;此次更新为国产算力生产部署提供了公开验证，也为评估昇腾在真实业务场景中的推理能力提供了重要依据。&lt;/strong&gt;不过，分口径测算显示，昇腾在低并发场景下已接近对照平台，但随着并发增加，单卡吞吐效率仍存在明显差距。&lt;/p&gt;
@@ -173,43 +173,7 @@ Jalapeno：九个月流片的推理芯片
 
 &lt;p&gt;SB Energy由软银控股，而软银是OpenAI最大投资者之一，OpenAI本身也投资了SB Energy。除芯片部署外，OpenAI还选择SB Energy在德克萨斯州米拉姆县建设和运营其计划中的1.2吉瓦数据中心园区。Jalapeno专属数据中心的建立，预计将进一步加深OpenAI与软银集团之间的联系。&lt;/p&gt;
 &lt;p&gt;此次交易的两条风险线索值得投资者关注。其一是融资成本：十几个百分点区间的借贷利率，意味着该园区的资本开支压力显著高于常规基础设施项目。其二是芯片性能：Jalapeno的实际表现尚未得到公开验证，能否支撑OpenAI的推理负载仍待观察。&lt;/p&gt;
-&lt;p&gt;若项目顺利推进，其市场影响可能外溢至芯片供应链。财联社报道指出，该合作有望增强定制AI芯片的市场吸引力，从而对包括英伟达在内的GPU供应商的定价权构成压力。周二美股交易中，博通收涨5.41%，软银集团股价下跌3.09%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%</title><link>https://wallstreetcn.com/articles/3787132</link><guid>0e4a667ada3f180c71d5db51fed4689d10df13469cd6df27d45c071919f7c58c</guid><pubDate>Tue, 01 Dec 2026 22:37:46 GMT</pubDate><description>&lt;p&gt;AI芯片巨头英伟达与对手Cerebras Systems宣布达成多年战略合作，将英伟达GPU与Cerebras晶圆级芯片整合，用于加速AI智能体推理。消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;这项合作颇具看点：Cerebras长期被视为英伟达在AI计算领域的挑战者之一，如今双方却选择将各自擅长的硬件结合起来。英伟达GPU负责处理提示词，Cerebras系统负责高速生成输出Token，再由英伟达的Dynamo软件协调整个推理流程。&lt;/p&gt;
-&lt;p&gt;据Cerebras和英伟达12月1日发布的公告，双方将开展多年期战略合作，联合开发面向智能体（Agent）的分离式推理（Disaggregated Inference）方案。初期方案将英伟达GB300 NVL72系统与Cerebras CS-3系统部署在同一互联集群中，目标是在提高单位功耗吞吐量的同时，降低AI智能体响应延迟。&lt;/p&gt;
-英伟达GPU处理提示词，Cerebras晶圆级芯片负责生成Token
-&lt;p&gt;此次合作的核心，是将AI推理拆分为两个不同阶段，让不同架构的芯片分别承担更适合自己的任务。&lt;/p&gt;
-&lt;p&gt;在AI模型推理过程中，提示词处理（Prefill）阶段负责读取用户输入的提示词和上下文，并将其转化为后续生成所需的信息；Token生成（Decode）阶段则负责逐步生成模型回答。随着推理模型和AI智能体越来越复杂，后者需要持续生成更多Token，响应速度也越来越成为影响用户体验和服务成本的关键因素。&lt;/p&gt;
-&lt;p&gt;按照双方公布的初期方案，英伟达GB300 NVL72系统负责提示词处理，Cerebras CS-3系统负责高速生成输出Token，英伟达的开源推理框架Dynamo则负责协调两个阶段的任务。&lt;/p&gt;
-&lt;p&gt;两家公司希望通过这种分工，提升Token生成速度，并在每兆瓦功耗下实现更高的吞吐量。对于需要持续调用模型、执行多步骤任务的AI智能体而言，更快的Token生成意味着智能体能够更快响应、缩短任务完成时间，并在相同时间内处理更多任务。&lt;/p&gt;
-&lt;p&gt;双方还将解决两套系统之间的数据传输问题。Cerebras公布的参考设计允许英伟达GPU与Cerebras系统部署在同一个互联集群中，通过高速网络传输键值缓存（KV Cache）。其中，Cerebras的KVPortal运行在英伟达GPU上，支持两套系统之间通过基于RoCE的远程直接内存访问进行KV缓存传输。&lt;/p&gt;
-&lt;p&gt;Cerebras联合创始人兼首席技术官Sean Lie表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“每一代新模型都会改变推理的形态。推理模型生成的Token越来越多，智能体在执行下一步任务时也会携带更多上下文。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;英伟达负责超大规模计算和高性能计算业务的副总裁Ian Buck则称，AI智能体正在推动市场对更快、更新型推理工作负载的需求，双方合作将英伟达加速计算和Dynamo软件与Cerebras系统结合，为长上下文、超低延迟推理提供支持。&lt;/p&gt;
-&lt;p&gt;在后续产品路线图方面，双方计划于2027年将合作方案扩展至英伟达Vera Rubin NVL72，以及Cerebras CS-4和CS-5系统。两家公司还在探索英伟达NVLink Fusion平台和开放式MGX机架级架构，以便将Cerebras晶圆级引擎与英伟达基础设施进一步连接，并研究包括Attention与FFN分离在内的其他推理架构方案。&lt;/p&gt;
-&lt;p&gt;商业化方面，双方表示，联合方案预计将于今年通过Cerebras Cloud提供，客户数据中心的部署也已经启动。公告列举的潜在应用场景包括科学研究和药物开发、零售决策与购物服务、金融研究以及软件开发，这些领域都涉及智能体读取大量上下文、调用工具并连续执行多步骤任务，对推理速度和延迟较为敏感。&lt;/p&gt;
-华尔街认为合作是技术背书，英伟达与Cerebras不再只是竞争关系
-&lt;p&gt;华尔街机构人士将此次合作视为Cerebras技术获得重要行业认可的信号，也认为双方的关系不再只是直接竞争。&lt;/p&gt;
-&lt;p&gt;DA Davidson分析师Gil Luria表示，严格来说，英伟达和Cerebras在部分推理应用领域存在竞争关系，但这项合作让英伟达能够向客户提供更多配置选择，将自己的GPU与Cerebras芯片组合使用。&lt;/p&gt;
-&lt;p&gt;他认为，英伟达希望为客户提供“推理芯片的所有可能配置”，与Cerebras的合作正好有助于满足希望同时使用英伟达GPU和Cerebras芯片的客户需求。Luria还指出，OpenAI是两家公司的重要客户，因此可能对这种组合方案感兴趣。&lt;/p&gt;
-&lt;p&gt;Founders 100 ETF投资组合经理Michael Monaghan则从商业价值角度看好Cerebras的高速计算能力。他表示，Cerebras能够为高速计算能力收取溢价，而客户也可以利用更快的推理服务，以更高价格向下游出售Token。&lt;/p&gt;
-&lt;p&gt;Monaghan的核心判断是：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“如果你能更快地生成Token、提供更快的回答，那么在速度至关重要的行业，就能够收取更高价格。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Needham在12月1日重申对Cerebras的“买入”评级，并维持200美元目标价。该机构认为，此次合作证明Cerebras能够与不同GPU或基于HBM的AI加速器协同开展分离式推理，投资者不应再简单地将英伟达和Cerebras视为直接竞争对手。&lt;/p&gt;
-&lt;p&gt;Needham还指出，初期部署可能首先落在“新云”服务商（Neocloud）客户，超大规模云服务商也在评估这套分离式推理方案。不过，该机构暂时没有调整业绩预测，维持此前的评级和目标价。&lt;/p&gt;
-&lt;p&gt;巴克莱分析师Tom O&amp;#x27;Malley也认为，这项多年期合作有助于验证高速推理市场，并扩大Cerebras潜在客户群。他在报告中表示，这一合作进一步反驳了外界认为Cerebras产品只是“昙花一现”，或存在无法规模化、散热等技术缺陷的观点。&lt;/p&gt;
-&lt;p&gt;O&amp;#x27;Malley认为，合作最终将让更多客户有机会接触Cerebras技术。他还提出一种可能性：随着合作深入，Cerebras芯片未来可能接入英伟达MGX机架级架构。&lt;/p&gt;
-合作打开商业化空间，但订单和收入贡献仍待验证
-&lt;p&gt;合作消息推动Cerebras股价12月1日收涨17.3%，盘中刷新日高时涨约28.7%。不过，这轮反弹并未完全扭转此前的市场表现：股价仍低于公司今年5月IPO时185美元的发行价，更远低于上市首日约350美元的开盘价。截至11月30日本周一收盘，Cerebras股价较IPO发行价下跌约46%。&lt;/p&gt;
-&lt;p&gt;Needham最新维持对Cerebras的200美元目标价，相当于预计该个股将较周一收盘价翻一倍，反映出该机构对Cerebras长期增长前景仍持积极态度，但并未因合作公告上调业绩预测。&lt;/p&gt;
-&lt;p&gt;LSEG数据显示，覆盖Cerebras的分析师平均给予该个股评级为“买入”，目标价中位数为207美元。&lt;/p&gt;
-&lt;p&gt;从合作本身看，英伟达的参与为Cerebras带来了技术背书和更广泛的客户触达机会，但真正决定这项合作长期价值的，仍是联合方案能否顺利规模化部署、客户是否愿意为更快的推理速度付费，以及这些需求最终能为Cerebras带来多少可确认的收入。&lt;/p&gt;
-&lt;p&gt;对英伟达而言，与Cerebras合作也体现出其在AI推理市场的另一种策略：不必要求所有推理任务都由自家GPU独立完成，而是通过Dynamo软件和开放的系统架构，将不同硬件整合进英伟达主导的计算生态。&lt;/p&gt;
-&lt;p&gt;随着AI应用从模型训练转向大规模推理，尤其是智能体带来的长上下文和多步骤任务需求不断增加，芯片厂商之间的竞争或许不再只是单颗芯片性能的比拼，也越来越取决于谁能提供更快、更高效、能够灵活组合不同硬件的完整推理系统。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧</title><link>https://wallstreetcn.com/articles/3787142</link><guid>537a137d3d6ee2fc4a32ebcee22d3585ca03478bcbe2c9c9d69b8091defbdb4e</guid><pubDate>Wed, 02 Dec 2026 00:24:03 GMT</pubDate><description>&lt;p&gt;监管重拳出击，迅速扩张的微短剧行业迎来一轮系统性整顿。&lt;/p&gt;
+&lt;p&gt;若项目顺利推进，其市场影响可能外溢至芯片供应链。财联社报道指出，该合作有望增强定制AI芯片的市场吸引力，从而对包括英伟达在内的GPU供应商的定价权构成压力。周二美股交易中，博通收涨5.41%，软银集团股价下跌3.09%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧</title><link>https://wallstreetcn.com/articles/3787142</link><guid>537a137d3d6ee2fc4a32ebcee22d3585ca03478bcbe2c9c9d69b8091defbdb4e</guid><pubDate>Wed, 02 Dec 2026 00:24:03 GMT</pubDate><description>&lt;p&gt;监管重拳出击，迅速扩张的微短剧行业迎来一轮系统性整顿。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.xinhuanet.com/20261202/5f6ea4b0d229482c9df8e306875549b7/c.html"&gt;据新华社报道&lt;/a&gt;，12月1日，国家广播电视总局在京召开微短剧专项治理推进会，部署八项重点举措对微短剧行业实施系统性治理，从内容供给、算法推荐到商业模式全面收紧。&lt;strong&gt;监管明确要求年底前全量取消“看剧送现金”功能，加大休息提醒频次，并大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，落实“凡播必审”“全量人审”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;会议披露的数据显示，今年以来全网已下线有害低俗微短剧19.5万部次，清理同质化作品28万部次，清理“盗脸”“偷声”类内容4.2万部次。&lt;/p&gt;
 &lt;p&gt;从参会阵容看，治理覆盖面已延伸至短剧之外的内容与电商生态：&lt;strong&gt;除抖音、红果短剧、腾讯、快手、爱奇艺、优酷、哔哩哔哩、微博外，美团、淘宝、拼多多、喜马拉雅等平台负责人亦参加会议。&lt;/strong&gt;&lt;/p&gt;
@@ -306,4 +270,45 @@ CNN：“传奇投资大师”投资日常经济，也追问财富如何分配
 &lt;p&gt;这个国家给了沃伦机遇，他用一生教别人去追寻自己的机遇，并以鲜有人能企及的规模回馈社会。无论从哪个意义上说，他都是一位伟大的美国人。&lt;/p&gt;
 &lt;p&gt;伯克希尔全体同仁都将怀念他。&lt;/p&gt;
 &lt;p&gt;Gregory E. Abel  首席执行官 2026年12月1日&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从英伟达GTC与Cerebras联手谈谈算力生态扩张</title><link>http://www.xueqiu.com/5332385101/419464926</link><guid>2bde8256aa87f542f6f453b0f8cb0dfc330814ea9f8651231110927119bb58fd</guid><pubDate>Wed, 02 Dec 2026 10:00:33 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;昨晚美股科技延续修复，纳指收涨1.31%，费半涨4.71%。英伟达涨2.7%录得近两个月来首个三连涨；存储与光通信继续走强，美光涨5.96%，Coherent涨9.52%；而与英伟达官宣合作的Cerebras单日上涨17.29%。&lt;/p&gt;</description></item><item><title>[今日雪球] “商业模式”是价值投资的唯一解吗？</title><link>http://www.xueqiu.com/7368170779/419501779</link><guid>41ee316625cfa47c87ab6e17e145a2b1b09746d3b9d33f88aa02a92409e626ba</guid><pubDate>Wed, 02 Dec 2026 10:00:47 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;浩然斯坦&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;逛雪球久了，总能感受到一股对 “商业模式” 近乎宗教式的追捧。&lt;br&gt;“商业模式不行的公司，再便宜也碰不得”“好生意贵点没关系，估值不重要”，类似的说法几乎成了某些人的政治正确。在这套叙事里，商业模式是价值投资的第一过滤器 —— 护城河不够宽、生意属性不够好的企业，哪怕财务再扎实、估值再低，也入不了他们的法眼。&lt;br&gt;顺着这套逻辑往下推，格雷厄姆的 “捡烟蒂” 成了早已过时的老古董，施洛斯分散买入低价股的策略被归为 “投机式价值”，仿佛只有抱紧顶级商业模式的公司长期持有，才配叫 “正宗” 的价值投资。&lt;br&gt;几位所谓 “大师” 持这套观点也就罢了，偏偏一大批人云亦云的跟风者，既拿不出像样的投资业绩，也没有成体系的独立思考，整日拿着这套说辞到处指点江山、聒噪不休，有些令人生厌。&lt;br&gt;&lt;b&gt;一、先正本清源：价值投资的定义从来不是 “商业模式优先”&lt;/b&gt;&lt;br&gt;这类论述的第一个逻辑漏洞，是窄化了价值投资的定义 —— 把 “巴菲特后期 / 费雪派的优质企业投资”，等同于全部价值投资，再以此为标尺否定其他流派。&lt;br&gt;价值投资的底层共识，从格雷厄姆开山起就只有一个：投资决策基于 “企业内在价值” 与 “市场价格” 的差异，以安全边际为核心风控，追求本金安全与合理回报。&lt;br&gt;商业模式，只是评估内在价值的维度之一，而不是价值投资的准入门槛；&lt;br&gt;“买得便宜” 本质是用价格的安全边际，来覆盖基本面的不确定性，这本身就是价值投资最本源的风控手段，而非不是什么“不看基本面的投机”。&lt;br&gt;格雷厄姆在《聪明的投资者》中从未将 “商业模式优秀” 作为投资的前置条件，反而反复强调：“投资的核心不是找到最好的企业，而是找到价格足够安全的标的”。他提出的净流动资产价值法（Net-Net）、低 PE/PB 选股，都是以 “价格偏离资产价值的幅度” 为过滤器，这是价值投资的原点，买的便宜并不是什么 “旁门左道”。&lt;br&gt;&lt;b&gt;二、格雷厄姆、施洛斯的 “买便宜”，从来不是 “数据好看就行”&lt;/b&gt;&lt;br&gt;很多人对此有一种稻草人谬误：把“买的便宜”策略歪曲成 “只看数据、不看基本面”，再加以否定。&lt;br&gt;事实上，格雷厄姆和施洛斯的体系，从来不是 “数据好看就买”，他们是有一套用资产价格和财务安全覆盖商业模式风险的完整逻辑：&lt;/p&gt;</description></item></channel></rss>
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从英伟达GTC与Cerebras联手谈谈算力生态扩张</title><link>http://www.xueqiu.com/5332385101/419464926</link><guid>2bde8256aa87f542f6f453b0f8cb0dfc330814ea9f8651231110927119bb58fd</guid><pubDate>Wed, 02 Dec 2026 10:00:33 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;昨晚美股科技延续修复，纳指收涨1.31%，费半涨4.71%。英伟达涨2.7%录得近两个月来首个三连涨；存储与光通信继续走强，美光涨5.96%，Coherent涨9.52%；而与英伟达官宣合作的Cerebras单日上涨17.29%。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股</title><link>https://wallstreetcn.com/articles/3787150</link><guid>45ac89201179a08e132c590dfd3a21050865bfcd6fba263e629766106ad4fb71</guid><pubDate>Wed, 02 Dec 2026 03:09:01 GMT</pubDate><description>&lt;p&gt;在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。&lt;/p&gt;
+&lt;p&gt;科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合计占Kospi约六成权重，存储芯片需求回升构成直接驱动。日本半导体股铠侠涨7%，亦在区域指数中领涨。&lt;/p&gt;
+&lt;p&gt;与此同时，日元汇率在逼近161关口后低位企稳，引发日本官方再度发出汇市干预警告。日本财务大臣片山皋月称准备好在必要时采取“果断行动”。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+AI芯片股领涨日韩市场
+&lt;p&gt;亚太科技股的反弹紧随隔夜华尔街走势。&lt;/p&gt;
+&lt;p&gt;周三，韩国首尔综指连续第五个交易日攀升，早盘涨幅一度扩大至3%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;占据该指数约六成权重的存储芯片巨头表现抢眼，SK海力士一度涨超5.5%，三星电子上涨2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;韩国股市的强势有本土政策面配合。韩国执政党与在野党就2027年预算案达成一致，国会同意将财政支出在政府提案基础上增加4.1万亿韩元，同时将国债发行规模削减17.5万亿韩元。净发债规模下降缓解了债市供给压力，成为韩股情绪的重要支撑。&lt;/p&gt;
+&lt;p&gt;货币环境方面，韩国11月CPI同比上涨2.7%，为4月以来最低，低于路透调查经济学家预期的2.85%；环比下降0.3%，降幅超过预期的0.15%。韩国央行同时提示，核心通胀将维持在3%左右的高位，受成本转嫁效应及需求压力影响，通胀将在相当长一段时间内维持高位，预计12月通胀率处于2%中高段区间。&lt;/p&gt;
+&lt;p&gt;信贷市场方面，韩国金融委员会（FSC）宣布将信贷市场稳定计划延长至明年，以维持市场稳定并支持企业融资。1月至11月期间，该计划累计购买20万亿韩元的公司债和商业票据，月均购买规模约1.7万亿韩元。委员会会议与会人士表示，该稳定基金有助于促进企业顺利融资并稳定信贷市场。&lt;/p&gt;
+日股大涨，日元跌至161附近
+&lt;p&gt;日本市场方面，日经225指数早盘一度涨超2%，截至早盘收盘涨1.7%，东证指数涨0.8%，铠侠等半导体个股走高。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;日股半导体先进封装、核心设备、上游材料及光通信产业链集体爆发，推动日经225指数大幅拉升逾千点。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;先进封装与光刻检测设备板块领跑全场&lt;/strong&gt;，宣布巨额扩产计划的半导体封装基板龙头揖斐电电子单日飙升9.77%领涨榜单，极紫外光刻掩模版检测设备商LASERTEC半导体大涨9.37%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;上游硅片与电子元器件供应链同步走强&lt;/strong&gt;，硅晶圆大厂胜高大涨8.98%，片式多层陶瓷电容器巨头太阳诱电上扬7.52%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此外，受隔夜美股光通信与存储板块全线大涨带动，光通信及线缆龙头古河电气工业飙升8.68%，闪存巨头铠侠大涨7.33%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;日元成为汇市焦点。日元兑美元一度跌至160.71附近，为7月以来最弱水平。日本财务大臣片山皋月表示，立场没有改变，即准备好在必要时采取果断行动。据路透报道，这是她本周就汇率问题作出的最新表态。&lt;/p&gt;
+&lt;p&gt;日本内阁官房长官木原稔同日表示，日本央行将决定货币政策细节，预计央行将与政府密切协调，以稳定方式实现2%的通胀目标。&lt;/p&gt;
+债券收益率走高强化美联储紧缩预期
+&lt;p&gt;股市的回暖伴随全球债券市场遭遇抛售。&lt;/p&gt;
+&lt;p&gt;债市方面，周三&lt;strong&gt;日本10年期国债收益率上升4.5个基点至2.715%&lt;/strong&gt;，与美债走势同步。澳大利亚和新西兰主权债亦跟随美债走弱。&lt;/p&gt;
+&lt;p&gt;美国10年期国债收益率维持在5.07%，前一交易日已上涨11个基点；澳大利亚10年期收益率上行5个基点至4.91%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;利率上行的背后，是美国经济数据的强劲表现以及能源价格反弹带来的通胀担忧。&lt;/strong&gt;数据显示，美国10月职位空缺数升至两年多来新高，裁员人数下降，制造业与建筑业数据亦优于预期。&lt;/p&gt;
+&lt;p&gt;交易员因此加大了对美联储在明年年底前至少加息三次的押注，其中包括下周12月9日会议上的潜在行动。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;道明证券（TD Securities）美国利率策略主管Gennadiy Goldberg指出，&lt;strong&gt;股市复苏变相放松了金融条件，正促使投资者将更多的美联储加息纳入定价，以期为经济降温。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Piper Sandler首席市场技术分析师Craig Johnson在CNBC节目中警告称，&lt;strong&gt;未来24个月内，10年期美债收益率可能升至6.25%至6.5%水平，这将对股市构成实质性竞争并限制涨幅。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;他同时认为，&lt;strong&gt;一旦AI交易放缓，估值倍数将面临压缩，“半导体股票已进入熊市”。&lt;/strong&gt;&lt;/p&gt;
+能源地缘风险升温，黄金与加密资产承压
+&lt;p&gt;大宗商品市场方面，波斯湾油轮遇袭事件加剧了对供应中断的担忧，盖过了对明年潜在供应过剩的警告。&lt;/p&gt;
+&lt;p&gt;原油延续隔夜涨势继续走强，WTI原油和布油均小幅上涨0.20%。此前周二布伦特原油期货上涨4.8%，逼近每桶95美元。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;CIBC Private Wealth Group高级能源交易员Rebecca Babin指出，&lt;strong&gt;原油陷入了未来供过于求与眼下供应风险的竞争叙事中，而目前地缘政治风险占据上风。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;周三亚太时段&lt;strong&gt;现货黄金&lt;/strong&gt;下跌0.7%至每盎司3580美元左右，&lt;strong&gt;比特币&lt;/strong&gt;也下跌超1%至60000美元下方。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] “商业模式”是价值投资的唯一解吗？</title><link>http://www.xueqiu.com/7368170779/419501779</link><guid>41ee316625cfa47c87ab6e17e145a2b1b09746d3b9d33f88aa02a92409e626ba</guid><pubDate>Wed, 02 Dec 2026 10:00:47 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;浩然斯坦&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;逛雪球久了，总能感受到一股对 “商业模式” 近乎宗教式的追捧。&lt;br&gt;“商业模式不行的公司，再便宜也碰不得”“好生意贵点没关系，估值不重要”，类似的说法几乎成了某些人的政治正确。在这套叙事里，商业模式是价值投资的第一过滤器 —— 护城河不够宽、生意属性不够好的企业，哪怕财务再扎实、估值再低，也入不了他们的法眼。&lt;br&gt;顺着这套逻辑往下推，格雷厄姆的 “捡烟蒂” 成了早已过时的老古董，施洛斯分散买入低价股的策略被归为 “投机式价值”，仿佛只有抱紧顶级商业模式的公司长期持有，才配叫 “正宗” 的价值投资。&lt;br&gt;几位所谓 “大师” 持这套观点也就罢了，偏偏一大批人云亦云的跟风者，既拿不出像样的投资业绩，也没有成体系的独立思考，整日拿着这套说辞到处指点江山、聒噪不休，有些令人生厌。&lt;br&gt;&lt;b&gt;一、先正本清源：价值投资的定义从来不是 “商业模式优先”&lt;/b&gt;&lt;br&gt;这类论述的第一个逻辑漏洞，是窄化了价值投资的定义 —— 把 “巴菲特后期 / 费雪派的优质企业投资”，等同于全部价值投资，再以此为标尺否定其他流派。&lt;br&gt;价值投资的底层共识，从格雷厄姆开山起就只有一个：投资决策基于 “企业内在价值” 与 “市场价格” 的差异，以安全边际为核心风控，追求本金安全与合理回报。&lt;br&gt;商业模式，只是评估内在价值的维度之一，而不是价值投资的准入门槛；&lt;br&gt;“买得便宜” 本质是用价格的安全边际，来覆盖基本面的不确定性，这本身就是价值投资最本源的风控手段，而非不是什么“不看基本面的投机”。&lt;br&gt;格雷厄姆在《聪明的投资者》中从未将 “商业模式优秀” 作为投资的前置条件，反而反复强调：“投资的核心不是找到最好的企业，而是找到价格足够安全的标的”。他提出的净流动资产价值法（Net-Net）、低 PE/PB 选股，都是以 “价格偏离资产价值的幅度” 为过滤器，这是价值投资的原点，买的便宜并不是什么 “旁门左道”。&lt;br&gt;&lt;b&gt;二、格雷厄姆、施洛斯的 “买便宜”，从来不是 “数据好看就行”&lt;/b&gt;&lt;br&gt;很多人对此有一种稻草人谬误：把“买的便宜”策略歪曲成 “只看数据、不看基本面”，再加以否定。&lt;br&gt;事实上，格雷厄姆和施洛斯的体系，从来不是 “数据好看就买”，他们是有一套用资产价格和财务安全覆盖商业模式风险的完整逻辑：&lt;/p&gt;</description></item></channel></rss>
