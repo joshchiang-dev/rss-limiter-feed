@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 22:29:08 GMT</lastBuildDate><item><title>[华尔街见闻] 量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案</title><link>https://wallstreetcn.com/articles/3787304</link><guid>2db4a229ed4a8ec901c12989ac154248f572f8d322d72fa6a6b1e17949d0b75b</guid><pubDate>Thu, 03 Dec 2026 22:14:19 GMT</pubDate><description>&lt;p&gt;美股市场又出现量子科技概念股异动。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 22:59:16 GMT</lastBuildDate><item><title>[华尔街见闻] 量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案</title><link>https://wallstreetcn.com/articles/3787304</link><guid>2db4a229ed4a8ec901c12989ac154248f572f8d322d72fa6a6b1e17949d0b75b</guid><pubDate>Thu, 03 Dec 2026 22:14:19 GMT</pubDate><description>&lt;p&gt;美股市场又出现量子科技概念股异动。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Quantum X Labs宣布其量子网络安全业务QuantumQ Security在量子原生加密技术上取得里程碑式进展，从数学上确定了单一密钥可加密的相位编码量子消息副本数量上限，为“先存后解”这一长期威胁提供了一条区别于后量子密码算法的技术路径。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;该成果已在IBM Heron r2量子处理器上获得实验验证，并借助IonQ Aria-2量子计算机的噪声模型完成最坏情形压力测试。公司同时表示，已就相关技术提交美国专利申请。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;此次披露恰逢产业界集体加码量子安全。12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文发表联合声明，支持美国政府推动各机构加快向后量子密码（PQC）迁移的指引。&lt;/p&gt;
@@ -43,42 +43,7 @@
 &lt;p&gt;总部位于新泽西州利文斯顿的CoreWeave成立于2017年，最初从事加密货币挖矿业务，早期积累的大量英伟达GPU使其成功转型为云计算服务商，并迅速成长为OpenAI、Meta和微软等巨头的核心算力供应商，英伟达也已成为其关键合作伙伴及最大投资者之一。&lt;/p&gt;
 &lt;p&gt;随着业务快速扩张，CoreWeave的债务规模急剧攀升，一度引发信贷市场警惕。&lt;strong&gt;数据显示，该公司今年的净债务已增长逾两倍，达到约427亿美元。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;自今年6月以来，针对CoreWeave未来五年违约风险的信用保护成本已翻倍有余；就在上周，其发行的12.5亿美元、2032年到期债券一度跌至每美元面值71.75美分的低点，不过本周其债券价格、信用风险指标及股价均有所回升。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;目前，惠誉、穆迪和标普全球三大评级机构均给予CoreWeave垃圾级信用评级。&lt;/strong&gt;继今年3月首次采用类似模式发行投资级债务后，CoreWeave管理层将此类由芯片与巨头合约担保的表外投资级融资视为核心战略蓝图，以确保即便在市场剧烈波动时期，公司依然能够顺畅且低成本地从债务市场获取资金。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局</title><link>https://wallstreetcn.com/articles/3787320</link><guid>31d476fddd8d895b95b4fc1b83cd7256b1fa239d3e2f24afc0e2cad0d19f4394</guid><pubDate>Thu, 03 Dec 2026 21:54:52 GMT</pubDate><description>&lt;p&gt;美股企业股票回购今年大幅创下纪录，但这一繁荣正被少数科技巨头在人工智能基础设施上的巨额投入所掩盖。数据显示，标普500成分股公司完成回购的规模已创下历史新高，即便部分科技公司为AI投资而收缩回购。&lt;/p&gt;
-&lt;p&gt;然而，机构投资者已经注意到，AI资本开支正在重塑企业现金分配结构。资本开支在11月已占企业现金使用总量的约40%，三季度资本开支与股东回报的占比排序也自2021年以来首次反转。这意味着回购对每股收益增长的贡献可能缩小，投资者正把目光转向那些持续通过回购回报股东的“回购贵族”。&lt;/p&gt;
-&lt;p&gt;高盛策略师Ben Snider在11月底的客户报告中指出，“回购贵族”将跑赢市场，因为投资者在寻找拥有强劲自由现金流、并把现金返还股东的公司。他同时提醒，AI投资支出已经抬高了部分股票市场的杠杆，并拖累了回购增长。&lt;/p&gt;
-&lt;p&gt;随着三季度财报季接近尾声，企业正走出财报相关的静默期，回购窗口已经重新打开，这可能为年底市场注入新的买盘力量。&lt;/p&gt;
-
-回购规模创历史新高
-
-&lt;p&gt;据Birinyi Associates总裁Jeffrey Yale Rubin的数据，&lt;strong&gt;2026年前三季度，标普500成分股公司完成的回购规模达到8254亿美元，创下同期历史纪录，较2025年创下的前高还高出15%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从宣布口径看，美国企业今年截至11月30日已宣布1.59万亿美元的回购计划，同样创下纪录，较2025年同期高出22%。&lt;/p&gt;
-&lt;p&gt;这一轮回购繁荣的直接背景是企业盈利与经济基本面双双强劲。Rubin表示，企业近期把股价走弱当作“买入的机会”。&lt;/p&gt;
-
-科技巨头收缩，银行与能源加码
-
-&lt;p&gt;回购总盘的扩张并非齐头并进。罗列细节可以看出，回购格局正在分化：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Alphabet Inc.与Meta Platforms Inc.在加码AI投资的同时缩减了股票购买规模，而银行和能源等其他行业的公司则加大了回购力度。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这种分化在科技板块内部也有体现。据美国银行美股策略师Jill Carey Hall，超大规模云服务商在过去一年已从净回购方转为净股票发行方，原因是资本开支高企。&lt;/p&gt;
-&lt;p&gt;不过，标普500信息技术指数前三季度完成回购规模仍从去年的1856亿美元升至2552亿美元。&lt;/p&gt;
-
-资本开支挤占现金回报
-
-&lt;p&gt;AI投资的飙升正在改变企业的现金分配。&lt;/p&gt;
-&lt;p&gt;22V Research的Dennis DeBusschere上月表示，&lt;strong&gt;11月资本开支约占企业现金使用总量的40%；三季度资本开支自2021年以来首次超过通过股息和回购实现的股东现金回报。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，回购占市值的比例出现下滑，尽管标普500回购的美元总额仍在攀升。&lt;/p&gt;
-&lt;p&gt;这一转变直接影响到每股收益的增厚效应。Hall预计，回购对未来的标普500每股收益增长贡献将变小，美银预计2027年净回购对EPS增长的贡献为0.5个百分点，低于近年约1个百分点的水平。&lt;/p&gt;
-
-“回购贵族”成资金避风港
-
-&lt;p&gt;在回购整体贡献趋弱的背景下，那些持续用自有资金回购股份的公司可能更受青睐。&lt;/p&gt;
-&lt;p&gt;Snider筛选出过去10年中至少9年将股本缩减至少1%、且在此期间股本净减少的标普500公司，包括Apple Inc.、JPMorgan Chase &amp;amp; Co.和Visa Inc.。&lt;strong&gt;他写道，随着投资者寻找拥有强劲自由现金流并返还现金的公司，“回购贵族”将跑赢。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;也有投资者对AI下注保持耐心。Trajan Wealth首席投资官David Busch在接受采访时表示，管理层本质上是在做一个决定，即基础设施必须建设，他愿意让AI交易自然演进。若相关投资取得成功、利润随之攀升，即便是侧重投入的公司也可能获得回报。&lt;/p&gt;
-
-回购窗口重新开启
-
-&lt;p&gt;随着三季度财报季收尾，企业正走出财报静默期，回购限制随之解除。&lt;/p&gt;
-&lt;p&gt;据Citadel Securities的Scott Rubner数据，&lt;strong&gt;截至12月1日，按权重计算93%的标普500公司已不在财报静默期内，具备回购资格；这一比例预计在12月14日达到97%的峰值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对市场而言，这意味着年底前企业回购需求有望重新释放。不过在AI资本开支持续吸走现金的背景下，回购对指数的支撑力度将取决于资金在投资与回报之间的再平衡。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] SpaceX与特斯拉力争圣诞节前敲定合并，极端估值落差引发“买贵”担忧</title><link>https://wallstreetcn.com/articles/3787317</link><guid>19e2f7a3f63546dd4e812dfb5292f71ae79d98d7550b76b1a87e7319294d02e9</guid><pubDate>Thu, 03 Dec 2026 21:12:06 GMT</pubDate><description>&lt;p&gt;马斯克正寻求将旗下两大核心企业SpaceX与特斯拉合并为一家公司，这有望缔造史上规模最大的并购交易，但&lt;strong&gt;两家公司之间悬殊的估值落差，正让SpaceX的投资者面临利益受损的风险。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;目前，惠誉、穆迪和标普全球三大评级机构均给予CoreWeave垃圾级信用评级。&lt;/strong&gt;继今年3月首次采用类似模式发行投资级债务后，CoreWeave管理层将此类由芯片与巨头合约担保的表外投资级融资视为核心战略蓝图，以确保即便在市场剧烈波动时期，公司依然能够顺畅且低成本地从债务市场获取资金。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] SpaceX与特斯拉力争圣诞节前敲定合并，极端估值落差引发“买贵”担忧</title><link>https://wallstreetcn.com/articles/3787317</link><guid>19e2f7a3f63546dd4e812dfb5292f71ae79d98d7550b76b1a87e7319294d02e9</guid><pubDate>Thu, 03 Dec 2026 21:12:06 GMT</pubDate><description>&lt;p&gt;马斯克正寻求将旗下两大核心企业SpaceX与特斯拉合并为一家公司，这有望缔造史上规模最大的并购交易，但&lt;strong&gt;两家公司之间悬殊的估值落差，正让SpaceX的投资者面临利益受损的风险。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;据CNBC周四报道，&lt;strong&gt;特斯拉与SpaceX正加紧磋商，力争在圣诞节前达成并购协议&lt;/strong&gt;。据彭博此前报道，双方谈判仍在推进，&lt;strong&gt;交易公告最早可能于本月发布&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;尽管周四下午马斯克将在特斯拉年度股东大会上向股东发表讲话，但巴克莱分析师Dan Levy预计，其对潜在交易的置评将寥寥无几。&lt;/p&gt;
 &lt;p&gt;自10月20日马斯克披露两家公司董事会正在研究潜在合并以来，特斯拉股价已累计上涨逾14%，不仅在“科技七巨头”中表现遥遥领先，也跻身同期标普500指数涨幅前10%的成分股之列。&lt;/p&gt;
@@ -241,7 +206,42 @@ AI涨势可持续性仍存疑
 亚洲市场分化
 
 &lt;p&gt;亚洲主要市场表现不一。韩国KOSPI指数大涨3.17%，日本两大股指同步走高，欧洲斯托克50指数期货基本持平，标普500指数期货变动不大。&lt;/p&gt;
-&lt;p&gt;企业动态方面，据知情人士透露，Meta Platforms正接近达成从Crux AI租用人工智能芯片的协议。Alphabet旗下谷歌计划在佐治亚州奥古斯塔附近投资170亿美元建设新的数据中心园区。CoreWeave在获得约为交易规模两倍的认购订单后，加快了其43亿美元贷款出售的截止期限。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI、Anthropic技术突破触发美国加密安全预警，但RSA-2048尚未失守，比特币短线拉升</title><link>https://wallstreetcn.com/articles/3787322</link><guid>1f0944a2071d74bedbc692f4a2e9d3cb97d16856ffab5d229128d7eaf2a6f09d</guid><pubDate>Thu, 03 Dec 2026 21:35:27 GMT</pubDate><description>&lt;p&gt;OpenAI和Anthropic披露新的技术发现，促使美国国家安全局（NSA）及多家科技巨头紧急呼吁升级加密技术。&lt;/p&gt;
+&lt;p&gt;企业动态方面，据知情人士透露，Meta Platforms正接近达成从Crux AI租用人工智能芯片的协议。Alphabet旗下谷歌计划在佐治亚州奥古斯塔附近投资170亿美元建设新的数据中心园区。CoreWeave在获得约为交易规模两倍的认购订单后，加快了其43亿美元贷款出售的截止期限。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局</title><link>https://wallstreetcn.com/articles/3787320</link><guid>31d476fddd8d895b95b4fc1b83cd7256b1fa239d3e2f24afc0e2cad0d19f4394</guid><pubDate>Thu, 03 Dec 2026 21:54:52 GMT</pubDate><description>&lt;p&gt;美股企业股票回购今年大幅创下纪录，但这一繁荣正被少数科技巨头在人工智能基础设施上的巨额投入所掩盖。数据显示，标普500成分股公司完成回购的规模已创下历史新高，即便部分科技公司为AI投资而收缩回购。&lt;/p&gt;
+&lt;p&gt;然而，机构投资者已经注意到，AI资本开支正在重塑企业现金分配结构。资本开支在11月已占企业现金使用总量的约40%，三季度资本开支与股东回报的占比排序也自2021年以来首次反转。这意味着回购对每股收益增长的贡献可能缩小，投资者正把目光转向那些持续通过回购回报股东的“回购贵族”。&lt;/p&gt;
+&lt;p&gt;高盛策略师Ben Snider在11月底的客户报告中指出，“回购贵族”将跑赢市场，因为投资者在寻找拥有强劲自由现金流、并把现金返还股东的公司。他同时提醒，AI投资支出已经抬高了部分股票市场的杠杆，并拖累了回购增长。&lt;/p&gt;
+&lt;p&gt;随着三季度财报季接近尾声，企业正走出财报相关的静默期，回购窗口已经重新打开，这可能为年底市场注入新的买盘力量。&lt;/p&gt;
+
+回购规模创历史新高
+
+&lt;p&gt;据Birinyi Associates总裁Jeffrey Yale Rubin的数据，&lt;strong&gt;2026年前三季度，标普500成分股公司完成的回购规模达到8254亿美元，创下同期历史纪录，较2025年创下的前高还高出15%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从宣布口径看，美国企业今年截至11月30日已宣布1.59万亿美元的回购计划，同样创下纪录，较2025年同期高出22%。&lt;/p&gt;
+&lt;p&gt;这一轮回购繁荣的直接背景是企业盈利与经济基本面双双强劲。Rubin表示，企业近期把股价走弱当作“买入的机会”。&lt;/p&gt;
+
+科技巨头收缩，银行与能源加码
+
+&lt;p&gt;回购总盘的扩张并非齐头并进。罗列细节可以看出，回购格局正在分化：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Alphabet Inc.与Meta Platforms Inc.在加码AI投资的同时缩减了股票购买规模，而银行和能源等其他行业的公司则加大了回购力度。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这种分化在科技板块内部也有体现。据美国银行美股策略师Jill Carey Hall，超大规模云服务商在过去一年已从净回购方转为净股票发行方，原因是资本开支高企。&lt;/p&gt;
+&lt;p&gt;不过，标普500信息技术指数前三季度完成回购规模仍从去年的1856亿美元升至2552亿美元。&lt;/p&gt;
+
+资本开支挤占现金回报
+
+&lt;p&gt;AI投资的飙升正在改变企业的现金分配。&lt;/p&gt;
+&lt;p&gt;22V Research的Dennis DeBusschere上月表示，&lt;strong&gt;11月资本开支约占企业现金使用总量的40%；三季度资本开支自2021年以来首次超过通过股息和回购实现的股东现金回报。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，回购占市值的比例出现下滑，尽管标普500回购的美元总额仍在攀升。&lt;/p&gt;
+&lt;p&gt;这一转变直接影响到每股收益的增厚效应。Hall预计，回购对未来的标普500每股收益增长贡献将变小，美银预计2027年净回购对EPS增长的贡献为0.5个百分点，低于近年约1个百分点的水平。&lt;/p&gt;
+
+“回购贵族”成资金避风港
+
+&lt;p&gt;在回购整体贡献趋弱的背景下，那些持续用自有资金回购股份的公司可能更受青睐。&lt;/p&gt;
+&lt;p&gt;Snider筛选出过去10年中至少9年将股本缩减至少1%、且在此期间股本净减少的标普500公司，包括Apple Inc.、JPMorgan Chase &amp;amp; Co.和Visa Inc.。&lt;strong&gt;他写道，随着投资者寻找拥有强劲自由现金流并返还现金的公司，“回购贵族”将跑赢。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;也有投资者对AI下注保持耐心。Trajan Wealth首席投资官David Busch在接受采访时表示，管理层本质上是在做一个决定，即基础设施必须建设，他愿意让AI交易自然演进。若相关投资取得成功、利润随之攀升，即便是侧重投入的公司也可能获得回报。&lt;/p&gt;
+
+回购窗口重新开启
+
+&lt;p&gt;随着三季度财报季收尾，企业正走出财报静默期，回购限制随之解除。&lt;/p&gt;
+&lt;p&gt;据Citadel Securities的Scott Rubner数据，&lt;strong&gt;截至12月1日，按权重计算93%的标普500公司已不在财报静默期内，具备回购资格；这一比例预计在12月14日达到97%的峰值。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对市场而言，这意味着年底前企业回购需求有望重新释放。不过在AI资本开支持续吸走现金的背景下，回购对指数的支撑力度将取决于资金在投资与回报之间的再平衡。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI、Anthropic技术突破触发美国加密安全预警，但RSA-2048尚未失守，比特币短线拉升</title><link>https://wallstreetcn.com/articles/3787322</link><guid>1f0944a2071d74bedbc692f4a2e9d3cb97d16856ffab5d229128d7eaf2a6f09d</guid><pubDate>Thu, 03 Dec 2026 21:35:27 GMT</pubDate><description>&lt;p&gt;OpenAI和Anthropic披露新的技术发现，促使美国国家安全局（NSA）及多家科技巨头紧急呼吁升级加密技术。&lt;/p&gt;
 &lt;p&gt;英国金融时报援引知情人士称，这些发现意味着，现有加密标准面临AI技术冲击的时间可能早于预期，&lt;strong&gt;但尚未攻破广泛用于互联网、网上银行和电子邮件安全的RSA-2048加密标准。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;美国国家安全局本周三敦促美国国家安全系统的所有者和运营商立即转向新型加密技术。随后，OpenAI与Anthropic联合苹果、亚马逊、微软、谷歌、Cloudflare和甲骨文等企业发表声明，呼吁政府和行业加快升级数字基础设施与网络安全能力。&lt;/p&gt;
 &lt;p&gt;不过，此次预警背后的具体技术发现仍未公开，引发科技行业对加密体系安全性的担忧。多位业内人士呼吁政府进一步说明潜在威胁及AI实验室披露的技术细节，以消除市场疑虑。&lt;/p&gt;
