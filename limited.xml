@@ -1,47 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 08:59:21 GMT</lastBuildDate><item><title>[华尔街见闻] AI交易重燃，欧股集体上涨，韩股收涨超3%，油价下跌，现货黄金小幅上涨</title><link>https://wallstreetcn.com/articles/3787263</link><guid>9f85828d2a5b4cc86a0ce0ea8cb51692fc4a23768a07cbbf347872fb37fe6418</guid><pubDate>Thu, 03 Dec 2026 08:50:37 GMT</pubDate><description>&lt;p&gt;人工智能交易在上周短暂失速后重新获得买盘，亚太股市跟随美股期货走高，市场情绪明显回暖。&lt;/p&gt;
-&lt;p&gt;周四，欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时100指数涨0.07%，法国CAC40指数涨0.02%，德国DAX指数涨0.16%。MSCI亚太指数上涨1.2%，韩股收涨超3%，成为观察AI交易的关键风向标。日经225指数收盘上涨1.6%至61609.90点，东证指数上涨1.7%至3985.45点，科技股抛压暂告平息。&lt;/p&gt;
-&lt;p&gt;美股期货同步收复失地，纳斯达克100指数期货转涨0.2%。此前Salesforce给出低于预期的营收指引，盘后股价下跌11%；英伟达在盘后交易中下跌0.9%，黄仁勋已于周二在华盛顿参加闭门听证，并将于周四出席参议院委员会听证。&lt;/p&gt;
-&lt;p&gt;资金流向显示市场仍在权衡风险。美元对全部G10货币走强，美元现货指数微升0.1%；10年期美债收益率上升1个基点至5.07%。现货黄金日内涨幅达0.5%，报3683.75美元/盎司。布伦特原油下跌0.8%至每桶94.55美元，投资者持续关注美国与伊朗在霍尔木兹海峡的冲突升级。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时100指数涨0.07%，法国CAC40指数涨0.02%，德国DAX指数涨0.16%。&lt;/li&gt;
-&lt;li&gt;日经225指数收盘上涨1.6%，报61,609.90点。日本东证指数收盘上涨1.7%，报3,985.45点。韩国KOSPI指数收盘上涨3.17%，报5518.27点。&lt;/li&gt;
-&lt;li&gt;美股期货同步收复失地，纳斯达克100指数期货转涨0.2%。&lt;/li&gt;
-&lt;li&gt;美元现货指数上涨0.1%&lt;/li&gt;
-&lt;li&gt;欧元下跌0.2%，报1.0819美元&lt;/li&gt;
-&lt;li&gt;美国10年期国债收益率上升1个基点至5.07%&lt;/li&gt;
-&lt;li&gt;日本10年期收益率上涨3.5个基点至2.755%&lt;/li&gt;
-&lt;li&gt;布伦特原油下跌0.8%至每桶94.55美元&lt;/li&gt;
-&lt;li&gt;现货黄金日内涨幅达0.5%，报3683.75美元/盎司。&lt;/li&gt;
-&lt;li&gt;比特币下跌3.6%至约57000美元，以太坊跌3.9%。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-
-AI涨势可持续性仍存疑
-
-&lt;p&gt;投资者对AI股反弹的持续性保持审慎，核心疑虑在于该领域的高额投入能否转化为足够的回报。这一不确定性为年底前的整体股市涨势蒙上阴影。市场同时聚焦周五公布的美国非农就业报告，这是美联储下周议息会议前的最后一份重要经济数据。&lt;/p&gt;
-&lt;p&gt;“AI交易的信号是混杂的，”Emmer Capital Partners Ltd.首席执行官Manishi Raychaudhuri表示，“局面非常微妙地平衡，很难为看多或谨慎的结论找到充分理由。下周的美联储决议及其表态是当前最关键的变量。”&lt;/p&gt;
-&lt;p&gt;Raychaudhuri指出，需求动能仍为多头提供逢低买入的理由，但美国出口审查带来的压力与偏高的估值，使反弹随时可能停摆。&lt;/p&gt;
-&lt;p&gt;彭博策略师Mark Cranfield则认为，投资者正得出这样的结论：英伟达与美国议员的听证会将继续产生负面新闻，但冲击不足以完全破坏市场寻找相对价值的努力，尤其是在出口数据强劲、预示大公司下季财报将表现亮眼的亚洲市场。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-英伟达听证会持续发酵
-
-&lt;p&gt;英伟达的华盛顿听证会成为压制芯片股情绪的主要来源。众议员Gregory Meeks在质询该公司总法律顾问Tim Teter后表示，议员们从其证词中获知了大量信息，并称公司没有真正的合规负责人。众议员Brian Mast称，Teter的闭门证词与黄仁勋就公司决策所作的表态存在矛盾。&lt;/p&gt;
-&lt;p&gt;“Jensen第一天的作证留下的问题远多于答案，无疑损害了他作为英伟达一切事务掌舵者与幕后主导者的形象，”IG首席市场分析师Chris Beauchamp表示。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-就业数据强化加息预期
-
-&lt;p&gt;ADP Research周三公布的数据显示，美国企业11月招聘步伐加快，表明劳动力市场保持韧性。招聘的强劲表现叠加持续的通胀压力，强化了市场对美联储在12月8日至9日会议上再度加息的预期。决策者已暗示，稳定的劳动力市场为他们继续收紧货币政策以遏制物价压力提供了空间，尽管这可能带来经济增长放缓的风险。&lt;/p&gt;
-&lt;p&gt;“11月就业报告应会让美联储继续聚焦通胀，”美国银行经济学家Shruti Mishra在报告中写道。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-亚洲市场分化
-
-&lt;p&gt;亚洲主要市场表现不一。韩国KOSPI指数大涨3.17%，日本两大股指同步走高，欧洲斯托克50指数期货基本持平，标普500指数期货变动不大。&lt;/p&gt;
-&lt;p&gt;企业动态方面，据知情人士透露，Meta Platforms正接近达成从Crux AI租用人工智能芯片的协议。Alphabet旗下谷歌计划在佐治亚州奥古斯塔附近投资170亿美元建设新的数据中心园区。CoreWeave在获得约为交易规模两倍的认购订单后，加快了其43亿美元贷款出售的截止期限。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻</title><link>https://wallstreetcn.com/articles/3787269</link><guid>dfd8d2a07b79167c33444e3fe6dee3249fba71468f8bea47dbffbd67fa62b645</guid><pubDate>Thu, 03 Dec 2026 08:03:07 GMT</pubDate><description>&lt;p&gt;科技巨头针对传统加密算法安全性的联合警告引发市场对加密资产风险的担忧，比特币价格持续下跌。马斯克在社交平台X上发文称，比特币在当前AI能力下“暂时”安全，但加密技术的升级已迫在眉睫。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 09:29:17 GMT</lastBuildDate><item><title>[华尔街见闻] “比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻</title><link>https://wallstreetcn.com/articles/3787269</link><guid>dfd8d2a07b79167c33444e3fe6dee3249fba71468f8bea47dbffbd67fa62b645</guid><pubDate>Thu, 03 Dec 2026 08:03:07 GMT</pubDate><description>&lt;p&gt;科技巨头针对传统加密算法安全性的联合警告引发市场对加密资产风险的担忧，比特币价格持续下跌。马斯克在社交平台X上发文称，比特币在当前AI能力下“暂时”安全，但加密技术的升级已迫在眉睫。&lt;/p&gt;
 &lt;p&gt;恐慌情绪源于OpenAI、苹果等八家科技公司发布的联合声明，呼吁尽快迁移至后量子密码学标准。Cloudflare首席执行官Matthew Prince明确警告，应假定所有使用RSA或椭圆曲线密码的系统均面临风险，而这正是比特币等加密资产签名算法的底层技术。&lt;/p&gt;
 &lt;p&gt;对此，马斯克公开转发旗下AI模型Grok的评估结论，强调目前的高端AI无法破解比特币，配文称&lt;strong&gt;比特币是安全的，但括号“暂时”，句尾还加了一个哭笑的表情&lt;/strong&gt;。美国国家网络总监办公室及国家安全局等官方机构则称，近期的AI技术进展并未对现有加密技术构成直接且广泛的威胁。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -86,7 +44,51 @@ AI涨势可持续性仍存疑
 &lt;p&gt;闪迪管理层还提到，KV cache有望成为新的需求增长点，到本十年末可能占AI数据中心闪存市场的约三分之一。相关测试显示，采用SSD的AI系统token吞吐量可达到纯易失性内存系统的约三倍，能耗降低约75%。&lt;/p&gt;
 &lt;p&gt;短期来看，美光将于12月17日公布财报，闪迪预计于2027年1月底或2月发布下一季度业绩。市场将重点关注其营收能否达到122亿至126亿美元的指引区间，以及长期供应协议规模能否继续扩大。&lt;/p&gt;
 &lt;p&gt;闪迪11月19日完成8拆1拆股，目前股价较拆股调整后的历史高点294.30美元低约71%，但年内仍上涨约162%。下一份财报将成为检验AI存储需求能否持续转化为业绩增长的重要节点。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V</title><link>https://wallstreetcn.com/articles/3787163</link><guid>8408c558ad52bf3e8807dab8725a2e3b2c9501538ba3de07a9a3b69e94dd3608</guid><pubDate>Wed, 02 Dec 2026 22:47:37 GMT</pubDate><description>&lt;p&gt;AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋再赴国会作证前，美股期指涨跌不一，AI安全恐慌蔓延，量子计算、网络安全盘前普涨，比特币大跌</title><link>https://wallstreetcn.com/articles/3787263</link><guid>9f85828d2a5b4cc86a0ce0ea8cb51692fc4a23768a07cbbf347872fb37fe6418</guid><pubDate>Thu, 03 Dec 2026 09:15:31 GMT</pubDate><description>&lt;p&gt;英伟达CEO黄仁勋将再次出席国会听证会，多项影响利率前景的关键经济数据也即将公布，市场观望情绪升温。&lt;/p&gt;
+&lt;p&gt;周四，美股盘前，明星科技股涨跌不一，存储芯片概念小幅上涨，SK海力士涨超2%，美光科技涨约1.5%，闪迪涨超1%；Anthropic涨超3%，英伟达跌0.81%。&lt;/p&gt;
+&lt;p&gt;美股量子计算概念股盘前走高，IonQ涨超9%，D-Wave Quantum涨超7%，IBM涨近4%。网络安全板块同步走强，Cloudflare涨近10%，派拓网络涨超7%，CrowdStrike涨超6%。加密货币概念股普遍承压，Strategy跌近10%，Circle跌超8%，Coinbase跌超7%。&lt;/p&gt;
+&lt;p&gt;消息面上，八大科技巨头联合发出警告，超级智能的发展正在冲击现有密码学体系，网络安全防御架构亟待重构。&lt;/p&gt;
+&lt;p&gt;欧股开盘集体上涨，MSCI亚太指数上涨1.2%，韩股收涨超3%，成为观察AI交易的关键风向标。日经225指数收盘上涨1.6%至61609.90点，东证指数上涨1.7%至3985.45点，科技股抛压暂告平息。&lt;/p&gt;
+&lt;p&gt;资金流向显示市场仍在权衡风险。美元对全部G10货币走强，美元现货指数微升0.1%；10年期美债收益率上升1个基点至5.07%。布伦特原油下跌0.8%至每桶94.55美元，投资者持续关注美国与伊朗在霍尔木兹海峡的冲突升级。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;美股量子计算概念股盘前走高，IonQ涨超9%，D-Wave Quantum涨超7%，IBM涨近4%。网络安全板块同步走强，Cloudflare涨近10%，派拓网络涨超7%，CrowdStrike涨超6%。加密货币概念股普遍承压，Strategy跌近10%，Circle跌超8%，Coinbase跌超7%。&lt;/li&gt;
+&lt;li&gt;欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时100指数涨0.07%，法国CAC40指数涨0.02%，德国DAX指数涨0.16%。&lt;/li&gt;
+&lt;li&gt;日经225指数收盘上涨1.6%，报61,609.90点。日本东证指数收盘上涨1.7%，报3,985.45点。韩国KOSPI指数收盘上涨3.17%，报5518.27点。&lt;/li&gt;
+&lt;li&gt;美元现货指数上涨0.1%&lt;/li&gt;
+&lt;li&gt;欧元下跌0.2%，报1.0819美元&lt;/li&gt;
+&lt;li&gt;美国10年期国债收益率上升1个基点至5.07%&lt;/li&gt;
+&lt;li&gt;日本10年期收益率上涨3.5个基点至2.755%&lt;/li&gt;
+&lt;li&gt;布伦特原油下跌0.8%至每桶94.55美元&lt;/li&gt;
+&lt;li&gt;现货黄金日内涨幅达0.5%，报3683.75美元/盎司。&lt;/li&gt;
+&lt;li&gt;比特币下跌3.6%至约57000美元，以太坊跌3.9%。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+
+AI涨势可持续性仍存疑
+
+&lt;p&gt;投资者对AI股反弹的持续性保持审慎，核心疑虑在于该领域的高额投入能否转化为足够的回报。这一不确定性为年底前的整体股市涨势蒙上阴影。市场同时聚焦周五公布的美国非农就业报告，这是美联储下周议息会议前的最后一份重要经济数据。&lt;/p&gt;
+&lt;p&gt;“AI交易的信号是混杂的，”Emmer Capital Partners Ltd.首席执行官Manishi Raychaudhuri表示，“局面非常微妙地平衡，很难为看多或谨慎的结论找到充分理由。下周的美联储决议及其表态是当前最关键的变量。”&lt;/p&gt;
+&lt;p&gt;Raychaudhuri指出，需求动能仍为多头提供逢低买入的理由，但美国出口审查带来的压力与偏高的估值，使反弹随时可能停摆。&lt;/p&gt;
+&lt;p&gt;彭博策略师Mark Cranfield则认为，投资者正得出这样的结论：英伟达与美国议员的听证会将继续产生负面新闻，但冲击不足以完全破坏市场寻找相对价值的努力，尤其是在出口数据强劲、预示大公司下季财报将表现亮眼的亚洲市场。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+英伟达听证会持续发酵
+
+&lt;p&gt;英伟达的华盛顿听证会成为压制芯片股情绪的主要来源。众议员Gregory Meeks在质询该公司总法律顾问Tim Teter后表示，议员们从其证词中获知了大量信息，并称公司没有真正的合规负责人。众议员Brian Mast称，Teter的闭门证词与黄仁勋就公司决策所作的表态存在矛盾。&lt;/p&gt;
+&lt;p&gt;“Jensen第一天的作证留下的问题远多于答案，无疑损害了他作为英伟达一切事务掌舵者与幕后主导者的形象，”IG首席市场分析师Chris Beauchamp表示。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+就业数据强化加息预期
+
+&lt;p&gt;ADP Research周三公布的数据显示，美国企业11月招聘步伐加快，表明劳动力市场保持韧性。招聘的强劲表现叠加持续的通胀压力，强化了市场对美联储在12月8日至9日会议上再度加息的预期。决策者已暗示，稳定的劳动力市场为他们继续收紧货币政策以遏制物价压力提供了空间，尽管这可能带来经济增长放缓的风险。&lt;/p&gt;
+&lt;p&gt;“11月就业报告应会让美联储继续聚焦通胀，”美国银行经济学家Shruti Mishra在报告中写道。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+亚洲市场分化
+
+&lt;p&gt;亚洲主要市场表现不一。韩国KOSPI指数大涨3.17%，日本两大股指同步走高，欧洲斯托克50指数期货基本持平，标普500指数期货变动不大。&lt;/p&gt;
+&lt;p&gt;企业动态方面，据知情人士透露，Meta Platforms正接近达成从Crux AI租用人工智能芯片的协议。Alphabet旗下谷歌计划在佐治亚州奥古斯塔附近投资170亿美元建设新的数据中心园区。CoreWeave在获得约为交易规模两倍的认购订单后，加快了其43亿美元贷款出售的截止期限。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V</title><link>https://wallstreetcn.com/articles/3787163</link><guid>8408c558ad52bf3e8807dab8725a2e3b2c9501538ba3de07a9a3b69e94dd3608</guid><pubDate>Wed, 02 Dec 2026 22:47:37 GMT</pubDate><description>&lt;p&gt;AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。&lt;/p&gt;
 &lt;p&gt;11月ADP私人就业温和增加，美债收益率曲线整体走势平稳，日内波动幅度仅4个基点，最终基本持平。美元指数微涨，油价盘中冲高后回落。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;12月2日，黄仁勋出席参议院公开听证前一天，前一日大涨的AI股票遭遇获利了结，资金流向波动较小的医疗、公用事业和必需消费行业。道指延续上涨，标普500和纳指小幅收低。&lt;/p&gt;
