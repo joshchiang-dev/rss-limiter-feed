@@ -1,5 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 07:59:14 GMT</lastBuildDate><item><title>[华尔街见闻] 黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V</title><link>https://wallstreetcn.com/articles/3787163</link><guid>8408c558ad52bf3e8807dab8725a2e3b2c9501538ba3de07a9a3b69e94dd3608</guid><pubDate>Wed, 02 Dec 2026 22:47:37 GMT</pubDate><description>&lt;p&gt;AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 08:29:15 GMT</lastBuildDate><item><title>[华尔街见闻] “比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻</title><link>https://wallstreetcn.com/articles/3787269</link><guid>dfd8d2a07b79167c33444e3fe6dee3249fba71468f8bea47dbffbd67fa62b645</guid><pubDate>Thu, 03 Dec 2026 08:03:07 GMT</pubDate><description>&lt;p&gt;科技巨头针对传统加密算法安全性的联合警告引发市场对加密资产风险的担忧，比特币价格持续下跌。马斯克在社交平台X上发文称，比特币在当前AI能力下“暂时”安全，但加密技术的升级已迫在眉睫。&lt;/p&gt;
+&lt;p&gt;恐慌情绪源于OpenAI、苹果等八家科技公司发布的联合声明，呼吁尽快迁移至后量子密码学标准。Cloudflare首席执行官Matthew Prince明确警告，应假定所有使用RSA或椭圆曲线密码的系统均面临风险，而这正是比特币等加密资产签名算法的底层技术。&lt;/p&gt;
+&lt;p&gt;对此，马斯克公开转发旗下AI模型Grok的评估结论，强调目前的高端AI无法破解比特币，配文称&lt;strong&gt;比特币是安全的，但括号“暂时”，句尾还加了一个哭笑的表情&lt;/strong&gt;。美国国家网络总监办公室及国家安全局等官方机构则称，近期的AI技术进展并未对现有加密技术构成直接且广泛的威胁。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;受该事件及市场避险情绪影响，比特币出现显著下挫，&lt;strong&gt;目前跌幅近6%，报5.64万美元&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;同时，利率期货市场数据显示，交易员再次开始定价美联储本月加息50个基点的小幅可能性，推动金融市场流动性预期收紧。此外，Trump Media引发的紧急贷款重组事件引发了潜在的抛售担忧，进一步压抑了加密市场的投资情绪。&lt;/p&gt;
+科技巨头拉响算法安全警报
+&lt;p&gt;12月2日中午，包括亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文在内的八家公司发布联合声明。该声明强烈支持美国政府的指引，敦促业界尽快改用美国国家标准与技术研究院（NIST）的后量子密码学（PQC）标准算法，并加速这一网络迁移过程。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;马斯克随后在社交平台X上发布了美国国家安全局（NSA）的相关新闻稿。他向公众发出警告，强调升级密码技术非常重要，旧的协议已经不再安全。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;针对旗下SpaceX未出现在联合声明名单中的疑问，马斯克解释称，&lt;strong&gt;因全天参与紧急事务会议，错过了将SpaceX列入签署方的请求。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+椭圆曲线密码面临风险评估
+&lt;p&gt;联合声明发布后，Cloudflare联合创始人兼首席执行官Matthew Prince在社交平台上就加密系统迁移的紧迫性进行了详细回应。他透露业界已获悉相关通报，并指出将加密系统迁移至后量子（或称后AI）标准是一件紧迫的大事。&lt;/p&gt;
+&lt;p&gt;当被问及哪些系统会受到影响时，Prince警告称，凡是使用RSA或椭圆曲线密码的系统都可以先假定面临风险。针对RSA 2048是否已被破解的直接提问，Prince没有明确证实，但表示“还有比这更糟的事”。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;安全风险主要集中在交易授权环节。比特币和标准的以太坊账户均使用基于相同椭圆曲线（secp256k1）的签名技术。对于加密货币持有者而言，如果这些签名在实际中被破解，风险在于攻击者可以在未经所有者许可的情况下授权发起新交易。Prince表示，Cloudflare将在次日早晨发布公司目前的状况、计划和具体时间表。&lt;/p&gt;
+马斯克：你的比特币是安全的（暂时）
+&lt;p&gt;面对市场对算法被攻破的猜疑，美国官方机构与科技界代表相继发声以稳定预期。美国国家网络总监办公室、国家安全局和网络安全与基础设施安全局在评估中指出，AI公司报告了影响部分现有加密技术的发现。这些机构敦促加快系统升级，但澄清近期的AI进展并未对相关密码学构成直接且广泛的威胁。&lt;/p&gt;
+&lt;p&gt;12月3日，马斯克在X上转发了Grok关于比特币安全性的回答。马斯克在X上转发Grok关于比特币安全性的回答，并配文称“比特币是安全的（暂时）”。&lt;/p&gt;
+&lt;p&gt;针对普通投资者的担忧，Prince建议无需恐慌性地将资金全部兑换为现金，他认为传统银行系统将安然无恙。此外，Prince澄清，此次通报与上周末关于Anthropic格密码理论突破的论文炒作是两件完全分开的事情，两份公告在时机上的重合导致了外界的混淆。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V</title><link>https://wallstreetcn.com/articles/3787163</link><guid>8408c558ad52bf3e8807dab8725a2e3b2c9501538ba3de07a9a3b69e94dd3608</guid><pubDate>Wed, 02 Dec 2026 22:47:37 GMT</pubDate><description>&lt;p&gt;AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。&lt;/p&gt;
 &lt;p&gt;11月ADP私人就业温和增加，美债收益率曲线整体走势平稳，日内波动幅度仅4个基点，最终基本持平。美元指数微涨，油价盘中冲高后回落。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;12月2日，黄仁勋出席参议院公开听证前一天，前一日大涨的AI股票遭遇获利了结，资金流向波动较小的医疗、公用事业和必需消费行业。道指延续上涨，标普500和纳指小幅收低。&lt;/p&gt;
@@ -55,51 +78,6 @@ AI交易降温，英伟达与芯片股集体回落
 &lt;p&gt;现货黄金在纽约定盘时报3665.98美元/盎司，日内一度跌至3570美元下方后反转，重新站上3600美元，涨幅约1.5%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;比特币报59699.98美元，跌破6万美元，比特币与科技股当天同向走弱。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指午后震荡下跌，量子技术异动，化工爆发，GPU调整，恒指、恒科指齐跌1%，生物医药拉升</title><link>https://wallstreetcn.com/articles/3787246</link><guid>0bf588c396ecede02c6867cbcf1f7f4b98c3894404541b07337761ca84b67f39</guid><pubDate>Thu, 03 Dec 2026 05:15:16 GMT</pubDate><description>&lt;p&gt;12月3日，A股午后震荡下跌，沪指、创业板先后转跌，量子科技概念股拉升，科大国创20CM涨停，化工、民爆板块集体爆发，江南化工等多股涨停，此前国务院国资委发布公告，组建中国特种化工集团有限公司。此外，网络安全、AI安全概念股再度爆发，生物科技、贵金属等板块走强。GPU、稀土等概念股调整。&lt;/p&gt;
-&lt;p&gt;港股午后跌幅加剧，恒指、恒科指双双下跌1%，恒生生物科技指数逆势活跃，康方生物涨8%。权重科网股多数下跌，腾讯、美团、阿里等承压，芯片半导体、光模块等科技股活跃，AI大模型股MINIMAX一度涨超6%。债市方面，国债期货震荡分化。商品方面，国内商品期货多数走高。核心市场走势：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.24%，深成指涨0.01%，创业板指跌0.37%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌0.99%，恒科指跌1.04%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货多数上涨，截至发稿，30年期主力合约涨0.25%，10年期主力合约涨0.02%，5年期主力合约持平，2年期主力合约跌0.02%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数上涨，截至发稿，贵金属涨幅居前，钯涨9.03%；新能源材料全部上涨，碳酸锂涨4.24%；基本金属涨跌参半，锡涨2.74%；化工品多数上涨，聚乙烯涨1.96%；非金属建材涨跌参半，玻璃涨1.37%；农副产品多数上涨，鸡蛋涨0.61%；油脂油料多数上涨，豆一涨0.51%；航运期货全部上涨，集运指数(欧线)涨0.25%；能源品跌幅居前，燃油跌2.55%；黑色系多数下跌，不锈钢跌0.86%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;13:10&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、Anthropic等八大科技巨头联合声明称“超级智能正在动摇现有密码学，全网防御必须立刻重构”&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;12:02&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;盘面上，大型科网股集体下跌大市有一定承压，其中，美团、小米、百度跌超2%，京东、腾讯、阿里巴巴皆跌超1%；前期活跃的内银股全线回调，大市进一步受压。另外，海外映射叠加低估值，生物科技股集体上涨，存储概念股、黄金股、锂电股齐涨。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;11:54&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;盘面上，个股涨多跌少，沪深京三市超4100股飘红，上午半天成交1.05万亿。沪深两市半日成交额1.03万亿，较上个交易日缩量600多亿。板块方面，新央企特种化工集团组建激发题材炒作，国企改革、化工板块上演涨停秀，中船特气、昆船智能领跑。网络安全持续高温，光刻机、基本金属、锂电池板块走强。GPU、物理AI板块休整。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;具体来看，化工、民爆板块集体爆发，江南化工、长华化学、北化股份、保利联合等多股涨停。电子特气概念拉升，中船特气、凯美特气、和远气体等涨停。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;国务院国资委当日发布公告，经国务院批准，组建中国特种化工集团有限公司，由国资委代表国务院履行出资人职责，列入履行出资人职责企业名单。同日更新的央企名录显示，监管央企由100家增至101家，中国特种化工集团位列第10位。&lt;/p&gt;
-&lt;p&gt;华为算力概念延续涨势，常山北明5连板，神州信息、荣联科技、直真科技等涨停。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;算力硬件：寒武纪跌4.31%，新易盛跌2.31%，工业富联跌1.55%，中际旭创跌1.10%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;隔夜美股费城半导体指数跌2.59%，英伟达跌3%，应用材料跌4.15%、英特尔跌3.26%；存储芯片标的同时承压，闪迪、西部数据跌超4%，SK海力士、美光跌逾2%。&lt;/p&gt;
-&lt;p&gt;富时罗素12月2日公布季度审核结果，富时中国A50指数剔除兆易创新、澜起科技、生益科技、阳光电源、东山精密、天孚通信、胜宏科技、潍柴动力，纳入江苏银行、宁波银行、中国广核、华能水电、牧原股份、平安银行、迈瑞医疗、万华化学，12月18日收盘后生效。&lt;/p&gt;
-&lt;p&gt;稀土、GPU等概念股调整：摩尔线程跌超5%。盛和资源跌超3%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;09:47&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;网络安全板块持续升温，资金加持之下个股弹性更强。格尔软件等多股涨停，三六零、盛邦安全、亚信集团、奇安信-U等集体大涨。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;GPU概念股陷入调整，摩尔线程跌超5%，寒武纪、沐曦股份、中芯国际、海光信息等纷纷下跌。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;09:26&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;上证指数低开0.27%，创业板指跌0.8%。江南化工、北化股份双双涨停，中船特气、中巨芯-U大涨。半导体、互联网板块调整。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;香港恒生指数上涨0.13%，恒生科技指数上涨0.16%。携程、哔哩哔哩、天数智芯、MINIMAX涨超1%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争</title><link>https://wallstreetcn.com/articles/3787241</link><guid>0c69b608e09d9d5e1196f4397e2bd7cf72a232790f187fa9f2ba431340b22cee</guid><pubDate>Thu, 03 Dec 2026 03:59:11 GMT</pubDate><description>&lt;p&gt;当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。&lt;/p&gt;
 &lt;p&gt;追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出，&lt;strong&gt;随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与平台的全栈布局，巩固其在公共云与AI基建领域的支出份额。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;资本市场对此反应积极。&lt;strong&gt;花旗与摩根大通在会后分别重申对亚马逊的“买入”与“增持”评级，两家投行均预计AWS营收增速将在2027年突破40%。&lt;/strong&gt;&lt;/p&gt;
@@ -156,7 +134,52 @@ AI交易降温，英伟达与芯片股集体回落
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻</title><link>https://wallstreetcn.com/articles/3787223</link><guid>0c4fc36325b825f0a4b2eadc16b31f127c2def55893348c715b80bb30c5c6c87</guid><pubDate>Wed, 02 Dec 2026 22:11:35 GMT</pubDate><description>&lt;p&gt;AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指午后震荡下跌，量子技术异动，化工爆发，GPU调整，恒指、恒科指齐跌1%，生物医药拉升</title><link>https://wallstreetcn.com/articles/3787246</link><guid>0bf588c396ecede02c6867cbcf1f7f4b98c3894404541b07337761ca84b67f39</guid><pubDate>Thu, 03 Dec 2026 05:15:16 GMT</pubDate><description>&lt;p&gt;12月3日，A股午后震荡下跌，沪指、创业板先后转跌，量子科技概念股拉升，科大国创20CM涨停，化工、民爆板块集体爆发，江南化工等多股涨停，此前国务院国资委发布公告，组建中国特种化工集团有限公司。此外，网络安全、AI安全概念股再度爆发，生物科技、贵金属等板块走强。GPU、稀土等概念股调整。&lt;/p&gt;
+&lt;p&gt;港股午后跌幅加剧，恒指、恒科指双双下跌1%，恒生生物科技指数逆势活跃，康方生物涨8%。权重科网股多数下跌，腾讯、美团、阿里等承压，芯片半导体、光模块等科技股活跃，AI大模型股MINIMAX一度涨超6%。债市方面，国债期货震荡分化。商品方面，国内商品期货多数走高。核心市场走势：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.24%，深成指涨0.01%，创业板指跌0.37%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌0.99%，恒科指跌1.04%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货多数上涨，截至发稿，30年期主力合约涨0.25%，10年期主力合约涨0.02%，5年期主力合约持平，2年期主力合约跌0.02%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数上涨，截至发稿，贵金属涨幅居前，钯涨9.03%；新能源材料全部上涨，碳酸锂涨4.24%；基本金属涨跌参半，锡涨2.74%；化工品多数上涨，聚乙烯涨1.96%；非金属建材涨跌参半，玻璃涨1.37%；农副产品多数上涨，鸡蛋涨0.61%；油脂油料多数上涨，豆一涨0.51%；航运期货全部上涨，集运指数(欧线)涨0.25%；能源品跌幅居前，燃油跌2.55%；黑色系多数下跌，不锈钢跌0.86%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;13:10&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、Anthropic等八大科技巨头联合声明称“超级智能正在动摇现有密码学，全网防御必须立刻重构”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;12:02&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;盘面上，大型科网股集体下跌大市有一定承压，其中，美团、小米、百度跌超2%，京东、腾讯、阿里巴巴皆跌超1%；前期活跃的内银股全线回调，大市进一步受压。另外，海外映射叠加低估值，生物科技股集体上涨，存储概念股、黄金股、锂电股齐涨。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;11:54&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;盘面上，个股涨多跌少，沪深京三市超4100股飘红，上午半天成交1.05万亿。沪深两市半日成交额1.03万亿，较上个交易日缩量600多亿。板块方面，新央企特种化工集团组建激发题材炒作，国企改革、化工板块上演涨停秀，中船特气、昆船智能领跑。网络安全持续高温，光刻机、基本金属、锂电池板块走强。GPU、物理AI板块休整。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;具体来看，化工、民爆板块集体爆发，江南化工、长华化学、北化股份、保利联合等多股涨停。电子特气概念拉升，中船特气、凯美特气、和远气体等涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;国务院国资委当日发布公告，经国务院批准，组建中国特种化工集团有限公司，由国资委代表国务院履行出资人职责，列入履行出资人职责企业名单。同日更新的央企名录显示，监管央企由100家增至101家，中国特种化工集团位列第10位。&lt;/p&gt;
+&lt;p&gt;华为算力概念延续涨势，常山北明5连板，神州信息、荣联科技、直真科技等涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;算力硬件：寒武纪跌4.31%，新易盛跌2.31%，工业富联跌1.55%，中际旭创跌1.10%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;隔夜美股费城半导体指数跌2.59%，英伟达跌3%，应用材料跌4.15%、英特尔跌3.26%；存储芯片标的同时承压，闪迪、西部数据跌超4%，SK海力士、美光跌逾2%。&lt;/p&gt;
+&lt;p&gt;富时罗素12月2日公布季度审核结果，富时中国A50指数剔除兆易创新、澜起科技、生益科技、阳光电源、东山精密、天孚通信、胜宏科技、潍柴动力，纳入江苏银行、宁波银行、中国广核、华能水电、牧原股份、平安银行、迈瑞医疗、万华化学，12月18日收盘后生效。&lt;/p&gt;
+&lt;p&gt;稀土、GPU等概念股调整：摩尔线程跌超5%。盛和资源跌超3%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:47&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;网络安全板块持续升温，资金加持之下个股弹性更强。格尔软件等多股涨停，三六零、盛邦安全、亚信集团、奇安信-U等集体大涨。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;GPU概念股陷入调整，摩尔线程跌超5%，寒武纪、沐曦股份、中芯国际、海光信息等纷纷下跌。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:26&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;上证指数低开0.27%，创业板指跌0.8%。江南化工、北化股份双双涨停，中船特气、中巨芯-U大涨。半导体、互联网板块调整。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;香港恒生指数上涨0.13%，恒生科技指数上涨0.16%。携程、哔哩哔哩、天数智芯、MINIMAX涨超1%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻</title><link>https://wallstreetcn.com/articles/3787223</link><guid>0c4fc36325b825f0a4b2eadc16b31f127c2def55893348c715b80bb30c5c6c87</guid><pubDate>Wed, 02 Dec 2026 22:11:35 GMT</pubDate><description>&lt;p&gt;AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。&lt;/p&gt;
 &lt;p&gt;当地时间12月2日，&lt;strong&gt;Snowflake公布2027财年第三季度业绩，总营收同比增长43%至17.4亿美元，超过市场预期的16.5亿美元；产品收入同比增长45%至16.82亿美元，连续第四个季度加速增长&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;不过，AI业务扩张也带来了成本压力。公司第三季度调整后每股收益为0.57美元，低于分析师预期的0.60美元；调整后产品毛利率从上年同期的76%降至72.6%。&lt;/strong&gt;AI工作负载带来的收入增长尚未同步转化为利润率改善，成为本季度财报的一大隐忧。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -199,7 +222,26 @@ RPO增速放缓，AI成本挤压毛利率
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;不过，目前这些评价均来自用户自行发布的测试反馈，相关基准测试的具体方法、提示词设置和评判标准尚未公开，缺乏独立验证。不同模型在特定任务中的表现，也不能直接代表其综合能力排名。&lt;/p&gt;
 &lt;p&gt;对于MiniMax而言，如果M4确实在3D生成、代码执行和复杂任务处理方面实现突破，将有助于强化其在多模态模型领域的技术竞争力。与此同时，模型能否稳定完成复杂任务、能否被开发者广泛采用，以及相关能力能否转化为商业收入，仍是决定其长期价值的重要因素。&lt;/p&gt;
-&lt;p&gt;目前，MiniMax尚未就M4作出正式说明。模型参数规模、发布时间、开放权重安排及商业化路径等关键信息仍未披露。&lt;strong&gt;市场对新模型的期待已经反映在股价之中，但其实际技术水平和商业价值，最终仍需等待官方发布及更广泛的测试结果检验。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速，光通信走向分化</title><link>https://wallstreetcn.com/articles/3787260</link><guid>aecaf188c690cb0a1adacb707f8c468df584a94f74575134491467f79a7f2146</guid><pubDate>Thu, 03 Dec 2026 07:12:34 GMT</pubDate><description>&lt;p&gt;野村在最新发布的科技行业研究报告中判断，全球AI数据中心（AIDC）投资周期尚未结束，但焦点已从供给侧短缺转向需求可持续性；中国AI云投资依然不足，而“国产替代”主题有望加速。&lt;/p&gt;
+&lt;p&gt;目前，MiniMax尚未就M4作出正式说明。模型参数规模、发布时间、开放权重安排及商业化路径等关键信息仍未披露。&lt;strong&gt;市场对新模型的期待已经反映在股价之中，但其实际技术水平和商业价值，最终仍需等待官方发布及更广泛的测试结果检验。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫</title><link>https://wallstreetcn.com/articles/3787218</link><guid>f018f200d2927368eb4e80dab35ceac9106f248113ef80fed99128722d716541</guid><pubDate>Wed, 02 Dec 2026 20:57:29 GMT</pubDate><description>&lt;p&gt;一艘装载俄罗斯柴油的油轮在纽约以东国际水域徘徊数周后，突然加速驶离美国海岸。这标志着特朗普试图借助俄罗斯炼油能力为美国市场补充燃料的努力，仍未让任何一桶俄柴油进入美国。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这艘马耳他籍油轮“Agioi Fanendes”号10月底装载近30万桶柴油离开俄罗斯芬兰湾港口时，曾申报的目的地为纽约。但据Vortexa Ltd.数据，数周后该船似乎放弃了这一目的地，转而漂在大西洋一侧距美国东海岸约一天航程的开放海域。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;据彭博汇编的船舶追踪数据，周二该船加速到约11节的巡航速度，而在整整一个月里，它的航速很少超过4节。目前该船朝东南方向航行，与美国海岸越来越远，申报目的地改为“等候指令”，表明船员正等待进一步安排。&lt;/p&gt;
+&lt;p&gt;据彭博基于Vortexa数据整理的信息，当前没有装载俄罗斯燃料的船只预计在美国卸货。&lt;/p&gt;
+豁免能否压过禁止进口俄罗斯燃料的法律？买方仍存顾虑
+&lt;p&gt;&lt;strong&gt;特朗普与普京达成协议，希望以俄罗斯柴油缓解燃料市场的供应紧张，但这项安排已经未能落实。&lt;/strong&gt;美国炼厂及其他潜在买家对这些货物避而远之。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;买方的核心顾虑在于：美方签发的制裁豁免能否压过2022年禁止进口俄罗斯石油和燃料的法律。&lt;/strong&gt;这一法律层面的不确定性，让交易商不愿承担合规风险，即使货源价格具有吸引力。&lt;/p&gt;
+&lt;p&gt;部分俄罗斯柴油货物转而流向巴西市场，相关船货预计本周在巴西卸货。这表明俄方柴油出口并未中断，只是目的地从美国转向了愿意接货的其他买家。&lt;/p&gt;
+&lt;p&gt;对美国而言，协议的经济意义正在减弱。原本设想通过进口俄柴油增加供应的路径，实际上没有为美国市场带来任何增量。&lt;/p&gt;
+&lt;strong&gt;美国柴油价格已从高位回落&lt;/strong&gt;
+&lt;p&gt;美国柴油价格已从9月的纪录高位回落。据AAA数据，零售柴油价格目前在每加仑5.60美元附近。&lt;/p&gt;
+&lt;p&gt;据Nymex数据，周三美国柴油期货报每加仑3.76美元，变动不大。9月中旬曾触及5.26美元的高点，此后随着更多供应从中东运出，价格逐步下行。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;炼油利润同样收窄。截至周二，柴油裂解价差约为每桶71美元，低于9月超过118美元的历史高位。&lt;/strong&gt;利润率的回落反映出供应紧张状况有所缓解，但也意味着此前吸引俄方货源的价格窗口正在关闭。&lt;/p&gt;
+市场影响
+&lt;p&gt;对投资者而言，这一事件传递出两点信号：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;其一，地缘政治层面的协议并不足以改变实际贸易流向，制裁法律框架和买方的合规判断仍是决定性因素。&lt;/li&gt;
+&lt;li&gt;其二，美国柴油市场的紧张程度已明显下降，期货价格和炼油利润同步回落，短期内由供应短缺推动的价格上行动能减弱。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;后续的关键变量在于：美国方面能否就制裁豁免与2022年进口禁令的法律冲突给出明确指引，以及俄罗斯柴油能否在巴西等替代市场找到稳定出路。在此之前，美俄燃料协议的实际效果仍停留在纸面。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速，光通信走向分化</title><link>https://wallstreetcn.com/articles/3787260</link><guid>aecaf188c690cb0a1adacb707f8c468df584a94f74575134491467f79a7f2146</guid><pubDate>Thu, 03 Dec 2026 07:12:34 GMT</pubDate><description>&lt;p&gt;野村在最新发布的科技行业研究报告中判断，全球AI数据中心（AIDC）投资周期尚未结束，但焦点已从供给侧短缺转向需求可持续性；中国AI云投资依然不足，而“国产替代”主题有望加速。&lt;/p&gt;
 &lt;p&gt;据追风交易台消息，野村Bing Duan团队维持对全球AI供应链的乐观立场，首选中际旭创、生益科技、深南电路与金蝶，均给予“买入”评级。该行认为，&lt;strong&gt;光模块与NPO/CPO方案、覆铜板（CCL）与PCB龙头，以及AI赋能的商业软件供应商，在未来数个季度具备较强盈利可见度。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;在中国市场，野村测算头部云服务商与电信运营商2026年、2027年资本开支分别为9817亿元和11068亿元，但中国AI云市场仍处于“投资不足”状态。该行同时预计，中国的开源大模型生态与国产AI芯片升级，将成为加速AI支出的潜在动力。&lt;/p&gt;
 &lt;p&gt;光通信产业链则呈现明显分化：800G/1.6T可插拔光模块仍是主流，NPO/CPO加速渗透；但在磷化铟（InP）衬底与光纤环节，中国新进入者积极扩产，未来两年存在供过于求风险。&lt;/p&gt;
@@ -244,26 +286,7 @@ CCL/PCB/IC载板：供应缺口与涨价延续，载板受益国产化
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 阿里刘伟光：AI转型当中，没有Coding都是假转型、都是皮毛</title><link>https://wallstreetcn.com/articles/3787267</link><guid>bce7ae6403cf7efe7ff677fd968a026f6798e44b21e62d0a269be482c4d17b5a</guid><pubDate>Thu, 03 Dec 2026 07:20:15 GMT</pubDate><description>&lt;p&gt;2026年初，一件意料之外的事震动了阿里云内部。&lt;/p&gt; &lt;p&gt;当时，早期 “龙虾”类工具刚冒头，几家模型公司连夜抢进度。结果有一天晚上，一家客户的Agent在无人干预的情况下，自己登录阿里云，一夜之间开了20万核，相当于2000台高性能服务器。&lt;/p&gt; &lt;p&gt;放在过去，在云上规划Region、挑规格、拉起2000台服务器，是熟练云工程师的高门槛技术活。但那次，全过程由Agent自己跑完。&lt;/p&gt; &lt;p&gt;12月2日，在上海“码上2027”大会间隙，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光复盘起这件事时，仍充满紧迫感。在他看来，随着AI Coding和Agent能力提升，越来越多的应用将由AI参与开发，云也需要从服务人的操作，进一步适配Agent对资源的调用和管理。这不是只换一个使用界面，而是企业级应用架构需要作出的调整。&lt;/p&gt; &lt;strong&gt;戳破“&lt;/strong&gt;&lt;strong&gt;效率幻觉”&lt;/strong&gt;&lt;strong&gt;：&lt;/strong&gt; &lt;strong&gt;个人提效如何变成团队产出&lt;/strong&gt; &lt;p&gt;过去一年，AI Coding成了最热的技术共识，代码生成速度甚至快到让部分产品实现了“每天发新版”。但刘伟光跑了近200家企业客户后发现不少企业仍把AI作为创新尝试，尚未将其充分融入核心业务与生产流程。。&lt;/p&gt; &lt;p&gt;在他看来，模型能力还在持续提升，而企业落地的一大障碍，是缺少把技术能力与业务产出连接起来的衡量标准。&lt;/p&gt; &lt;p&gt;阿里内部也踩过坑：一个30人的研发团队用上AI Coding后，单人工作效率提升了80%，但拉通看整个团队的产出，只涨了10%。原因很现实，一是在原有考核下，员工一小时干完八小时的活，剩下时间并没有转化为增量产出；二是企业的审核、校验、PM排期依然是老一套“人在环里干活”的流程，代码写得再快，全堵在人工节点上。&lt;/p&gt; &lt;p&gt;类似问题也出现在一些客户的探索中。他举例说，如果只是增加Token预算、鼓励个人各自尝试，却缺少团队目标与统一管理，投入增加未必能带来整体效率的提升。原因是缺乏AI管理，没有度量衡，最后造成的结果就是“每个人很爽，公司不爽”&lt;/p&gt; &lt;p&gt;在刘伟光看来，企业拥抱AI最大的窗户纸，就是缺乏业务“度量衡”。技术团队讲参数、讲工具，CEO只关心30个人能不能干出三倍的产出。&lt;/p&gt; &lt;p&gt;今年6月，牧原股份和阿里云达成合作。作为传统畜牧业龙头，牧原跳过写代码、做客服这类外围项目，直接死磕经营里最致命的指标：猪的死亡率。通过猪舍摄像头结合垂直模型训练，提前预判生病猪只，同时给兽医配上基于历史病例的养猪助手，每少死一头猪，省下的都是真金白银。&lt;/p&gt; &lt;p&gt;所以，刘伟光强调，AI Coding是让企业员工感受到AI能力、推动AI融入日常工作的重要路径。&lt;/p&gt; &lt;p&gt;他的逻辑很直白：如果一家企业只用知识库问答，明天停掉也能退回老路。关注点应该变成AI能否成为企业自身的能力，而不是附加在原有系统之外的工具。AI Coding的价值也不应只由工程师感知，市场、行政等业务岗位同样可以利用这些工具提升工作能力；要让个人的尝试走向企业级应用，还需要统一目标、标准、工具和管理。&lt;/p&gt; &lt;strong&gt;AI Coding&lt;/strong&gt;&lt;strong&gt;的下一步：从写代码到交付应用&lt;/strong&gt; &lt;p&gt;2027年，在刘伟光看来，将是AI Coding从个人尝试走向企业规模化应用的重要一年。他将2026年视为Agent发展的起点，认为随着模型能力与工程化能力同步提升，更多企业会进入AI Coding时代，变化也将不再局限于代码生成速度。&lt;/p&gt; &lt;p&gt;他并不认为软件行业会因此消失，而是软件的开发方式和迭代节奏会改变。编程门槛降低后，参与者也不再只有工程师，熟悉业务的员工可以借助AI工具构建应用、改进工作流程。但一个人做出小工具，与让它进入生产环境、供更多人使用，仍是两件事。&lt;/p&gt; &lt;p&gt;这种变化，也体现在阿里云此次的产品发布中。据阿里云介绍，此次“码上2027”大会上的AgentCore升级及AutoWonder等研发平台发布，主要针对开发到交付过程中的等待与返工，尝试将需求、Agent与工单系统、代码仓库、测试和发布流水线衔接起来。AI Coding的下一步，不只是生成代码，而是让代码经过验证，成为可以持续交付的应用。&lt;/p&gt; &lt;p&gt;再往前一步，当企业里的Agent越来越多，问题也会从单个工具好不好用，转向多个Agent如何协同。刘伟光预期，2027年围绕Agent的工具会进一步形成生态。不同Agent要连接业务系统、复用企业知识，也要在同一套流程中衔接任务，这对底层工程体系提出了新的要求。&lt;/p&gt; &lt;p&gt;他所说的Agent Infra，正是承接这些需求的一层基础设施：在计算、存储、网络与模型能力之上，提供编排、工具调用、记忆、上下文、沙箱和可观测等能力，支撑Agent进入企业环境。在他的判断中，这些工程化能力会逐步成为云的标准能力，让企业不必从头搭建每个环节，而能把更多精力放在业务应用上。&lt;/p&gt; &lt;strong&gt;从&lt;/strong&gt;&lt;strong&gt;MaaS&lt;/strong&gt;&lt;strong&gt;到&lt;/strong&gt;&lt;strong&gt;Agent&lt;/strong&gt;&lt;strong&gt;，&lt;/strong&gt;&lt;strong&gt;AI&lt;/strong&gt;&lt;strong&gt;如何带动云的新增需求？&lt;/strong&gt; &lt;p&gt;当AI Coding从写代码延伸到应用交付，企业在云上需要的不只是模型，也包括部署和运行Agent的能力。2026年对阿里云来说，是AI算力真正变成规模收入的一年。&lt;/p&gt; &lt;p&gt;据公开资料：今年阿里云的MaaS（模型即服务）收入已经做到几百亿规模。在大语言模型（LLM）MaaS市场上，阿里云的市占率早已超过一半。此次采访中，刘伟光表示，模型服务、训练推理与Agent部署正在共同带动云的新增需求。&lt;/p&gt; &lt;p&gt;阿里云能甩开身位，靠的是把自己定位成“SOTA模型超级市场”，不做“模型专卖店”：希望让客户拥有更多模型选择，并以底层算力和工程化能力支撑模型的使用。&lt;/p&gt; &lt;p&gt; 过去按卡收费，现在按Token收费，云厂商的利润率（Margin）来自工程优化：同一张卡，这个月跑出10万Token，下个月优化到11万Token，利润就出来了。&lt;/p&gt; &lt;p&gt;与此同时，AI把传统云业务重新拽回了高速通道。今年阿里云的IaaS、PaaS、大数据、存储和网络全线起飞，增速几乎回到了2018年以前的水平。每一个部署在云上的Agent，都要自动开沙箱、配存储、做数据打标，聚沙成塔之下，直接激活了云原生容器和PaaS层。&lt;/p&gt; &lt;p&gt; &lt;/p&gt; &lt;p&gt;对于2027年，刘伟光划出了四个确定的增量盘子：&lt;/p&gt; &lt;p&gt;&lt;strong&gt;1&lt;/strong&gt;&lt;strong&gt;、国产化算力成主角&lt;/strong&gt;：明年国产算力将从配角变成主角，在供给吃紧的背景下挑大梁。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;2&lt;/strong&gt;&lt;strong&gt;、&lt;/strong&gt;&lt;strong&gt;Agent&lt;/strong&gt;&lt;strong&gt;收入追平&lt;/strong&gt;&lt;strong&gt;MaaS&lt;/strong&gt;&lt;strong&gt;收入&lt;/strong&gt;：今年Agent本身产生的收入几乎可以忽略不计，明年很可能直接干到今年MaaS（几百亿）的量级。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;3&lt;/strong&gt;&lt;strong&gt;、海外业务狂飙&lt;/strong&gt;：海外业务增速已超过100%。滴滴、顺丰、安克创新、货拉拉的海外业务都已接上阿里云。雅诗兰黛、蔻驰、达能等外企也把中国区业务迁到了阿里云上。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;4&lt;/strong&gt;&lt;strong&gt;、硬件涨价倒逼迁云&lt;/strong&gt;：今年硬件成本的上升，让部分自建基础设施的企业重新评估公共云的成本与效率。这也是AI影响云市场的一条间接路径&lt;/p&gt; &lt;p&gt;对云厂商来说，模型调用和Agent部署带来新的需求；对企业而言，更直接的问题是，这些投入能不能变成业务产出。年初那个自行开通云资源的Agent，让刘伟光看到云的使用方式正在变化。在他的判断中，2027年的看点，不只是AI能写出多少代码，更在于企业能否把这些代码交付成可用的应用，并借助Agent Infra让多个Agent在业务流程中协同。到那时，衡量AI Coding的就不只是个人写代码的速度，而是团队能交付什么。&lt;a&gt;&lt;/a&gt;&lt;/p&gt;  &lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫</title><link>https://wallstreetcn.com/articles/3787218</link><guid>f018f200d2927368eb4e80dab35ceac9106f248113ef80fed99128722d716541</guid><pubDate>Wed, 02 Dec 2026 20:57:29 GMT</pubDate><description>&lt;p&gt;一艘装载俄罗斯柴油的油轮在纽约以东国际水域徘徊数周后，突然加速驶离美国海岸。这标志着特朗普试图借助俄罗斯炼油能力为美国市场补充燃料的努力，仍未让任何一桶俄柴油进入美国。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这艘马耳他籍油轮“Agioi Fanendes”号10月底装载近30万桶柴油离开俄罗斯芬兰湾港口时，曾申报的目的地为纽约。但据Vortexa Ltd.数据，数周后该船似乎放弃了这一目的地，转而漂在大西洋一侧距美国东海岸约一天航程的开放海域。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;据彭博汇编的船舶追踪数据，周二该船加速到约11节的巡航速度，而在整整一个月里，它的航速很少超过4节。目前该船朝东南方向航行，与美国海岸越来越远，申报目的地改为“等候指令”，表明船员正等待进一步安排。&lt;/p&gt;
-&lt;p&gt;据彭博基于Vortexa数据整理的信息，当前没有装载俄罗斯燃料的船只预计在美国卸货。&lt;/p&gt;
-豁免能否压过禁止进口俄罗斯燃料的法律？买方仍存顾虑
-&lt;p&gt;&lt;strong&gt;特朗普与普京达成协议，希望以俄罗斯柴油缓解燃料市场的供应紧张，但这项安排已经未能落实。&lt;/strong&gt;美国炼厂及其他潜在买家对这些货物避而远之。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;买方的核心顾虑在于：美方签发的制裁豁免能否压过2022年禁止进口俄罗斯石油和燃料的法律。&lt;/strong&gt;这一法律层面的不确定性，让交易商不愿承担合规风险，即使货源价格具有吸引力。&lt;/p&gt;
-&lt;p&gt;部分俄罗斯柴油货物转而流向巴西市场，相关船货预计本周在巴西卸货。这表明俄方柴油出口并未中断，只是目的地从美国转向了愿意接货的其他买家。&lt;/p&gt;
-&lt;p&gt;对美国而言，协议的经济意义正在减弱。原本设想通过进口俄柴油增加供应的路径，实际上没有为美国市场带来任何增量。&lt;/p&gt;
-&lt;strong&gt;美国柴油价格已从高位回落&lt;/strong&gt;
-&lt;p&gt;美国柴油价格已从9月的纪录高位回落。据AAA数据，零售柴油价格目前在每加仑5.60美元附近。&lt;/p&gt;
-&lt;p&gt;据Nymex数据，周三美国柴油期货报每加仑3.76美元，变动不大。9月中旬曾触及5.26美元的高点，此后随着更多供应从中东运出，价格逐步下行。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;炼油利润同样收窄。截至周二，柴油裂解价差约为每桶71美元，低于9月超过118美元的历史高位。&lt;/strong&gt;利润率的回落反映出供应紧张状况有所缓解，但也意味着此前吸引俄方货源的价格窗口正在关闭。&lt;/p&gt;
-市场影响
-&lt;p&gt;对投资者而言，这一事件传递出两点信号：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;其一，地缘政治层面的协议并不足以改变实际贸易流向，制裁法律框架和买方的合规判断仍是决定性因素。&lt;/li&gt;
-&lt;li&gt;其二，美国柴油市场的紧张程度已明显下降，期货价格和炼油利润同步回落，短期内由供应短缺推动的价格上行动能减弱。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;后续的关键变量在于：美国方面能否就制裁豁免与2022年进口禁令的法律冲突给出明确指引，以及俄罗斯柴油能否在巴西等替代市场找到稳定出路。在此之前，美俄燃料协议的实际效果仍停留在纸面。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻</title><link>https://wallstreetcn.com/articles/3787226</link><guid>26dfd93f5c5d2a83f9c887f7d0cef5b2417d21f3286bfcc0f8b350e6bc4446f1</guid><pubDate>Wed, 02 Dec 2026 22:00:37 GMT</pubDate><description>&lt;p&gt;企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻</title><link>https://wallstreetcn.com/articles/3787226</link><guid>26dfd93f5c5d2a83f9c887f7d0cef5b2417d21f3286bfcc0f8b350e6bc4446f1</guid><pubDate>Wed, 02 Dec 2026 22:00:37 GMT</pubDate><description>&lt;p&gt;企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。&lt;/p&gt;
 &lt;p&gt;但从同比看，公司仍处在明显收缩中，&lt;strong&gt;季度营收较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;C3 AI本季度GAAP净亏损8411.1万美元，较上年同期亏损1.05亿美元有所收窄&lt;/strong&gt;；GAAP每股亏损0.52美元，非GAAP每股亏损0.17美元。&lt;/p&gt;
 &lt;p&gt;公司称，非GAAP经营亏损表现好于预期。与此同时，&lt;strong&gt;毛利率压力明显，GAAP毛利率从去年同期40%降至27%，非GAAP毛利率从54%降至45%。&lt;/strong&gt;&lt;/p&gt;
@@ -323,7 +346,7 @@ CCL/PCB/IC载板：供应缺口与涨价延续，载板受益国产化
 &lt;p&gt;Yao Yu总结称，&lt;strong&gt;服务业活动在新增业务持续增长和成本涨幅放缓支撑下恢复较快扩张，但新订单与就业同时走弱、产出收费继续下调，共同指向一个尚未稳固的增长基础。&lt;/strong&gt;&lt;/p&gt;
 综合产出指数升至52.3
 &lt;p&gt;11月综合产出指数从上月的52.0升至52.3，显示中国企业整体经营活动增速略有改善。服务业活动回升是拉高整体读数的主要力量，制造业产出增速仍快于服务业。&lt;/p&gt;
-&lt;p&gt;与总体活动走势相反，综合新订单和新出口业务11月增速均放缓，这直接导致综合就业七个月来首次下降。企业信心有所改善，但在销售价格上仍持谨慎态度。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎</title><link>https://wallstreetcn.com/articles/3787251</link><guid>a87d9c672766aa494a7599672970426d74d1c61045de538612ca2d28858a216a</guid><pubDate>Thu, 03 Dec 2026 03:14:22 GMT</pubDate><description>&lt;p&gt;12月2日，高盛EMEA Delta One交易主管Rich Privorotsky在最新笔记中提示，人工智能板块反弹的同时，利率环境正在反向施压。十年期美债收益率重新站上5%，两年期实际利率升至年内新高2.72%，他认为利率脉冲已转为负向，眼下应对本轮反弹保持谨慎。&lt;/p&gt;
+&lt;p&gt;与总体活动走势相反，综合新订单和新出口业务11月增速均放缓，这直接导致综合就业七个月来首次下降。企业信心有所改善，但在销售价格上仍持谨慎态度。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 阿里刘伟光：AI转型当中，没有Coding都是假转型、都是皮毛</title><link>https://wallstreetcn.com/articles/3787267</link><guid>bce7ae6403cf7efe7ff677fd968a026f6798e44b21e62d0a269be482c4d17b5a</guid><pubDate>Thu, 03 Dec 2026 07:20:15 GMT</pubDate><description>&lt;p&gt;2026年初，一件意料之外的事震动了阿里云内部。&lt;/p&gt; &lt;p&gt;当时，早期 “龙虾”类工具刚冒头，几家模型公司连夜抢进度。结果有一天晚上，一家客户的Agent在无人干预的情况下，自己登录阿里云，一夜之间开了20万核，相当于2000台高性能服务器。&lt;/p&gt; &lt;p&gt;放在过去，在云上规划Region、挑规格、拉起2000台服务器，是熟练云工程师的高门槛技术活。但那次，全过程由Agent自己跑完。&lt;/p&gt; &lt;p&gt;12月2日，在上海“码上2027”大会间隙，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光复盘起这件事时，仍充满紧迫感。在他看来，随着AI Coding和Agent能力提升，越来越多的应用将由AI参与开发，云也需要从服务人的操作，进一步适配Agent对资源的调用和管理。这不是只换一个使用界面，而是企业级应用架构需要作出的调整。&lt;/p&gt; &lt;strong&gt;戳破“&lt;/strong&gt;&lt;strong&gt;效率幻觉”&lt;/strong&gt;&lt;strong&gt;：&lt;/strong&gt; &lt;strong&gt;个人提效如何变成团队产出&lt;/strong&gt; &lt;p&gt;过去一年，AI Coding成了最热的技术共识，代码生成速度甚至快到让部分产品实现了“每天发新版”。但刘伟光跑了近200家企业客户后发现不少企业仍把AI作为创新尝试，尚未将其充分融入核心业务与生产流程。。&lt;/p&gt; &lt;p&gt;在他看来，模型能力还在持续提升，而企业落地的一大障碍，是缺少把技术能力与业务产出连接起来的衡量标准。&lt;/p&gt; &lt;p&gt;阿里内部也踩过坑：一个30人的研发团队用上AI Coding后，单人工作效率提升了80%，但拉通看整个团队的产出，只涨了10%。原因很现实，一是在原有考核下，员工一小时干完八小时的活，剩下时间并没有转化为增量产出；二是企业的审核、校验、PM排期依然是老一套“人在环里干活”的流程，代码写得再快，全堵在人工节点上。&lt;/p&gt; &lt;p&gt;类似问题也出现在一些客户的探索中。他举例说，如果只是增加Token预算、鼓励个人各自尝试，却缺少团队目标与统一管理，投入增加未必能带来整体效率的提升。原因是缺乏AI管理，没有度量衡，最后造成的结果就是“每个人很爽，公司不爽”&lt;/p&gt; &lt;p&gt;在刘伟光看来，企业拥抱AI最大的窗户纸，就是缺乏业务“度量衡”。技术团队讲参数、讲工具，CEO只关心30个人能不能干出三倍的产出。&lt;/p&gt; &lt;p&gt;今年6月，牧原股份和阿里云达成合作。作为传统畜牧业龙头，牧原跳过写代码、做客服这类外围项目，直接死磕经营里最致命的指标：猪的死亡率。通过猪舍摄像头结合垂直模型训练，提前预判生病猪只，同时给兽医配上基于历史病例的养猪助手，每少死一头猪，省下的都是真金白银。&lt;/p&gt; &lt;p&gt;所以，刘伟光强调，AI Coding是让企业员工感受到AI能力、推动AI融入日常工作的重要路径。&lt;/p&gt; &lt;p&gt;他的逻辑很直白：如果一家企业只用知识库问答，明天停掉也能退回老路。关注点应该变成AI能否成为企业自身的能力，而不是附加在原有系统之外的工具。AI Coding的价值也不应只由工程师感知，市场、行政等业务岗位同样可以利用这些工具提升工作能力；要让个人的尝试走向企业级应用，还需要统一目标、标准、工具和管理。&lt;/p&gt; &lt;strong&gt;AI Coding&lt;/strong&gt;&lt;strong&gt;的下一步：从写代码到交付应用&lt;/strong&gt; &lt;p&gt;2027年，在刘伟光看来，将是AI Coding从个人尝试走向企业规模化应用的重要一年。他将2026年视为Agent发展的起点，认为随着模型能力与工程化能力同步提升，更多企业会进入AI Coding时代，变化也将不再局限于代码生成速度。&lt;/p&gt; &lt;p&gt;他并不认为软件行业会因此消失，而是软件的开发方式和迭代节奏会改变。编程门槛降低后，参与者也不再只有工程师，熟悉业务的员工可以借助AI工具构建应用、改进工作流程。但一个人做出小工具，与让它进入生产环境、供更多人使用，仍是两件事。&lt;/p&gt; &lt;p&gt;这种变化，也体现在阿里云此次的产品发布中。据阿里云介绍，此次“码上2027”大会上的AgentCore升级及AutoWonder等研发平台发布，主要针对开发到交付过程中的等待与返工，尝试将需求、Agent与工单系统、代码仓库、测试和发布流水线衔接起来。AI Coding的下一步，不只是生成代码，而是让代码经过验证，成为可以持续交付的应用。&lt;/p&gt; &lt;p&gt;再往前一步，当企业里的Agent越来越多，问题也会从单个工具好不好用，转向多个Agent如何协同。刘伟光预期，2027年围绕Agent的工具会进一步形成生态。不同Agent要连接业务系统、复用企业知识，也要在同一套流程中衔接任务，这对底层工程体系提出了新的要求。&lt;/p&gt; &lt;p&gt;他所说的Agent Infra，正是承接这些需求的一层基础设施：在计算、存储、网络与模型能力之上，提供编排、工具调用、记忆、上下文、沙箱和可观测等能力，支撑Agent进入企业环境。在他的判断中，这些工程化能力会逐步成为云的标准能力，让企业不必从头搭建每个环节，而能把更多精力放在业务应用上。&lt;/p&gt; &lt;strong&gt;从&lt;/strong&gt;&lt;strong&gt;MaaS&lt;/strong&gt;&lt;strong&gt;到&lt;/strong&gt;&lt;strong&gt;Agent&lt;/strong&gt;&lt;strong&gt;，&lt;/strong&gt;&lt;strong&gt;AI&lt;/strong&gt;&lt;strong&gt;如何带动云的新增需求？&lt;/strong&gt; &lt;p&gt;当AI Coding从写代码延伸到应用交付，企业在云上需要的不只是模型，也包括部署和运行Agent的能力。2026年对阿里云来说，是AI算力真正变成规模收入的一年。&lt;/p&gt; &lt;p&gt;据公开资料：今年阿里云的MaaS（模型即服务）收入已经做到几百亿规模。在大语言模型（LLM）MaaS市场上，阿里云的市占率早已超过一半。此次采访中，刘伟光表示，模型服务、训练推理与Agent部署正在共同带动云的新增需求。&lt;/p&gt; &lt;p&gt;阿里云能甩开身位，靠的是把自己定位成“SOTA模型超级市场”，不做“模型专卖店”：希望让客户拥有更多模型选择，并以底层算力和工程化能力支撑模型的使用。&lt;/p&gt; &lt;p&gt; 过去按卡收费，现在按Token收费，云厂商的利润率（Margin）来自工程优化：同一张卡，这个月跑出10万Token，下个月优化到11万Token，利润就出来了。&lt;/p&gt; &lt;p&gt;与此同时，AI把传统云业务重新拽回了高速通道。今年阿里云的IaaS、PaaS、大数据、存储和网络全线起飞，增速几乎回到了2018年以前的水平。每一个部署在云上的Agent，都要自动开沙箱、配存储、做数据打标，聚沙成塔之下，直接激活了云原生容器和PaaS层。&lt;/p&gt; &lt;p&gt; &lt;/p&gt; &lt;p&gt;对于2027年，刘伟光划出了四个确定的增量盘子：&lt;/p&gt; &lt;p&gt;&lt;strong&gt;1&lt;/strong&gt;&lt;strong&gt;、国产化算力成主角&lt;/strong&gt;：明年国产算力将从配角变成主角，在供给吃紧的背景下挑大梁。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;2&lt;/strong&gt;&lt;strong&gt;、&lt;/strong&gt;&lt;strong&gt;Agent&lt;/strong&gt;&lt;strong&gt;收入追平&lt;/strong&gt;&lt;strong&gt;MaaS&lt;/strong&gt;&lt;strong&gt;收入&lt;/strong&gt;：今年Agent本身产生的收入几乎可以忽略不计，明年很可能直接干到今年MaaS（几百亿）的量级。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;3&lt;/strong&gt;&lt;strong&gt;、海外业务狂飙&lt;/strong&gt;：海外业务增速已超过100%。滴滴、顺丰、安克创新、货拉拉的海外业务都已接上阿里云。雅诗兰黛、蔻驰、达能等外企也把中国区业务迁到了阿里云上。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;4&lt;/strong&gt;&lt;strong&gt;、硬件涨价倒逼迁云&lt;/strong&gt;：今年硬件成本的上升，让部分自建基础设施的企业重新评估公共云的成本与效率。这也是AI影响云市场的一条间接路径&lt;/p&gt; &lt;p&gt;对云厂商来说，模型调用和Agent部署带来新的需求；对企业而言，更直接的问题是，这些投入能不能变成业务产出。年初那个自行开通云资源的Agent，让刘伟光看到云的使用方式正在变化。在他的判断中，2027年的看点，不只是AI能写出多少代码，更在于企业能否把这些代码交付成可用的应用，并借助Agent Infra让多个Agent在业务流程中协同。到那时，衡量AI Coding的就不只是个人写代码的速度，而是团队能交付什么。&lt;a&gt;&lt;/a&gt;&lt;/p&gt;  &lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎</title><link>https://wallstreetcn.com/articles/3787251</link><guid>a87d9c672766aa494a7599672970426d74d1c61045de538612ca2d28858a216a</guid><pubDate>Thu, 03 Dec 2026 03:14:22 GMT</pubDate><description>&lt;p&gt;12月2日，高盛EMEA Delta One交易主管Rich Privorotsky在最新笔记中提示，人工智能板块反弹的同时，利率环境正在反向施压。十年期美债收益率重新站上5%，两年期实际利率升至年内新高2.72%，他认为利率脉冲已转为负向，眼下应对本轮反弹保持谨慎。&lt;/p&gt;
 &lt;p&gt;Privorotsky写道：&lt;strong&gt;“防御性板块相对债券已经显得昂贵，美元接近21个月高位，利率脉冲越来越难以忽视。波动率还能让反弹延续一段时间，但我会关注收益率继续上行、逼近非农数据时股市的反应。我认为现在应该在局部保持一点谨慎，利率脉冲很重要，在股市反弹之后已经转为负向。”&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;他并未改口看空。上周他给出的技术面判断仍在兑现：让波动率压缩、让系统性资金买入。他称，从当前到年底，股市“有一个稳健且具支撑性的技术背景”，低净敞口、低情绪和高波动率三者并存。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -338,24 +361,4 @@ CCL/PCB/IC载板：供应缺口与涨价延续，载板受益国产化
 &lt;strong&gt;AI采用率升至25%，就业端已有反应&lt;/strong&gt;
 &lt;p&gt;笔记末尾附了一张高盛经济学家的图表。美国普查局商业趋势与展望调查显示，11月美国企业AI采用率上升0.4个百分点至25.0%，28.2%的企业预计半年内使用AI，比企业半年前的自身预期高出2.3个百分点。&lt;/p&gt;
 &lt;p&gt;高盛经济学家发现，在非制造业子行业中，AI采用率越高，就业增长越弱、失业率越高，两项关系在统计上均显著。采用率60%的子行业，失业率比10%的子行业高出约3个百分点。计算、出版、网络搜索和证券金融等白领行业位于图表最右端。&lt;/p&gt;
-&lt;p&gt;Privorotsky对AI本身的担忧没有改变。他上周五提出AI正在“自我廉价化”，本篇称这一判断尚未改变：“牛市情形是前沿模型领先足够远，蒸馏难以跟上……熊市情形是更便宜的硬件和算法进步扩大有效算力供给的速度快于需求，代币价格持续承压。这是我所担心的。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 德银：DeepSeek在昇腾上推理毛利率或达80%</title><link>https://wallstreetcn.com/articles/3787259</link><guid>9ec58555a5f4c1a82ab3056f95ae1064e60ffc09895714450f54730c749145a8</guid><pubDate>Thu, 03 Dec 2026 06:12:01 GMT</pubDate><description>&lt;p&gt;德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。&lt;/p&gt;
-&lt;p&gt;据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算，&lt;strong&gt;DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理API毛利率或可达约80%&lt;/strong&gt;，认为围绕国产芯片的讨论已从“能否运行前沿模型”转向“能否以经济可行的规模运行”。&lt;/p&gt;
-&lt;p&gt;高盛和摩根大通则进一步预判，国产芯片正从推理向训练延伸，本土供应商份额将在未来两年显著提升，但产能瓶颈依然是核心制约。&lt;/p&gt;
-德银量化昇腾推理经济性，80%毛利率为上行基准
-&lt;p&gt;据&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&amp;amp;mid=2653744061&amp;amp;idx=1&amp;amp;sn=9558287534611775be6c2dde636cc997&amp;amp;chksm=bcc5f64b1a0473507c2f968e043b33588206b15b678e25953d3a99e8481f72b83d271b1040c8&amp;amp;mpshare=1&amp;amp;scene=23&amp;amp;srcid=1202z1qiiQoDoclbBDvmqISd&amp;amp;sharer_shareinfo=de86682b669bd8a164ca8132f2e6d786&amp;amp;sharer_shareinfo_first=de86682b669bd8a164ca8132f2e6d786#rd"&gt;财经杂志&lt;/a&gt;，DeepSeek于12月1日更新了推理引擎DeepInfer，发布了其在华为昇腾950 NPU上运行V4.1 Flash模型的生产代码，并公开了约两小时的实时生产遥测数据，将昇腾950DT与一套英伟达Blackwell配置进行对比。&lt;strong&gt;昇腾950DT的每卡解码吞吐量约为Blackwell的42%，每加速器小时收入为17.6美元，Blackwell为47.5美元，首字延迟分别为277毫秒和205毫秒&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;德银Tenny Song据此估算，&lt;strong&gt;DeepSeek V4.1 Flash在昇腾950DT上的推理API毛利率约为80%。&lt;/strong&gt;Song同时指出两点重要限定：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;其一，DeepSeek从华为采购芯片的价格可能低于同行，因此80%应视为上行基准，而非可直接套用于其他厂商的目标；其二，国产推理端的进展，并不改变大规模预训练仍需依赖领先海外算力的现实。&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Song还认为，DeepSeek通过开源经过生产验证的昇腾代码，为中国AI生态提供了可复用的工程模板，有助于加速推理端向国产芯片的迁移。德银估算，&lt;strong&gt;智谱和MiniMax目前的推理毛利率约为30%&lt;/strong&gt;，是潜在的受益方。&lt;/p&gt;
-&lt;p&gt;高盛在其研报《China Front Row: domestic AI takes the lead》中将国产芯片的驱动力归结为三个层次：美国限制加速需求、技术可行性逐步验证、大规模超节点招标释放订单信号。&lt;/p&gt;
-&lt;p&gt;在量化层面，&lt;strong&gt;高盛预计中国晶圆厂设备收入2027年和2028年将分别增长20%和15%，本土供应商份额从2025年的26%升至2028年的38%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;摩根大通则预计，&lt;strong&gt;到2028年，国产芯片将满足中国约80%的AI基础设施需求，2025年这一比例约为40%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;高盛同时划定了明确边界：&lt;/strong&gt;前沿训练仍是受出口管制影响最深的环节，推理和应用层在国产芯片上的韧性相对较强；2027年的关键里程碑在于从技术验证转向规模化商业部署，HBM良率、先进制程产能和模型训练进展均需持续跟踪。华为定制HBM架构已入选ISSCC 2027议程，但良率和量产能力尚未得到验证。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-
-
-
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Privorotsky对AI本身的担忧没有改变。他上周五提出AI正在“自我廉价化”，本篇称这一判断尚未改变：“牛市情形是前沿模型领先足够远，蒸馏难以跟上……熊市情形是更便宜的硬件和算法进步扩大有效算力供给的速度快于需求，代币价格持续承压。这是我所担心的。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
