@@ -1,61 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 06:59:10 GMT</lastBuildDate><item><title>[华尔街见闻] 亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争</title><link>https://wallstreetcn.com/articles/3787241</link><guid>0c69b608e09d9d5e1196f4397e2bd7cf72a232790f187fa9f2ba431340b22cee</guid><pubDate>Thu, 03 Dec 2026 03:59:11 GMT</pubDate><description>&lt;p&gt;当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。&lt;/p&gt;
-&lt;p&gt;追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出，&lt;strong&gt;随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与平台的全栈布局，巩固其在公共云与AI基建领域的支出份额。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;资本市场对此反应积极。&lt;strong&gt;花旗与摩根大通在会后分别重申对亚马逊的“买入”与“增持”评级，两家投行均预计AWS营收增速将在2027年突破40%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;产业链层面的外溢效应同样受到关注。&lt;strong&gt;野村&lt;/strong&gt;在研报中指出，AWS自研ASIC芯片按计划推进升级，加之未来两年拟追加部署200万颗英伟达GPU的规划，将直接利好其算力硬件供应链伙伴，并&lt;strong&gt;点名看好中际旭创与生益电子。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;花旗则认为，企业AI部署进入生产阶段将同步提振数据平台、企业软件及新兴云服务商的需求。&lt;/strong&gt;&lt;/p&gt;
-2027年迎AI生产拐点，投行上调AWS增长预期
-&lt;p&gt;花旗分析师Ronald Josey、Tyler Radke与Fatima Boolani在参加re:Invent大会并主持花旗第十届年度云论坛后指出，&lt;strong&gt;2026年可能是AI资本投入超过实际商业回报的最后一年，2027年将成为企业级AI全面进入推理与生产阶段的关键节点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;花旗在研报中总结了来自产业界的三项核心变化&lt;/strong&gt;：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;一是&lt;/strong&gt;GPU与推理成本持续下降、模型复用率提升，推动生产力实质性释放；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;二是&lt;/strong&gt;AI采购预算正从首席信息官（CIO）与首席技术官（CTO）部门向各业务条线扩散，部分AI用例的投资回报周期已从1至3年大幅压缩至最短3个月；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;三是&lt;/strong&gt;云厂商开始依据客户级GPU预测制定更精细的12个月需求规划与突发容量预案，显著提升了资本开支的投资回报率（ROI）可见度。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;基于上述趋势，花旗对AWS的业绩增长信心进一步增强。&lt;/strong&gt;花旗预计AWS营收在2027年将同比增长45%至2566.62亿美元，2028年同比增长43%至3670.27亿美元，并&lt;strong&gt;有望在2032年突破1万亿美元年营收大关&lt;/strong&gt;，2026年至2032年复合年增长率预计为33.5%。&lt;/p&gt;
-&lt;p&gt;（花旗认为若复合年均增长率为41.5%，AWS营收有望在5年内达到1万亿美元，届时复合年均增长率为33.5%）&lt;/p&gt;
-&lt;p&gt;花旗同时指出，AWS有望在2027年实现算力规模翻倍，但资本开支压力依然存在。亚马逊近期宣布并完成了130亿美元、2030年到期、票息0.75%的可转换优先票据发行，反映出AI基建的持续资金需求。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根大通分析师Doug Anmuth团队同样将亚马逊列为与Meta并列的互联网板块首选两强之一，重申“增持”评级。&lt;/strong&gt;摩根大通预计AWS营收将在2026年第四季度同比增长42%，2027年全年增长43%，并认为这一预测“仍可能偏于保守”。&lt;/p&gt;
-&lt;p&gt;摩根大通估计AWS在2026年占据约30%的公共云市场份额，&lt;strong&gt;预期2028年远期市盈率约26.5倍，较谷歌与Meta约18.5倍的平均估值存在溢价，主要反映亚马逊更快的利润增长前景。&lt;/strong&gt;&lt;/p&gt;
-自研芯片与英伟达GPU并行，算力供应链迎增量
-&lt;p&gt;硬件基础设施的代际演进是此次大会的核心看点。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根大通与野村在研报中均披露&lt;/strong&gt;，AWS由Trainium（AI芯片）、Graviton（通用处理器）与Nitro（安全与网络芯片）组成的自研芯片组合，截至2026年第二季度的年化营收运行率已超过250亿美元，并在第三季度保持同比三位数的增长速度。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;目前，近80%的《财富》100强企业通过Amazon Bedrock使用基于Trainium的模型，Trainium也已承载Bedrock平台上的大部分流量。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;针对新一代推理需求，AWS发布了Trainium3SR系统。&lt;/p&gt;
-&lt;p&gt;摩根大通与野村介绍，该系统将擅长处理高计算密集型预填充（prefill）阶段的Trainium3，与一颗专门处理受内存带宽限制的解码（decode）阶段的新型SRAM芯片配对，从而消除高带宽内存（HBM）的带宽瓶颈，大幅提升token生成速度与能效。&lt;/p&gt;
-&lt;p&gt;AWS同时更新了下一代Trainium4的进展，该芯片预计于2027年下半年投产，目标实现较Trainium3提升10倍的计算能力与5倍的内存带宽。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根大通&lt;/strong&gt;评价称，Trainium4的量产时间“略晚于预期”，但整体性能表现“显著更优”，而提前亮相的Trainium3SR恰好填补了过渡期缺口。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;花旗&lt;/strong&gt;则引用SemiAnalysis的InferenceX数据称，&lt;strong&gt;Trainium3的单位美元性价比达到英伟达GB300的2倍，且AWS的AI算力产能已在2027年至2028年基本获得客户承诺，需求可见度延伸至2029年。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在通用算力与外部GPU采购方面，亚马逊采取了“双轨并行”策略。&lt;/strong&gt;通用处理器Graviton目前拥有超过18万家客户，覆盖AWS前1000大EC2客户中的98%以上，部署量超过其他所有CPU的总和，过去12个月为客户节省约49亿美元成本，2018年推出以来累计节省约118亿美元。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根大通指出，智能体工作流正成为Graviton的第二增长曲线&lt;/strong&gt;，例如Meta旗下的Muse智能体便使用了数千万颗Graviton核心，为此AWS推出了包括C9gn在内的新款Graviton5实例，提供最高600 Gbps网络带宽以应对智能体流量突发。&lt;/p&gt;
-&lt;p&gt;与此同时，&lt;strong&gt;野村&lt;/strong&gt;指出，AWS并未减少对英伟达的依赖，最新英伟达GPU实例的推理性能较上一代GB300 UltraServers提升2.5倍，训练性能提升近2倍，AWS计划在未来两年内再部署200万颗英伟达GPU。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;野村分析师Bing Duan与Joel Ying认为，AWS积极推进ASIC自研芯片升级将令供应链伙伴受益，维持对中际旭创及生益电子的“买入”评级。&lt;/strong&gt;&lt;/p&gt;
-发布开源模型Ergo，重返大模型竞争赛道
-&lt;p&gt;继约一年前发布Nova 2基础模型后，&lt;strong&gt;亚马逊在本次大会上推出开源权重推理模型Amazon Ergo，正式重返大模型竞争赛道。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;根据披露的&lt;strong&gt;技术参数&lt;/strong&gt;，Ergo采用混合专家（MoE）Transformer架构，总参数量达1.1万亿，每个token仅激活550亿参数，支持100万token上下文窗口与最高12.8万token输出，主攻软件工程与企业智能体工作流。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在性能与定价上&lt;/strong&gt;，Ergo在Trainium3上运行速度超过400 tokens/秒，定价为每百万输入token 1美元、每百万输出token 3美元；运行于Trainium3SR的高速版本Ergo Turbo输出速度更可达2200 tokens/秒，较标准版提速逾5倍。&lt;/p&gt;
-&lt;p&gt;摩根大通引用Artificial Analysis截至12月2日的智能指数显示，Ergo在DeepSWE、AutomationBench-AA等公开智能体基准测试中表现强劲，排名略高于另一款美国开源权重模型Muse Ember。&lt;/p&gt;
-&lt;p&gt;（Artificial Analysis智能指数）&lt;/p&gt;
-&lt;p&gt;内专家仍将其视为“生产力模型”而非真正的前沿模型。&lt;strong&gt;不过摩根大通认为，亚马逊正大力投资向模型前沿迈进，未来数月有望推出更多更新。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;过去一年，AWS 在基础大模型赛道上的相对沉寂让市场颇多质疑。&lt;strong&gt;摩根大通&lt;/strong&gt;在调研中直言，Google Cloud正在成为AWS与Azure不容小觑的强劲对手，原因在于谷歌自身产能瓶颈最少、拥有自研全栈能力，且客户已开始在Gemini上跑起生产级应用。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;与此同时，市场对海外开源模型面临监管收紧的担忧也在升温，美国本土高性价比的开放权重模型成了企业的现实刚需。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;AWS 高级副总裁Peter DeSantis在发布全新开放权重模型Amazon Ergo时，正面回应了外界对其模型节奏的质疑：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;我们确实沉寂了一段时间没有发布新模型。那是因为我们需要时间重新调整工具链，以便能以市场所期待的速度参与到你们的模型选择中——现在我们准备好了。&lt;/p&gt;
-&lt;/blockquote&gt;
-亚马逊构建智能体安全与成本控制层
-&lt;p&gt;&lt;strong&gt;随着智能体成为AWS服务的“新超级用户”，安全、治理与成本控制成为企业从试点走向投产的核心门槛。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;为解决智能体在长链条任务中的可靠性难题，Matt Garman在演讲中指出，即使单步准确率高达99.9%，经过1000步操作后任务成功率也仅剩约35%。AWS推出了包含范围（scope）、认知（know）、边界（bound）与观测（observe）的四层“纵深信任”框架。&lt;/p&gt;
-&lt;p&gt;该框架涵盖赋予智能体可验证身份的IAM for Agents、记录操作日志的CloudTrail、将自然语言规则转化为确定性护栏的自动化推理服务AWS Greenlight（预览版），以及对接15项以上合规框架的CloudWatch Omni与AWS Assurance。&lt;/p&gt;
-&lt;p&gt;在成本管理方面，AWS发布了处于门控预览阶段的Amazon Bedrock Gateway与智能路由功能，可在请求到达模型前按用户、团队或应用执行美元预算上限，并在明年起支持非Bedrock及跨云模型。&lt;strong&gt;摩根大通解读称，AWS正试图借此成为所有企业级AI使用的控制枢纽，此举可能会削弱独立第三方AI网关供应商的独立价值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;在开发者与办公生产力层，AWS发布了AI原生工具AWS Quick的多项更新，并深化与Kiro及Microsoft 365的集成，同时宣布与惠普建立合作。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根大通引用其美国软件分析师Samik Chatterjee的观点称，Quick与Microsoft 365的集成形成了“竞合”格局，投资者将密切关注其定价策略及与AWS承诺消费额的捆绑方式，以评估AWS争夺企业办公席位的激进程度；而代码工具Kiro也引发了市场关注，被视为对VS Code的直接挑战。&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V</title><link>https://wallstreetcn.com/articles/3787163</link><guid>8408c558ad52bf3e8807dab8725a2e3b2c9501538ba3de07a9a3b69e94dd3608</guid><pubDate>Wed, 02 Dec 2026 22:47:37 GMT</pubDate><description>&lt;p&gt;AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 03 Dec 2026 07:29:09 GMT</lastBuildDate><item><title>[华尔街见闻] 黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V</title><link>https://wallstreetcn.com/articles/3787163</link><guid>8408c558ad52bf3e8807dab8725a2e3b2c9501538ba3de07a9a3b69e94dd3608</guid><pubDate>Wed, 02 Dec 2026 22:47:37 GMT</pubDate><description>&lt;p&gt;AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。&lt;/p&gt;
 &lt;p&gt;11月ADP私人就业温和增加，美债收益率曲线整体走势平稳，日内波动幅度仅4个基点，最终基本持平。美元指数微涨，油价盘中冲高后回落。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;12月2日，黄仁勋出席参议院公开听证前一天，前一日大涨的AI股票遭遇获利了结，资金流向波动较小的医疗、公用事业和必需消费行业。道指延续上涨，标普500和纳指小幅收低。&lt;/p&gt;
@@ -156,7 +100,63 @@ AI交易降温，英伟达与芯片股集体回落
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;香港恒生指数上涨0.13%，恒生科技指数上涨0.16%。携程、哔哩哔哩、天数智芯、MINIMAX涨超1%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻</title><link>https://wallstreetcn.com/articles/3787223</link><guid>0c4fc36325b825f0a4b2eadc16b31f127c2def55893348c715b80bb30c5c6c87</guid><pubDate>Wed, 02 Dec 2026 22:11:35 GMT</pubDate><description>&lt;p&gt;AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争</title><link>https://wallstreetcn.com/articles/3787241</link><guid>0c69b608e09d9d5e1196f4397e2bd7cf72a232790f187fa9f2ba431340b22cee</guid><pubDate>Thu, 03 Dec 2026 03:59:11 GMT</pubDate><description>&lt;p&gt;当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。&lt;/p&gt;
+&lt;p&gt;追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出，&lt;strong&gt;随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与平台的全栈布局，巩固其在公共云与AI基建领域的支出份额。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;资本市场对此反应积极。&lt;strong&gt;花旗与摩根大通在会后分别重申对亚马逊的“买入”与“增持”评级，两家投行均预计AWS营收增速将在2027年突破40%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;产业链层面的外溢效应同样受到关注。&lt;strong&gt;野村&lt;/strong&gt;在研报中指出，AWS自研ASIC芯片按计划推进升级，加之未来两年拟追加部署200万颗英伟达GPU的规划，将直接利好其算力硬件供应链伙伴，并&lt;strong&gt;点名看好中际旭创与生益电子。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;花旗则认为，企业AI部署进入生产阶段将同步提振数据平台、企业软件及新兴云服务商的需求。&lt;/strong&gt;&lt;/p&gt;
+2027年迎AI生产拐点，投行上调AWS增长预期
+&lt;p&gt;花旗分析师Ronald Josey、Tyler Radke与Fatima Boolani在参加re:Invent大会并主持花旗第十届年度云论坛后指出，&lt;strong&gt;2026年可能是AI资本投入超过实际商业回报的最后一年，2027年将成为企业级AI全面进入推理与生产阶段的关键节点。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;花旗在研报中总结了来自产业界的三项核心变化&lt;/strong&gt;：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;一是&lt;/strong&gt;GPU与推理成本持续下降、模型复用率提升，推动生产力实质性释放；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;二是&lt;/strong&gt;AI采购预算正从首席信息官（CIO）与首席技术官（CTO）部门向各业务条线扩散，部分AI用例的投资回报周期已从1至3年大幅压缩至最短3个月；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;三是&lt;/strong&gt;云厂商开始依据客户级GPU预测制定更精细的12个月需求规划与突发容量预案，显著提升了资本开支的投资回报率（ROI）可见度。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;基于上述趋势，花旗对AWS的业绩增长信心进一步增强。&lt;/strong&gt;花旗预计AWS营收在2027年将同比增长45%至2566.62亿美元，2028年同比增长43%至3670.27亿美元，并&lt;strong&gt;有望在2032年突破1万亿美元年营收大关&lt;/strong&gt;，2026年至2032年复合年增长率预计为33.5%。&lt;/p&gt;
+&lt;p&gt;（花旗认为若复合年均增长率为41.5%，AWS营收有望在5年内达到1万亿美元，届时复合年均增长率为33.5%）&lt;/p&gt;
+&lt;p&gt;花旗同时指出，AWS有望在2027年实现算力规模翻倍，但资本开支压力依然存在。亚马逊近期宣布并完成了130亿美元、2030年到期、票息0.75%的可转换优先票据发行，反映出AI基建的持续资金需求。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根大通分析师Doug Anmuth团队同样将亚马逊列为与Meta并列的互联网板块首选两强之一，重申“增持”评级。&lt;/strong&gt;摩根大通预计AWS营收将在2026年第四季度同比增长42%，2027年全年增长43%，并认为这一预测“仍可能偏于保守”。&lt;/p&gt;
+&lt;p&gt;摩根大通估计AWS在2026年占据约30%的公共云市场份额，&lt;strong&gt;预期2028年远期市盈率约26.5倍，较谷歌与Meta约18.5倍的平均估值存在溢价，主要反映亚马逊更快的利润增长前景。&lt;/strong&gt;&lt;/p&gt;
+自研芯片与英伟达GPU并行，算力供应链迎增量
+&lt;p&gt;硬件基础设施的代际演进是此次大会的核心看点。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根大通与野村在研报中均披露&lt;/strong&gt;，AWS由Trainium（AI芯片）、Graviton（通用处理器）与Nitro（安全与网络芯片）组成的自研芯片组合，截至2026年第二季度的年化营收运行率已超过250亿美元，并在第三季度保持同比三位数的增长速度。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;目前，近80%的《财富》100强企业通过Amazon Bedrock使用基于Trainium的模型，Trainium也已承载Bedrock平台上的大部分流量。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;针对新一代推理需求，AWS发布了Trainium3SR系统。&lt;/p&gt;
+&lt;p&gt;摩根大通与野村介绍，该系统将擅长处理高计算密集型预填充（prefill）阶段的Trainium3，与一颗专门处理受内存带宽限制的解码（decode）阶段的新型SRAM芯片配对，从而消除高带宽内存（HBM）的带宽瓶颈，大幅提升token生成速度与能效。&lt;/p&gt;
+&lt;p&gt;AWS同时更新了下一代Trainium4的进展，该芯片预计于2027年下半年投产，目标实现较Trainium3提升10倍的计算能力与5倍的内存带宽。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根大通&lt;/strong&gt;评价称，Trainium4的量产时间“略晚于预期”，但整体性能表现“显著更优”，而提前亮相的Trainium3SR恰好填补了过渡期缺口。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;花旗&lt;/strong&gt;则引用SemiAnalysis的InferenceX数据称，&lt;strong&gt;Trainium3的单位美元性价比达到英伟达GB300的2倍，且AWS的AI算力产能已在2027年至2028年基本获得客户承诺，需求可见度延伸至2029年。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在通用算力与外部GPU采购方面，亚马逊采取了“双轨并行”策略。&lt;/strong&gt;通用处理器Graviton目前拥有超过18万家客户，覆盖AWS前1000大EC2客户中的98%以上，部署量超过其他所有CPU的总和，过去12个月为客户节省约49亿美元成本，2018年推出以来累计节省约118亿美元。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根大通指出，智能体工作流正成为Graviton的第二增长曲线&lt;/strong&gt;，例如Meta旗下的Muse智能体便使用了数千万颗Graviton核心，为此AWS推出了包括C9gn在内的新款Graviton5实例，提供最高600 Gbps网络带宽以应对智能体流量突发。&lt;/p&gt;
+&lt;p&gt;与此同时，&lt;strong&gt;野村&lt;/strong&gt;指出，AWS并未减少对英伟达的依赖，最新英伟达GPU实例的推理性能较上一代GB300 UltraServers提升2.5倍，训练性能提升近2倍，AWS计划在未来两年内再部署200万颗英伟达GPU。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;野村分析师Bing Duan与Joel Ying认为，AWS积极推进ASIC自研芯片升级将令供应链伙伴受益，维持对中际旭创及生益电子的“买入”评级。&lt;/strong&gt;&lt;/p&gt;
+发布开源模型Ergo，重返大模型竞争赛道
+&lt;p&gt;继约一年前发布Nova 2基础模型后，&lt;strong&gt;亚马逊在本次大会上推出开源权重推理模型Amazon Ergo，正式重返大模型竞争赛道。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;根据披露的&lt;strong&gt;技术参数&lt;/strong&gt;，Ergo采用混合专家（MoE）Transformer架构，总参数量达1.1万亿，每个token仅激活550亿参数，支持100万token上下文窗口与最高12.8万token输出，主攻软件工程与企业智能体工作流。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在性能与定价上&lt;/strong&gt;，Ergo在Trainium3上运行速度超过400 tokens/秒，定价为每百万输入token 1美元、每百万输出token 3美元；运行于Trainium3SR的高速版本Ergo Turbo输出速度更可达2200 tokens/秒，较标准版提速逾5倍。&lt;/p&gt;
+&lt;p&gt;摩根大通引用Artificial Analysis截至12月2日的智能指数显示，Ergo在DeepSWE、AutomationBench-AA等公开智能体基准测试中表现强劲，排名略高于另一款美国开源权重模型Muse Ember。&lt;/p&gt;
+&lt;p&gt;（Artificial Analysis智能指数）&lt;/p&gt;
+&lt;p&gt;内专家仍将其视为“生产力模型”而非真正的前沿模型。&lt;strong&gt;不过摩根大通认为，亚马逊正大力投资向模型前沿迈进，未来数月有望推出更多更新。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;过去一年，AWS 在基础大模型赛道上的相对沉寂让市场颇多质疑。&lt;strong&gt;摩根大通&lt;/strong&gt;在调研中直言，Google Cloud正在成为AWS与Azure不容小觑的强劲对手，原因在于谷歌自身产能瓶颈最少、拥有自研全栈能力，且客户已开始在Gemini上跑起生产级应用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;与此同时，市场对海外开源模型面临监管收紧的担忧也在升温，美国本土高性价比的开放权重模型成了企业的现实刚需。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AWS 高级副总裁Peter DeSantis在发布全新开放权重模型Amazon Ergo时，正面回应了外界对其模型节奏的质疑：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我们确实沉寂了一段时间没有发布新模型。那是因为我们需要时间重新调整工具链，以便能以市场所期待的速度参与到你们的模型选择中——现在我们准备好了。&lt;/p&gt;
+&lt;/blockquote&gt;
+亚马逊构建智能体安全与成本控制层
+&lt;p&gt;&lt;strong&gt;随着智能体成为AWS服务的“新超级用户”，安全、治理与成本控制成为企业从试点走向投产的核心门槛。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;为解决智能体在长链条任务中的可靠性难题，Matt Garman在演讲中指出，即使单步准确率高达99.9%，经过1000步操作后任务成功率也仅剩约35%。AWS推出了包含范围（scope）、认知（know）、边界（bound）与观测（observe）的四层“纵深信任”框架。&lt;/p&gt;
+&lt;p&gt;该框架涵盖赋予智能体可验证身份的IAM for Agents、记录操作日志的CloudTrail、将自然语言规则转化为确定性护栏的自动化推理服务AWS Greenlight（预览版），以及对接15项以上合规框架的CloudWatch Omni与AWS Assurance。&lt;/p&gt;
+&lt;p&gt;在成本管理方面，AWS发布了处于门控预览阶段的Amazon Bedrock Gateway与智能路由功能，可在请求到达模型前按用户、团队或应用执行美元预算上限，并在明年起支持非Bedrock及跨云模型。&lt;strong&gt;摩根大通解读称，AWS正试图借此成为所有企业级AI使用的控制枢纽，此举可能会削弱独立第三方AI网关供应商的独立价值。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在开发者与办公生产力层，AWS发布了AI原生工具AWS Quick的多项更新，并深化与Kiro及Microsoft 365的集成，同时宣布与惠普建立合作。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根大通引用其美国软件分析师Samik Chatterjee的观点称，Quick与Microsoft 365的集成形成了“竞合”格局，投资者将密切关注其定价策略及与AWS承诺消费额的捆绑方式，以评估AWS争夺企业办公席位的激进程度；而代码工具Kiro也引发了市场关注，被视为对VS Code的直接挑战。&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻</title><link>https://wallstreetcn.com/articles/3787223</link><guid>0c4fc36325b825f0a4b2eadc16b31f127c2def55893348c715b80bb30c5c6c87</guid><pubDate>Wed, 02 Dec 2026 22:11:35 GMT</pubDate><description>&lt;p&gt;AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。&lt;/p&gt;
 &lt;p&gt;当地时间12月2日，&lt;strong&gt;Snowflake公布2027财年第三季度业绩，总营收同比增长43%至17.4亿美元，超过市场预期的16.5亿美元；产品收入同比增长45%至16.82亿美元，连续第四个季度加速增长&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;不过，AI业务扩张也带来了成本压力。公司第三季度调整后每股收益为0.57美元，低于分析师预期的0.60美元；调整后产品毛利率从上年同期的76%降至72.6%。&lt;/strong&gt;AI工作负载带来的收入增长尚未同步转化为利润率改善，成为本季度财报的一大隐忧。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -182,27 +182,52 @@ RPO增速放缓，AI成本挤压毛利率
 &lt;p&gt;&lt;strong&gt;公司同时上调2027财年全年产品收入展望&lt;/strong&gt;，预计全年产品收入62.3亿美元，分析师预期61亿美元，公司原本预计60.7亿美元。预计全年调整后运营利润率15%，公司原本预计14.5%。进一步反映管理层对企业数据平台需求和AI业务增长的信心。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;在业务合作方面，Snowflake宣布扩大与微软的多年期合作关系，并承诺未来五年在Azure云平台投入数十亿美元。&lt;/strong&gt;双方还将深化Snowflake Cortex AI与Microsoft Foundry及Copilot的整合，帮助企业在数据平台上构建AI模型和智能体应用。&lt;/p&gt;
 &lt;p&gt;随着企业逐步将AI从试验阶段引入实际业务流程，数据管理、治理和跨平台调用能力的重要性也在上升。Snowflake希望依托其企业数据平台，成为企业部署AI应用的重要基础设施。&lt;/p&gt;
-&lt;p&gt;财报发布后，Snowflake股价在盘后交易中上涨10%。在调整后每股收益低于预期的情况下，市场对公司收入增长和下一季度指引的积极反应，显示投资者仍将AI带来的消费增长视为其核心估值支撑。不过，AI业务扩张能否逐步转化为更高的利润率，仍有待后续季度业绩验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 德银：DeepSeek在昇腾上推理毛利率或达80%</title><link>https://wallstreetcn.com/articles/3787259</link><guid>9ec58555a5f4c1a82ab3056f95ae1064e60ffc09895714450f54730c749145a8</guid><pubDate>Thu, 03 Dec 2026 06:12:01 GMT</pubDate><description>&lt;p&gt;德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。&lt;/p&gt;
-&lt;p&gt;据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算，&lt;strong&gt;DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理API毛利率或可达约80%&lt;/strong&gt;，认为围绕国产芯片的讨论已从“能否运行前沿模型”转向“能否以经济可行的规模运行”。&lt;/p&gt;
-&lt;p&gt;高盛和摩根大通则进一步预判，国产芯片正从推理向训练延伸，本土供应商份额将在未来两年显著提升，但产能瓶颈依然是核心制约。&lt;/p&gt;
-德银量化昇腾推理经济性，80%毛利率为上行基准
-&lt;p&gt;据&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&amp;amp;mid=2653744061&amp;amp;idx=1&amp;amp;sn=9558287534611775be6c2dde636cc997&amp;amp;chksm=bcc5f64b1a0473507c2f968e043b33588206b15b678e25953d3a99e8481f72b83d271b1040c8&amp;amp;mpshare=1&amp;amp;scene=23&amp;amp;srcid=1202z1qiiQoDoclbBDvmqISd&amp;amp;sharer_shareinfo=de86682b669bd8a164ca8132f2e6d786&amp;amp;sharer_shareinfo_first=de86682b669bd8a164ca8132f2e6d786#rd"&gt;财经杂志&lt;/a&gt;，DeepSeek于12月1日更新了推理引擎DeepInfer，发布了其在华为昇腾950 NPU上运行V4.1 Flash模型的生产代码，并公开了约两小时的实时生产遥测数据，将昇腾950DT与一套英伟达Blackwell配置进行对比。&lt;strong&gt;昇腾950DT的每卡解码吞吐量约为Blackwell的42%，每加速器小时收入为17.6美元，Blackwell为47.5美元，首字延迟分别为277毫秒和205毫秒&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;财报发布后，Snowflake股价在盘后交易中上涨10%。在调整后每股收益低于预期的情况下，市场对公司收入增长和下一季度指引的积极反应，显示投资者仍将AI带来的消费增长视为其核心估值支撑。不过，AI业务扩张能否逐步转化为更高的利润率，仍有待后续季度业绩验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速，光通信走向分化</title><link>https://wallstreetcn.com/articles/3787260</link><guid>aecaf188c690cb0a1adacb707f8c468df584a94f74575134491467f79a7f2146</guid><pubDate>Thu, 03 Dec 2026 07:12:34 GMT</pubDate><description>&lt;p&gt;野村在最新发布的科技行业研究报告中判断，全球AI数据中心（AIDC）投资周期尚未结束，但焦点已从供给侧短缺转向需求可持续性；中国AI云投资依然不足，而“国产替代”主题有望加速。&lt;/p&gt;
+&lt;p&gt;据追风交易台消息，野村Bing Duan团队维持对全球AI供应链的乐观立场，首选中际旭创、生益科技、深南电路与金蝶，均给予“买入”评级。该行认为，&lt;strong&gt;光模块与NPO/CPO方案、覆铜板（CCL）与PCB龙头，以及AI赋能的商业软件供应商，在未来数个季度具备较强盈利可见度。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在中国市场，野村测算头部云服务商与电信运营商2026年、2027年资本开支分别为9817亿元和11068亿元，但中国AI云市场仍处于“投资不足”状态。该行同时预计，中国的开源大模型生态与国产AI芯片升级，将成为加速AI支出的潜在动力。&lt;/p&gt;
+&lt;p&gt;光通信产业链则呈现明显分化：800G/1.6T可插拔光模块仍是主流，NPO/CPO加速渗透；但在磷化铟（InP）衬底与光纤环节，中国新进入者积极扩产，未来两年存在供过于求风险。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;德银Tenny Song据此估算，&lt;strong&gt;DeepSeek V4.1 Flash在昇腾950DT上的推理API毛利率约为80%。&lt;/strong&gt;Song同时指出两点重要限定：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;其一，DeepSeek从华为采购芯片的价格可能低于同行，因此80%应视为上行基准，而非可直接套用于其他厂商的目标；其二，国产推理端的进展，并不改变大规模预训练仍需依赖领先海外算力的现实。&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Song还认为，DeepSeek通过开源经过生产验证的昇腾代码，为中国AI生态提供了可复用的工程模板，有助于加速推理端向国产芯片的迁移。德银估算，&lt;strong&gt;智谱和MiniMax目前的推理毛利率约为30%&lt;/strong&gt;，是潜在的受益方。&lt;/p&gt;
-&lt;p&gt;高盛在其研报《China Front Row: domestic AI takes the lead》中将国产芯片的驱动力归结为三个层次：美国限制加速需求、技术可行性逐步验证、大规模超节点招标释放订单信号。&lt;/p&gt;
-&lt;p&gt;在量化层面，&lt;strong&gt;高盛预计中国晶圆厂设备收入2027年和2028年将分别增长20%和15%，本土供应商份额从2025年的26%升至2028年的38%。&lt;/strong&gt;&lt;/p&gt;
+全球AIDC：创新周期延续，风险重心转向需求与地缘政治
+&lt;p&gt;野村认为，经过三年高强度投资，全球AIDC市场的核心问题已从“供应短缺”转为“需求能否持续”，投资者正艰难寻找足以支撑庞大AIDC在建规模的新“杀手级应用”。&lt;strong&gt;在该行近期的AI云报告中，其基于token经济模型测算，到2030年，独立大模型平台的EBIT利润率可达30%，超大规模AI云平台可达47%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;支撑这一判断的，是大模型迭代与垂直行业（金融、医疗、汽车/机器人）AI应用落地。野村认为，这些因素将继续推动全球AI基础设施投资，光通信、PCB/CCL等全球供应链公司处于上行周期中的有利位置。&lt;/p&gt;
+AI网络：技术创新延续至2028年以后，警惕局部过剩
+&lt;p&gt;野村判断，AI网络仍是大模型训练与推理负载的关键瓶颈，技术创新周期将在2027年延续，并可能延伸至2028年以后。铜缆、光模块、网络交换机以及NPO（近场封装光学）/CPO（共封装光学）将在全球云服务商的scale-out、scale-up与scale-across网络中被持续采用，带动2027至2028年出货量增长与单机价值量提升。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对于英伟达近期波动引发市场对技术创新周期放缓的担忧，野村认为担忧过度。&lt;/strong&gt;该行预计，英伟达围绕NVLink、InfiniBand与CPO的网络创新将持续；同时，云服务商与ASIC厂商也希望借机加快网络技术与架构创新，关键技术包括光路交换（OCS）、相干（Lite）光模块、空芯光纤等。&lt;/p&gt;
+&lt;p&gt;按野村的路线图推演，英伟达Vera Rubin/Rubin Ultra的scale-up网络大概率继续采用DAC铜缆，scale-out仍以光模块为主，利好2027至2028年的1.6T光模块需求；Spectrum-X CPO交换机在Infiniband网络中的渗透在2027年仍然有限；NPO可能于2027年作为过渡方案进入scale-up网络，而CPO大规模商业化最早或在2028年的Feynman平台。&lt;/p&gt;
+&lt;p&gt;在需求端，谷歌2026年4月发布第八代TPU，首次将训练（TPU 8t）与推理（TPU 8i）产品分离。野村认为，面向训练与推理的专用网络反映了AI市场架构解耦的趋势，其中Boardfly拓扑为OCS带来增量需求，但OCS技术局限仍存，市场对谷歌采用OCS是长期趋势还是短期热潮存在分歧。&lt;/p&gt;
+光模块与NPO/CPO：可插拔生命周期延长，竞争与FCC风险并存
+&lt;p&gt;野村预计，800G/1.6T可插拔光模块仍将是市场主流，2.4T相干Lite、XPO/USFP等更高端产品渗透率上升。其测算显示，全球数据中心800G光模块出货量在2027、2028财年分别为9100万只和1.12亿只，1.6T为6050万只和1.045亿只；2.4T产品分别为300万只和800万只，3.2T产品2028财年为200万只。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NPO与CPO方面，野村预计2027、2028财年NPO光引擎出货量分别为500万和2000万只，CPO光引擎分别为220万和2020万只，并认为这将在未来3至5年持续驱动增长。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;竞争格局方面，中小厂商正试图切入这一高利润市场，若超大规模AI厂商的网络技术创新放缓，光模块市场竞争压力将上升，800G/1.6T的价格走势值得关注。但野村认为，由于DSP、PCB、光芯片等关键部件短缺，新进入者难以显著抢份额。&lt;/p&gt;
+光芯片：高端激光仍短缺，SiPh路线占先
+&lt;p&gt;野村认为，未来3至5年，全球光通信芯片市场将持续受益于800G、1.6T高端光模块以及NPO/CPO方案的需求。当前主流方案（含硅光与EML）遵循“快而窄”架构，依靠少量超高速通道，光芯片速率升级（如200G至400G）是支撑创新周期的关键；同时，技术领先者正积极开发“慢而宽”方案（多通道、中低速），VCSEL与MicroLED的布局值得关注。&lt;/p&gt;
+&lt;p&gt;调制技术方面，传统IM-DD在长距离与带宽上存在局限，相干/相干Lite调制在scale-across与scale-out网络中加速渗透。野村举例称，谷歌可能自2027年起部署2.4T相干Lite。&lt;/p&gt;
+&lt;p&gt;材料层面，FP、DFB、EML与CW激光器均以InP为上游材料，带动InP衬底需求；GaAs则用于VCSEL与MicroLED。野村还提示，薄膜铌酸锂（TFLN）与钛酸钡（BTO）在下一代光通信技术中的角色可能更重要。&lt;/p&gt;
+&lt;p&gt;野村测算，用于800G以上光模块、NPO与CPO的光芯片出货量将从2026年的4.8亿颗增至2028年的15.42亿颗，但2027至2028年供应缺口将持续存在，主要受制于技术壁垒与MOCVD等关键设备瓶颈；高速EML/VCSEL与超高功率CW激光器的壁垒，则有助于龙头守住份额。&lt;/p&gt;
+InP衬底与光纤：扩产激进，供过于求风险浮现
+&lt;p&gt;野村预计，数据中心InP衬底供应将从2026年的85.6万片增至2028年的249万片，年复合增速70%；外延片供应同期从59.9万片增至174万片，同样为70%的复合增速。InP芯片产量则从2026年的13.9亿颗增至2028年的36.2亿颗，复合增速61%，其中激光二极管（LD）芯片增速达85%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;摩根大通则预计，&lt;strong&gt;到2028年，国产芯片将满足中国约80%的AI基础设施需求，2025年这一比例约为40%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;高盛同时划定了明确边界：&lt;/strong&gt;前沿训练仍是受出口管制影响最深的环节，推理和应用层在国产芯片上的韧性相对较强；2027年的关键里程碑在于从技术验证转向规模化商业部署，HBM良率、先进制程产能和模型训练进展均需持续跟踪。华为定制HBM架构已入选ISSCC 2027议程，但良率和量产能力尚未得到验证。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不过，野村预计光芯片供应缺口将从2026年的17%收窄至2028年的7%，&lt;/strong&gt;原因包括：一线InP供应商与中国二线供应商扩产更激进、衬底尺寸由2/3英寸向4/6英寸升级带来良率改善，以及原材料与设备供应趋于充足。&lt;/p&gt;
+&lt;p&gt;相比之下，InP衬底与光纤市场在未来两年均面临供过于求风险，因新进入者积极扩产，而上游材料与设备尚未出现强瓶颈；不过，实际有效供给仍受性能与良率差距的影响。&lt;/p&gt;
+&lt;p&gt;光纤方面，中国光纤厂商三季度盈利环比大幅改善，主要受益于AIDC需求与供应短缺推动的价格上涨，以及G.657产品占比提升带来的结构优化。据中国海关数据，中国光纤光缆出口三季度同比增长230%至38.1亿美元，10月再增250%至12.7亿美元；美国为第一大出口目的地，占比23.4%。&lt;/p&gt;
+&lt;p&gt;野村将2027年光纤需求预测下调至9.03亿芯公里，并将2027年产能增量下调，以反映项目进度滞后。该行判断，2026至2027年供应短缺大概率延续，2028年随着非中国厂商增量供给释放，格局可能出现反转。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+CCL/PCB/IC载板：供应缺口与涨价延续，载板受益国产化
+&lt;p&gt;野村认为，英伟达仍将是AI PCB技术升级的关键推动者。Vera Rubin机架内部采用无缆设计，以中板PCB替代连接线缆；其中板采用44层以上高多层板（HLC）配M9K2覆铜板，计算板或采用24层（5+14+5）HDI，交换板采用32层PCB配M8.5 K2覆铜板（HVLP4铜箔）。该行还预计，2027年下一代平台可能引入LPU，其计算板或采用48层HLC配M9Q覆铜板。&lt;/p&gt;
+&lt;p&gt;更长期看，英伟达PCB路线图包括CoWoP方案，即移除中间IC载板、将晶圆级中介层直接集成到印制板上，对PCB物理性能提出极高挑战，可能需要mSAP工艺。野村认为，Victory Giant（300476 CH/2476 HK）、Unimicron（3037 TT）与WUS（002463 CH）等领先供应商有望维持其地位。&lt;/p&gt;
+&lt;p&gt;PCB价值量提升带动覆铜板持续升级，包括M10+Q玻璃布覆铜板或PTFE覆铜板。野村认为，生益科技在PTFE覆铜板开发上处于领先阵营，有望最早在Rubin Ultra（交换板）或Feynman平台被采用。&lt;/p&gt;
+&lt;p&gt;ASIC厂商方面，2026年下半年起ASIC产品加速升级将带动AI PCB需求，尤其是HLC产品。野村举例称，AWS Trainium3可能采用22层与26层PCB以及四阶22层HDI，Trainium4或采用34层HDI板；谷歌TPU v8的UBB预计采用34/36层PCB，CPU板与PCIe交换板采用22层PCB，HDI或在TPU v9中引入。&lt;/p&gt;
+&lt;p&gt;投资者关注点方面，野村指出，市场对GPU/ASIC技术升级放缓与供给过剩存在担忧，对覆铜板及上游玻纤、铜箔涨价能否持续存疑；相较覆铜板，更多投资者对PCB板块兴趣更高，预期未来几个季度毛利率展望更佳。IC载板因供需格局更好、技术壁垒高，仍是首选方向；深南电路的AI PCB业务在全球与中国市场均保持良好势头，其BT载板与ABF载板业务有望受益于中国AI芯片与存储需求上升。&lt;/p&gt;
+中国AI云：投资不足，开源生态成加速器
+&lt;p&gt;野村认为，中国AI云市场处于投资不足状态，但上行潜力强劲。&lt;/p&gt;
+&lt;p&gt;其测算显示，百度、阿里、腾讯与字节跳动合计资本开支2026年、2027年分别为7221亿元和8602亿元，2028年达9921亿元；三大运营商资本开支同期则从2596亿元降至2466亿元。两者合计，2026年、2027年资本开支分别为9817亿元和11068亿元。&lt;/p&gt;
+&lt;p&gt;野村认为，&lt;strong&gt;中国具备加快AI支出的潜力，动力来自大模型（尤其是开源模型）的积极发展，以及国产AI芯片的技术升级；政府、国企与民企均将积极参与AIDC投资。&lt;/strong&gt;开源生态可降低垂直行业开发AI应用或采用大模型的门槛。该行特别提到，2026年中国开源AI模型取得重大突破：DeepSeek最新模型DeepSeek-V4首次适配国产芯片；据公司基准测试，月之暗面的Kimi K3在编程基准测试中与Claude Fable 5比肩。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫</title><link>https://wallstreetcn.com/articles/3787218</link><guid>f018f200d2927368eb4e80dab35ceac9106f248113ef80fed99128722d716541</guid><pubDate>Wed, 02 Dec 2026 20:57:29 GMT</pubDate><description>&lt;p&gt;一艘装载俄罗斯柴油的油轮在纽约以东国际水域徘徊数周后，突然加速驶离美国海岸。这标志着特朗普试图借助俄罗斯炼油能力为美国市场补充燃料的努力，仍未让任何一桶俄柴油进入美国。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 阿里刘伟光：AI转型当中，没有Coding都是假转型、都是皮毛</title><link>https://wallstreetcn.com/articles/3787267</link><guid>bce7ae6403cf7efe7ff677fd968a026f6798e44b21e62d0a269be482c4d17b5a</guid><pubDate>Thu, 03 Dec 2026 07:20:15 GMT</pubDate><description>&lt;p&gt;2026年初，一件意料之外的事震动了阿里云内部。&lt;/p&gt; &lt;p&gt;当时，早期 “龙虾”类工具刚冒头，几家模型公司连夜抢进度。结果有一天晚上，一家客户的Agent在无人干预的情况下，自己登录阿里云，一夜之间开了20万核，相当于2000台高性能服务器。&lt;/p&gt; &lt;p&gt;放在过去，在云上规划Region、挑规格、拉起2000台服务器，是熟练云工程师的高门槛技术活。但那次，全过程由Agent自己跑完。&lt;/p&gt; &lt;p&gt;12月2日，在上海“码上2027”大会间隙，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光复盘起这件事时，仍充满紧迫感。在他看来，随着AI Coding和Agent能力提升，越来越多的应用将由AI参与开发，云也需要从服务人的操作，进一步适配Agent对资源的调用和管理。这不是只换一个使用界面，而是企业级应用架构需要作出的调整。&lt;/p&gt; &lt;strong&gt;戳破“&lt;/strong&gt;&lt;strong&gt;效率幻觉”&lt;/strong&gt;&lt;strong&gt;：&lt;/strong&gt; &lt;strong&gt;个人提效如何变成团队产出&lt;/strong&gt; &lt;p&gt;过去一年，AI Coding成了最热的技术共识，代码生成速度甚至快到让部分产品实现了“每天发新版”。但刘伟光跑了近200家企业客户后发现不少企业仍把AI作为创新尝试，尚未将其充分融入核心业务与生产流程。。&lt;/p&gt; &lt;p&gt;在他看来，模型能力还在持续提升，而企业落地的一大障碍，是缺少把技术能力与业务产出连接起来的衡量标准。&lt;/p&gt; &lt;p&gt;阿里内部也踩过坑：一个30人的研发团队用上AI Coding后，单人工作效率提升了80%，但拉通看整个团队的产出，只涨了10%。原因很现实，一是在原有考核下，员工一小时干完八小时的活，剩下时间并没有转化为增量产出；二是企业的审核、校验、PM排期依然是老一套“人在环里干活”的流程，代码写得再快，全堵在人工节点上。&lt;/p&gt; &lt;p&gt;类似问题也出现在一些客户的探索中。他举例说，如果只是增加Token预算、鼓励个人各自尝试，却缺少团队目标与统一管理，投入增加未必能带来整体效率的提升。原因是缺乏AI管理，没有度量衡，最后造成的结果就是“每个人很爽，公司不爽”&lt;/p&gt; &lt;p&gt;在刘伟光看来，企业拥抱AI最大的窗户纸，就是缺乏业务“度量衡”。技术团队讲参数、讲工具，CEO只关心30个人能不能干出三倍的产出。&lt;/p&gt; &lt;p&gt;今年6月，牧原股份和阿里云达成合作。作为传统畜牧业龙头，牧原跳过写代码、做客服这类外围项目，直接死磕经营里最致命的指标：猪的死亡率。通过猪舍摄像头结合垂直模型训练，提前预判生病猪只，同时给兽医配上基于历史病例的养猪助手，每少死一头猪，省下的都是真金白银。&lt;/p&gt; &lt;p&gt;所以，刘伟光强调，AI Coding是让企业员工感受到AI能力、推动AI融入日常工作的重要路径。&lt;/p&gt; &lt;p&gt;他的逻辑很直白：如果一家企业只用知识库问答，明天停掉也能退回老路。关注点应该变成AI能否成为企业自身的能力，而不是附加在原有系统之外的工具。AI Coding的价值也不应只由工程师感知，市场、行政等业务岗位同样可以利用这些工具提升工作能力；要让个人的尝试走向企业级应用，还需要统一目标、标准、工具和管理。&lt;/p&gt; &lt;strong&gt;AI Coding&lt;/strong&gt;&lt;strong&gt;的下一步：从写代码到交付应用&lt;/strong&gt; &lt;p&gt;2027年，在刘伟光看来，将是AI Coding从个人尝试走向企业规模化应用的重要一年。他将2026年视为Agent发展的起点，认为随着模型能力与工程化能力同步提升，更多企业会进入AI Coding时代，变化也将不再局限于代码生成速度。&lt;/p&gt; &lt;p&gt;他并不认为软件行业会因此消失，而是软件的开发方式和迭代节奏会改变。编程门槛降低后，参与者也不再只有工程师，熟悉业务的员工可以借助AI工具构建应用、改进工作流程。但一个人做出小工具，与让它进入生产环境、供更多人使用，仍是两件事。&lt;/p&gt; &lt;p&gt;这种变化，也体现在阿里云此次的产品发布中。据阿里云介绍，此次“码上2027”大会上的AgentCore升级及AutoWonder等研发平台发布，主要针对开发到交付过程中的等待与返工，尝试将需求、Agent与工单系统、代码仓库、测试和发布流水线衔接起来。AI Coding的下一步，不只是生成代码，而是让代码经过验证，成为可以持续交付的应用。&lt;/p&gt; &lt;p&gt;再往前一步，当企业里的Agent越来越多，问题也会从单个工具好不好用，转向多个Agent如何协同。刘伟光预期，2027年围绕Agent的工具会进一步形成生态。不同Agent要连接业务系统、复用企业知识，也要在同一套流程中衔接任务，这对底层工程体系提出了新的要求。&lt;/p&gt; &lt;p&gt;他所说的Agent Infra，正是承接这些需求的一层基础设施：在计算、存储、网络与模型能力之上，提供编排、工具调用、记忆、上下文、沙箱和可观测等能力，支撑Agent进入企业环境。在他的判断中，这些工程化能力会逐步成为云的标准能力，让企业不必从头搭建每个环节，而能把更多精力放在业务应用上。&lt;/p&gt; &lt;strong&gt;从&lt;/strong&gt;&lt;strong&gt;MaaS&lt;/strong&gt;&lt;strong&gt;到&lt;/strong&gt;&lt;strong&gt;Agent&lt;/strong&gt;&lt;strong&gt;，&lt;/strong&gt;&lt;strong&gt;AI&lt;/strong&gt;&lt;strong&gt;如何带动云的新增需求？&lt;/strong&gt; &lt;p&gt;当AI Coding从写代码延伸到应用交付，企业在云上需要的不只是模型，也包括部署和运行Agent的能力。2026年对阿里云来说，是AI算力真正变成规模收入的一年。&lt;/p&gt; &lt;p&gt;据公开资料：今年阿里云的MaaS（模型即服务）收入已经做到几百亿规模。在大语言模型（LLM）MaaS市场上，阿里云的市占率早已超过一半。此次采访中，刘伟光表示，模型服务、训练推理与Agent部署正在共同带动云的新增需求。&lt;/p&gt; &lt;p&gt;阿里云能甩开身位，靠的是把自己定位成“SOTA模型超级市场”，不做“模型专卖店”：希望让客户拥有更多模型选择，并以底层算力和工程化能力支撑模型的使用。&lt;/p&gt; &lt;p&gt; 过去按卡收费，现在按Token收费，云厂商的利润率（Margin）来自工程优化：同一张卡，这个月跑出10万Token，下个月优化到11万Token，利润就出来了。&lt;/p&gt; &lt;p&gt;与此同时，AI把传统云业务重新拽回了高速通道。今年阿里云的IaaS、PaaS、大数据、存储和网络全线起飞，增速几乎回到了2018年以前的水平。每一个部署在云上的Agent，都要自动开沙箱、配存储、做数据打标，聚沙成塔之下，直接激活了云原生容器和PaaS层。&lt;/p&gt; &lt;p&gt; &lt;/p&gt; &lt;p&gt;对于2027年，刘伟光划出了四个确定的增量盘子：&lt;/p&gt; &lt;p&gt;&lt;strong&gt;1&lt;/strong&gt;&lt;strong&gt;、国产化算力成主角&lt;/strong&gt;：明年国产算力将从配角变成主角，在供给吃紧的背景下挑大梁。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;2&lt;/strong&gt;&lt;strong&gt;、&lt;/strong&gt;&lt;strong&gt;Agent&lt;/strong&gt;&lt;strong&gt;收入追平&lt;/strong&gt;&lt;strong&gt;MaaS&lt;/strong&gt;&lt;strong&gt;收入&lt;/strong&gt;：今年Agent本身产生的收入几乎可以忽略不计，明年很可能直接干到今年MaaS（几百亿）的量级。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;3&lt;/strong&gt;&lt;strong&gt;、海外业务狂飙&lt;/strong&gt;：海外业务增速已超过100%。滴滴、顺丰、安克创新、货拉拉的海外业务都已接上阿里云。雅诗兰黛、蔻驰、达能等外企也把中国区业务迁到了阿里云上。&lt;/p&gt; &lt;p&gt;&lt;strong&gt;4&lt;/strong&gt;&lt;strong&gt;、硬件涨价倒逼迁云&lt;/strong&gt;：今年硬件成本的上升，让部分自建基础设施的企业重新评估公共云的成本与效率。这也是AI影响云市场的一条间接路径&lt;/p&gt; &lt;p&gt;对云厂商来说，模型调用和Agent部署带来新的需求；对企业而言，更直接的问题是，这些投入能不能变成业务产出。年初那个自行开通云资源的Agent，让刘伟光看到云的使用方式正在变化。在他的判断中，2027年的看点，不只是AI能写出多少代码，更在于企业能否把这些代码交付成可用的应用，并借助Agent Infra让多个Agent在业务流程中协同。到那时，衡量AI Coding的就不只是个人写代码的速度，而是团队能交付什么。&lt;a&gt;&lt;/a&gt;&lt;/p&gt;  &lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫</title><link>https://wallstreetcn.com/articles/3787218</link><guid>f018f200d2927368eb4e80dab35ceac9106f248113ef80fed99128722d716541</guid><pubDate>Wed, 02 Dec 2026 20:57:29 GMT</pubDate><description>&lt;p&gt;一艘装载俄罗斯柴油的油轮在纽约以东国际水域徘徊数周后，突然加速驶离美国海岸。这标志着特朗普试图借助俄罗斯炼油能力为美国市场补充燃料的努力，仍未让任何一桶俄柴油进入美国。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;这艘马耳他籍油轮“Agioi Fanendes”号10月底装载近30万桶柴油离开俄罗斯芬兰湾港口时，曾申报的目的地为纽约。但据Vortexa Ltd.数据，数周后该船似乎放弃了这一目的地，转而漂在大西洋一侧距美国东海岸约一天航程的开放海域。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;据彭博汇编的船舶追踪数据，周二该船加速到约11节的巡航速度，而在整整一个月里，它的航速很少超过4节。目前该船朝东南方向航行，与美国海岸越来越远，申报目的地改为“等候指令”，表明船员正等待进一步安排。&lt;/p&gt;
 &lt;p&gt;据彭博基于Vortexa数据整理的信息，当前没有装载俄罗斯燃料的船只预计在美国卸货。&lt;/p&gt;
@@ -319,28 +344,7 @@ RPO增速放缓，AI成本挤压毛利率
 &lt;p&gt;代价是明确的：无法使用保险浮存金这一低成本杠杆，也无法获得阿贝尔的选股判断。但换来的，是不受万亿美元体量约束的机会集。&lt;/p&gt;
 &lt;p&gt;巴菲特已不在。但那套愿意为“经济商誉”付高价的规则，还在市场里运行。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;《Expanding the Strike Zone》四大区域双因子模型超额收益图，展示框架的普适性&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 奥特曼与马斯克”和好了”？GPT-6进驻Grok Build，网友：促成的人该去俄罗斯、伊朗谈判！</title><link>https://wallstreetcn.com/articles/3787254</link><guid>8ccacecbe9c83557ef5b2e292d99d20aee48076e52decca0a050a46e86d4705d</guid><pubDate>Thu, 03 Dec 2026 04:10:44 GMT</pubDate><description>&lt;p&gt;OpenAI与SpaceX达成新协议，&lt;strong&gt;撤回终止合作计划，GPT-6系列模型将继续留在Grok Build平台。&lt;/strong&gt;这场持续数月的“断供”风波以和解收场，双方均未披露财务条款。有网友调侃，&lt;strong&gt;促成这笔交易的人应该去和俄罗斯、伊朗谈判。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;据路透12月2日报道，OpenAI周三宣布，已与SpaceX达成新协议，其模型将继续在Grok Build（前身为Cursor）上提供，同时&lt;strong&gt;向更多开发者和企业开放Astra系列模型的使用权限。&lt;/strong&gt;这一安排推翻了OpenAI此前逐步终止向该编程工具公司供货的计划。&lt;/p&gt;
-&lt;p&gt;OpenAI在X平台官方账号发文称：“&lt;strong&gt;对开发者来说是好消息，OpenAI和SpaceX的团队经过艰苦努力达成了一项新协议，将包括Astra在内的OpenAI模型引入Build（前身为Cursor）&lt;/strong&gt;。”帖文还提到，双方取得了重要的技术进展，使模型能够继续留在这款开发者日常使用的工具中。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Grok Build方面确认了协议，并表示GPT-6系列模型将登陆平台，其中&lt;strong&gt;包括能力更强的Astra和Sol 6.2&lt;/strong&gt;。该公司称：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“我们致力于支持多种第三方模型，让用户自行选择使用什么。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;报道称，协议未披露财务条款。消息公布后，在社交平台X上，有网友@PeterGazdik评论称：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“Whoever made this deal should negotiate with Russia and Iran.”（促成这笔交易的人，应该去和俄罗斯、伊朗谈判。）&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-从“断供”到续约：一场持续数月的反转
-&lt;p&gt;这场风波的起点在今年8月。当时OpenAI通知SpaceX，打算终止双方的模型供应安排，并提出以11月12日为截止日期。OpenAI给出的理由是，无法确信SpaceX会按照其服务条款使用相关技术。&lt;/p&gt;
-&lt;p&gt;在11月期限到来之前，OpenAI曾临时延长Cursor对自家模型的访问权限。周三的新协议，则彻底取代了此前的退出计划。&lt;/p&gt;
-&lt;p&gt;新协议包含更严格的保护条款，规范OpenAI模型及其输出结果的使用方式，OpenAI自身的安全防护措施也有所改进。这些安排回应了此前“无法确信合规使用”的顾虑，也是双方能够重新坐到谈判桌前的基础。&lt;/p&gt;
-&lt;p&gt;按照协议，&lt;strong&gt;OpenAI的GPT-6系列模型将进入Grok Build平台，其中包括能力更强的Astra和Sol 6.2。&lt;/strong&gt;Astra的开放范围同时扩大到更多开发者和企业，这意味着OpenAI在守住编程工具这一高频场景的同时，也在拓宽企业端的分发渠道。&lt;/p&gt;
-&lt;p&gt;对Grok Build而言，保留OpenAI模型意味着平台可以继续兑现“支持多种第三方模型”的承诺。对开发者来说，日常使用的工具不必因供应中断而更换底层模型。&lt;/p&gt;
-&lt;p&gt;报道指出，这笔交易之所以引发关注，与两位掌门人多年的公开不和直接相关。&lt;strong&gt;马斯克与奥特曼的争执持续多年，最近一次是马斯克提起的150亿美元诉讼，指控OpenAI背离其非营利使命。&lt;/strong&gt;联邦陪审团驳回了该案，认定马斯克起诉过晚。&lt;/p&gt;
-&lt;p&gt;与此同时，SpaceX的业务边界已从火箭和卫星扩展到人工智能领域。公司将马斯克旗下xAI的业务并入其AI部门，把Grok、X及其他AI产品整合到一起。目前其产品线包括Grok聊天机器人、职场智能体Grok Bot以及Grok Build等。&lt;/p&gt;
-&lt;p&gt;分析认为，在这样一层竞争与诉讼交织的关系下，双方仍能就模型供应达成新协议，这也是网友那句调侃的由来——&lt;strong&gt;把两个长期对立的人拉到同一张桌子上，难度不亚于一场棘手的外交谈判&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻</title><link>https://wallstreetcn.com/articles/3787226</link><guid>26dfd93f5c5d2a83f9c887f7d0cef5b2417d21f3286bfcc0f8b350e6bc4446f1</guid><pubDate>Wed, 02 Dec 2026 22:00:37 GMT</pubDate><description>&lt;p&gt;企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。&lt;/p&gt;
+&lt;p&gt;《Expanding the Strike Zone》四大区域双因子模型超额收益图，展示框架的普适性&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻</title><link>https://wallstreetcn.com/articles/3787226</link><guid>26dfd93f5c5d2a83f9c887f7d0cef5b2417d21f3286bfcc0f8b350e6bc4446f1</guid><pubDate>Wed, 02 Dec 2026 22:00:37 GMT</pubDate><description>&lt;p&gt;企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。&lt;/p&gt;
 &lt;p&gt;但从同比看，公司仍处在明显收缩中，&lt;strong&gt;季度营收较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;C3 AI本季度GAAP净亏损8411.1万美元，较上年同期亏损1.05亿美元有所收窄&lt;/strong&gt;；GAAP每股亏损0.52美元，非GAAP每股亏损0.17美元。&lt;/p&gt;
 &lt;p&gt;公司称，非GAAP经营亏损表现好于预期。与此同时，&lt;strong&gt;毛利率压力明显，GAAP毛利率从去年同期40%降至27%，非GAAP毛利率从54%降至45%。&lt;/strong&gt;&lt;/p&gt;
@@ -415,44 +419,22 @@ RPO增速放缓，AI成本挤压毛利率
 &lt;strong&gt;AI采用率升至25%，就业端已有反应&lt;/strong&gt;
 &lt;p&gt;笔记末尾附了一张高盛经济学家的图表。美国普查局商业趋势与展望调查显示，11月美国企业AI采用率上升0.4个百分点至25.0%，28.2%的企业预计半年内使用AI，比企业半年前的自身预期高出2.3个百分点。&lt;/p&gt;
 &lt;p&gt;高盛经济学家发现，在非制造业子行业中，AI采用率越高，就业增长越弱、失业率越高，两项关系在统计上均显著。采用率60%的子行业，失业率比10%的子行业高出约3个百分点。计算、出版、网络搜索和证券金融等白领行业位于图表最右端。&lt;/p&gt;
-&lt;p&gt;Privorotsky对AI本身的担忧没有改变。他上周五提出AI正在“自我廉价化”，本篇称这一判断尚未改变：“牛市情形是前沿模型领先足够远，蒸馏难以跟上……熊市情形是更便宜的硬件和算法进步扩大有效算力供给的速度快于需求，代币价格持续承压。这是我所担心的。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 每个人都将美股类比2018，这对吗？</title><link>https://wallstreetcn.com/articles/3787237</link><guid>37ff83850ac7f6cab8552b3adb6ff0abdd4fd8c7a7eba9d08da64e0f7751f91b</guid><pubDate>Thu, 03 Dec 2026 03:09:20 GMT</pubDate><description>&lt;p&gt;美股近期波动加剧，市场人士纷纷把当前行情与2018年末相提并论。瑞银12月2日发布的美国股票衍生品策略报告认为，两者确有相似之处，但关键风险已经不同。报告标题借用了Carly Rae Jepsen的歌名——&lt;strong&gt;“不再流泪：人人都在谈论2018年”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;报告列举了五点相似：波动率环境长期压抑、系统性仓位已大幅出清、散户杠杆已去化、科技股动量已瓦解、利率波动向股市波动传导。但报告同时指出，当前经济意外指数和盈利修正比率仍为正，这与2018年末不同。&lt;/p&gt;
-&lt;p&gt;策略师Maxwell Grinacoff等写道，战术上“我们认为市场有反弹空间，波动率有望从此缓慢压缩”，并继续看好VIX 12月1x2看跌价差。&lt;/p&gt;
-五处相似：波动率、仓位、杠杆、动量、利率
-&lt;p&gt;分析师逐项对比了2018年末与当前的市场结构。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;波动率方面，&lt;/strong&gt;2017年是有记录以来波动率最低的一年，主要原因是相关性被压制。标普500一个月已实现相关性在2018年二、三季度触及的低点，与今年以来的多次情形相近。分析师称，相关性的集中释放早已该来，不过历史上出现过更糟的情况。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;仓位方面，&lt;/strong&gt;系统性敞口（波动率控制加CTA）在2018年同期为-1.5个标准差，今天是-1.8个标准差。下行伽马形变有限，与当前类似，这使股票波动率在2018年12月大幅跑输。瑞银的Turbu-lens指标目前处于负值区间，分析师称，在没有宏观驱动的相关性飙升的情况下，这意味着脆弱性有限。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;散户杠杆方面，&lt;/strong&gt;2018年2月的“Volmageddon”对应今年的杠杆ETF去化（6至7月和11月），后者敞口已回到2025年5月的水平，前者则已不再相关。分析师称，当年加剧技术性波动率飙升的力量，如今不再构成同等担忧。&lt;/p&gt;
+&lt;p&gt;Privorotsky对AI本身的担忧没有改变。他上周五提出AI正在“自我廉价化”，本篇称这一判断尚未改变：“牛市情形是前沿模型领先足够远，蒸馏难以跟上……熊市情形是更便宜的硬件和算法进步扩大有效算力供给的速度快于需求，代币价格持续承压。这是我所担心的。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 德银：DeepSeek在昇腾上推理毛利率或达80%</title><link>https://wallstreetcn.com/articles/3787259</link><guid>9ec58555a5f4c1a82ab3056f95ae1064e60ffc09895714450f54730c749145a8</guid><pubDate>Thu, 03 Dec 2026 06:12:01 GMT</pubDate><description>&lt;p&gt;德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。&lt;/p&gt;
+&lt;p&gt;据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算，&lt;strong&gt;DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理API毛利率或可达约80%&lt;/strong&gt;，认为围绕国产芯片的讨论已从“能否运行前沿模型”转向“能否以经济可行的规模运行”。&lt;/p&gt;
+&lt;p&gt;高盛和摩根大通则进一步预判，国产芯片正从推理向训练延伸，本土供应商份额将在未来两年显著提升，但产能瓶颈依然是核心制约。&lt;/p&gt;
+德银量化昇腾推理经济性，80%毛利率为上行基准
+&lt;p&gt;据&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&amp;amp;mid=2653744061&amp;amp;idx=1&amp;amp;sn=9558287534611775be6c2dde636cc997&amp;amp;chksm=bcc5f64b1a0473507c2f968e043b33588206b15b678e25953d3a99e8481f72b83d271b1040c8&amp;amp;mpshare=1&amp;amp;scene=23&amp;amp;srcid=1202z1qiiQoDoclbBDvmqISd&amp;amp;sharer_shareinfo=de86682b669bd8a164ca8132f2e6d786&amp;amp;sharer_shareinfo_first=de86682b669bd8a164ca8132f2e6d786#rd"&gt;财经杂志&lt;/a&gt;，DeepSeek于12月1日更新了推理引擎DeepInfer，发布了其在华为昇腾950 NPU上运行V4.1 Flash模型的生产代码，并公开了约两小时的实时生产遥测数据，将昇腾950DT与一套英伟达Blackwell配置进行对比。&lt;strong&gt;昇腾950DT的每卡解码吞吐量约为Blackwell的42%，每加速器小时收入为17.6美元，Blackwell为47.5美元，首字延迟分别为277毫秒和205毫秒&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;科技股动量方面，&lt;/strong&gt;2018年9至11月UBPTMOMO指数峰谷回撤12%，2026年10月至今回撤23%，自6月末高点以来回撤39%。分析师称，本轮回撤明显更大，原因是拥挤度更高，个股波动率相对历史也更高。&lt;/p&gt;
+&lt;p&gt;德银Tenny Song据此估算，&lt;strong&gt;DeepSeek V4.1 Flash在昇腾950DT上的推理API毛利率约为80%。&lt;/strong&gt;Song同时指出两点重要限定：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;其一，DeepSeek从华为采购芯片的价格可能低于同行，因此80%应视为上行基准，而非可直接套用于其他厂商的目标；其二，国产推理端的进展，并不改变大规模预训练仍需依赖领先海外算力的现实。&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Song还认为，DeepSeek通过开源经过生产验证的昇腾代码，为中国AI生态提供了可复用的工程模板，有助于加速推理端向国产芯片的迁移。德银估算，&lt;strong&gt;智谱和MiniMax目前的推理毛利率约为30%&lt;/strong&gt;，是潜在的受益方。&lt;/p&gt;
+&lt;p&gt;高盛在其研报《China Front Row: domestic AI takes the lead》中将国产芯片的驱动力归结为三个层次：美国限制加速需求、技术可行性逐步验证、大规模超节点招标释放订单信号。&lt;/p&gt;
+&lt;p&gt;在量化层面，&lt;strong&gt;高盛预计中国晶圆厂设备收入2027年和2028年将分别增长20%和15%，本土供应商份额从2025年的26%升至2028年的38%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;利率波动方面，&lt;/strong&gt;两次股市抛售前，收益率曲线都先出现熊平，推高利率波动率。2018年的路径是，熊平之后在周期最后一次加息前后转为牛平，增长担忧随之把利率波动传导为股票波动。分析师称，本轮抛售中尚未出现牛平，增长前景仍然完好。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;不同之处：基本面与利率路径的分野&lt;/strong&gt;
-&lt;p&gt;该行股票策略团队认为，从基本面看两轮行情存在显著差异。&lt;/p&gt;
-&lt;p&gt;报告称，当前经济意外指数与盈利修正比率仍为正，2018年末则不然。此外，当前经济数据的疲软集中在利率敏感领域，这些领域此前已经偏弱；2018年则是从强劲增长转为放缓。报告认为，这应有助于“限制利率上行带来的损害”。&lt;/p&gt;
-&lt;p&gt;利率路径是另一处关键差异。报告称，当前利率上行“很大程度上是因为增长前景上升或保持完好，尽管近期出现了AI主导的抛售”。&lt;/p&gt;
-后市两个风险：AI失望与收益率上行
-&lt;p&gt;随着尘埃落定、市场开始正常化，从现在到2027年初有两个关键风险，与其2027年全球展望一致：&lt;strong&gt;一是AI进一步令人失望，二是债券收益率继续上行，但驱动因素是增长更强。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;瑞银用其“Market Cookbook”框架评估了这两种情形在未来三个月对不同股票板块的影响。该框架是一个跨资产工具，衡量不同股票板块对隐含贴现率（无风险利率和风险溢价）变化的反应，结果可与期权价格中的市场隐含分布相比较。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;情形一：AI令人失望。&lt;/strong&gt; 瑞银经济学家认为，这是2027年全球展望替代情形中后果最严重的一个。全球增长目前异常依赖美国AI资本开支周期，AI收入与投资之间的缺口几乎没有容错空间，营收增速放缓就足以动摇市场对变现能力的信心。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;模型假设标普500出现约25%的回调，负财富效应冲击消费，经济足够快地通缩，使美联储迅速降息至零利率下限。在13周窗口内，模型假设10年期TIPS实际收益率下降78个基点，10年期名义收益率从约5.1%降至约4.3%，前端实际收益率下降更快，盈亏平衡通胀率不变，高收益债利差走阔123个基点至约4.75%，增长冲击为-1个标准差。&lt;/p&gt;
-&lt;p&gt;报告称，模型显示标普500未来三个月还要再跌约6.5%，而期权隐含为上涨1.0%，两者相差7.5个百分点。纳斯达克100（-7.0%）和罗素2000（-6.5%）同样被错误定价。按年化计算，这相当于26%至28%的跌幅，与展望中的25%回调预测一致。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;金融股是震中。&lt;/strong&gt;模型回报为-12.5%，期权隐含为+0.8%，风险调整后差距为-2.4，为所有板块中最大。大型银行（-13.4%）和地区银行（-10.6%）紧随其后，原因是收益率和增长双双下行。&lt;/p&gt;
-&lt;p&gt;科技（-8.1%）和半导体（-10.0%）继续跑输，但隐含波动率明显高于模型波动率，报告称，市场已经在为AI下行保护支付溢价。公用事业（+0.9%）和必需消费（+0.3%）是仅有的两个模型回报为正的板块，房地产（-1.7%）和医疗保健（-2.1%）受益于实际收益率下行。黄金矿业股模型回报为+6.6%，但报告提醒，鉴于黄金近期表现出风险资产特征，不宜追高黄金及其代理标的。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;情形二：收益率最终走向6.5%。&lt;/strong&gt; 这是一个外生的债券冲击，与过热情形不同。10年期美债收益率上行的原因包括财政担忧、超大规模云厂商发债、增长乐观情绪，以及市场认为中性利率在上移。&lt;/p&gt;
-&lt;p&gt;瑞银利率策略师假设10年期收益率在2027年一季度达到5.5%，二季度达到6%，三季度见顶于6.5%。部分上行反映强劲基本面，同时假设一定程度的通胀黏性，使央行不会立即回应。&lt;/p&gt;
-&lt;p&gt;2027年增长保持韧性，政策利率比基准高约1个百分点，损害主要在之后显现：标普500在2027年末比基准低16%，高收益债利差到2028年中走阔375个基点，美国出现温和衰退。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;由于模型仅覆盖13周，报告只模拟了这一路径的第一段，&lt;strong&gt;即10年期收益率升至约5.75%。&lt;/strong&gt;该情景下，标普500指数模型回报+0.7%，期权隐含+1.0%；纳斯达克100指数+1.1%，隐含+1.2%，基本持平。罗素2000指数+3.9%，高出隐含3.1个百分点，与周期性的价值轮动相符。&lt;strong&gt;能源（+8.7%）、工业（+7.4%）、材料（+6.5%）领涨&lt;/strong&gt;，风险调整后回报也最佳，为1.4至1.7。行业层面，油气勘探与生产（+14.1%）、地区银行（+13.5%）、金属与采矿（+10.6%）、航空（+8.6%）、住宅建筑商（+8.0%）相对期权隐含回报的差距最大。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-半导体市值已不反映资本开支上调
-&lt;p&gt;该行还提到一个现象：尽管云厂商三季度资本开支预期进一步上调，半导体及其他算力相关公司的市值已大幅下降。&lt;/p&gt;
-&lt;p&gt;分析师称，这些股票似乎在计入比市场一致预期更低的AI资本开支水平，原因是市场担心在逆风加剧的情况下增长的可持续性。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;摩根大通则预计，&lt;strong&gt;到2028年，国产芯片将满足中国约80%的AI基础设施需求，2025年这一比例约为40%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;高盛同时划定了明确边界：&lt;/strong&gt;前沿训练仍是受出口管制影响最深的环节，推理和应用层在国产芯片上的韧性相对较强；2027年的关键里程碑在于从技术验证转向规模化商业部署，HBM良率、先进制程产能和模型训练进展均需持续跟踪。华为定制HBM架构已入选ISSCC 2027议程，但良率和量产能力尚未得到验证。&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 
 
