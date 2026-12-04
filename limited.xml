@@ -1,5 +1,44 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 00:59:20 GMT</lastBuildDate><item><title>[华尔街见闻] 伯恩斯坦警示量子威胁：比特币签名机制未来恐遭破解，约600万枚因公钥上链风险最大</title><link>https://wallstreetcn.com/articles/3787334</link><guid>1304dede7e8b29660cc51c4abd74f00a987cc16f5f224debe14708e7002bbf50</guid><pubDate>Fri, 04 Dec 2026 00:43:43 GMT</pubDate><description>&lt;p&gt;12月3日，华尔街投行伯恩斯坦（Bernstein）数字资产研究团队发布报告，评估了后量子密码学进展对加密资产的影响。伯恩斯坦分析师Gautam Chhugani等人在报告中写道：&lt;strong&gt;“比特币的椭圆曲线签名方案未来可能被一台今天还不存在的量子计算机破解。不过，比特币治理层必须尽快收敛出一条后量子路径，什么都不做已经不再是一个选项。”&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 01:29:20 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;模型最受关注的是国产算力适配。M4已在华为昇腾950DT和阿里平头哥真武M890超节点上完成优化，这里说的是推理部署，训练并未在国产芯片上完成。&lt;/strong&gt;公司披露，在昇腾950DT上，M4单用户输出速度达到100 Token/秒，单芯片解码吞吐量达到每秒1589 Token。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;按SemiAnalysis InferenceX的公开基准，这一成绩可对标甚至超过部署在GB300上的DeepSeek-V4-Pro、GLM-5.3、Kimi K3.1等更小模型，并超过该基准里所有GB200的对照结果。而昇腾950DT的HBM容量约为GB300的一半，FP8算力约为五分之一。&lt;/p&gt;
+&lt;p&gt;支撑这一效率的是自研稀疏注意力架构MSA2与配套存储系统MFlashKV。&lt;strong&gt;MSA2让128个查询头共享一组KV头，把单Token的KV缓存需求压到前代的四分之一，预填充和解码吞吐量分别提升4.48倍和8倍。MFlashKV则把大部分KV缓存异步落盘到SSD，HBM里只留热点数据块和索引，用前一层计算掩盖SSD读取延迟。&lt;/strong&gt;换句话说，原本必须靠昂贵HBM扛下的显存压力，被部分转移到了成本低得多的硬盘上。&lt;/p&gt;
+&lt;p&gt;能力层面，M4在30项评测中有27项拿到参与对比的开源模型第一，编程11项评测拿下10项第一。但和海外旗舰仍有差距：FrontierCode-AA 2.0上M4得33分，Claude Fable 5.2为48.8分。&lt;strong&gt;Arena.ai的Agent Arena Index上，M4以1194分登顶开放模型榜首，任务中位成本0.35美元，比第二名Hy4高27分、成本低15%，比Kimi K3.1 Pro高48分、成本低73%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;模型可通过MiniMax API、M Plan订阅和MiniMax Code使用，权重后续开放。&lt;/p&gt;
+核心参数与极低定价策略
+&lt;p&gt;作为MiniMax迈入“3万亿俱乐部”的首款产品，M4的参数体量较上一代M3系列实现了指数级跃升。在各项基准测试中，M4在MiniMax披露的30项评测里取得27项开源模型第一，特别是在代码生成（Coding）领域的11项评测中拿下10项第一。&lt;/p&gt;
+&lt;p&gt;在定价方面，M4的API价格定在了一个极具侵略性的区间：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;每百万Token输入0.80美元（约5元人民币），输出3.10美元（约20元人民币），缓存命中仅需0.05美元（约0.3元人民币）。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;这一极高的性价比在第三方评测中得到了印证。&lt;/strong&gt;根据评测机构Arena.ai发布的最新数据，&lt;strong&gt;MiniMax-M4以1194分登顶Agent Arena Index，成为新的开放模型榜首。Arena.ai指出，M4的任务中位成本仅为0.35美元，重新定义了帕累托前沿。相比之下，它比排名第二的Hy4高出27分且成本低15%，比排名第三的Kimi K3.1 Pro (Max)高出48分且成本大幅降低73%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+明确界定：异构集群训练与国产单芯高效推理
+&lt;p&gt;在算力受限的行业背景下，M4的技术报告详细披露了其在训练与推理阶段的不同算力策略，&lt;strong&gt;必须明确区分的是，M4的研发是一套涵盖异构集群训练与国产芯片推理深度优化的系统工程。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在模型训练阶段&lt;/strong&gt;，MiniMax调用了包含国产硬件在内的多套异构集群。研发团队针对28个不同领域与场景分别训练了专家模型，最终整合为统一基座。报告显示，强化学习（RL）和评测占到了整个研发算力的30%至40%。此外，M4早期版本已参与到后续模型的强化学习数据构建与训练迭代中，这部分“AI自我改进”工作约占后训练研发算力的15%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在模型推理阶段&lt;/strong&gt;，M4针对华为昇腾950DT和阿里平头哥真武M890等国产芯片进行了深度的软硬件协同优化。由于国产芯片在显存容量（HBM）和带宽上存在客观物理限制，MiniMax推出了自研稀疏注意力架构MSA2与存储系统MFlashKV。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;MSA2通过共享KV头和前瞻索引机制，将单Token的KV缓存需求降至前代的四分之一。&lt;/strong&gt;而MFlashKV则创新性地将运行时KV Cache异步卸载至相对廉价的SSD（固态硬盘）中，并提前预取回计算流。这种将“昂贵显存需求转化为廉价硬盘需求”的工程解法，使得M4在昇腾950DT上跑出了单芯每秒1589 Token、单用户每秒100 Token的解码成绩。&lt;/p&gt;
+&lt;p&gt;知名半导体分析机构SemiAnalysis对这一推理表现给予了确认。&lt;strong&gt;SemiAnalysis表示，在InferenceX公开基准测试中，昇腾950DT的HBM容量仅为英伟达GB300的一半，FP4算力仅为13%，但M4在该芯片上的吞吐量不仅看齐了运行在GB300上的DeepSeek-V4-Pro、GLM-5.3和Kimi K3.1等较小模型，甚至击败了所有GB200的基准测试结果。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+网友实测：3D生成与复杂Agent能力表现突出
+&lt;p&gt;M4将编程、3D建模、游戏开发、视频制作及金融分析作为重点能力方向。在内测阶段，海内外网友针对这些场景进行了大量实测。&lt;/p&gt;
+&lt;p&gt;债券风控测试里，交易员凭直觉认为短债利率大跌能赚，M4拉出持仓明细和利率曲线一算，发现长期利率逆势走高拖垮了整个组合，实际倒亏161万元。一份抽掉审计结论的匿名跨国企业财报，M4翻完四年数据后揪出利润水分和存货隐患，把虚高账目挤掉，原本十几亿美元的自由现金流实际只剩5亿多，还附上可溯源的交互图表和公式联动的Excel。&lt;/p&gt;
+&lt;p&gt;MiniMax披露的一项软件工程案例中，M4在24小时内通过超过4000次工具调用，从空目录开始写出约12万行Rust代码，尝试构建一个不依赖Chromium、WebKit的图形化桌面浏览器。&lt;/p&gt;
+&lt;p&gt;在3D与游戏开发领域，&lt;strong&gt;M4展现出了极强的物理规律理解和代码生成能力。&lt;/strong&gt;它能够打通Three.js、Blender和UE5等专业离线渲染管线，通过纯代码生成包含复杂光影、物理折射和机械联动的3D场景。&lt;/p&gt;
+&lt;p&gt;社交平台X上网友对M4的3D表现给出了极高评价：X&lt;em&gt;网友@SPAC89在运行了30多项3D基准测试后表示，&lt;/em&gt;&lt;strong&gt;&lt;em&gt;在相同的提示词下，M4的光照、阴影和细节表现已经超越了Fable 5.2、Opus 5.5和Gemini 4 Neon，并认为它有潜力成为全球前二的开源模型。&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;X&lt;em&gt;网友&lt;/em&gt;@Nyxera0x&lt;strong&gt;让M4生成了一款“猫咪驾驶红色双翼飞机”的3D游戏，他惊叹于模型生成的手绘世界质感以及飞机转弯倾斜、水面贴轮等极其自然的物理反馈。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;X&lt;em&gt;网友@0xOrionVega在生成“武士挥刀”的3D流程中发现，&lt;/em&gt;&lt;strong&gt;&lt;em&gt;M4（花费8美元）精准保留了金色鹿角、面罩等细节并完成了一记干净的斩击；而Opus 5.6（花费19美元）却只生成了一个戴帽子的红盒子。&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;X&lt;em&gt;网友&lt;/em&gt;@_MaxBlade&lt;strong&gt;则直言M4是“怪物级别的存在”，称其生成了目前开源模型中质量最高的“割草模拟器”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在日常Agent（智能体）任务和金融场景中，M4能够自主查阅财报、计算利率曲线并揪出账面利润水分，最终输出带有溯源图表的Excel文档。在与Gemini 4 Neon的对比测试中，&lt;strong&gt;开发者@Bhavani_00007指出，在生成火箭发射场景时，M4耗时13分钟成本仅1.30美元，而Gemini 4 Neon耗时12分钟成本达4美元，M4的效率和意图理解能力令人印象深刻。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;此外，国内测试者发现，虽然M4在部分复杂长程任务中的精准度略逊于Gemini 4 Neon，但其行事风格更为严谨，极少出现Gemini那种“自信输出致命错误”的幻觉风险。&lt;/p&gt;
+&lt;p&gt;不过，实测也暴露出M4目前的客观短板。在SWE-Marathon等超长程的硬核软件工程任务上，受限于算力差距，M4与海外顶级前沿模型仍有明显距离。同时，在文学创作等需要情绪价值的文本输出上，M4的语言风格偏向“白描”，略显冰冷，代入感有待提升。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 伯恩斯坦警示量子威胁：比特币签名机制未来恐遭破解，约600万枚因公钥上链风险最大</title><link>https://wallstreetcn.com/articles/3787334</link><guid>1304dede7e8b29660cc51c4abd74f00a987cc16f5f224debe14708e7002bbf50</guid><pubDate>Fri, 04 Dec 2026 00:43:43 GMT</pubDate><description>&lt;p&gt;12月3日，华尔街投行伯恩斯坦（Bernstein）数字资产研究团队发布报告，评估了后量子密码学进展对加密资产的影响。伯恩斯坦分析师Gautam Chhugani等人在报告中写道：&lt;strong&gt;“比特币的椭圆曲线签名方案未来可能被一台今天还不存在的量子计算机破解。不过，比特币治理层必须尽快收敛出一条后量子路径，什么都不做已经不再是一个选项。”&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这份报告的直接触发因素，是美国国家安全局（NSA）发布指引，要求机构加快向美国国家标准与技术研究院（NIST）制定的后量子密码标准迁移。亚马逊、苹果、Cloudflare、谷歌、微软以及多家头部人工智能实验室随后发表联合声明表示支持。&lt;strong&gt;Cloudflare首席执行官Prince在公开表态中称“这不再是演习”，并将公司全面实现后量子加密的时间表从2029年提前至2027年。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;隔夜，受密码安全警告引发的恐慌抛售冲击，比特币盘中一度暴跌14%，全天跌9.41%，避险资金推动黄金涨近3%，美股网络安全股Palo Alto Networks涨14%、CrowdStrike涨13%，量子计算股IonQ涨20%、Rigetti涨16%。伯恩斯坦同时指出，受美国监管法案推进受阻以及近期人工智能和量子领域突破的拖累，美国现货比特币ETF在11月录得62亿美元净流出，创下该产品推出以来的单月最差纪录。&lt;/p&gt;
 &lt;p&gt;伯恩斯坦称，比特币治理层需尽快确定后量子路径。该行估算，目前约600万枚比特币公钥暴露在链上，约占总供应量的30%。当前比特币社区正在讨论多个后量子提案，近期节奏明显加快。&lt;/p&gt;
@@ -38,7 +77,26 @@
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案</title><link>https://wallstreetcn.com/articles/3787304</link><guid>2db4a229ed4a8ec901c12989ac154248f572f8d322d72fa6a6b1e17949d0b75b</guid><pubDate>Thu, 03 Dec 2026 22:14:19 GMT</pubDate><description>&lt;p&gt;美股市场又出现量子科技概念股异动。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Salesforce财报拖累美股软件集体承压，AI变现焦虑加剧</title><link>https://wallstreetcn.com/articles/3787324</link><guid>cfa7821ee1da684c1b05ec86ddbd6d62c2d8338f8c674ec152a58d2babe39f88</guid><pubDate>Thu, 03 Dec 2026 22:59:29 GMT</pubDate><description>&lt;p&gt;Salesforce疲软的营收展望加剧了市场对软件企业AI投资回报的担忧，美国软件股周四普遍承压。尽管Snowflake上调了业绩预期，但股价仍由涨转跌，显示投资者对软件行业的增长前景保持谨慎。&lt;/p&gt;
+&lt;p&gt;Salesforce周四一度下跌10.5%，最终收跌4.93%。公司预计第四季度营收低于分析师预期，令市场担心其持续加码AI的努力尚未转化为明显的增长加速。&lt;/p&gt;
+&lt;p&gt;软件板块被抛售。Snowflake股价下跌5.1%，抹去早盘涨幅；Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
+&lt;p&gt;Bernstein分析师警告称，Salesforce核心业务增长放缓、未能如预期加速增长，不仅会拖累公司自身股价，也可能对整个SaaS板块形成负面影响。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;strong&gt;Salesforce营收指引不及预期，AI投入尚未带动增长提速&lt;/strong&gt;
+&lt;p&gt;Salesforce预计，第四季度营收将在121.4亿至122.9亿美元之间，低于伦敦证券交易所集团（LSEG）汇总的分析师预期的123.4亿美元。&lt;/p&gt;
+&lt;p&gt;作为企业软件公司，Salesforce近年来通过收购和合作持续扩展AI能力，其中包括与OpenAI建立合作关系。但公司未来合同收入指标的预期放缓，显示这些投入尚未显著加快近期增长。&lt;/p&gt;
+&lt;p&gt;当前剩余履约义务（cRPO）是衡量已签约、尚未确认为收入的合同金额的重要指标。路透指出，该指标预计放缓，意味着Salesforce短期增长动能仍面临考验。&lt;/p&gt;
+&lt;p&gt;对于投资者而言，市场关注点正在从企业是否布局AI，转向AI投入能否带来更快的收入增长。Salesforce此次业绩展望未能满足预期，进一步强化了这一担忧。&lt;/p&gt;
+&lt;strong&gt;Snowflake上调业绩展望，股价仍回吐涨幅&lt;/strong&gt;
+&lt;p&gt;与Salesforce形成对照的是，Snowflake上调了2027财年的产品营收预期。公司第三季度营收同比增长43%，主要受到其云数据平台使用量增长的推动。&lt;/p&gt;
+&lt;p&gt;Snowflake还与Microsoft达成了一项数十亿美元、为期五年的Azure承诺，将扩大其Cortex AI平台与Microsoft Foundry及Copilot之间的集成，进一步强化其在数据和AI工作负载工具领域的布局。&lt;/p&gt;
+&lt;p&gt;不过，业绩展望上调并未转化为股价上涨。Snowflake周四下跌5.1%，回吐早盘涨幅。&lt;/p&gt;
+&lt;p&gt;这一表现反映出，投资者对软件公司的关注已经不局限于单季度业绩和增长指引。企业能否将AI投资持续转化为增长，同时保护传统业务免受技术变革冲击，正成为影响板块估值的重要因素。&lt;/p&gt;
+&lt;strong&gt;软件股普遍承压，市场对SaaS前景保持谨慎&lt;/strong&gt;
+&lt;p&gt;Salesforce业绩引发的担忧蔓延至整个软件行业。除Salesforce和Snowflake外，Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
+&lt;p&gt;Bernstein分析师表示，在整个软件行业、尤其是SaaS领域面临AI相关担忧的背景下，Salesforce核心业务增长放缓且缺乏预期中的加速，将不仅影响公司自身，也会对其他SaaS企业产生负面影响。&lt;/p&gt;
+&lt;p&gt;分析师还指出，投资者对软件行业和AI整体前景的情绪相当脆弱，市场情绪可能迅速反转。&lt;/p&gt;
+&lt;p&gt;从Salesforce到Snowflake，软件公司的业绩表现和股价反应显示，AI带来的增长潜力与传统业务面临的冲击正在同时影响投资者判断。对于软件板块而言，AI投资能否持续转化为收入增长，以及企业能否守住传统业务，仍是市场评估行业前景的关键。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案</title><link>https://wallstreetcn.com/articles/3787304</link><guid>2db4a229ed4a8ec901c12989ac154248f572f8d322d72fa6a6b1e17949d0b75b</guid><pubDate>Thu, 03 Dec 2026 22:14:19 GMT</pubDate><description>&lt;p&gt;美股市场又出现量子科技概念股异动。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Quantum X Labs宣布其量子网络安全业务QuantumQ Security在量子原生加密技术上取得里程碑式进展，从数学上确定了单一密钥可加密的相位编码量子消息副本数量上限，为“先存后解”这一长期威胁提供了一条区别于后量子密码算法的技术路径。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;该成果已在IBM Heron r2量子处理器上获得实验验证，并借助IonQ Aria-2量子计算机的噪声模型完成最坏情形压力测试。公司同时表示，已就相关技术提交美国专利申请。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;此次披露恰逢产业界集体加码量子安全。12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文发表联合声明，支持美国政府推动各机构加快向后量子密码（PQC）迁移的指引。&lt;/p&gt;
@@ -66,26 +124,7 @@
 已提交美国专利申请，商业化仍待验证
 &lt;p&gt;目前，&lt;strong&gt;Quantum X Labs已提交相关美国专利申请。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;公司认为，这项技术未来可能应用于对长期信息保密、加密密钥使用效率以及抵御强大计算攻击能力有较高要求的通信场景。&lt;/p&gt;
-&lt;p&gt;不过，专利申请并不等于专利获批，理论安全证明和实验验证也不意味着技术已经实现大规模商业化。Qatacomb能否从实验研究走向实际通信系统，以及其商业应用价值如何，仍有待后续验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Salesforce财报拖累美股软件集体承压，AI变现焦虑加剧</title><link>https://wallstreetcn.com/articles/3787324</link><guid>cfa7821ee1da684c1b05ec86ddbd6d62c2d8338f8c674ec152a58d2babe39f88</guid><pubDate>Thu, 03 Dec 2026 22:59:29 GMT</pubDate><description>&lt;p&gt;Salesforce疲软的营收展望加剧了市场对软件企业AI投资回报的担忧，美国软件股周四普遍承压。尽管Snowflake上调了业绩预期，但股价仍由涨转跌，显示投资者对软件行业的增长前景保持谨慎。&lt;/p&gt;
-&lt;p&gt;Salesforce周四一度下跌10.5%，最终收跌4.93%。公司预计第四季度营收低于分析师预期，令市场担心其持续加码AI的努力尚未转化为明显的增长加速。&lt;/p&gt;
-&lt;p&gt;软件板块被抛售。Snowflake股价下跌5.1%，抹去早盘涨幅；Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
-&lt;p&gt;Bernstein分析师警告称，Salesforce核心业务增长放缓、未能如预期加速增长，不仅会拖累公司自身股价，也可能对整个SaaS板块形成负面影响。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;Salesforce营收指引不及预期，AI投入尚未带动增长提速&lt;/strong&gt;
-&lt;p&gt;Salesforce预计，第四季度营收将在121.4亿至122.9亿美元之间，低于伦敦证券交易所集团（LSEG）汇总的分析师预期的123.4亿美元。&lt;/p&gt;
-&lt;p&gt;作为企业软件公司，Salesforce近年来通过收购和合作持续扩展AI能力，其中包括与OpenAI建立合作关系。但公司未来合同收入指标的预期放缓，显示这些投入尚未显著加快近期增长。&lt;/p&gt;
-&lt;p&gt;当前剩余履约义务（cRPO）是衡量已签约、尚未确认为收入的合同金额的重要指标。路透指出，该指标预计放缓，意味着Salesforce短期增长动能仍面临考验。&lt;/p&gt;
-&lt;p&gt;对于投资者而言，市场关注点正在从企业是否布局AI，转向AI投入能否带来更快的收入增长。Salesforce此次业绩展望未能满足预期，进一步强化了这一担忧。&lt;/p&gt;
-&lt;strong&gt;Snowflake上调业绩展望，股价仍回吐涨幅&lt;/strong&gt;
-&lt;p&gt;与Salesforce形成对照的是，Snowflake上调了2027财年的产品营收预期。公司第三季度营收同比增长43%，主要受到其云数据平台使用量增长的推动。&lt;/p&gt;
-&lt;p&gt;Snowflake还与Microsoft达成了一项数十亿美元、为期五年的Azure承诺，将扩大其Cortex AI平台与Microsoft Foundry及Copilot之间的集成，进一步强化其在数据和AI工作负载工具领域的布局。&lt;/p&gt;
-&lt;p&gt;不过，业绩展望上调并未转化为股价上涨。Snowflake周四下跌5.1%，回吐早盘涨幅。&lt;/p&gt;
-&lt;p&gt;这一表现反映出，投资者对软件公司的关注已经不局限于单季度业绩和增长指引。企业能否将AI投资持续转化为增长，同时保护传统业务免受技术变革冲击，正成为影响板块估值的重要因素。&lt;/p&gt;
-&lt;strong&gt;软件股普遍承压，市场对SaaS前景保持谨慎&lt;/strong&gt;
-&lt;p&gt;Salesforce业绩引发的担忧蔓延至整个软件行业。除Salesforce和Snowflake外，Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
-&lt;p&gt;Bernstein分析师表示，在整个软件行业、尤其是SaaS领域面临AI相关担忧的背景下，Salesforce核心业务增长放缓且缺乏预期中的加速，将不仅影响公司自身，也会对其他SaaS企业产生负面影响。&lt;/p&gt;
-&lt;p&gt;分析师还指出，投资者对软件行业和AI整体前景的情绪相当脆弱，市场情绪可能迅速反转。&lt;/p&gt;
-&lt;p&gt;从Salesforce到Snowflake，软件公司的业绩表现和股价反应显示，AI带来的增长潜力与传统业务面临的冲击正在同时影响投资者判断。对于软件板块而言，AI投资能否持续转化为收入增长，以及企业能否守住传统业务，仍是市场评估行业前景的关键。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 获逾百亿美元资金认购，CoreWeave下调其43亿美元贷款的融资成本</title><link>https://wallstreetcn.com/articles/3787321</link><guid>841621f888e2eb223d25d01ebe8ab97d1e4d79ce038c3331ab2d522708db3052</guid><pubDate>Thu, 03 Dec 2026 21:12:58 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;受投资者强劲认购需求推动，人工智能云服务商CoreWeave下调了一笔43亿美元投资级贷款的借贷成本&lt;/strong&gt;，凸显出资本市场对绑定科技巨头合约的AI基础设施资产依然抱有高度热情。&lt;/p&gt;
+&lt;p&gt;不过，专利申请并不等于专利获批，理论安全证明和实验验证也不意味着技术已经实现大规模商业化。Qatacomb能否从实验研究走向实际通信系统，以及其商业应用价值如何，仍有待后续验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 获逾百亿美元资金认购，CoreWeave下调其43亿美元贷款的融资成本</title><link>https://wallstreetcn.com/articles/3787321</link><guid>841621f888e2eb223d25d01ebe8ab97d1e4d79ce038c3331ab2d522708db3052</guid><pubDate>Thu, 03 Dec 2026 21:12:58 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;受投资者强劲认购需求推动，人工智能云服务商CoreWeave下调了一笔43亿美元投资级贷款的借贷成本&lt;/strong&gt;，凸显出资本市场对绑定科技巨头合约的AI基础设施资产依然抱有高度热情。&lt;/p&gt;
 &lt;p&gt;12月3日，据彭博援引知情人士消息称，&lt;strong&gt;投资者为这笔六年期融资提交了超过100亿美元的认购订单，使交易获得超额认购。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;在此背景下，&lt;strong&gt;CoreWeave将贷款利率下调了25个基点，发行价格定为每美元面值98.75美分。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;此前&lt;a href="https://wallstreetcn.com/articles/3787011"&gt;华尔街见闻提及&lt;/a&gt;，CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本将芯片资产打包进独立实体，利用Meta合同背书获取投资级评级，从而显著压低借贷成本。&lt;/p&gt;
@@ -292,7 +331,7 @@ AI与网安板块吸金，延续两年来的资金轮动
 &lt;/blockquote&gt;
 &lt;p&gt;&lt;strong&gt;此外，商品交易顾问（CTA）此前在黄金上的高企净空头头寸，也为金价反弹提供了潜在轧空动能。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;面对市场剧烈波动，机构与加密行业内部仍存在分歧。尽管美国国家安全局在美股尾盘时段出面降温，指出&lt;strong&gt;相关发现并未对现有加密系统构成迫在眉睫的广泛威胁，推动比特币脱离盘中低点，但Jonathan Krinsky警告投资者“不要指望反弹”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;不过，Strategy创始人Michael Saylor在X平台发文安抚市场称，比特币的底层密码学可以升级，开发者已在为后量子时代做准备；&lt;strong&gt;量化交易机构JPEG Trading联合创始人Kevin March也透露，其公司在周四暴跌期间已将比特币持仓增加至原来的三倍。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI短剧收紧风暴：带出一场产业链的压力测试</title><link>https://wallstreetcn.com/articles/3787299</link><guid>29b9ab3fe9df06e7b5335e63eab0a899115c9914f0c1d0c2625ad15775c9dc9c</guid><pubDate>Thu, 03 Dec 2026 13:17:24 GMT</pubDate><description>&lt;p&gt;作者 | 刘艺晨&lt;/p&gt;&lt;p&gt;短剧行业正被沸沸扬扬的消息搅动，紧张情绪持续蔓延。&lt;/p&gt;&lt;p&gt;12月1日，国家广播电视总局召开微短剧专项治理推进会，就题材同质化、个人上传作品管理及内容审核等方面作出进一步部署。&lt;/p&gt;&lt;p&gt;尽管具体执行细则尚待明确，但部分创作者已主动暂停新剧发布，制作机构也在重新评估后续的经营计划。&lt;/p&gt;&lt;p&gt;过去一年在AI的助力下，微短剧行业刚刚经历了一轮前所未有的产能扩张。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI降低了内容生产的门槛，却也使产业链上越来越多的玩家开始依赖生产规模，而非内容产业本身的商业回报。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;当规模扩张受到约束，这些生意的增长基础都需要重新接受检验。&lt;/strong&gt;&lt;/p&gt;周转的约束&lt;p&gt;“目前就是为了安全，6号前都不发新剧了。”短剧从业者周宁（化名）对全天候科技表示，很多同行也在这么做。他的顾虑在于违规发布可能带来的封号风险。&lt;/p&gt;&lt;p&gt;另一家头部短剧制作机构的联合创始人则对全天候科技表示，目前掌握的信息还太少，公司暂时无法判断下一步该如何调整。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;即便没有此次专项治理，制作端的经营环境也已发生明显变化。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;随着AI制作成本下降、行业产能迅速释放，短剧市场的低质、同质化问题日益凸显，监管及平台治理也在持续收紧。&lt;/p&gt;&lt;p&gt;今年4月，红果启动低质漫剧专项治理；5月前夕，抖音集团短剧版权中心下调部分漫剧品类的分成系数；11月，广电总局启动为期两个月的微短剧低俗化、同质化专项治理。&lt;/p&gt;&lt;p&gt;日益激烈的流量竞争也在摊薄单部作品的商业回报。&lt;/p&gt;&lt;p&gt;今年10月，头部漫剧制作机构酱油文化创始人黄浩南在阅文创作大会期间透露，公司月产量已由四五十部增至两三百部，对应的账单金额却仍维持在两三千万元。&lt;/p&gt;&lt;p&gt;期间，公司的生产效率大幅提高。过去需要十个人一个月完成一部剧，如今一个人一个月就可以制作三部。&lt;/p&gt;&lt;p&gt;产能扩张无法带来同比例的收入增长，全天候科技了解到，自年中起，不少公司就已陆续将业务重心转向出海、互动剧等领域。&lt;/p&gt;&lt;p&gt;“公司一直流动性都很强，上个月已经开始较大规模减员。12月更是彻底。”一位近期接到辞退通知的某头部短剧机构员工对全天候科技表示，该公司国内部门自上个月起已停止了加班申请。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相比持续的行业变化，此次更受部分从业者关注的是UGC管理及人工审核要求。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;与需要经过规划备案、成片审核及发行许可等环节的重点网络剧不同，符合三类微短剧标准的作品，只需由播出平台负责审核并向主管部门报送相关剧目信息及节目编号。&lt;/p&gt;&lt;p&gt;相对简化的审核流程，使微短剧更接近一门互联网内容生意。&lt;/p&gt;&lt;p&gt;制作机构可以通过小额投入、高频上新测试市场，个人创作者也有机会参与影视内容生产。&lt;/p&gt;&lt;p&gt;全天候科技了解到，部分OPC（单人公司）及AI超创直接在短视频平台发布具有短剧特征、按集更新的内容，并未履行微短剧备案流程。&lt;/p&gt;&lt;p&gt;而此次治理进一步要求个人通过专门入口上传微短剧，落实“凡播必审”“全量人审”。&lt;strong&gt;内容发行的合规门槛被前所未有的提高。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;对于制作机构而言，除了调整成熟题材的生产计划，需要重新评估作品的上线效率。一旦审核周期拉长，不仅可能错过市场热点，还将增加作品积压及资金占用的风险。&lt;/p&gt;&lt;p&gt;目前，平台的审核容量、上线规模及连载内容的审核方式仍有待进一步明确。&lt;/p&gt;&lt;p&gt;而过去一年，短剧行业已经形成了一套高度依赖内容周转效率的经营机制。&lt;/p&gt;稀缺性的转移&lt;p&gt;对于短剧平台而言，此次专项治理可能同时改变两个经营变量：内容供给的规模，以及流量的分配方式。&lt;/p&gt;&lt;p&gt;过去一年短剧平台的高速增长，得益于内容生产与流量分发效率的同步提升。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;但生产效率的提升与竞争的加剧，未必能够形成鼓励内容创新的机制。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;一方面，模型能力的提升并不伴随着算力降价。&lt;/p&gt;&lt;p&gt;以字节跳动旗下的Seedance为例，同等分辨率下，2.5版本的官方视频生成单价较2.0版本高出约五成，反复生成、打磨画面还会进一步增加算力开支。&lt;/p&gt;&lt;p&gt;另一方面，内容供给急剧膨胀，流量回报却高度集中。&lt;/p&gt;&lt;p&gt;DataEye数据显示，今年10月，抖音端上线的原生AI剧、漫剧达到5.68万部，不到2%的作品贡献了近七成的新剧播放增量。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;在这样的经营环境下，相较于投入更多资源探索未经市场验证的内容，复用成功经验、提高生产周转效率，可能是更具经济性的选择。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;周宁向全天候科技透露，早在年中，短剧市场的内容热点就开始周为单位轮动。一部作品走红后，洗稿、跟风之作迅速涌现，部分机构还通过“一本多拍”提高爆款命中率。&lt;/p&gt;&lt;p&gt;更为极端的玩法是“冲量”。当单部作品的制作成本足够低，制作方可以批量生产数百部剧，只要其中一部成为爆款，就有机会覆盖整体投入。&lt;/p&gt;&lt;p&gt;尽管红果等主流平台一直在打击低质冲量剧，但激烈的流量竞争，使得制作机构很难放弃对生产效率及产量的追求。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;这场由制作机构承担试错成本的竞争，最大的相对受益者之一恰恰是平台。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;制作方争夺的是有限的流量，平台经营的却是整个流量大盘。&lt;/p&gt;&lt;p&gt;即便单剧回报下降，新增内容仍有机会扩大用户规模、延长观看时长，而更大的流量及变现空间又能吸引更多制作方，形成供给与流量的双向循环。&lt;/p&gt;&lt;p&gt;QuestMobile数据显示，今年9月，红果月活跃用户规模已达4.3亿，同比增长81.8%，人均单日使用时长达166分钟。&lt;/p&gt;&lt;p&gt;行业产能的快速释放，为后来者打破这一循环留下了空间。随着制作机构寻求更多发行渠道，新平台得以相对低成本地扩充内容供给。&lt;/p&gt;&lt;p&gt;8月至10月，微信旗下绿泡泡短剧小程序的月活跃用户规模由1.43亿增至近1.6亿，10月日均活跃用户达2170万。&lt;/p&gt;&lt;p&gt;长视频平台也在利用这一轮供给红利。&lt;/p&gt;&lt;p&gt;爱奇艺今年以来持续推进去中心化转型，希望通过开放创作者生态及分账机制，以更低的成本扩充内容供给。&lt;/p&gt;&lt;p&gt;三季度，爱奇艺短剧日均播放量、观看时长及收入均实现环比两位数增长，漫剧日均播放量环比增长超过100%。&lt;/p&gt;&lt;p&gt;如果行业供给持续收缩，拥有庞大用户规模及成熟变现机制的红果，仍可能是制作机构的优先选择。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;但随着优质内容的稀缺性上升，包括红果在内的各个平台，可能都需要加大对优质IP、制作机构及创作者的投入，承担更多内容生产的风险。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;此次专项治理还涉及同质化作品的推荐及榜单治理，并要求年底前全面取消“看剧送现金”功能。&lt;/p&gt;&lt;p&gt;当高频上新、算法分发及运营激励均受到约束，短剧平台能否依靠内容本身维持用户的消费时长，也有待验证。&lt;/p&gt;算力繁荣另一面&lt;p&gt;在AI短剧的产业链条中，上下游的收入实现机制并不相同。&lt;/p&gt;&lt;p&gt;甚至在一定阶段内，下游竞争越激烈，上游的算力生意可能越好。&lt;/p&gt;&lt;p&gt;DataEye今年7月曾预测，2026年国内AI剧、漫剧市场规模将达到400亿元，其中视频生成大模型在该领域的市场规模将超过200亿元。&lt;/p&gt;&lt;p&gt;字节跳动旗下火山引擎的Seedance，在这一轮算力需求爆发中备受追捧。&lt;/p&gt;&lt;p&gt;年初Seedance 2.0发布后，视频算力一度成为稀缺资源。彼时，部分企业获得优惠价格及API接入权益的年度最低消费门槛高达千万元。&lt;/p&gt;&lt;p&gt;大量难以达到这一采购规模的中小制作机构，通过拼单等方式获取算力。&lt;/p&gt;&lt;p&gt;随着更多创作者涌入，在厂商授权的分销体系之外，市场上也出现了大量提供模型接口聚合及转售服务的中转商。&lt;/p&gt;&lt;p&gt;火山引擎某一级代理商的商务经理李玲（化名）对全天候科技表示，代理商的优惠政策通常设有特定的折扣门槛，反而是中转商能够以更灵活的价格及采购方式服务企业和个人创作者。&lt;/p&gt;&lt;p&gt;中转商承接的不只是下游分散的采购需求，还有上游代理商扩大销售规模的需求。&lt;/p&gt;&lt;p&gt;由于部分代理商与厂商签订的年度框架协议中约定了消耗指标，未能完成则可能面临相应的赔付。为了争取下一年度更优惠的商务政策，代理商也有扩大当期业绩规模的动力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;由此，尚未被终端消化的额度开始在不同中转商之间流转，形成了类似传统零售行业的“串货”现象。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;临近年底，代理商完成年度业绩、争取来年商务政策的需求，叠加终端需求波动及渠道库存，使Seedance的市场报价频繁变化。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;据李玲观察，11月初，部分渠道报价仍在官方价格的七至八折左右，下半月已跌破七折，甚至出现低于六折的报价。&lt;/p&gt;&lt;p&gt;“不能说一天一个价，但是一周几个价还是有的。”&lt;/p&gt;&lt;p&gt;模型方显然注意到了这种现象。&lt;/p&gt;&lt;p&gt;11月底，火山方舟在《平台客户行为准则及违约处理规则》中将违规转售API列为重大违规行为。&lt;/p&gt;&lt;p&gt;随着官方集中封禁部分违规接口，多数渠道商的官方API密钥报价已有所回升。&lt;/p&gt;&lt;p&gt;直接转售密钥只是算力流通的方式之一。&lt;/p&gt;&lt;p&gt;李玲表示，部分中转商会将模型接口封装为面向终端客户的生成服务，甚至在标称的高端模型服务中混入低价模型，以进一步压低报价。&lt;/p&gt;&lt;p&gt;低价算力背后，是大量中小型制作团队及OPC的真实需求。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;如今短剧产能的高速扩张受到约束，行业能够承载的算力需求也将面临新的上限。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;但更长期看，渠道库存积压及低价抛售，未必会动摇头部模型厂商的定价体系。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;在李玲看来，随着短剧制作转向精品化，愿意为先进模型付费的客户依然存在。头部厂商可以通过技术迭代承接这部分需求，旧模型的渠道乱价则可能被产品更新换代所掩盖。&lt;/p&gt;&lt;p&gt;头部厂商能够维持定价权，并不意味着此前备受追捧的局面能够延续。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;当“全民不烧心”的短剧热潮退去，即便新一代模型仍具备技术优势，愿意争抢算力的客户也可能不及以往。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;视频制作对于成本和效果的不同要求，为其他模型留下了市场空间。例如，阿里云今年上线的Wan 3.0，其720P视频生成价格为每秒0.6元。&lt;/p&gt;&lt;p&gt;对于中站商而言，最先进的模型并非唯一的交易标的。只要一款模型能够凭借性价比获得规模化需求，批量采购与零散销售之间就仍有赚取价差的空间。&lt;/p&gt;&lt;p&gt;新的机会仍会出现，但市场未必还能再现此前的繁荣。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 李斌的难题，也是车圈的难题</title><link>https://wallstreetcn.com/articles/3787305</link><guid>da0299d80bdd316233e96352d80b460138ba2b9637de2102460a830293f57ac0</guid><pubDate>Thu, 03 Dec 2026 14:30:54 GMT</pubDate><description>&lt;p&gt;作者 | 周智宇&lt;/p&gt;
+&lt;p&gt;不过，Strategy创始人Michael Saylor在X平台发文安抚市场称，比特币的底层密码学可以升级，开发者已在为后量子时代做准备；&lt;strong&gt;量化交易机构JPEG Trading联合创始人Kevin March也透露，其公司在周四暴跌期间已将比特币持仓增加至原来的三倍。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 李斌的难题，也是车圈的难题</title><link>https://wallstreetcn.com/articles/3787305</link><guid>da0299d80bdd316233e96352d80b460138ba2b9637de2102460a830293f57ac0</guid><pubDate>Thu, 03 Dec 2026 14:30:54 GMT</pubDate><description>&lt;p&gt;作者 | 周智宇&lt;/p&gt;
 &lt;p&gt;过去，蔚来创始人、董事长李斌总是以一个乐观者的面孔对外。即便是在屡次走在“悬崖边”，市场对他充满质疑的时候，他依旧能给予外界一个积极的面貌。&lt;/p&gt;
 &lt;p&gt;12月2日的交流会上，李斌对四季度和明年市场的判断比以往更审慎。就在12月1日，蔚来发布了2026年三季报，对于四季度的销售预期，蔚来给的数据是10.4万辆，略低于市场的预期。&lt;/p&gt;
 &lt;p&gt;“短期市场波动可以理解，关键还是把四季度交付和经营效率做好。”李斌还记得前些年，市场对汽车产业特别热情的日子，“那个时候（一年）卖九万辆车，市值还值一千亿美金”。&lt;/p&gt;
