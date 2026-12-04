@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 08:29:15 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 08:59:24 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;模型最受关注的是国产算力适配。M4已在华为昇腾950DT和阿里平头哥真武M890超节点上完成优化，这里说的是推理部署，训练并未在国产芯片上完成。&lt;/strong&gt;公司披露，在昇腾950DT上，M4单用户输出速度达到100 Token/秒，单芯片解码吞吐量达到每秒1589 Token。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -105,7 +105,59 @@
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 国泰海通深度整合进行时：国际业务衔枚疾进、公募整合保持“静默”</title><link>https://wallstreetcn.com/articles/3787351</link><guid>e232de33f5b8fa6496ab4a9a234e14c7d8d9e6197fa524206e973d51aceda167</guid><pubDate>Fri, 04 Dec 2026 05:34:51 GMT</pubDate><description>&lt;p&gt;国泰海通的深度整合还在加速进行。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Salesforce财报拖累美股软件集体承压，AI变现焦虑加剧</title><link>https://wallstreetcn.com/articles/3787324</link><guid>cfa7821ee1da684c1b05ec86ddbd6d62c2d8338f8c674ec152a58d2babe39f88</guid><pubDate>Thu, 03 Dec 2026 22:59:29 GMT</pubDate><description>&lt;p&gt;Salesforce疲软的营收展望加剧了市场对软件企业AI投资回报的担忧，美国软件股周四普遍承压。尽管Snowflake上调了业绩预期，但股价仍由涨转跌，显示投资者对软件行业的增长前景保持谨慎。&lt;/p&gt;
+&lt;p&gt;Salesforce周四一度下跌10.5%，最终收跌4.93%。公司预计第四季度营收低于分析师预期，令市场担心其持续加码AI的努力尚未转化为明显的增长加速。&lt;/p&gt;
+&lt;p&gt;软件板块被抛售。Snowflake股价下跌5.1%，抹去早盘涨幅；Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
+&lt;p&gt;Bernstein分析师警告称，Salesforce核心业务增长放缓、未能如预期加速增长，不仅会拖累公司自身股价，也可能对整个SaaS板块形成负面影响。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;strong&gt;Salesforce营收指引不及预期，AI投入尚未带动增长提速&lt;/strong&gt;
+&lt;p&gt;Salesforce预计，第四季度营收将在121.4亿至122.9亿美元之间，低于伦敦证券交易所集团（LSEG）汇总的分析师预期的123.4亿美元。&lt;/p&gt;
+&lt;p&gt;作为企业软件公司，Salesforce近年来通过收购和合作持续扩展AI能力，其中包括与OpenAI建立合作关系。但公司未来合同收入指标的预期放缓，显示这些投入尚未显著加快近期增长。&lt;/p&gt;
+&lt;p&gt;当前剩余履约义务（cRPO）是衡量已签约、尚未确认为收入的合同金额的重要指标。路透指出，该指标预计放缓，意味着Salesforce短期增长动能仍面临考验。&lt;/p&gt;
+&lt;p&gt;对于投资者而言，市场关注点正在从企业是否布局AI，转向AI投入能否带来更快的收入增长。Salesforce此次业绩展望未能满足预期，进一步强化了这一担忧。&lt;/p&gt;
+&lt;strong&gt;Snowflake上调业绩展望，股价仍回吐涨幅&lt;/strong&gt;
+&lt;p&gt;与Salesforce形成对照的是，Snowflake上调了2027财年的产品营收预期。公司第三季度营收同比增长43%，主要受到其云数据平台使用量增长的推动。&lt;/p&gt;
+&lt;p&gt;Snowflake还与Microsoft达成了一项数十亿美元、为期五年的Azure承诺，将扩大其Cortex AI平台与Microsoft Foundry及Copilot之间的集成，进一步强化其在数据和AI工作负载工具领域的布局。&lt;/p&gt;
+&lt;p&gt;不过，业绩展望上调并未转化为股价上涨。Snowflake周四下跌5.1%，回吐早盘涨幅。&lt;/p&gt;
+&lt;p&gt;这一表现反映出，投资者对软件公司的关注已经不局限于单季度业绩和增长指引。企业能否将AI投资持续转化为增长，同时保护传统业务免受技术变革冲击，正成为影响板块估值的重要因素。&lt;/p&gt;
+&lt;strong&gt;软件股普遍承压，市场对SaaS前景保持谨慎&lt;/strong&gt;
+&lt;p&gt;Salesforce业绩引发的担忧蔓延至整个软件行业。除Salesforce和Snowflake外，Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
+&lt;p&gt;Bernstein分析师表示，在整个软件行业、尤其是SaaS领域面临AI相关担忧的背景下，Salesforce核心业务增长放缓且缺乏预期中的加速，将不仅影响公司自身，也会对其他SaaS企业产生负面影响。&lt;/p&gt;
+&lt;p&gt;分析师还指出，投资者对软件行业和AI整体前景的情绪相当脆弱，市场情绪可能迅速反转。&lt;/p&gt;
+&lt;p&gt;从Salesforce到Snowflake，软件公司的业绩表现和股价反应显示，AI带来的增长潜力与传统业务面临的冲击正在同时影响投资者判断。对于软件板块而言，AI投资能否持续转化为收入增长，以及企业能否守住传统业务，仍是市场评估行业前景的关键。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 在“坏账”中找生意，财通证券的另类扩张棋局</title><link>https://wallstreetcn.com/articles/3787345</link><guid>fc75845f24b727e92b53e7401b89aa9ca730d827f5fd8b12c5c930c505fe8c6c</guid><pubDate>Fri, 04 Dec 2026 07:45:08 GMT</pubDate><description>&lt;p&gt;财通证券的最新尝试，可能会开辟出省级券商的一条新路。&lt;/p&gt;
+&lt;p&gt;12月2日，财通证券公告拟通过全资子公司财通创新，以约39.8亿元注册资本对应股权入局浙商资产战略重组，持股21.79%，成为这家地方AMC的第二大股东。该事项已获财通证券董事会审议通过，尚需提交定于2026年12月17日召开的股东会最终审核。&lt;/p&gt;
+&lt;p&gt;这是券商以股东身份深度介入不良资产经营的一次少见尝试，也意味着财通证券“投资+投行+财富”三驾马车的常规逻辑之外，开始向“坏账”处置这类另类领域延伸其手脚。&lt;/p&gt;
+&lt;p&gt;而对市场而言，这一安排的意义不仅在于浙商资产的股权结构重构，还标志着在新规之下地方AMC和证券业产生了瓜葛。&lt;/p&gt;
+
+财通为何出手？
+
+&lt;p&gt;浙商资产成立于2013年，是&lt;strong&gt;全国首批5家、浙江省第一家具有批量转让金融不良资产资质的省级AMC&lt;/strong&gt;。其长期战略目标是“建立以不良资产收购处置为基础，以资产管理为核心、具备多重金融服务能力、国内国际一流的综合资产管理平台”。&lt;/p&gt;
+&lt;p&gt;审计报告显示，截至2026年5月末，浙商资产资产规模755亿元，负债525亿元，2025年实现营业收入30.4亿元，净利润13.8亿元。以182.62亿元的增发后注册资本衡量，这一盈利水平对应的资本回报并不算低。&lt;/p&gt;
+&lt;p&gt;对财通证券来说，21.79%的持股比例既足以在董事会层面获得一席之地，又不必承担控股股东的并表责任。这种“参而不控”的安排，让财通在财务上有了既可以分享AMC收益，也有资产和义务相对隔离的缓冲余地。&lt;/p&gt;
+
+两步走的重组方案
+
+&lt;p&gt;公告显示，此次财通证券参与的浙商资产重组，将分两步实施。&lt;/p&gt;
+&lt;p&gt;第一步，由浙江省国际贸易集团有限公司、财通创新、湖州市交通投资集团有限公司、浙江出版集团投资有限公司四家股东以现金出资，共同新设浙江省浙商资产投资管理有限公司（暂定名），注册资本1000万元，财通创新出资217.94万元，持股21.79%。&lt;/p&gt;
+&lt;p&gt;第二步，新设平台向上述四家股东增发注册资本，收购其合计持有的浙商资产86.00%股份。增发价格为1元/注册资本金，预计增发规模182.52亿元，增发后注册资本182.62亿元。财通创新在新平台中持有注册资本39.8亿元，持股比例仍为21.79%。&lt;/p&gt;
+&lt;p&gt;方案的“关键”在于，此次重组是由四家股东按各自在浙商资产的持股比例出资设立新平台，再以所持浙商资产股权作价认购新平台新增注册资本，并非简单的增资扩股。原有股东在AMC中的权益并未稀释，只是持股层级多了一层，历史资产的风险敞口也被隔离在新平台之下。&lt;/p&gt;
+ 
+
+新规之下的股权重构
+
+&lt;p&gt;2025年7月15日，国家金融监督管理总局发布《地方资产管理公司监督管理暂行办法》，这是我国首个针对地方AMC的全国性、全面性监管规定，标志着地方AMC行业进入统一监管与高质量发展的新阶段。&lt;/p&gt;
+&lt;p&gt;《办法》新增了股东准入、行为与责任方面的规定，监管从聚焦机构自身经营行为，深化到对公司治理源头与风险传染路径的管控。其中首次明确“两参一控”硬性指标：同一投资人及关联方、一致行动人作为主要股东入股地方AMC的数量不得超过两家，且控股一家的不得再参股其他机构。&lt;/p&gt;
+&lt;p&gt;《办法》还明令禁止股权代持，要求股东不得虚假出资、循环出资或抽逃出资，夯实机构的资本真实性和风险抵御能力。更值得注意的是，监管将股东责任延伸至机构的经营与风险处置阶段，&lt;strong&gt;明确要求股东在必要时履行补充资本、提供流动性支持的义务，并需积极配合监管的风险处置工作&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;业内人士指出，浙商资产的此次战略重组可能也为进一步顺应新的监管要求，理顺业务架构、实现稳健可持续运营，强化地方特殊资产经营能力等方面而进行的。&lt;/p&gt;
+
+协同想象与未解的疑问
+
+&lt;p&gt;虽然前景还有待观察，&lt;strong&gt;但外界对于此次重组的思考和疑问也在持续&lt;/strong&gt;。从业务逻辑看，券商与AMC的交集并非毫不相关。不良资产处置涉及重组、并购、债务融资与资产证券化，投行能力是其中重要一环；对特殊资产的估值定价、退出安排，又需要研究能力的验证。这都是券商强项。&lt;/p&gt;
+&lt;p&gt;同时，浙商资产的资产与客户集中在浙江，财通证券本身亦有“深耕浙江”战略。在地方不良资产的处置，地方债务的化解、风险清理等领域，省级AMC也会因其地域特色而具备一定优势。&lt;/p&gt;
+&lt;p&gt;但挑战也有。从资本投入的角度看，财通未来将持有39.8亿元的新平台股权，对财通证券的资本消耗并非小数。考虑到新规还要求股东在必要时补充资本、提供流动性支持，这项责任后续会引出多少责任还有待观察。&lt;/p&gt;
+&lt;p&gt;第二重关注是该项目收益的确定性。AMC的利润高度依赖不良资产的处置能力、周期与结果。这类业务深受经济周期影响，本身亦是周期风险的承担着，其经营有一定的不确定性，非常考验公司团队的专业能力。&lt;/p&gt;
+&lt;p&gt;第三重疑问是治理结构方面。未来财通证券对相关公司的持股比例会达到21.79%，但只在9席董事会席位中占1席，&lt;strong&gt;公司对新平台的影响力或许有限。&lt;/strong&gt;既难以主导公司经营和战略，也难以在真正的考验来临时有效推动应对。&lt;strong&gt;在当下的股权安排下，似乎更类似一个财务投资者和业务协同者&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;当然，考虑到地方AMC处于的新阶段，券商入股省级AMC仍旧是一条尚不拥挤的路径，财通证券还是占了一定的先机的。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 国泰海通深度整合进行时：国际业务衔枚疾进、公募整合保持“静默”</title><link>https://wallstreetcn.com/articles/3787351</link><guid>e232de33f5b8fa6496ab4a9a234e14c7d8d9e6197fa524206e973d51aceda167</guid><pubDate>Fri, 04 Dec 2026 05:34:51 GMT</pubDate><description>&lt;p&gt;国泰海通的深度整合还在加速进行。&lt;/p&gt;
 &lt;p&gt;11月30日，国泰海通旗下的国泰海通金控与国泰君安国际在港交所联合公告，法院会议和股东特别大会均通过私有化相关决议案。法院会议上，赞成票占参与投票总数的95.12%；股东特别大会上，赞成票占99.25%，&lt;/p&gt;
 &lt;p&gt;这是继海通国际2024年1月私有化退市后，国泰海通（和其前身）的境外上市券商平台的第二度私有化。交易完成后，国泰君安国际将成为国泰海通的全资附属公司，境外平台整合为单一全资主体。&lt;/p&gt;
 &lt;p&gt;而与此同时，备受瞩目的国泰海通旗下公募业务的整合还处于“静默”状态，选取哪个平台，谁整合谁的讨论在水面下又悄然热起来。&lt;/p&gt;
@@ -134,26 +186,7 @@
 &lt;p&gt;&lt;strong&gt;但从目前的情况看，华安、海富通均在更替部分高管后，处于各自历史上的较高速发展阶段，完全不似通常的“静待合并”的状态。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;根据天天基金网的统计，华安的受托公募规模在过去两年内（24年9月至今）从6500亿一线上升到7500亿以上。海富通的规模上升更猛，同期从1584亿上升到最新的近3300亿。两家的规模行业排名也不断上升。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;当两家机构各自处于良性竞争的满血状态，国泰海通系的公募业务后续究竟如何发展，越来越引人关注了。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Salesforce财报拖累美股软件集体承压，AI变现焦虑加剧</title><link>https://wallstreetcn.com/articles/3787324</link><guid>cfa7821ee1da684c1b05ec86ddbd6d62c2d8338f8c674ec152a58d2babe39f88</guid><pubDate>Thu, 03 Dec 2026 22:59:29 GMT</pubDate><description>&lt;p&gt;Salesforce疲软的营收展望加剧了市场对软件企业AI投资回报的担忧，美国软件股周四普遍承压。尽管Snowflake上调了业绩预期，但股价仍由涨转跌，显示投资者对软件行业的增长前景保持谨慎。&lt;/p&gt;
-&lt;p&gt;Salesforce周四一度下跌10.5%，最终收跌4.93%。公司预计第四季度营收低于分析师预期，令市场担心其持续加码AI的努力尚未转化为明显的增长加速。&lt;/p&gt;
-&lt;p&gt;软件板块被抛售。Snowflake股价下跌5.1%，抹去早盘涨幅；Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
-&lt;p&gt;Bernstein分析师警告称，Salesforce核心业务增长放缓、未能如预期加速增长，不仅会拖累公司自身股价，也可能对整个SaaS板块形成负面影响。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;Salesforce营收指引不及预期，AI投入尚未带动增长提速&lt;/strong&gt;
-&lt;p&gt;Salesforce预计，第四季度营收将在121.4亿至122.9亿美元之间，低于伦敦证券交易所集团（LSEG）汇总的分析师预期的123.4亿美元。&lt;/p&gt;
-&lt;p&gt;作为企业软件公司，Salesforce近年来通过收购和合作持续扩展AI能力，其中包括与OpenAI建立合作关系。但公司未来合同收入指标的预期放缓，显示这些投入尚未显著加快近期增长。&lt;/p&gt;
-&lt;p&gt;当前剩余履约义务（cRPO）是衡量已签约、尚未确认为收入的合同金额的重要指标。路透指出，该指标预计放缓，意味着Salesforce短期增长动能仍面临考验。&lt;/p&gt;
-&lt;p&gt;对于投资者而言，市场关注点正在从企业是否布局AI，转向AI投入能否带来更快的收入增长。Salesforce此次业绩展望未能满足预期，进一步强化了这一担忧。&lt;/p&gt;
-&lt;strong&gt;Snowflake上调业绩展望，股价仍回吐涨幅&lt;/strong&gt;
-&lt;p&gt;与Salesforce形成对照的是，Snowflake上调了2027财年的产品营收预期。公司第三季度营收同比增长43%，主要受到其云数据平台使用量增长的推动。&lt;/p&gt;
-&lt;p&gt;Snowflake还与Microsoft达成了一项数十亿美元、为期五年的Azure承诺，将扩大其Cortex AI平台与Microsoft Foundry及Copilot之间的集成，进一步强化其在数据和AI工作负载工具领域的布局。&lt;/p&gt;
-&lt;p&gt;不过，业绩展望上调并未转化为股价上涨。Snowflake周四下跌5.1%，回吐早盘涨幅。&lt;/p&gt;
-&lt;p&gt;这一表现反映出，投资者对软件公司的关注已经不局限于单季度业绩和增长指引。企业能否将AI投资持续转化为增长，同时保护传统业务免受技术变革冲击，正成为影响板块估值的重要因素。&lt;/p&gt;
-&lt;strong&gt;软件股普遍承压，市场对SaaS前景保持谨慎&lt;/strong&gt;
-&lt;p&gt;Salesforce业绩引发的担忧蔓延至整个软件行业。除Salesforce和Snowflake外，Autodesk跌3.96%、Workday跌3.18%、Intuit跌1.45%，延续了今年以来的显著跌势。&lt;/p&gt;
-&lt;p&gt;Bernstein分析师表示，在整个软件行业、尤其是SaaS领域面临AI相关担忧的背景下，Salesforce核心业务增长放缓且缺乏预期中的加速，将不仅影响公司自身，也会对其他SaaS企业产生负面影响。&lt;/p&gt;
-&lt;p&gt;分析师还指出，投资者对软件行业和AI整体前景的情绪相当脆弱，市场情绪可能迅速反转。&lt;/p&gt;
-&lt;p&gt;从Salesforce到Snowflake，软件公司的业绩表现和股价反应显示，AI带来的增长潜力与传统业务面临的冲击正在同时影响投资者判断。对于软件板块而言，AI投资能否持续转化为收入增长，以及企业能否守住传统业务，仍是市场评估行业前景的关键。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 销售增长11%，维密却决定关掉曾寄予厚望的Adore Me</title><link>https://wallstreetcn.com/articles/3787346</link><guid>92217ac83695dbc9d6ee62ed8af03c199dfb4ed6d2fc0a24f1fc4b5e064db62e</guid><pubDate>Fri, 04 Dec 2026 03:12:14 GMT</pubDate><description>&lt;p&gt;维密在销售回升时，决定收缩品牌布局。&lt;/p&gt;
+&lt;p&gt;当两家机构各自处于良性竞争的满血状态，国泰海通系的公募业务后续究竟如何发展，越来越引人关注了。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 销售增长11%，维密却决定关掉曾寄予厚望的Adore Me</title><link>https://wallstreetcn.com/articles/3787346</link><guid>92217ac83695dbc9d6ee62ed8af03c199dfb4ed6d2fc0a24f1fc4b5e064db62e</guid><pubDate>Fri, 04 Dec 2026 03:12:14 GMT</pubDate><description>&lt;p&gt;维密在销售回升时，决定收缩品牌布局。&lt;/p&gt;
 &lt;p&gt;当地时间12月3日，维多利亚的秘密集团公布2026财年第三季度业绩，净销售额16.37亿美元，同比增长11%，可比销售额增长10%。公司同时宣布，将逐步关闭Adore Me业务，预计于2027财年中期基本完成。&lt;/p&gt;
 &lt;p&gt;销售增长带动了经营改善。第三季度，集团营业利润由上年同期亏损1900万美元转为盈利1200万美元，净亏损由3700万美元收窄至500万美元。维密将全年净销售额指引上调至71.97亿至72.37亿美元。&lt;/p&gt;
 &lt;p&gt;但这份成绩单未能满足市场预期。当季调整后每股收益为0.00美元，低于分析师预期0.01美元。第四季度销售指引为23.9亿至24.3亿美元，中值24.1亿美元，也低于市场预期的24.3亿美元。运输成本上升进一步增加了盈利压力。&lt;/p&gt;
@@ -276,4 +309,4 @@
 
 &lt;p&gt;随着三季度财报季收尾，企业正走出财报静默期，回购限制随之解除。&lt;/p&gt;
 &lt;p&gt;据Citadel Securities的Scott Rubner数据，&lt;strong&gt;截至12月1日，按权重计算93%的标普500公司已不在财报静默期内，具备回购资格；这一比例预计在12月14日达到97%的峰值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对市场而言，这意味着年底前企业回购需求有望重新释放。不过在AI资本开支持续吸走现金的背景下，回购对指数的支撑力度将取决于资金在投资与回报之间的再平衡。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 小包税费调整五个月：Temu、SHEIN、速卖通欧洲生意分化</title><link>https://wallstreetcn.com/articles/3787365</link><guid>30fe30f8332732b34b9b3b41234198ea1eaaaf4f5bd3acb3ebec76bfabc4152e</guid><pubDate>Fri, 04 Dec 2026 07:59:40 GMT</pubDate><description>&lt;p&gt;欧盟小包税费调整已满五个月，中国跨境电商平台在欧洲的经营表现逐渐分化。&lt;/p&gt;&lt;p&gt;12月1日，欧洲经济和社会委员会（EESC）披露，据欧盟委员会监测，今年三季度，欧盟低价值进口包裹数量下降约60%，其中大部分降幅来自中国。&lt;/p&gt;&lt;p&gt;目前，欧盟委员会仍在评估，低价值包裹数量的下降，有多大程度来自商品进口方式向批量进口的转变。&lt;/p&gt;&lt;p&gt;今年7月1日以来，欧洲跨境电商进口环节的税费持续调整，小包直发模式面临新的成本压力。&lt;/p&gt;&lt;p&gt;欧洲消费者组织（BEUC）近期公布的初步调查结果显示，今年7月至9月接受调查的近2900名欧洲消费者中，逾四成曾在网购时支付运费之外的额外费用，平均金额约为5欧元，相当于平均订单金额的11%。&lt;/p&gt;&lt;p&gt;多家行业机构近期发布的数据亦显示，中国跨境电商平台在欧洲主要市场的流量出现不同程度下滑。&lt;/p&gt;&lt;p&gt;法国电商协会（FEVAD）与市场监测机构Médiamétrie联合发布的数据显示，今年三季度，法国头部电商网站及应用的整体月均独立访客规模同比增长4.3%，但SHEIN、Temu及速卖通分别下滑47.8%、37.6%及11.8%。&lt;/p&gt;&lt;p&gt;不过，部分平台的流量下滑在此之前就已出现，SHEIN今年6月在法国的访客规模已同比下降38.7%。&lt;/p&gt;&lt;p&gt;尽管速卖通的流量也在下降，但其月均独立访客规模已由二季度低于SHEIN，转为三季度超过后者。&lt;/p&gt;&lt;p&gt;在意大利，电商服务商Yocabè于11月发布的年度报告显示，Temu、SHEIN及速卖通主站在当地的月均的访问量较上年分别下滑71%、69%及37%。速卖通仍居当地第三，Temu则跌出前五。&lt;/p&gt;&lt;p&gt;销售端也已显现压力。&lt;/p&gt;&lt;p&gt;电商数据服务商ECDB于11月发布的研究显示，7月税费调整后，在其监测的德国、法国、意大利、奥地利及西班牙五国头部百家线上零售商中，三家中国平台的合计订单量占比下降11个百分点，亚马逊、Zalando及Vinted同期合计提升9.4个百分点。&lt;/p&gt;&lt;p&gt;同期，Temu、SHEIN及速卖通的平均订单金额分别增长37%、14%及1%。&lt;/p&gt;&lt;p&gt;三家平台均在通过本地备货、本地配送等方式减少对跨境小包直发的依赖。&lt;/p&gt;&lt;p&gt;SHEIN董事会主席兼CEO许仰天在11月25日的财报电话会上预计，欧洲市场真正逐步复苏要到2027年下半年，届时大部分配送将通过“小额快备”模式完成。&lt;/p&gt;&lt;p&gt;这一模式需要根据需求预测，将部分商品提前备货至海外，再通过本地仓向消费者配送。&lt;/p&gt;&lt;p&gt;今年三季度，该模式已覆盖SHEIN欧洲客户超过40%的配送量，较二季度增长一倍以上，预计年底将达到50%左右。&lt;/p&gt;&lt;p&gt;据许仰天透露，相较跨境配送，通过“小额快备”履约的商品在转化率和单件盈利上均有显著优势，随着规模扩大，履约成本还有进一步下降的空间。&lt;/p&gt;&lt;p&gt;Temu则在半托管模式之外，进一步推动全托管业务的本地化。&lt;/p&gt;&lt;p&gt;今年8月以来，部分Temu全托管商家陆续收到欧洲前置仓备货单。该模式下，平台参与选品及备货量测算，商家将商品送至国内指定仓库后，由平台负责跨境运输及本地配送。目前，Temu正在德国、波兰等市场推进仓网布局。&lt;/p&gt;&lt;p&gt;速卖通方面此前在接受华尔街见闻采访时也透露，其欧洲市场的供给重点已转向当地商家、当地品牌，以及已在欧洲完成备货的中国商家，部分重点推广的品牌客单价在50至100欧元乃至更高。&lt;/p&gt;&lt;p&gt;履约环节，除官方仓外，速卖通通过海外托管模式接入第三方海外仓服务商，使商家可以利用已有的海外库存开展经营。&lt;/p&gt;&lt;p&gt;今年海外双11期间，速卖通欧盟市场本地成交额占比超过60%，本地官方仓订单量较618大促增长9倍。&lt;/p&gt;&lt;p&gt;从小包直发转向本地备货，有助于缩短配送时间、减轻新增小包税费的影响，但也对平台及商家的需求预测、库存周转能力提出了更高要求。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;对市场而言，这意味着年底前企业回购需求有望重新释放。不过在AI资本开支持续吸走现金的背景下，回购对指数的支撑力度将取决于资金在投资与回报之间的再平衡。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
