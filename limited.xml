@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 04:29:09 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 04:59:32 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;模型最受关注的是国产算力适配。M4已在华为昇腾950DT和阿里平头哥真武M890超节点上完成优化，这里说的是推理部署，训练并未在国产芯片上完成。&lt;/strong&gt;公司披露，在昇腾950DT上，M4单用户输出速度达到100 Token/秒，单芯片解码吞吐量达到每秒1589 Token。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -312,21 +312,23 @@ SEC调查与国会审查交织，英伟达面临持续监管压力
 &lt;p&gt;MiniMax周四发布新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。&lt;/p&gt;
 &lt;p&gt;MiniMax表示，公司开发了一种全新基础架构，能在不同硬件生态系统中释放更多算力，使其模型在华为昇腾950DT加速器上的运行效率，高于许多在英伟达GB300处理器上运行的规模较小的开放权重模型。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787314?keyword=minimax#from=android"&gt;华尔街见闻文章&lt;/a&gt;写道，M4在训练阶段利用异构集群完成强化学习，在推理阶段则针对华为昇腾等国产芯片进行深度优化，通过自研MSA2架构与SSD显存卸载技术，在有限算力下实现了极高的推理吞吐量。&lt;/p&gt;
-&lt;p&gt;网友实测显示，M4在3D建模、游戏开发及金融Agent等场景表现优异，多项指标及性价比超越部分海外头部模型，登顶Agent Arena Index。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 高盛交易台：黄金看跌期权十年来首次贵过看涨，这轮涨的是空头回补</title><link>https://wallstreetcn.com/articles/3787339</link><guid>0070db6a9d08c62b98763675d7829c149f7c05d71553af9eda3618f2b609ce8b</guid><pubDate>Fri, 04 Dec 2026 03:55:59 GMT</pubDate><description>&lt;p&gt;黄金期权市场出现十年来罕见一幕，看跌期权定价贵过看涨期权，当前大宗商品反弹主要由空头回补推动，而非新增多头建仓。&lt;/p&gt;
-&lt;p&gt;12月3日，高盛全球银行与市场部副总裁James McGeoch在交易台纪要中指出，黄金实物买盘有所回流，但商品交易顾问（CTA）此前空头头寸极重，空头平仓成为推升价格的重要力量。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;期权定价显示，黄金3个月期看跌期权隐含波动率较看涨期权高出约3个波动率点，为十年来首次出现这一现象，说明资金仍在为下跌风险支付更高保护成本。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，美元指数站上105关口，10年期美债收益率重返5.07%一线，偏紧的利率与美元环境仍对大宗商品构成压制。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;James McGeoch 表示，&lt;strong&gt;市场对利率和美元变动高度敏感，即便出现零星的分析师上调评级声音，在宏观主导逻辑面前也难以改变大盘节奏，投资者因此更倾向于精选标的并控制风险敞口&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
-看跌期权十年来首次贵过看涨，反弹逻辑在于空头回补
-&lt;p&gt;高盛交易台数据显示，黄金报价在3659美元附近，期权市场定价明显向看跌保护倾斜。&lt;/p&gt;
-&lt;p&gt;具体来看，黄金3个月期25-Delta看涨与看跌期权隐含波动率差值跌入负值区间，最新读数约为-2.87，看跌期权隐含波动率较看涨期权高出约3个波动率点，为 2016年底以来十年首见。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;从交易机制看，期权端更偏向看跌保护，说明市场尚未进入单边看涨狂热。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;但 James McGeoch 指出，黄金此前获得实物买盘回流支撑，而 CTA 仓位此前极度偏空，空头在反弹中被迫回补，从而带动价格上行。&lt;strong&gt;换言之，当前走势反映的是空头集中平仓带来的修复，而非新增多头资金持续入场&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这种“空头回补主导”的特征在跨品种上同样明显&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;铜与铁矿石均出现空头回补迹象，贵金属同步走高，其中波动率更高、此前空头最集中的白银与铂族金属涨幅更为突出，涨幅约3%。&lt;/p&gt;
-系统性策略大幅去杠杆，资金面呈现“平仓遇上回补”
-&lt;p&gt;&lt;strong&gt;仓位层面的变化放大了近期行情的波动。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;据高盛全球银行与市场部Brian Garrett观察，截至12月1日的过去三个月，全球系统性策略累计卖出约2700亿美元资产，涵盖CTA/趋势、风险平价、波动率控制等策略。&lt;/p&gt;
-&lt;p&gt;同期，CTA群体在全球股票市场累计卖出2060亿美元，当前敞口处于一年期分位数低位。J&lt;strong&gt;ames McGeoch 认为，系统性策略此前的大幅减仓与当前的回补交织在一起，使得大宗商品价格波动高度依赖仓位结构调整&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;在时间窗口上，12月通常存在季节性顺风，中国农历新年备货周期往往在此时启动，但今年市场是在经历记忆中幅度最大的回调之一后进入这一阶段。&lt;/p&gt;
-&lt;p&gt;在客户交流中，市场围绕本轮回调更接近2018年还是2023年展开讨论，认为更接近2018年、偏多解读相对更多的声音占上风；&lt;strong&gt;不过James McGeoch提醒，美元指数接近105、10年期美债收益率回到 5.05% 上方，仍使资金对高利率环境保持谨慎&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;网友实测显示，M4在3D建模、游戏开发及金融Agent等场景表现优异，多项指标及性价比超越部分海外头部模型，登顶Agent Arena Index。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI编程独角兽Cognition完成新一轮融资，3个月内估值从480亿飙至780亿美元</title><link>https://wallstreetcn.com/articles/3787344</link><guid>41a438b7d2626e534a0b871254a7058f6b106a429573d957a7ffe3ee657a6fe2</guid><pubDate>Fri, 04 Dec 2026 04:35:06 GMT</pubDate><description>&lt;p&gt;人工智能编程初创公司Cognition宣布完成超30亿美元的新一轮融资，估值达到780亿美元，正式跻身全球最具价值的初创企业第一梯队。&lt;/p&gt;
+&lt;p&gt;综合TechCrunch、彭博社报道，这一估值较三个月前的480亿美元实现了大幅跃升。在此期间，&lt;strong&gt;该公司的年化营收运转率（ARR）从近9亿美元激增至14亿美元以上&lt;/strong&gt;，强劲的商业化表现成为支撑其估值飙升的核心动力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此次融资凸显了资本市场对AI软件开发工具的强烈追捧。&lt;/strong&gt;随着企业客户对代码编写、调试及安全防护自动化需求的激增，AI编程赛道正成为当前人工智能领域资金最密集、增长最快的细分市场。&lt;/p&gt;
+&lt;p&gt;获得新资金后，Cognition将重点推进&lt;strong&gt;AI代理团队化协作以及全球软件安全防护业务&lt;/strong&gt;。这不仅将重塑企业IT基础设施的构建方式，也预示着AI在抵御新型网络攻击方面将发挥关键作用。&lt;/p&gt;
+资本密集押注，半年内估值翻三倍
+&lt;p&gt;据彭博报道，本轮融资由Avenir、Founders Fund、General Catalyst、Khosla Ventures和Lightspeed Venture Partners领投。&lt;strong&gt;780亿美元的估值已包含此次筹集的资金&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;Cognition的估值增长曲线极为陡峭。今年5月，该公司以260亿美元估值筹集了10亿美元；9月，Andreessen Horowitz和Accel领投了其20亿美元融资，估值达到480亿美元。&lt;strong&gt;在短短半年左右的时间里，这家成立于2023年的旧金山公司已累计融资超60亿美元，估值翻了三倍&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;据彭博报道，知情人士称，&lt;strong&gt;Avenir迄今已向Cognition投资约10亿美元&lt;/strong&gt;。Avenir创始合伙人Andrew Sugrue表示，AI编程是人工智能领域最大且增长最快的市场，而Cognition团队具备把握这一机遇的最佳优势。&lt;/p&gt;
+商业化进程加速，企业级客户扩大
+&lt;p&gt;&lt;strong&gt;估值的快速膨胀建立在实际业务数据的增长之上。&lt;/strong&gt;Cognition官方数据显示，自9月上一轮融资以来，&lt;strong&gt;Devin每日合并的拉取请求（PR）增加了95%，所有Devin会话的成本效率最高提升了40%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;目前，Devin已进入多家大型机构的工程团队，客户名单包括英伟达、Elevance Health、Fireworks、GE Aerospace、梅赛德斯-奔驰、高盛、花旗和NASA等。&lt;/p&gt;
+&lt;p&gt;在实际应用中，该软件为企业带来了直接的财务回报。零售商Gap利用Devin帮助软件工程师发现并修复网站问题，&lt;strong&gt;挽回了可能因宕机而损失的数百万美元销售额&lt;/strong&gt;。Citi则在1.4万名工程师中部署了Devin，&lt;strong&gt;推动技术供应商支出减少了30%，投资回报率超过20倍&lt;/strong&gt;。此外，Decagon利用Devin构建了其自我改进的推理堆栈，Mercor的工程师则表示Devin使其生产力至少提升了10到15倍。&lt;/p&gt;
+聚焦AI代理协作与网络安全
+&lt;p&gt;随着新资金的注入，Cognition明确了两个核心战略方向：推动AI作为团队同事协同工作，以及保障全球软件安全。&lt;/p&gt;
+&lt;p&gt;该公司近期推出了增长最快的新产品Devin Bots。&lt;strong&gt;AI代理不再局限于处理单一任务的助手，而是能够像工程团队一样全面接管软件的特定领域&lt;/strong&gt;。目前，Bots已能够保持Android应用与iOS版本同步，将错误报告转化为已发布的修复程序，并将P99延迟维持在150毫秒以下。&lt;/p&gt;
+&lt;p&gt;同时，安全业务正成为新的增长引擎。Cognition高级副总裁Emily Cohen指出，越来越多的客户开始将软件用于安全相关工作。官方数据显示，&lt;strong&gt;目前约20%的Devin会话涉及安全工作，Devin Security扫描量在过去两个月内增长了5倍&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;Andrew Sugrue预计，面对由人工智能模型驱动的网络攻击，客户将越来越依赖Devin以及OpenAI和Anthropic等公司的AI编程助手，通过重写网站代码来增强抗攻击能力。&lt;/p&gt;
+行业并购升温，赛道竞争加剧
+&lt;p&gt;Cognition的巨额融资发生在一个竞争日益激烈的市场环境中。简化代码编写和调试流程的服务市场利润丰厚，正催生出一批快速成长的AI公司。&lt;/p&gt;
+&lt;p&gt;据彭博此前报道，&lt;strong&gt;今年早些时候，Elon Musk旗下的SpaceX宣布以600亿美元收购Cognition的竞争对手Cursor，该交易已于8月完成&lt;/strong&gt;。此外，SpaceX此前也曾就潜在的收购事宜与Cognition进行过接触。这一系列行业动作表明，顶级科技企业正在加速抢占AI编程领域的战略制高点。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
