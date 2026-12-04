@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 02:29:17 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 04 Dec 2026 03:29:16 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒</title><link>https://wallstreetcn.com/articles/3787314</link><guid>976db68897c7720ed0dc1622c583fc27887434fe53de7939653d92dc2547cf70</guid><pubDate>Fri, 04 Dec 2026 01:18:00 GMT</pubDate><description>&lt;p&gt;12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;模型最受关注的是国产算力适配。M4已在华为昇腾950DT和阿里平头哥真武M890超节点上完成优化，这里说的是推理部署，训练并未在国产芯片上完成。&lt;/strong&gt;公司披露，在昇腾950DT上，M4单用户输出速度达到100 Token/秒，单芯片解码吞吐量达到每秒1589 Token。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -226,19 +226,29 @@ SEC调查与国会审查交织，英伟达面临持续监管压力
 
 &lt;p&gt;随着三季度财报季收尾，企业正走出财报静默期，回购限制随之解除。&lt;/p&gt;
 &lt;p&gt;据Citadel Securities的Scott Rubner数据，&lt;strong&gt;截至12月1日，按权重计算93%的标普500公司已不在财报静默期内，具备回购资格；这一比例预计在12月14日达到97%的峰值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对市场而言，这意味着年底前企业回购需求有望重新释放。不过在AI资本开支持续吸走现金的背景下，回购对指数的支撑力度将取决于资金在投资与回报之间的再平衡。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指早盘高开，创业板涨超1%，AI硬件拉升，恒科指涨1%，MiniMax暴涨40%，此前发布新一代M4模型</title><link>https://wallstreetcn.com/articles/3787338</link><guid>668c43a7eab8991c4be6bf7d41bd9bb01cc76e2569d0346fa8da4be8b72d3199</guid><pubDate>Fri, 04 Dec 2026 02:02:36 GMT</pubDate><description>&lt;p&gt;AI大模型股MiniMax延续周四大涨势头，早盘再度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。&lt;/p&gt;
-&lt;p&gt;12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。&lt;/p&gt;
-&lt;p&gt;港股早盘震荡上涨，恒指低开高走，恒科指拉升涨超1%，权重科网股集体爆发，AI大模型股大涨，MiniMax涨超40%，智谱亦大涨近20%，光模块、光纤、芯片等科技股亦走强。债市方面，国债期货多数下跌。商品方面，国内商品期货多数下跌。核心市场走势：&lt;/p&gt;
+&lt;p&gt;对市场而言，这意味着年底前企业回购需求有望重新释放。不过在AI资本开支持续吸走现金的背景下，回购对指数的支撑力度将取决于资金在投资与回报之间的再平衡。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%</title><link>https://wallstreetcn.com/articles/3787338</link><guid>668c43a7eab8991c4be6bf7d41bd9bb01cc76e2569d0346fa8da4be8b72d3199</guid><pubDate>Fri, 04 Dec 2026 03:02:46 GMT</pubDate><description>&lt;p&gt;AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。&lt;/p&gt;
+&lt;p&gt;12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。&lt;/p&gt;
+&lt;p&gt;值得注意的是，周五盘中，A股、日韩股市、美股期指同步跳水。韩国综合指数抹平3%涨幅。&lt;/p&gt;
+&lt;p&gt;港股早盘震荡上涨，恒指低开高走，恒科指拉升涨2%，随后亦纷纷下跌飘绿，权重科网股悉数下挫，AI大模型股大涨，MiniMax涨超30%，智谱仅涨6%，此前一度大涨近20%，光模块、光纤、芯片等科技股亦走强。债市方面，国债期货多数下跌。商品方面，国内商品期货多数下跌。核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;A股：&lt;/strong&gt;截至发稿，沪指涨0.22%，深成指涨0.68%，创业板指涨1.22%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A股：&lt;/strong&gt;截至发稿，沪指跌0.40%，深成指跌0.56%，创业板指跌0.62%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;港股：&lt;/strong&gt;截至发稿，恒指跌跌0.14%，恒科指涨1.20%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股：&lt;/strong&gt;截至发稿，恒指跌跌0.30%，恒科指跌0.42%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;债市：&lt;/strong&gt;国债期货全线下跌，截至发稿，30年期主力合约跌0.09%，10年期主力合约跌0.01%，5年期主力合约跌0.01%，2年期主力合约持平。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;商品：&lt;/strong&gt;国内商品期货多数下跌，截至发稿，沪银、沪金、钯金涨2%，焦炭、集运指数、铁矿石、热轧卷板、螺纹钢、不锈钢、铂金、鸡蛋、沪铜等品种走高，玻璃、菜籽、氧化铝、焦煤、工业硅、沪锡、沪镍、橡胶等品种下跌，豆粕、烧碱、锰硅、沥青、纸浆、燃油、多晶硅等跌超1%，碳酸锂、原油跌超2%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;10:37&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;恒生科技指数转跌，此前一度涨近2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;10:34&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;三大指数冲高回落集体翻绿，创业板指此前一度涨超1.5%。科技权重卖压明显，沪指、创指等纷纷转跌，全市场超4600股下滑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;10:26&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;资金流向白酒板块，贵州茅台收复1500元关口，金徽酒涨停，山西汾酒、泸州老窖、古井贡酒、今世缘、迎驾贡酒集体上行。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:58&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;MINIMAX盘中一度大涨48%，智谱上涨20%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -263,7 +273,23 @@ SEC调查与国会审查交织，英伟达面临持续监管压力
 &lt;p&gt;MiniMax周四发布新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。&lt;/p&gt;
 &lt;p&gt;MiniMax表示，公司开发了一种全新基础架构，能在不同硬件生态系统中释放更多算力，使其模型在华为昇腾950DT加速器上的运行效率，高于许多在英伟达GB300处理器上运行的规模较小的开放权重模型。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787314?keyword=minimax#from=android"&gt;华尔街见闻文章&lt;/a&gt;写道，M4在训练阶段利用异构集群完成强化学习，在推理阶段则针对华为昇腾等国产芯片进行深度优化，通过自研MSA2架构与SSD显存卸载技术，在有限算力下实现了极高的推理吞吐量。&lt;/p&gt;
-&lt;p&gt;网友实测显示，M4在3D建模、游戏开发及金融Agent等场景表现优异，多项指标及性价比超越部分海外头部模型，登顶Agent Arena Index。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 七天反弹20%！韩股进入技术性牛市</title><link>https://wallstreetcn.com/articles/3787336</link><guid>dea25b91698cbee704011d27051fcd129a3fdec06dac1590ab6dd5ff7624b506</guid><pubDate>Fri, 04 Dec 2026 01:41:54 GMT</pubDate><description>&lt;p&gt;12月4日周五，韩国综合指数盘中一度上涨2.6%&lt;strong&gt;，韩国股市自11月低点七个交易日内反弹超20%，进入技术性牛市门槛。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;网友实测显示，M4在3D建模、游戏开发及金融Agent等场景表现优异，多项指标及性价比超越部分海外头部模型，登顶Agent Arena Index。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%</title><link>https://wallstreetcn.com/articles/3787342</link><guid>b85d4ffdcdcda212012d5eca25a8943ec94fa1c4cf25d1c1780b648c69b5bb09</guid><pubDate>Fri, 04 Dec 2026 02:54:06 GMT</pubDate><description>&lt;p&gt;OpenAI的营收增长失去速度，&lt;strong&gt;其11月年化收入维持在500亿美元，较第四季度内部预期低近20%&lt;/strong&gt;。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。&lt;/p&gt;
+&lt;p&gt;据《华尔街日报》12月3日报道，&lt;strong&gt;导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡&lt;/strong&gt;。知情人士透露，自第三季度末以来，无论是消费者还是企业用户，其支出增长均未达到公司预期，&lt;strong&gt;导致11月的年化收入与两个月前相比几乎没有增长。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这一意外失速加剧了投资者对OpenAI财务状况的担忧，并可能打乱其明年的上市计划&lt;/strong&gt;。在当前公开市场对人工智能交易情绪波动的背景下，OpenAI高昂的算力成本以及落后于竞争对手Anthropic的盈利能力正成为市场关注的焦点。&lt;/p&gt;
+&lt;p&gt;尽管面临短期增长瓶颈，&lt;strong&gt;OpenAI表示其资产负债表上仍有超过1300亿美元的资金，足以支持长期规划&lt;/strong&gt;。作为英伟达和甲骨文等云服务及芯片巨头的重要客户，该公司的业务进展依然是衡量整个科技生态系统健康状况的关键指标。&lt;/p&gt;
+核心产品遇冷，年化收入不及预期
+&lt;p&gt;OpenAI采用一种结合了活跃订阅收入与近期产品使用量年度预测的年化指标，以此来衡量业务增长速度。据报道，知情人士表示，&lt;strong&gt;截至11月底，OpenAI的年化收入约为500亿美元，与两个月前的水平基本持平，这一数字比该季度的内部预期低了近20%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;销售疲软的转折点出现在第三季度之后。今年9月，OpenAI推出GPT-6模型并广受用户好评，曾带动销售额大幅增长。然而，&lt;strong&gt;随后推出的GPT-6.2模型在公众中反响褒贬不一，直接导致了近两个月的增长停滞&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;此前，首席财务官 Sarah Friar 在11月接受科技记者 Deirdre Bosa 采访时曾透露，得益于企业业务的翻倍增长，公司在第三季度末的年化收入已接近500亿美元。初创AI公司通常依赖此类年化收入的快速增长，来证明其高额支出和高估值的合理性。&lt;/p&gt;
+竞争压力加剧，IPO前景面临考验
+&lt;p&gt;营收增长的意外放缓，给OpenAI追赶竞争对手Anthropic并在明年实现成功上市的计划带来了阻碍。&lt;strong&gt;在整个2026年，OpenAI一直在努力追赶这家年轻的竞争对手&lt;/strong&gt;，后者在编程和AI生产力工具市场迅速占据优势。&lt;/p&gt;
+&lt;p&gt;11月，&lt;strong&gt;Anthropic完成了史上规模最大的首次公开募股（IPO），筹集资金达810亿美元&lt;/strong&gt;。尽管其上市初期表现波动，股价一度跌破发行价，但截至周四已反弹至较发行价上涨45%的水平。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;相比之下，OpenAI在资本市场的步伐有所调整。在经历了多年受投资者追捧的融资热潮后，&lt;strong&gt;OpenAI近期缩减了最新一轮融资的规模，并下调了目标估值。其最新融资对公司的估值为1.25万亿美元&lt;/strong&gt;。&lt;/p&gt;
+算力承诺沉重，积极拓展商业化新路径
+&lt;p&gt;在公开市场对AI投资趋于谨慎之际，投资者对OpenAI的财务健康状况愈发担忧。&lt;strong&gt;与Anthropic相比，OpenAI的亏损规模更大，而创造的收入更少&lt;/strong&gt;。此外，到本年代末，该公司已签署了约7500亿美元的算力承诺。&lt;/p&gt;
+&lt;p&gt;为了缓解财务压力并向企业客户推销专注于编程和生产力的产品，OpenAI正在积极寻找新的增长点。公司发言人在一份声明中表示：“我们仍处于实现这项技术经济潜力的极早期阶段。&lt;strong&gt;我们的广告业务正在迅速扩大，并且正在网络安全等领域开启重要的新商业机会&lt;/strong&gt;。”&lt;/p&gt;
+&lt;p&gt;目前，OpenAI正准备推出针对网络安全等新兴市场定制的新模型。同时，&lt;strong&gt;公司计划在ChatGPT中更广泛地推广广告业务。据OpenAI透露，该业务线于今年早些时候推出后，近期的年化收入已达到30亿美元&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 七天反弹20%！韩股进入技术性牛市</title><link>https://wallstreetcn.com/articles/3787336</link><guid>dea25b91698cbee704011d27051fcd129a3fdec06dac1590ab6dd5ff7624b506</guid><pubDate>Fri, 04 Dec 2026 01:41:54 GMT</pubDate><description>&lt;p&gt;12月4日周五，韩国综合指数盘中一度上涨2.6%&lt;strong&gt;，韩国股市自11月低点七个交易日内反弹超20%，进入技术性牛市门槛。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;AI硬件板块受网络安全需求预期改善提振走强。&lt;strong&gt;三星电子与SK海力士成为韩股涨势的最大推手，两家公司周五盘中股价均上涨逾4%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -278,34 +304,4 @@ SEC调查与国会审查交织，英伟达面临持续监管压力
 &lt;p&gt;他同时提示，当前市场水平距离7月和10月的低点仍不算太远，反弹节奏与后续表现仍需观察基本面与资金面配合。&lt;/p&gt;
 &lt;p&gt;Fibonacci Asset Management Global首席执行官Jung In Yun则认为，&lt;strong&gt;韩股最糟糕的阶段已经过去。他指出，反弹若要延续，需要看到半导体盈利预期上调、韩元走势趋稳，以及外资更持续的买入。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;在市场波动放大、投资者情绪承压及高杠杆散户头寸平仓的背景下，韩国当局已介入采取措施平抑市场。&lt;/p&gt;
-&lt;p&gt;韩国政府承诺，在必要情况下将动用股市平准基金。支持该基金的金融机构已同意扩大规模，目前基金规模为80亿美元，占韩国综指总市值的比例不足0.3%。&lt;strong&gt;对投资者而言，现有资金体量相对有限，更多发挥预期稳定与托底信号作用。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 这一次，币圈为何“这么慌”？1/3的比特币存储在“已公开地址”</title><link>https://wallstreetcn.com/articles/3787337</link><guid>483114a2ba9ad5e8ceb52cc19d2499acace9e698ba0f2a6291373428e0ad6cda</guid><pubDate>Fri, 04 Dec 2026 01:42:09 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;人工智能与量子计算的快速发展，正对加密货币的底层密码学构成前所未有的安全挑战，约三分之一的流通比特币面临被盗风险。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美国情报机构以及多家全球顶级科技公司近日罕见发出联合呼吁，敦促各方加速全面升级数字安全系统，以抵御新兴的量子计算与人工智能威胁。&lt;/p&gt;
-&lt;p&gt;这一警告引发了加密货币市场的剧烈动荡。比特币价格周四重挫逾14%，跌破51000美元大关，创下两年来新低，并连带拖累多只加密货币ETF出现两位数跌幅。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;潜在的安全隐患促使加密行业迅速采取防御措施。&lt;/strong&gt;从头部交易所将升级抗量子密码学列为最高优先级，到早期投资者紧急转移沉睡多年的巨额资产，市场正紧急应对这场技术迭代带来的信任危机。&lt;/p&gt;
-庞大的风险敞口
-&lt;p&gt;市场恐慌的核心在于一个庞大的风险数字。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据数据提供商Glassnode统计，目前约有720万枚比特币存放在公钥已暴露在区块链上的地址中，占流通总量的近三分之一。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;比特币持有者依赖对应的私钥，相当于数字密码来获取代币访问权。理论上，具备足够算力的量子计算机可以通过公钥反推出私钥，从而使得攻击者能够转移这些资产。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;尽管目前尚未出现具备此类能力的机器，且没有证据表明近期人工智能的进步已使这种攻击成为现实，但庞大的风险敞口足以解释市场的剧烈反应。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Marex全球市场策略师Ilan Solot表示，面临潜在风险的代币比例非常大，且许多持有者可能已失去对这些代币的控制，如私钥丢失或销毁，这进一步加剧了问题的严重性。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Glassnode数据显示，约有530万枚比特币至少已有七年未发生过移动。&lt;/strong&gt;&lt;/p&gt;
-恐慌情绪蔓延市场
-&lt;p&gt;市场对加密技术安全性的担忧在周四晚间进一步发酵。&lt;/p&gt;
-&lt;p&gt;美国国家安全局（NSA）呼吁美国国家安全系统的运营商加速采用能够抵御量子计算机攻击的加密技术。这一呼吁得到了苹果、微软以及人工智能领域的领军企业OpenAI和Anthropic的支持。&lt;/p&gt;
-&lt;p&gt;受此影响，比特币周四最低跌至50780美元。专注于加密货币的ETF成为当日波动最大的资产之一，部分杠杆型比特币ETF及以Strategy为重点的押注出现两位数亏损。&lt;/p&gt;
-&lt;p&gt;STS Digital美国业务主管Jeff Anderson表示，随着加密技术被破解的传言不断发酵，比特币正面临生存危机，期权市场因此承受巨大压力。&lt;/p&gt;
-&lt;p&gt;VettaFi行业研究主管Roxanna Islam指出，&lt;strong&gt;虽然潜在的安全风险似乎并不构成直接威胁，但在大盘疲软和投资者情绪恶化的背景下，加密市场已如惊弓之鸟。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Tallbacken Capital Advisors首席执行官Michael Purves&lt;strong&gt;则建议客户在当前的抛售潮中获利了结，他认为比特币“可能并不像大家预期的那样神圣不可侵犯”。&lt;/strong&gt;&lt;/p&gt;
-行业紧急启动防御升级
-&lt;p&gt;面对最新的安全警告，加密货币行业正在加速采取资产保护措施。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据链上分析公司Lookonchain的数据，多个长期休眠的比特币“巨鲸”钱包在周四开始将部分代币转移至新地址。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;研究公司Kairos追踪了这些活动并指出，&lt;strong&gt;由于这些代币均未转入交易所，此举很可能表明持有者正在努力升级托管方式，以避开面临量子计算风险的代币。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;转移的比特币价值高达数千万美元，显示出即便是该行业最早期的采用者，也急于将代币转移到受新技术保护的地址中。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;与此同时，企业端也在加强基础设施的安全防护。&lt;/strong&gt;加密货币交易所Coinbase首席执行官Brian Armstrong向员工发布备忘录，将升级公司的密码学防御系统列为首要任务。&lt;/p&gt;
-&lt;p&gt;Armstrong表示，目前Coinbase托管的大部分比特币已经具备抗量子计算能力，存放在公钥未公开的地址上。&lt;strong&gt;公司将在年底前继续推进相关工作，以在密码学技术退化的情况下进一步保护用户资产。&lt;/strong&gt;&lt;/p&gt;
-去中心化架构面临考验
-&lt;p&gt;对于一个建立在“计算机代码可以取代对金融机构信任”理念上的资产类别而言，保持代码的安全性是一项持续的挑战。&lt;/p&gt;
-&lt;p&gt;尽管加密货币高管试图淡化市场对最新警告的恐慌，开发人员也在推进使区块链能够抵御量子攻击的研发工作，但比特币的底层设计可能使这一过程变得复杂。&lt;/p&gt;
-&lt;p&gt;比特币的去中心化结构过去一直被支持者视为其核心特征之一，但在应对量子威胁时，这种结构可能会使协调潜在的应对措施变得更加困难。&lt;/p&gt;
-&lt;p&gt;对于比特币网络本身而言，未来的安全防护不仅意味着需要对整个网络进行技术升级，还需要所有者主动将其持有的资产转移到受新技术保护的地址中。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;韩国政府承诺，在必要情况下将动用股市平准基金。支持该基金的金融机构已同意扩大规模，目前基金规模为80亿美元，占韩国综指总市值的比例不足0.3%。&lt;strong&gt;对投资者而言，现有资金体量相对有限，更多发挥预期稳定与托底信号作用。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
