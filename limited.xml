@@ -1,17 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 23:29:08 GMT</lastBuildDate><item><title>[华尔街见闻] 韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统</title><link>https://wallstreetcn.com/articles/3787436</link><guid>a0c1662049529052423455fe9bb9cd1ab3a0d30edb24c8e88230bbf256554d03</guid><pubDate>Sat, 05 Dec 2026 11:54:06 GMT</pubDate><description>&lt;p&gt;12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。&lt;/p&gt;
-&lt;p&gt;知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。&lt;/p&gt;
-&lt;p&gt;消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈判也可能破裂。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-交易背景：AI热潮催生数据中心冷却需求
-&lt;p&gt;这笔交易是人工智能热潮推动的最新一轮并购浪潮的一部分。科技与能源企业正竞相争夺数据中心及其配套基础设施领域的巨额投资机会。&lt;/p&gt;
-&lt;p&gt;Modexus增长最快的业务，是为大规模扩建数据中心产能的超大规模云服务商提供重型冷却系统。随着AI算力需求激增，散热已成为数据中心建设的关键环节。&lt;/p&gt;
-&lt;p&gt;收购Modexus将帮助三星在亚洲和美国市场更好地与Daikin Industries Ltd.、LG Electronics Inc.和Vertiv Holdings Co.等对手竞争。这些公司近年来也在该领域大举投资。&lt;/p&gt;
-交易仍存变数
-&lt;p&gt;尽管谈判已进入后期阶段，但知情人士强调交易尚未最终敲定。此类大规模跨境收购通常需要经过多国监管审查，交易条款和时间表仍可能发生变化。&lt;/p&gt;
-&lt;p&gt;Modexus盘后65%的涨幅，反映出市场对交易溢价的高度预期。以周五收盘市值76亿美元计算，150亿美元的收购价对应约一倍溢价。&lt;/p&gt;
-&lt;p&gt;三星是全球最大的科技与电子企业之一，总部位于韩国水原，在智能手机、电视、家电和计算机芯片领域均占据主导地位。其首尔上市股票年内涨幅超过56%，市值约838亿美元。&lt;/p&gt;
-&lt;p&gt;对三星而言，这笔收购意味着从消费电子和半导体向数据中心基础设施的延伸。150亿美元的现金对价，也显示出三星在这一赛道上的投入决心。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 字节Seed：未来国产算力可能会为大规模训练提供关键支撑</title><link>https://wallstreetcn.com/articles/3787439</link><guid>5f472cb7545248e6e4a5e3f64177056fb0fd4fa86d2accf66b6c2027c00d25aa</guid><pubDate>Sat, 05 Dec 2026 12:11:09 GMT</pubDate><description>&lt;p&gt;日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 23:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 字节Seed：未来国产算力可能会为大规模训练提供关键支撑</title><link>https://wallstreetcn.com/articles/3787439</link><guid>5f472cb7545248e6e4a5e3f64177056fb0fd4fa86d2accf66b6c2027c00d25aa</guid><pubDate>Sat, 05 Dec 2026 12:11:09 GMT</pubDate><description>&lt;p&gt;日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。&lt;/p&gt;
 &lt;p&gt;朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。&lt;/p&gt;
 &lt;p&gt;作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。”&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;他透露，早在2024年下半年，Frontier Labs就已经有了押注Test time compute的认知，找到了新的scaling law。之后AI在coding上的进步速度也比想象的更快。&lt;/strong&gt;&lt;/p&gt;
