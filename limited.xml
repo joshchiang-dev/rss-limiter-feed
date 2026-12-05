@@ -1,26 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 22:59:12 GMT</lastBuildDate><item><title>[华尔街见闻] 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！</title><link>https://wallstreetcn.com/articles/3787435</link><guid>7dcdb21178d58336ea56ea6b1427739585e77da815a5b3e14cfbeb652357a6a8</guid><pubDate>Sat, 05 Dec 2026 11:23:39 GMT</pubDate><description>&lt;p&gt;DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。&lt;/p&gt;
-&lt;p&gt;报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创&amp;quot;跑赢大盘&amp;quot;评级。&lt;/p&gt;
-&lt;strong&gt;DeepSeek+华为：推理效率提升1.85倍&lt;/strong&gt;
-&lt;p&gt;据伯恩斯坦测算，DeepSeek在华为昇腾950DT上实现的单卡推理收入为每小时118元人民币，英伟达GB200为318元，前者约为后者的37%。而按芯片原始算力看，950DT单卡FP8算力为1 PFLOPS，GB200为5 PFLOPS，仅为后者的20%。收入比例远高于算力比例，报告据此推算软硬件协同优化带来了1.85倍的性能提升。&lt;/p&gt;
-&lt;p&gt;这一提升来自几乎重建了CUDA生态原有的每一层关键环节。DeepSeek开发了新的推理框架DeepInfer，引入TileLang作为新的编程环境，并针对华为芯片优化了加速器算子、网络、内存管理、推理流程与任务调度。华为方面也同步调整了架构设计、P/D比例、供应商与张量核配比、网络拓扑等，专门适配DeepSeek。&lt;/p&gt;
-&lt;strong&gt;回本周期不到一年，优于英伟达方案&lt;/strong&gt;
-&lt;p&gt;报告援引渠道调研称，中国的HBM3E价格较全球合约价有5倍溢价，GB200机柜价格溢价达3倍，涨至约1200万美元一台。&lt;/p&gt;
-&lt;p&gt;在这一价格假设下，&lt;strong&gt;即便利用率只有60%，DeepSeek在华为芯片上仍能实现79%的毛利率，回本周期仅11.4个月。相比之下，GB200 NVL72在中国的毛利率为72%，回本周期18.1个月。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;伯恩斯坦还测算了另一种情形：假设HBM和GB200都没有溢价，两者的投资回报率基本相当。分析师称这一结果令分析师感到意外，“表明华为在芯片设计上正在追赶”。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;训练是CUDA在中国最后的防线，但也在瓦解&lt;/strong&gt;
-&lt;p&gt;DeepSeek已开始用华为芯片进行训练。伯恩斯坦称，双方的合作已超出推理范畴。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;支撑训练的是华为的UB-Mesh网络架构，可将8192颗950DT连接成一个SuperPoD，算力达到英伟达VR300 NVL72的6.8倍。&lt;/strong&gt;该行强调，华为本就是一家网络公司，“美国政府当年正是因为其在5G网络上的强大能力才对它实施禁令”，因此伯恩斯坦对这套架构能支撑大规模训练“有很高信心”。&lt;/p&gt;
-&lt;p&gt;分析师认为，DeepSeek的下一个新模型（可能在2027年上半年发布）是下一个关键观察点。伯恩斯坦写道：&lt;strong&gt;“英伟达一直反对的那种情景，一个在CUDA之外发展起来的大型AI生态，正变得越来越有可能成真。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-
-
-
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统</title><link>https://wallstreetcn.com/articles/3787436</link><guid>a0c1662049529052423455fe9bb9cd1ab3a0d30edb24c8e88230bbf256554d03</guid><pubDate>Sat, 05 Dec 2026 11:54:06 GMT</pubDate><description>&lt;p&gt;12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 23:29:08 GMT</lastBuildDate><item><title>[华尔街见闻] 韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统</title><link>https://wallstreetcn.com/articles/3787436</link><guid>a0c1662049529052423455fe9bb9cd1ab3a0d30edb24c8e88230bbf256554d03</guid><pubDate>Sat, 05 Dec 2026 11:54:06 GMT</pubDate><description>&lt;p&gt;12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。&lt;/p&gt;
 &lt;p&gt;知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。&lt;/p&gt;
 &lt;p&gt;消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈判也可能破裂。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
