@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 13:59:17 GMT</lastBuildDate><item><title>[华尔街见闻] 大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点</title><link>https://wallstreetcn.com/articles/3787429</link><guid>d1d7910851fdae93847e2d2bbee46d1910c1da9aa085343f38401749369c1aa5</guid><pubDate>Sat, 05 Dec 2026 07:37:19 GMT</pubDate><description>&lt;p&gt;摩根士丹利将宁德时代H股目标价从390港元下调至345港元，降幅12%，维持“与大市同步”评级。下调的理由是公司可能主动降价出清储能过剩产能，并非需求转弱。该行认为，&lt;strong&gt;宁德时代愿意用短期利润率换取2028年之后的结构性增长。&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 14:59:12 GMT</lastBuildDate><item><title>[华尔街见闻] 大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点</title><link>https://wallstreetcn.com/articles/3787429</link><guid>d1d7910851fdae93847e2d2bbee46d1910c1da9aa085343f38401749369c1aa5</guid><pubDate>Sat, 05 Dec 2026 07:37:19 GMT</pubDate><description>&lt;p&gt;摩根士丹利将宁德时代H股目标价从390港元下调至345港元，降幅12%，维持“与大市同步”评级。下调的理由是公司可能主动降价出清储能过剩产能，并非需求转弱。该行认为，&lt;strong&gt;宁德时代愿意用短期利润率换取2028年之后的结构性增长。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;按12月2日收盘价323.2港元计算，新目标价对应约7%的上行空间。该行在报告中写道：“我们认为宁德时代H股目前估值合理。”&lt;/p&gt;
 &lt;p&gt;盈利预测同步下调。2026至2028年每股收益分别下调7.5%、15%和14.5%，2026年和2027年净利润预计为826亿元和886亿元，同比分别增长14.5%和7.2%。&lt;/p&gt;
 &lt;p&gt;该行将2027年定义为“盈利低点”，但强调这并不代表宁德时代增长故事的终结。报告称，&lt;strong&gt;储能产能加速出清后，公司有望从2028年起重回结构性增长，动力来自全球电动化和多年储能超级周期。&lt;/strong&gt;&lt;/p&gt;
@@ -23,29 +23,7 @@
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 史上自强单周表现！美国网安股暴涨，“千年虫”再现？</title><link>https://wallstreetcn.com/articles/3787418</link><guid>2572d18bf50d0bc74c433d46ae9b6527003cce3e6539e1be4f9872fc51e6f505</guid><pubDate>Sat, 05 Dec 2026 02:02:22 GMT</pubDate><description>&lt;p&gt;美国网络安全股刚录得有史以来最强的一周。&lt;/p&gt;
-&lt;p&gt;本周三，美国国家安全局（NSA）要求政府最敏感系统的管理者“立即加速”向抗量子加密迁移，随后亚马逊、Anthropic、苹果等八家科技巨头联合表态支持，&lt;strong&gt;网络安全板块单日市值增加逾千亿美元，全周涨幅超过18%，创历史新高。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;量子计算概念股同期上涨24%，为5月以来最佳单周表现。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;涨势在周四集中爆发。Cloudflare、Palo Alto Networks、CrowdStrike收盘涨幅均在13%至15%之间，F5、Zscaler同步走高。IonQ盘中一度涨超20%，Rambus上涨约7%。据Yahoo Finance统计，&lt;strong&gt;仅周四一天，这几家网安公司增加的市值就超过了美国当年修复“千年虫”问题的全部花费。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;同一周，比特币因这则加密警告暴跌，周四单日最大跌幅14%，为FTX崩盘以来最差表现，周五一度测试5万美元，全周下跌约19%。资金转向黄金和美元，金价一周涨约4%，重回3800美元附近。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-量子迁移成本账：比千年虫便宜，但可能翻倍
-&lt;p&gt;事件的起点是美国NSA本周三发布的一则公告。该机构称，前沿人工智能公司已向美国政府披露了某些未公开的发现，这些发现对“保护敏感信息的加密系统构成重大威胁”。特朗普已将联邦机构完成迁移的期限提前至2030年。&lt;/p&gt;
-&lt;p&gt;Yahoo Finance将本轮迁移与上世纪末的千年虫修复做了对比。上世纪90年代末，人们担心以两位数存储年份的计算机会把2000年读成1900年，美国为此花费超过1000亿美元，按今天美元计算约合2000亿美元。&lt;/p&gt;
-&lt;p&gt;量子迁移的估算更低。波士顿咨询公司给出的区间是一年科技预算的2.5%至5%。按IDC对美国科技支出的估算，&lt;strong&gt;对应约500亿至1000亿美元。波士顿咨询同时警告，拖延越久，账单翻倍。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美国政府自己的账本要小得多。文职机构的估算约为70亿美元。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-伯恩斯坦：大部分迁移工作早已开始
-&lt;p&gt;伯恩斯坦分析师Peter Weed认为，后量子迁移并非新鲜事。他的团队在周五的报告中直言：&lt;strong&gt;“我们不想扫兴，但我们不认为多数网络安全厂商能从这轮对量子计算破解RSA 2048加密的担忧中获得多大收益。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他们的理由是，后量子迁移已经进行了几年。Cloudflare自2022年初起就在将平台的主要部分迁移至后量子加密，亚马逊云服务、威瑞森、甲骨文等也在做类似工作。Palo Alto、Fortinet、Zscaler等厂商同样已具备后量子能力。&lt;/p&gt;
-&lt;p&gt;加密算法本身多为开源，客户未必愿意为强加密多付钱。伯恩斯坦认为，真正的机会在扫描企业云、应用与设备、标记过时加密或未打补丁软件的工具上，涉及CrowdStrike、Palo Alto与ServiceNow等公司。&lt;/p&gt;
-&lt;p&gt;报告也提到，近期网络安全漏洞增多确实带来收入顺风，但Palo Alto、CrowdStrike、Okta等公司已经把这件事列为最高优先级。“修补工作从夏天起就全面展开，很难再投入更多精力。”&lt;/p&gt;
-&lt;p&gt;麦肯锡的测算显示，&lt;strong&gt;为新型加密而开发的软件到2035年每年只能带来几十亿美元收入。更大的账单可能落在硬件上。&lt;/strong&gt;美国国安局警告，未采用新保护措施采购的设备可能“需要昂贵的硬件更换”，内置旧算法的防火墙与芯片或将面临替换。&lt;/p&gt;
-&lt;p&gt;不过，加密货币市场对这一消息的反应最为剧烈。据Glassnode数据，&lt;strong&gt;约30%的比特币存放在未来量子计算机可能瞄准的地址中，其中包括与化名创始人中本聪相关的约2.2万个地址，每个价值数百万美元。&lt;/strong&gt;美国政府审计人员引用的一项估算称，一旦此类机器问世，破解一个地址的成本约为6.4万美元。&lt;/p&gt;
-&lt;p&gt;周四约30亿美元的加密多头被清算。以太坊当日明显跑赢比特币，因其公布了后量子升级路径。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 风向变了！全球养老金巨头正在加速撤离美国资产</title><link>https://wallstreetcn.com/articles/3787433</link><guid>55578942b71f6b24fe8d6f7150348469126e48a3692e4bb41f6106a97394f424</guid><pubDate>Sat, 05 Dec 2026 10:11:16 GMT</pubDate><description>&lt;p&gt;全球大型养老金计划正开始减持美国资产。据英国《金融时报》5日报道，Create-Research与欧洲最大资产管理公司Amundi联合发布的最新报告，&lt;strong&gt;约四分之三的受访养老金机构已将最多10%的资产从美国市场转出，转向欧洲和新兴市场。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 风向变了！全球养老金巨头正在加速撤离美国资产</title><link>https://wallstreetcn.com/articles/3787433</link><guid>55578942b71f6b24fe8d6f7150348469126e48a3692e4bb41f6106a97394f424</guid><pubDate>Sat, 05 Dec 2026 10:11:16 GMT</pubDate><description>&lt;p&gt;全球大型养老金计划正开始减持美国资产。据英国《金融时报》5日报道，Create-Research与欧洲最大资产管理公司Amundi联合发布的最新报告，&lt;strong&gt;约四分之三的受访养老金机构已将最多10%的资产从美国市场转出，转向欧洲和新兴市场。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一轮调仓的直接触发因素，是特朗普政府第二任期的内外政策、美国财政状况恶化，以及美股高度集中于少数科技巨头所带来的风险。长期以来，全球养老金约70%的资产配置在美国市场，投资者愿意为美元资产支付溢价，前提是相信美国经济将持续跑赢全球。&lt;/p&gt;
 &lt;p&gt;Amundi Asset Management首席投资官Vincent Mortier表示，即便美国中期选举结束，“到目前为止，民主党方面完全没有释放出削减赤字的信号，赤字规模依然庞大。我们仍处在美元贬值风险的起点”。&lt;/p&gt;
 &lt;p&gt;报告由Create-Research首席执行官Amin Rajan主导撰写，调查时间为今年5月至9月，覆盖167家养老金机构，管理资产合计4.7万亿欧元。&lt;/p&gt;
@@ -207,7 +185,20 @@ P=BQP已证实、P-256被攻破？
 &lt;p&gt;尽管Martin Shkreli的极端爆料被普遍视为毫无根据，但近期科技巨头和情报机构的动作，确实印证了业界对现有密码学安全性的担忧正在加剧。&lt;/p&gt;
 &lt;p&gt;据《纽约时报》和《金融时报》报道，美国国家安全局（NSA）近期曾要求OpenAI和Anthropic暂停部分密码学研究。随后，NSA和英国国家网络安全中心（NCSC）均发布警告，敦促相关组织加快向后量子密码的迁移。&lt;/p&gt;
 &lt;p&gt;更为实质性的行业动作来自浏览器巨头。12月3日，谷歌与Mozilla分别宣布将弃用P-256椭圆曲线加密算法。谷歌规定，自2027年3月15日起，Chrome浏览器将不再信任证书链中使用ECDSA P-256密钥的根CA或中间CA，并会向访问未更换证书网站的用户显示整页安全警告。Mozilla也作出了类似表态，称了解到某项广泛部署的公钥密码系统在经典密码分析上取得了重大进展。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！</title><link>https://wallstreetcn.com/articles/3787435</link><guid>7dcdb21178d58336ea56ea6b1427739585e77da815a5b3e14cfbeb652357a6a8</guid><pubDate>Sat, 05 Dec 2026 11:23:39 GMT</pubDate><description>&lt;p&gt;DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 字节Seed：未来国产算力可能会为大规模训练提供关键支撑</title><link>https://wallstreetcn.com/articles/3787439</link><guid>5f472cb7545248e6e4a5e3f64177056fb0fd4fa86d2accf66b6c2027c00d25aa</guid><pubDate>Sat, 05 Dec 2026 12:11:09 GMT</pubDate><description>&lt;p&gt;日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。&lt;/p&gt;
+&lt;p&gt;朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。&lt;/p&gt;
+&lt;p&gt;作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;他透露，早在2024年下半年，Frontier Labs就已经有了押注Test time compute的认知，找到了新的scaling law。之后AI在coding上的进步速度也比想象的更快。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;“在数据飞轮方面，他们还有更多高价值的数据回流、更好的合成数据knowhow和更大的投入。”他表示，根据行业推测，目前Frontier Labs的预训练数据量可能接近200T，“这个体量也是成倍超过国内公司的。”&lt;/p&gt;
+&lt;p&gt;活动上，朱文佳分享了字节在前沿大模型领域最新的探索成果，同时进一步阐释了团队的原则。他表示，AGI的发展还在序幕阶段，如果现在选择走捷径拿结果，可能很难接近智能上限。&lt;/p&gt;
+&lt;p&gt;他表示，目前团队的核心工作仍是要把有限的资源集中起来，让Seed下一代的模型，预训练阶段base model的参数规模能做到更大，让模型有更强的学习能力，捕获训练数据中那些稀疏的高价值信号，有更强的涌现能力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此次分享中，他还进一步阐述了对国产算力的看法。他表示，未来国产卡可能会为大规模训练提供关键支撑。“我们很早也有相关探索，比如去年开源的Seed-OSS系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验，也将助力我们在下一代国产卡上进行更大规模的训练。”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对于AI的下一发展阶段，他认为将是走向真实世界，探索尚无标准答案的未知领域，从与真实世界的交互反馈中获得更多信息和智能。“我们也正从加速科学发现、探索持续学习、Physical AI等方向，积极探索下一代智能发展。”&lt;/p&gt;
+&lt;p&gt;他透露，目前团队正从机器人大脑的智能上限出发，选择了直接基于Seed通用基座模型进行训练的路线，让模型利用通用基座模型的多模态理解能力充分认知环境，输出机器人可执行的动作指令，同时通过算法创新保持VLA的低时延优势，从而实现高频动作输出。&lt;/p&gt;
+&lt;p&gt;“但无论如何，我们还是希望字节是一家有信念和勇气的公司。在这次人类历史上重要的技术浪潮里，敢于坚持自己的初心，保有信念和勇气。”朱文佳说道，“因为这一次，我们觉得不一样。”&lt;/p&gt;
+&lt;p&gt;本文来源：&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&amp;amp;mid=2651282702&amp;amp;idx=1&amp;amp;sn=56b38515e06cb9126e8641cc3408b279&amp;amp;chksm=bce06ca6402f5db18254d0cc337260994e069a1cf877d6a1f19fe09784e2e5b002367c490840&amp;amp;mpshare=1&amp;amp;scene=23&amp;amp;srcid=1205Xy52davR6z4SJp8Cs2qj&amp;amp;sharer_shareinfo=1890aae28374dda4ed07ed548d26a692&amp;amp;sharer_shareinfo_first=1890aae28374dda4ed07ed548d26a692#rd"&gt;上海证券报&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 关于2027年投资的一些思考</title><link>http://www.xueqiu.com/4930371170/419939084</link><guid>3edfc6b742bea3b227789cfb3a343d2a9db600a347798fb95a2e51d720099d8a</guid><pubDate>Sat, 05 Dec 2026 09:37:56 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;大草驴&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;进入12月，离2027年越来越近，先祝贺一下今年获得雪球奖的球友们。2026年是大牛市见顶回落的一年，对于很多的朋友们，确实是非常难做的一年。牛市放大了人心的贪婪，在回落期杀伤力有点大。以黄金为代表的有色金属的见顶。持续三年多的ai大牛市的见顶。战争带来的油价上涨。共同构成了驱动市场见顶回落的动力。&lt;/p&gt;</description></item><item><title>[今日雪球] 当前银行股到底贵不贵？不该回避核心问题</title><link>http://www.xueqiu.com/2118951154/419874718</link><guid>34f10a768428c7a7090204351ce7de5a42947691fe56ca7feeed1e607fafae2b</guid><pubDate>Sat, 05 Dec 2026 09:37:51 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;知易行难大叔&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;最近刷雪球、刷抖音、看公众号，经常看到不少网红和财经大V在唱衰银行股，还把股市震荡归咎于银行。这类内容传播很快，乍一看挺有道理，但大多停留在表面，没把最关键的问题说透。今天抛开情绪化说法，聊聊我自己的看法。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！</title><link>https://wallstreetcn.com/articles/3787435</link><guid>7dcdb21178d58336ea56ea6b1427739585e77da815a5b3e14cfbeb652357a6a8</guid><pubDate>Sat, 05 Dec 2026 11:23:39 GMT</pubDate><description>&lt;p&gt;DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。&lt;/p&gt;
 &lt;p&gt;报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创&amp;quot;跑赢大盘&amp;quot;评级。&lt;/p&gt;
@@ -228,32 +219,7 @@ P=BQP已证实、P-256被攻破？
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统</title><link>https://wallstreetcn.com/articles/3787436</link><guid>a0c1662049529052423455fe9bb9cd1ab3a0d30edb24c8e88230bbf256554d03</guid><pubDate>Sat, 05 Dec 2026 11:54:06 GMT</pubDate><description>&lt;p&gt;12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。&lt;/p&gt;
-&lt;p&gt;知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。&lt;/p&gt;
-&lt;p&gt;消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈判也可能破裂。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-交易背景：AI热潮催生数据中心冷却需求
-&lt;p&gt;这笔交易是人工智能热潮推动的最新一轮并购浪潮的一部分。科技与能源企业正竞相争夺数据中心及其配套基础设施领域的巨额投资机会。&lt;/p&gt;
-&lt;p&gt;Modexus增长最快的业务，是为大规模扩建数据中心产能的超大规模云服务商提供重型冷却系统。随着AI算力需求激增，散热已成为数据中心建设的关键环节。&lt;/p&gt;
-&lt;p&gt;收购Modexus将帮助三星在亚洲和美国市场更好地与Daikin Industries Ltd.、LG Electronics Inc.和Vertiv Holdings Co.等对手竞争。这些公司近年来也在该领域大举投资。&lt;/p&gt;
-交易仍存变数
-&lt;p&gt;尽管谈判已进入后期阶段，但知情人士强调交易尚未最终敲定。此类大规模跨境收购通常需要经过多国监管审查，交易条款和时间表仍可能发生变化。&lt;/p&gt;
-&lt;p&gt;Modexus盘后65%的涨幅，反映出市场对交易溢价的高度预期。以周五收盘市值76亿美元计算，150亿美元的收购价对应约一倍溢价。&lt;/p&gt;
-&lt;p&gt;三星是全球最大的科技与电子企业之一，总部位于韩国水原，在智能手机、电视、家电和计算机芯片领域均占据主导地位。其首尔上市股票年内涨幅超过56%，市值约838亿美元。&lt;/p&gt;
-&lt;p&gt;对三星而言，这笔收购意味着从消费电子和半导体向数据中心基础设施的延伸。150亿美元的现金对价，也显示出三星在这一赛道上的投入决心。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 字节Seed：未来国产算力可能会为大规模训练提供关键支撑</title><link>https://wallstreetcn.com/articles/3787439</link><guid>5f472cb7545248e6e4a5e3f64177056fb0fd4fa86d2accf66b6c2027c00d25aa</guid><pubDate>Sat, 05 Dec 2026 12:11:09 GMT</pubDate><description>&lt;p&gt;日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。&lt;/p&gt;
-&lt;p&gt;朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。&lt;/p&gt;
-&lt;p&gt;作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。”&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;他透露，早在2024年下半年，Frontier Labs就已经有了押注Test time compute的认知，找到了新的scaling law。之后AI在coding上的进步速度也比想象的更快。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;“在数据飞轮方面，他们还有更多高价值的数据回流、更好的合成数据knowhow和更大的投入。”他表示，根据行业推测，目前Frontier Labs的预训练数据量可能接近200T，“这个体量也是成倍超过国内公司的。”&lt;/p&gt;
-&lt;p&gt;活动上，朱文佳分享了字节在前沿大模型领域最新的探索成果，同时进一步阐释了团队的原则。他表示，AGI的发展还在序幕阶段，如果现在选择走捷径拿结果，可能很难接近智能上限。&lt;/p&gt;
-&lt;p&gt;他表示，目前团队的核心工作仍是要把有限的资源集中起来，让Seed下一代的模型，预训练阶段base model的参数规模能做到更大，让模型有更强的学习能力，捕获训练数据中那些稀疏的高价值信号，有更强的涌现能力。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;此次分享中，他还进一步阐述了对国产算力的看法。他表示，未来国产卡可能会为大规模训练提供关键支撑。“我们很早也有相关探索，比如去年开源的Seed-OSS系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验，也将助力我们在下一代国产卡上进行更大规模的训练。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对于AI的下一发展阶段，他认为将是走向真实世界，探索尚无标准答案的未知领域，从与真实世界的交互反馈中获得更多信息和智能。“我们也正从加速科学发现、探索持续学习、Physical AI等方向，积极探索下一代智能发展。”&lt;/p&gt;
-&lt;p&gt;他透露，目前团队正从机器人大脑的智能上限出发，选择了直接基于Seed通用基座模型进行训练的路线，让模型利用通用基座模型的多模态理解能力充分认知环境，输出机器人可执行的动作指令，同时通过算法创新保持VLA的低时延优势，从而实现高频动作输出。&lt;/p&gt;
-&lt;p&gt;“但无论如何，我们还是希望字节是一家有信念和勇气的公司。在这次人类历史上重要的技术浪潮里，敢于坚持自己的初心，保有信念和勇气。”朱文佳说道，“因为这一次，我们觉得不一样。”&lt;/p&gt;
-&lt;p&gt;本文来源：&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&amp;amp;mid=2651282702&amp;amp;idx=1&amp;amp;sn=56b38515e06cb9126e8641cc3408b279&amp;amp;chksm=bce06ca6402f5db18254d0cc337260994e069a1cf877d6a1f19fe09784e2e5b002367c490840&amp;amp;mpshare=1&amp;amp;scene=23&amp;amp;srcid=1205Xy52davR6z4SJp8Cs2qj&amp;amp;sharer_shareinfo=1890aae28374dda4ed07ed548d26a692&amp;amp;sharer_shareinfo_first=1890aae28374dda4ed07ed548d26a692#rd"&gt;上海证券报&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 关于2027年投资的一些思考</title><link>http://www.xueqiu.com/4930371170/419939084</link><guid>3edfc6b742bea3b227789cfb3a343d2a9db600a347798fb95a2e51d720099d8a</guid><pubDate>Sat, 05 Dec 2026 09:37:56 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;大草驴&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;进入12月，离2027年越来越近，先祝贺一下今年获得雪球奖的球友们。2026年是大牛市见顶回落的一年，对于很多的朋友们，确实是非常难做的一年。牛市放大了人心的贪婪，在回落期杀伤力有点大。以黄金为代表的有色金属的见顶。持续三年多的ai大牛市的见顶。战争带来的油价上涨。共同构成了驱动市场见顶回落的动力。&lt;/p&gt;</description></item><item><title>[今日雪球] 当前银行股到底贵不贵？不该回避核心问题</title><link>http://www.xueqiu.com/2118951154/419874718</link><guid>34f10a768428c7a7090204351ce7de5a42947691fe56ca7feeed1e607fafae2b</guid><pubDate>Sat, 05 Dec 2026 09:37:51 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;知易行难大叔&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;最近刷雪球、刷抖音、看公众号，经常看到不少网红和财经大V在唱衰银行股，还把股市震荡归咎于银行。这类内容传播很快，乍一看挺有道理，但大多停留在表面，没把最关键的问题说透。今天抛开情绪化说法，聊聊我自己的看法。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋闭门纪要曝光“复职内幕”：万斯亲自致电“保驾”，白宫出面为复职背书</title><link>https://wallstreetcn.com/articles/3787427</link><guid>3fa30679196299332672bd1778849c8b1d9343f68277ca908d8f6d83a7c65ce5</guid><pubDate>Sat, 05 Dec 2026 06:58:40 GMT</pubDate><description>&lt;p&gt;美国众议院外交事务委员会12月4日公布了英伟达CEO黄仁勋本周闭门作证的253页完整记录。这份记录首次还原了黄仁勋突然辞职后，如何在白宫的直接介入下重返公司的全过程。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋闭门纪要曝光“复职内幕”：万斯亲自致电“保驾”，白宫出面为复职背书</title><link>https://wallstreetcn.com/articles/3787427</link><guid>3fa30679196299332672bd1778849c8b1d9343f68277ca908d8f6d83a7c65ce5</guid><pubDate>Sat, 05 Dec 2026 06:58:40 GMT</pubDate><description>&lt;p&gt;美国众议院外交事务委员会12月4日公布了英伟达CEO黄仁勋本周闭门作证的253页完整记录。这份记录首次还原了黄仁勋突然辞职后，如何在白宫的直接介入下重返公司的全过程。&lt;/p&gt;
 &lt;p&gt;据NBC新闻等媒体12月5日报道，纪要显示，美国副总统万斯曾亲自致电黄仁勋，转达特朗普政府对其回归的明确支持，白宫并主动提出可向英伟达董事会提供背书，确认黄仁勋复职不构成国家安全风险。&lt;/p&gt;
 &lt;p&gt;这份文件的公开，使得黄仁勋在英伟达辞任约一周后即重返公司这一震惊商界的事件，第一次有了详细的幕后记录。在长达12小时的闭门问询中，黄仁勋回答“我不记得”或“我不知道”逾150次，令美国两党议员深感不满。&lt;/p&gt;
 万斯致电，白宫承诺“国家安全无风险”
@@ -273,7 +239,19 @@ P=BQP已证实、P-256被攻破？
 安全许可已失效，调查仍在扩大
 &lt;p&gt;据NBC新闻，美国能源部长Chris Wright周五表示，黄仁勋已不再持有安全许可，该许可在他11月初从英伟达辞职时被终止。Wright称，英伟达和黄仁勋均未申请新的安全许可，“这不在优先事项上，当然也没有必要”。&lt;/p&gt;
 &lt;p&gt;黄仁勋本周二在国会山接受了约12小时的闭门质询，周四又出席参议院银行委员会公开听证，这是他就此事首次公开面对质询。参议员表示，他们希望获取黄仁勋已交给英伟达的手机和电脑，进行取证检查。&lt;/p&gt;
-&lt;p&gt;Meeks表示，调查将要求英伟达提供文件，并寻求包括董事会在内的更多证词，以及特朗普政府高级官员的证词。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击</title><link>https://wallstreetcn.com/articles/3787423</link><guid>c85dda6720c0c9348eba060b24649212bf5807b46d66d9112dfa1a0a1945d353</guid><pubDate>Sat, 05 Dec 2026 04:00:53 GMT</pubDate><description>&lt;p&gt;本周三，美国国家安全局要求政府最敏感系统的管理者“立即加速”向抗量子加密迁移，亚马逊、Anthropic、苹果等八家科技巨头随即联合表态支持。受此刺激，网络安全股全周涨幅超过18%并创历史新高。比特币因这则加密警告暴跌，周四单日最大跌幅达14%。&lt;/p&gt;
+&lt;p&gt;Meeks表示，调查将要求英伟达提供文件，并寻求包括董事会在内的更多证词，以及特朗普政府高级官员的证词。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统</title><link>https://wallstreetcn.com/articles/3787436</link><guid>a0c1662049529052423455fe9bb9cd1ab3a0d30edb24c8e88230bbf256554d03</guid><pubDate>Sat, 05 Dec 2026 11:54:06 GMT</pubDate><description>&lt;p&gt;12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。&lt;/p&gt;
+&lt;p&gt;知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。&lt;/p&gt;
+&lt;p&gt;消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈判也可能破裂。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+交易背景：AI热潮催生数据中心冷却需求
+&lt;p&gt;这笔交易是人工智能热潮推动的最新一轮并购浪潮的一部分。科技与能源企业正竞相争夺数据中心及其配套基础设施领域的巨额投资机会。&lt;/p&gt;
+&lt;p&gt;Modexus增长最快的业务，是为大规模扩建数据中心产能的超大规模云服务商提供重型冷却系统。随着AI算力需求激增，散热已成为数据中心建设的关键环节。&lt;/p&gt;
+&lt;p&gt;收购Modexus将帮助三星在亚洲和美国市场更好地与Daikin Industries Ltd.、LG Electronics Inc.和Vertiv Holdings Co.等对手竞争。这些公司近年来也在该领域大举投资。&lt;/p&gt;
+交易仍存变数
+&lt;p&gt;尽管谈判已进入后期阶段，但知情人士强调交易尚未最终敲定。此类大规模跨境收购通常需要经过多国监管审查，交易条款和时间表仍可能发生变化。&lt;/p&gt;
+&lt;p&gt;Modexus盘后65%的涨幅，反映出市场对交易溢价的高度预期。以周五收盘市值76亿美元计算，150亿美元的收购价对应约一倍溢价。&lt;/p&gt;
+&lt;p&gt;三星是全球最大的科技与电子企业之一，总部位于韩国水原，在智能手机、电视、家电和计算机芯片领域均占据主导地位。其首尔上市股票年内涨幅超过56%，市值约838亿美元。&lt;/p&gt;
+&lt;p&gt;对三星而言，这笔收购意味着从消费电子和半导体向数据中心基础设施的延伸。150亿美元的现金对价，也显示出三星在这一赛道上的投入决心。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击</title><link>https://wallstreetcn.com/articles/3787423</link><guid>c85dda6720c0c9348eba060b24649212bf5807b46d66d9112dfa1a0a1945d353</guid><pubDate>Sat, 05 Dec 2026 04:00:53 GMT</pubDate><description>&lt;p&gt;本周三，美国国家安全局要求政府最敏感系统的管理者“立即加速”向抗量子加密迁移，亚马逊、Anthropic、苹果等八家科技巨头随即联合表态支持。受此刺激，网络安全股全周涨幅超过18%并创历史新高。比特币因这则加密警告暴跌，周四单日最大跌幅达14%。&lt;/p&gt;
 &lt;p&gt;就在加密与安全议题剧烈搅动资本市场之际，近日，微软联合创始人、盖茨基金会主席比尔·盖茨登上Axios Live舞台，对人工智能的风险发出极其罕见的严厉警告。这位在职业生涯中一贯倡导技术创新的科技领袖坦言，&lt;strong&gt;过去一年前沿AI模型在网络和生物领域的破坏力已经跨过危险门槛，但政府和政策层面的限制却迟迟没有出现。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;“由我来说应该放慢创新速度，这真是闻所未闻。”&lt;/strong&gt;盖茨说道，“这与我过去一直坚持的所有立场完全相反。”他把AI称为“人类发明过的最危险的东西”，&lt;strong&gt;并预测未来几年里，每周都会出现登上新闻的重大网络攻击事件。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -327,4 +305,25 @@ P=BQP已证实、P-256被攻破？
 &lt;p&gt;两人后来一起打桥牌、打高尔夫，只为能待在一起。盖茨说巴菲特极其谦逊、极度价值驱动，住在奥马哈，不怎么花钱，很早就认为财富应该回馈社会。盖茨1991年认识他时，看到一篇1987年的《财富》封面文章，讲的是不该把财产全部留给子女，那是他第一次意识到这么做可能对社会、对子女都是坏事。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;“他是同辈，也是父辈，活到了96岁。对一个天天吃汉堡、不信很多所谓最佳实践的人来说，这结局相当不错。”&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;访谈最后，主持人问及近年围绕盖茨与杰弗里·爱泼斯坦往来的争议。盖茨说，他建议人们去读他6月10日与委员会谈话的记录。&lt;/p&gt;
-&lt;p&gt;“我从未参与他的任何负面活动。他和很多亿万富翁有往来，我希望那些人能支持全球健康事业。现在看，哪怕只是花时间和他相处也是个错误。”盖茨说，“但他不会有任何角色，也不会得到任何报酬。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;“我从未参与他的任何负面活动。他和很多亿万富翁有往来，我希望那些人能支持全球健康事业。现在看，哪怕只是花时间和他相处也是个错误。”盖茨说，“但他不会有任何角色，也不会得到任何报酬。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 明年，超万亿美元“股东解禁”冲击美股</title><link>https://wallstreetcn.com/articles/3787434</link><guid>1c6f3528d71796c668a70aad9d0c745f7ec112b89811d83563b7bff3a40b4fc0</guid><pubDate>Sat, 05 Dec 2026 10:53:00 GMT</pubDate><description>&lt;p&gt;随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。&lt;/p&gt;
+&lt;p&gt;据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。&lt;/p&gt;
+&lt;p&gt;股票供给的扩张并非仅来自IPO本身。以&amp;quot;七巨头&amp;quot;为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求端和供给端同时施压市场。&lt;/p&gt;
+两宗巨型IPO制造万亿解禁悬顶
+&lt;p&gt;Anthropic和SpaceX今年完成的公开上市，合计募资约1800亿美元，规模史无前例。但更大的压力来自锁定期到期后的潜在抛售。&lt;/p&gt;
+&lt;p&gt;按当前股价计算，SpaceX将于下周释放一批锁定股份，明年6月将有市值逾9000亿美元的股份解禁；Anthropic则预计于明年5月前后释放市值逾3500亿美元的股份。两者合计超过1.25万亿美元。&lt;/p&gt;
+&lt;p&gt;需要说明的是，锁定期到期并不等于立即抛售，持股人各有不同盘算。但GMO的Ben Inker和John Pease在最新致投资者信中写道，就SpaceX而言，&amp;quot;我们的最佳判断是，除Elon Musk之外的多数股东都会选择卖出。&amp;quot;他们还指出，这些卖出的资金很可能流向纳税或消费，而非再投入股市。&lt;/p&gt;
+科技巨头集体从回购转向增发
+&lt;p&gt;此前支撑美股估值的一个重要因素是大规模股票回购，这种&amp;quot;去股权化&amp;quot;趋势压缩了市场上的股票供给，客观上推高了存量股票的稀缺价值。&lt;/p&gt;
+&lt;p&gt;Acadian Asset Management投资组合经理Owen Lamont在近期研究报告中测算，&amp;quot;七巨头&amp;quot;在过去12个月已转为净增发状态，净发行股票逾2750亿美元，而此前一年的净回购规模约为1500亿美元。&lt;/p&gt;
+&lt;p&gt;&amp;quot;回购时代已经结束，增发时代已经开始，&amp;quot;Lamont写道。&lt;/p&gt;
+&lt;p&gt;驱动这一转变的是科技公司大规模押注AI基础设施所带来的巨额资本需求。与此同时，私募股权市场融资困难、借贷成本高企，令通过杠杆私有化上市公司的交易大幅减少，这也削减了此前收缩股票供给的另一条重要渠道。&lt;/p&gt;
+指数基金的“缓冲”作用有限
+&lt;p&gt;外界通常认为，指数基金会在新股入市时充当稳定器，系统性吸收供给。但这一缓冲机制存在明显局限。&lt;/p&gt;
+&lt;p&gt;首先，SpaceX和Anthropic目前均不在标普500指数成分股之列，限制了追踪该指数的基金的被动买入需求。其次，多数指数基金并非实时跟踪调整，而是等待基准指数定期重新计算后才会建仓，意味着大量供给释放与指数资金入场之间存在时间差。&lt;/p&gt;
+&lt;p&gt;此外，指数基金本身通常已满仓运作，买入新股意味着必须同步卖出其他持仓，这并不会净增加市场的资金承接能力。&lt;/p&gt;
+“泡沫第三骑士”？历史先例指向风险
+&lt;p&gt;Lamont将此轮股票增发潮称为潜在的&amp;quot;泡沫末日第三骑士&amp;quot;——前两个通常是估值过高和债务扩张。他援引历史数据指出，以市值衡量，今年11月的股票净供给已升至2000年以来的最高水平。&lt;/p&gt;
+&lt;p&gt;不过，他也表示，目前尚不能确定此轮增发是否会达到1999至2000年互联网泡沫时期的量级。&lt;/p&gt;
+&lt;p&gt;他提出了两种截然不同的情景：&amp;quot;一种可能是，Anthropic的IPO是IPO窗口关闭前的最后一班机。但另一种可能是，它会掀起新一轮IPO浪潮。&amp;quot;&lt;/p&gt;
+&lt;p&gt;另一个可能的路径是OpenAI明年完成上市，但其他公司不跟进，使本轮发行潮成为一个短暂但剧烈的高峰。&lt;/p&gt;
+&lt;p&gt;《华尔街日报》援引的分析人士指出，历史给市场留下的教训是：当所有人都急着向你兜售更多股票时，投资者应该保持警惕。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
