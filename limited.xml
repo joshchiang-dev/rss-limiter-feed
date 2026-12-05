@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 08:29:21 GMT</lastBuildDate><item><title>[华尔街见闻] AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口</title><link>https://wallstreetcn.com/articles/3787343</link><guid>b534be5c2b8b6690d5a4540a171e6a9706fb3f5bfb71880f44d38e7707774966</guid><pubDate>Fri, 04 Dec 2026 22:48:53 GMT</pubDate><description>&lt;p&gt;英伟达推迟季度申报文件，叠加OpenAI第四季度营收落后内部目标的报道，两大AI风向标同时出现负面消息，令投资者对这场万亿级资本开支能否兑现回报的疑虑急剧升温。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 08:59:13 GMT</lastBuildDate><item><title>[华尔街见闻] AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口</title><link>https://wallstreetcn.com/articles/3787343</link><guid>b534be5c2b8b6690d5a4540a171e6a9706fb3f5bfb71880f44d38e7707774966</guid><pubDate>Fri, 04 Dec 2026 22:48:53 GMT</pubDate><description>&lt;p&gt;英伟达推迟季度申报文件，叠加OpenAI第四季度营收落后内部目标的报道，两大AI风向标同时出现负面消息，令投资者对这场万亿级资本开支能否兑现回报的疑虑急剧升温。&lt;/p&gt;
 &lt;p&gt;周五美股三大指数集体收跌，&lt;strong&gt;标普500指数&lt;/strong&gt;下跌108.91点，跌幅1.47%，收于7297.07点；&lt;strong&gt;纳斯达克综合指数&lt;/strong&gt;下跌585.84点，跌幅2.36%，收于24187.18点；&lt;strong&gt;纳斯达克100指数&lt;/strong&gt;跌2.6%，为两周来最大单日跌幅；&lt;strong&gt;道琼斯工业平均指数&lt;/strong&gt;下跌390.70点，跌幅0.76%，收于50766.17点。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;芯片股承担了大部分跌幅，显卡、存储、半导体设备几乎没有能躲开卖盘的。&lt;strong&gt;费城半导体指数&lt;/strong&gt;大跌6.40%，&lt;strong&gt;英伟达&lt;/strong&gt;跌7.81%、为11月20日以来最大跌幅，&lt;strong&gt;Arm&lt;/strong&gt;跌10.15%。&lt;strong&gt;甲骨文&lt;/strong&gt;因市场担忧其与OpenAI的业务敞口，股价跌破100美元，跌幅9.53%&lt;/p&gt;
@@ -261,35 +261,7 @@ AI板块：从“需求故事”转向“谁来付钱”
 &lt;p&gt;他指出，&lt;strong&gt;往年富时100指数一年失去一家成分股已属罕见，但今年可能面临六至七家企业被收购的局面&lt;/strong&gt;，包括Nuveen收购资管公司施罗德（Schroders）、苏黎世保险收购Beazley以及阿波罗收购易捷航空（EasyJet）。&lt;/p&gt;
 &lt;p&gt;Godber同时表示，赴美重新上市并非灵丹妙药，数据显示约80%转赴美国上市的英国企业后续表现跑输大盘。&lt;/p&gt;
 &lt;p&gt;高盛高级欧洲股票策略师Sharon Bell也提醒，尽管全球投资者出于分散美股集中度风险的考虑正加大对欧洲市场的配置，但受美元走强影响，未对冲汇率的美元投资者在欧洲市场的实际回报有所削弱。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;业内普遍认为，英国资本市场仍需构建更深厚的流动性池以留住本土优质企业。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？</title><link>https://wallstreetcn.com/articles/3787425</link><guid>ef7e53991d8610e355fe7f1bcd4ef4591febfca03034723c0d2d8a9640afd282</guid><pubDate>Sat, 05 Dec 2026 05:32:10 GMT</pubDate><description>&lt;p&gt;一场未经证实的关于人工智能在密码学领域取得根本性突破的传闻，精准击穿了加密货币市场的脆弱防线，引发了一场极具破坏性的恐慌抛售。这起事件不仅凸显了杠杆资金在利空传言面前的极度敏感，也暴露了全球金融市场对底层加密算法安全性的深层焦虑。&lt;/p&gt;
-&lt;p&gt;当地时间12月4日，争议人物Martin Shkreli爆料，&lt;strong&gt;OpenAI已向美国情报机构披露了关于“P=BQP”的数学证明，并声称广泛使用的P-256椭圆曲线加密算法已遭遇“实用性攻破”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;然而，OpenAI的现任研究人员及科学家随后迅速且明确地否认了这一说法。&lt;/strong&gt;OpenAI科学家Dan Roberts与前研究员Will Depue均出面澄清，表示公司内部高层已确认不存在此类证明。&lt;/p&gt;
-&lt;p&gt;受此传闻影响，比特币价格一度暴跌22%至41985美元，创下2024年1月以来的最低水平，导致整个加密货币市场总市值跌破2万亿美元，逾30亿美元的杠杆头寸遭到清算，不仅令多数比特币ETF投资者陷入亏损，也迫使部分重仓加密货币的企业紧急调整资产策略。&lt;/p&gt;
-&lt;p&gt;此次事件发生的时间点恰逢科技巨头与政府机构采取实际行动应对潜在安全风险。包括谷歌在内的科技公司已宣布将逐步淘汰P-256加密算法，这与美英情报机构近期敦促加快向后量子密码学迁移的政策立场形成呼应。&lt;/p&gt;
-
-P=BQP已证实、P-256被攻破？
-
-&lt;p&gt;这场市场风暴的源头，可以追溯到Martin Shkreli旗下金融数据终端Godel Terminal发布的一连串大写字母头条新闻。&lt;/p&gt;
-&lt;p&gt;该消息声称，OpenAI证实了P=BQP。在计算复杂性理论中，P代表经典计算机能高效解决的问题，而BQP代表量子计算机能高效解决的问题。如果P=BQP被证实，意味着经典计算机可以高效运行Shor算法，从而无需等待容错量子计算机的问世，即可直接破解支撑比特币和互联网安全的RSA及椭圆曲线加密系统。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;然而，该爆料本身被认为存被在明显的逻辑矛盾。&lt;/strong&gt;消息一方面称该算法是“星系级”的（即理论上有效，但常数过大，在现实中毫无用处），另一方面又称广泛用于TLS证书和硬件安全模块的NIST椭圆曲线P-256已被“实用性攻破”。算法不可能同时具备“星系级”和“实用性攻破”两个相互冲突的特征。&lt;/p&gt;
-&lt;p&gt;针对这一传闻，OpenAI阵营做出了迅速反击。&lt;/p&gt;
-&lt;p&gt;除Will Depue和Dan Roberts的明确否认外，OpenAI技术人员Roon直言不讳地指出，这完全是一场操纵市场的把戏。面对质疑，Martin Shkreli随后更改了说辞，称消息来源是一位“大型科技公司CEO”，而P=BQP的证明则来自一位“与OpenAI有关联的数学家，而非员工”。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-爆料者Martin Shkreli与其商业动机
-
-&lt;p&gt;评估此次事件的另一个关键维度，在于信息发布者的背景。&lt;/p&gt;
-&lt;p&gt;Martin Shkreli是美国商界极具争议的人物，曾被称为“医药哥”。2015年，他因将抗寄生虫药物Daraprim的价格从13.50美元暴涨至750美元而声名狼藉。2017年，他因证券欺诈和共谋罪被判处七年监禁。&lt;/p&gt;
-&lt;p&gt;出狱后，Martin Shkreli重塑了自己作为软件创始人及投资者的形象，并推出了Godel Terminal。这是一款专为交易员和分析师设计的低成本浏览器金融终端，其界面和命令驱动逻辑模仿了彭博终端，每年订阅费约996美元。&lt;/p&gt;
-&lt;p&gt;值得注意的是，此次关于P=BQP的爆料，正是以类似彭博新闻终端滚动快讯的格式，首发于Godel Terminal。消息仅依赖Martin Shkreli单方面的匿名信源，缺乏任何学术预印本、官方声明或其他独立验证。此外，他本人曾公开表示自己是OpenAI的股东，这使其在发布可能影响AI及加密市场估值的言论时，存在潜在的利益冲突与商业动机。&lt;/p&gt;
-
-科技巨头加速推进后量子迁移
-
-&lt;p&gt;尽管Martin Shkreli的极端爆料被普遍视为毫无根据，但近期科技巨头和情报机构的动作，确实印证了业界对现有密码学安全性的担忧正在加剧。&lt;/p&gt;
-&lt;p&gt;据《纽约时报》和《金融时报》报道，美国国家安全局（NSA）近期曾要求OpenAI和Anthropic暂停部分密码学研究。随后，NSA和英国国家网络安全中心（NCSC）均发布警告，敦促相关组织加快向后量子密码的迁移。&lt;/p&gt;
-&lt;p&gt;更为实质性的行业动作来自浏览器巨头。12月3日，谷歌与Mozilla分别宣布将弃用P-256椭圆曲线加密算法。谷歌规定，自2027年3月15日起，Chrome浏览器将不再信任证书链中使用ECDSA P-256密钥的根CA或中间CA，并会向访问未更换证书网站的用户显示整页安全警告。Mozilla也作出了类似表态，称了解到某项广泛部署的公钥密码系统在经典密码分析上取得了重大进展。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收</title><link>https://wallstreetcn.com/articles/3787413</link><guid>7913211f90abbb483aa26203457de9e18e457766e07bf2082c95d5ca781ed509</guid><pubDate>Fri, 04 Dec 2026 23:38:37 GMT</pubDate><description>&lt;p&gt;在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;业内普遍认为，英国资本市场仍需构建更深厚的流动性池以留住本土优质企业。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收</title><link>https://wallstreetcn.com/articles/3787413</link><guid>7913211f90abbb483aa26203457de9e18e457766e07bf2082c95d5ca781ed509</guid><pubDate>Fri, 04 Dec 2026 23:38:37 GMT</pubDate><description>&lt;p&gt;在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。&lt;/p&gt;
 &lt;p&gt;12月4日，据彭博援引OpenAI发给员工的备忘录，OpenAI总裁Greg Brockman表示，&lt;strong&gt;公司将在上市前夕放弃以用户数量作为核心考核指标，转而将“时间折现营收”（time-discounted revenue）确立为新的“北极星”指标。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;该指标通常用于衡量未来营收的现值，标志着这家ChatGPT开发商在财务纪律上的重大转向。&lt;/p&gt;
 &lt;p&gt;受季度营收不及预期及战略调整消息的影响，周五全球人工智能概念股出现下跌。&lt;a href="https://wallstreetcn.com/articles/3787342"&gt;华尔街见闻提及&lt;/a&gt;，截至11月底，OpenAI的年化营收为500亿美元，较其内部设定的第四季度目标低出约20%。&lt;/p&gt;
@@ -348,7 +320,35 @@ P=BQP已证实、P-256被攻破？
 &lt;p&gt;与此同时，11月失业率为4.0%，低于10月的4.1%，创2025年1月以来新低。&lt;/p&gt;
 &lt;p&gt;就业人数减少与失业率下降同时出现，反映出就业市场信号并不一致。哈塞特将新增就业放缓归因于人口增长减速，并强调经济增长和生产率仍然强劲。&lt;/p&gt;
 &lt;p&gt;这份报告也令市场重新评估美联储后续政策路径：就业数据疲软可能削弱进一步加息的理由，但失业率仍处于较低水平、通胀又高于目标，也使货币政策前景存在不确定性。&lt;/p&gt;
-&lt;p&gt;哈塞特则重申，当前美国经济增长更多来自供给端改善，而非需求过热，并认为这为利率政策留下了不同于传统加息路径的讨论空间。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场</title><link>https://wallstreetcn.com/articles/3787410</link><guid>bf2928aecf9036832e26b08df35802eb782851be533044e0cca6c27d7ea38a72</guid><pubDate>Fri, 04 Dec 2026 22:52:24 GMT</pubDate><description>&lt;p&gt;比特币跌势进一步扩大。在跌破5万美元这一重要心理关口后，加密货币市场仍未出现明显企稳迹象。北京时间12月5日凌晨，比特币一度跌至约4.75万美元，日内跌超10%，过去两天跌幅近20%。&lt;/p&gt;
+&lt;p&gt;哈塞特则重申，当前美国经济增长更多来自供给端改善，而非需求过热，并认为这为利率政策留下了不同于传统加息路径的讨论空间。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？</title><link>https://wallstreetcn.com/articles/3787425</link><guid>ef7e53991d8610e355fe7f1bcd4ef4591febfca03034723c0d2d8a9640afd282</guid><pubDate>Sat, 05 Dec 2026 05:32:10 GMT</pubDate><description>&lt;p&gt;一场未经证实的关于人工智能在密码学领域取得根本性突破的传闻，精准击穿了加密货币市场的脆弱防线，引发了一场极具破坏性的恐慌抛售。这起事件不仅凸显了杠杆资金在利空传言面前的极度敏感，也暴露了全球金融市场对底层加密算法安全性的深层焦虑。&lt;/p&gt;
+&lt;p&gt;当地时间12月4日，争议人物Martin Shkreli爆料，&lt;strong&gt;OpenAI已向美国情报机构披露了关于“P=BQP”的数学证明，并声称广泛使用的P-256椭圆曲线加密算法已遭遇“实用性攻破”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;然而，OpenAI的现任研究人员及科学家随后迅速且明确地否认了这一说法。&lt;/strong&gt;OpenAI科学家Dan Roberts与前研究员Will Depue均出面澄清，表示公司内部高层已确认不存在此类证明。&lt;/p&gt;
+&lt;p&gt;受此传闻影响，比特币价格一度暴跌22%至41985美元，创下2024年1月以来的最低水平，导致整个加密货币市场总市值跌破2万亿美元，逾30亿美元的杠杆头寸遭到清算，不仅令多数比特币ETF投资者陷入亏损，也迫使部分重仓加密货币的企业紧急调整资产策略。&lt;/p&gt;
+&lt;p&gt;此次事件发生的时间点恰逢科技巨头与政府机构采取实际行动应对潜在安全风险。包括谷歌在内的科技公司已宣布将逐步淘汰P-256加密算法，这与美英情报机构近期敦促加快向后量子密码学迁移的政策立场形成呼应。&lt;/p&gt;
+
+P=BQP已证实、P-256被攻破？
+
+&lt;p&gt;这场市场风暴的源头，可以追溯到Martin Shkreli旗下金融数据终端Godel Terminal发布的一连串大写字母头条新闻。&lt;/p&gt;
+&lt;p&gt;该消息声称，OpenAI证实了P=BQP。在计算复杂性理论中，P代表经典计算机能高效解决的问题，而BQP代表量子计算机能高效解决的问题。如果P=BQP被证实，意味着经典计算机可以高效运行Shor算法，从而无需等待容错量子计算机的问世，即可直接破解支撑比特币和互联网安全的RSA及椭圆曲线加密系统。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;然而，该爆料本身被认为存被在明显的逻辑矛盾。&lt;/strong&gt;消息一方面称该算法是“星系级”的（即理论上有效，但常数过大，在现实中毫无用处），另一方面又称广泛用于TLS证书和硬件安全模块的NIST椭圆曲线P-256已被“实用性攻破”。算法不可能同时具备“星系级”和“实用性攻破”两个相互冲突的特征。&lt;/p&gt;
+&lt;p&gt;针对这一传闻，OpenAI阵营做出了迅速反击。&lt;/p&gt;
+&lt;p&gt;除Will Depue和Dan Roberts的明确否认外，OpenAI技术人员Roon直言不讳地指出，这完全是一场操纵市场的把戏。面对质疑，Martin Shkreli随后更改了说辞，称消息来源是一位“大型科技公司CEO”，而P=BQP的证明则来自一位“与OpenAI有关联的数学家，而非员工”。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+爆料者Martin Shkreli与其商业动机
+
+&lt;p&gt;评估此次事件的另一个关键维度，在于信息发布者的背景。&lt;/p&gt;
+&lt;p&gt;Martin Shkreli是美国商界极具争议的人物，曾被称为“医药哥”。2015年，他因将抗寄生虫药物Daraprim的价格从13.50美元暴涨至750美元而声名狼藉。2017年，他因证券欺诈和共谋罪被判处七年监禁。&lt;/p&gt;
+&lt;p&gt;出狱后，Martin Shkreli重塑了自己作为软件创始人及投资者的形象，并推出了Godel Terminal。这是一款专为交易员和分析师设计的低成本浏览器金融终端，其界面和命令驱动逻辑模仿了彭博终端，每年订阅费约996美元。&lt;/p&gt;
+&lt;p&gt;值得注意的是，此次关于P=BQP的爆料，正是以类似彭博新闻终端滚动快讯的格式，首发于Godel Terminal。消息仅依赖Martin Shkreli单方面的匿名信源，缺乏任何学术预印本、官方声明或其他独立验证。此外，他本人曾公开表示自己是OpenAI的股东，这使其在发布可能影响AI及加密市场估值的言论时，存在潜在的利益冲突与商业动机。&lt;/p&gt;
+
+科技巨头加速推进后量子迁移
+
+&lt;p&gt;尽管Martin Shkreli的极端爆料被普遍视为毫无根据，但近期科技巨头和情报机构的动作，确实印证了业界对现有密码学安全性的担忧正在加剧。&lt;/p&gt;
+&lt;p&gt;据《纽约时报》和《金融时报》报道，美国国家安全局（NSA）近期曾要求OpenAI和Anthropic暂停部分密码学研究。随后，NSA和英国国家网络安全中心（NCSC）均发布警告，敦促相关组织加快向后量子密码的迁移。&lt;/p&gt;
+&lt;p&gt;更为实质性的行业动作来自浏览器巨头。12月3日，谷歌与Mozilla分别宣布将弃用P-256椭圆曲线加密算法。谷歌规定，自2027年3月15日起，Chrome浏览器将不再信任证书链中使用ECDSA P-256密钥的根CA或中间CA，并会向访问未更换证书网站的用户显示整页安全警告。Mozilla也作出了类似表态，称了解到某项广泛部署的公钥密码系统在经典密码分析上取得了重大进展。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场</title><link>https://wallstreetcn.com/articles/3787410</link><guid>bf2928aecf9036832e26b08df35802eb782851be533044e0cca6c27d7ea38a72</guid><pubDate>Fri, 04 Dec 2026 22:52:24 GMT</pubDate><description>&lt;p&gt;比特币跌势进一步扩大。在跌破5万美元这一重要心理关口后，加密货币市场仍未出现明显企稳迹象。北京时间12月5日凌晨，比特币一度跌至约4.75万美元，日内跌超10%，过去两天跌幅近20%。&lt;/p&gt;
 &lt;p&gt;此次下跌不仅是加密货币市场内部的流动性调整。&lt;strong&gt;美国国家安全局近期针对加密技术安全发出的警告&lt;/strong&gt;，以及OpenAI、Anthropic、微软、谷歌等科技公司呼吁加快采用抗量子计算加密技术，正在引发投资者对区块链底层安全性的重新评估。&lt;/p&gt;
 &lt;p&gt;与此同时，&lt;strong&gt;加密货币ETF持续遭遇资金流出，AI科技股抛售也进一步削弱市场风险偏好。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;全球加密货币总市值已经跌破2万亿美元，为2024年以来首次，分析指出，投资者正在抛售被认为可能受到未来AI及量子计算技术威胁的加密资产，转而追逐具有抗量子计算能力的项目。&lt;/p&gt;
