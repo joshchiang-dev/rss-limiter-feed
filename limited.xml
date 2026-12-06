@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 06 Dec 2026 09:59:09 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：美联储决议、美政府停摆倒计时、中国CPI与进出口</title><link>https://wallstreetcn.com/articles/3787359</link><guid>1e676e69487e1fb7cd32fe3480d6aadcc80ea846445bcfe52ba5dfa5d74e5fe9</guid><pubDate>Sun, 06 Dec 2026 03:08:08 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 06 Dec 2026 10:59:18 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：美联储加不加？加多少？</title><link>https://wallstreetcn.com/articles/3787359</link><guid>1e676e69487e1fb7cd32fe3480d6aadcc80ea846445bcfe52ba5dfa5d74e5fe9</guid><pubDate>Sun, 06 Dec 2026 10:38:38 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;见闻财经日历提醒下周重点关注：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;宏观数据方面盯住美联储与国内重磅会议。&lt;/strong&gt;12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例，&lt;strong&gt;12月上旬中共中央政治局会议即将召开。&lt;/strong&gt;&lt;/p&gt;
@@ -109,7 +109,48 @@
 &lt;p&gt;&lt;strong&gt;12月14日—15日&lt;/strong&gt;　G20领导人峰会在迈阿密举行，美国与墨西哥拟在此期间公布并签署临时贸易协议。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;12月15日&lt;/strong&gt;　中央经济工作会议预计召开，部署2027年经济工作，会期约两天。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;12月17日&lt;/strong&gt;　欧洲央行与英国央行公布利率决议。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮</title><link>https://wallstreetcn.com/articles/3787447</link><guid>1a4cd93a87f0643a3bdaa8df7d6c68162e5c96b18368965672d8746112d65519</guid><pubDate>Sun, 06 Dec 2026 03:17:50 GMT</pubDate><description>&lt;p&gt;AI算力与数学能力的快速突破正在动摇现有网络安全基石，市场焦点正从“如何建设AI”转向“如何防御AI”。&lt;/p&gt;&lt;p&gt;独立研究机构Citrini Research在最新报告中指出，&lt;strong&gt;AI对数学和密码学的能力提升，可能加速现有加密体系的更新，推动企业提前更换服务器、网络安全设备和安全芯片。这场潜在的硬件升级周期，或将成为AI基础设施投资之外的一条新主线。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;（&lt;/strong&gt;后量子密码相关投资组合&lt;strong&gt;）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;报告认为，市场过去更多关注AI如何提升企业效率，却低估了同样的技术能力被网络攻击者利用的风险。美国国家安全局（NSA）和德国联邦信息安全办公室（BSI）近期相继发出加速采用后量子密码的呼吁，令这一长期技术议题开始进入企业预算和投资者视野。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini将这轮变化与“千年虫”问题相提并论。&lt;/strong&gt;上世纪末，企业为避免计算机系统在2000年出现日期识别故障，大规模投入软件改造和硬件更新。&lt;strong&gt;此次后量子密码迁移也可能产生类似的支出提前效应，尤其是银行、政府和关键基础设施等对安全要求较高的领域。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;对于投资者而言，关键是识别哪些现有设备无法通过软件升级满足新的安全要求。Citrini认为，部分网络设备、加密芯片和大型机可能迎来提前更新需求，&lt;strong&gt;而此前未充分参与AI数据中心行情的传统IT基础设施企业，有望获得新的增长催化剂。&lt;/strong&gt;&lt;/p&gt;威胁提前兑现：AI破解加密引发全球监管拉响警报&lt;p&gt;Citrini认为传统加密体系正面临来自AI的双重挤压：&lt;strong&gt;一方面&lt;/strong&gt;，前沿AI模型在数学领域的突破使得传统RSA和椭圆曲线加密算法岌岌可危；&lt;strong&gt;另一方面&lt;/strong&gt;，AI智能体（Agent）工具的普及正在降低高阶网络攻击的门槛。&lt;/p&gt;&lt;p&gt;7月26日，专注于AI驱动渗透测试的开源智能体框架ARTEX发布，尽管数月后从GitHub下架，但截至11月，微软威胁情报部门已监测到多个国家级及逐利黑客组织，包括Storm-0940、Salt Typhoon等将该工具整合进攻击武器库。&lt;/p&gt;&lt;p&gt;11月13日，美国联邦调查局发布紧急预警通报，警告恶意网络行为体正利用ARTEX以机器速度自动化执行从侦察到数据窃取的全流程入侵，目标涵盖金融、政府、半导体、能源及医疗等全球关键行业。&lt;/p&gt;&lt;p&gt;在安全事件频发与“先窃取、后解密”（harvest now, decrypt later）的长期数据风险倒逼下，各国政府彻底打破了原有的缓慢过渡节奏。&lt;/p&gt;&lt;p&gt;美国白宫此前于6月签署第14412号行政令，要求联邦机构在2030年底前完成密钥建立的PQC迁移，在2031年底前完成数字签名的迁移。而在NSA与德国BSI相继发布最高级别催促声明后，市场共识已迅速凝聚：&lt;strong&gt;PQC迁移的“零点时刻”已经到来。&lt;/strong&gt;&lt;/p&gt;堪比“千年虫”的硬件重塑：为何软件补丁无法解决危机&lt;p&gt;后量子密码迁移并不意味着所有企业都必须更换硬件。Citrini指出，部分加密功能可以通过软件更新完成，但身份认证环节面临更复杂的限制。&lt;/p&gt;&lt;p&gt;报告以TLS连接为例。传统加密体系中的签名和公钥体积较小，而后量子密码算法所需的密钥和签名明显增大。&lt;strong&gt;Citrini估算，在一个典型的TLS握手过程中，如果将现有签名和公钥全部替换为ML-DSA-44，认证数据量将从约0.4KB至1.8KB，增加至约14.7KB。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;（经典密码学与后量子密码学的密钥和签名数据对比）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;这相当于每次完整连接的认证数据量增加约8至37倍&lt;/strong&gt;。报告指出，相关数据需要经过负载均衡器、应用交付控制器和防火墙等网络设备，而这些设备中的许多加密功能，仍依赖针对RSA和椭圆曲线算法设计的专用芯片。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;新的密码算法可以在软件中运行，但原有CPU未必能够高效处理。如果企业希望维持原有性能，部分设备就需要采用新的芯片，或者直接更换硬件。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;这也是Citrini认为此次升级可能超出传统网络安全软件市场的原因。后量子密码迁移不只是软件授权和安全服务需求增长，也可能推动企业更新网络设备、加密加速器和安全芯片。&lt;/p&gt;&lt;p&gt;不过，报告同时强调，企业不会无差别淘汰所有旧设备。&lt;strong&gt;升级优先级取决于数据敏感程度、系统重要性以及设备是否能够通过软件或其他方式完成迁移。涉及高价值交易数据和关键基础设施的系统，预计将面临更强的更新压力。&lt;/strong&gt;&lt;/p&gt;&lt;strong&gt;网络安全之外，传统IT硬件企业迎来新机会&lt;/strong&gt;&lt;p&gt;Citrini认为，后量子密码迁移可能带来的投资机会，不应局限于传统网络安全公司。&lt;strong&gt;报告重点关注网络基础设施、半导体与安全芯片，以及大型企业计算设备等领域。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;报告指出这是网络设备F5与Fortinet的升级机会。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;F5的应用交付控制器负责处理TLS连接、证书和加密流量。报告指出，F5的BIG-IP产品自2025年2月起已支持后量子密钥交换，但认证环节仍可能需要更多计算能力。&lt;/p&gt;&lt;p&gt;（F5的BIG-IP应用交付控制器流程图，AI汉化翻译）&lt;/p&gt;&lt;p&gt;F5首席财务官Cooper Werner此前在RBC全球科技会议上表示，客户刚开始关注后量子密码，但随着更多容量需求出现，这一问题将变得更加紧迫。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini认为，后量子密码迁移可能成为F5重新获得增长动力的催化剂。不过，相关需求尚未纳入公司业绩指引。F5此前预计2027财年收入增长8%至9%，低于2026财年的11%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Fortinet则是另一种投资逻辑。其防火墙使用自有芯片和FortiGate硬件处理加密流量，后量子密码功能已集成于FortiOS。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini认为，Fortinet的机会不仅来自硬件更新，还来自安全服务。&lt;/strong&gt;企业需要识别现有加密系统、管理密码策略，并将相关技术落实到日常运营中，这可能推动FortiAnalyzer、FortiGuard和FortiSASE等服务需求增长。&lt;/p&gt;&lt;strong&gt;半导体：安全芯片与密码加速器需求上升&lt;/strong&gt;&lt;p&gt;&lt;strong&gt;在半导体领域，Citrini重点提及Lattice Semiconductor、Rambus、Infineon、Silicom和QuickLogic。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lattice的可编程逻辑芯片可以用于服务器、网络设备和嵌入式系统的安全保护&lt;/strong&gt;。Citrini认为，后量子密码功能可能帮助其获得新的设计订单，并推动客户采用更高端的产品。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rambus则提供可集成至系统级芯片的后量子密码IP&lt;/strong&gt;。芯片设计企业可以在新产品开发阶段引入相关功能，减少自行开发密码硬件和软件的工作。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Infineon的安全控制器、可信平台模块和微控制器，也可能在服务器、个人电脑及其他设备的身份认证和固件保护中发挥作用。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Silicom提供服务器加密加速器，能够帮助云服务商和网络设备厂商处理后量子密码带来的计算需求&lt;/strong&gt;。QuickLogic则通过可编程逻辑技术，让芯片设计企业在一定条件下调整密码功能，降低重新设计专用芯片的成本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;这些企业的共同点在于，它们提供的是实现后量子密码所需的底层硬件、芯片设计技术和加速能力。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;但Citrini也指出，相关需求未必直接转化为芯片数量增长。部分企业可能通过产品结构升级、市场份额提升或IP授权获得收益，最终影响仍取决于客户采用情况。&lt;/p&gt;&lt;strong&gt;IBM大型机：安全迁移可能触发延迟多年的更新&lt;/strong&gt;&lt;p&gt;&lt;strong&gt;Citrini认为，IBM可能是此次硬件升级周期中值得关注的企业之一。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;IBM的Crypto Express8S加密卡支持后量子密码算法，可以帮助银行在采用新密码体系的同时，将私钥保存在硬件中。该产品适用于IBM z16和z17大型机。&lt;/p&gt;&lt;p&gt;报告指出，仍在使用更早型号大型机的客户，可能需要重新评估设备更新计划。IBM z16于2022年5月推出，此前的设备在Citrini看来面临更大的安全升级压力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini估计，全球约70%的交易金额仍通过IBM大型机处理。这意味着，即使只有部分客户因安全要求提前更新设备，也可能产生可观的采购需求。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;不过，大型机更新周期较长，收入确认也可能呈现较强波动。&lt;/strong&gt;Citrini认为，IBM可能先通过软件和咨询服务获得迁移订单，随后才逐步体现为硬件销售增长。&lt;/p&gt;&lt;p&gt;对IBM而言，后量子密码迁移可能为原本增长承压的大型机业务带来新的需求来源。报告同时指出，IBM在量子计算领域的长期投入，也可能增强其在量子安全产品市场的竞争力。&lt;/p&gt;&lt;strong&gt;投资机会之外，升级周期仍存在不确定性&lt;/strong&gt;&lt;p&gt;Citrini认为，此次密码体系迁移可能为此前未充分参与AI数据中心行情的IT基础设施企业带来新的增长机会。但报告也承认，部分相关股票已经出现明显上涨，市场可能提前计入了部分预期。&lt;/p&gt;&lt;p&gt;以Yubico为例，OpenAI选择其YubiKey作为访问Cyber产品的验证方式之一，成为公司股价的重要催化剂。Citrini称，截至报告撰写时，该股自相关公告发布以来已上涨452%。&lt;/p&gt;&lt;p&gt;（Yubico股价）&lt;/p&gt;&lt;p&gt;Yubico的案例体现了安全需求变化对企业订单和估值的影响，但也说明单一催化剂可能引发较大幅度的股价波动。报告提醒，部分相关股票在短期上涨后可能出现回撤。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限</title><link>https://wallstreetcn.com/articles/3787441</link><guid>d0bf06ddd6504a4ea45bc5be76facf7e929a4873f9cfc7c4b48b46f2c6dd5559</guid><pubDate>Sun, 06 Dec 2026 01:50:56 GMT</pubDate><description>&lt;p&gt;AI正在触及互联网安全体系最核心的数学基础。OpenAI和Anthropic罕见联手确认，&lt;strong&gt;双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮</title><link>https://wallstreetcn.com/articles/3787447</link><guid>1a4cd93a87f0643a3bdaa8df7d6c68162e5c96b18368965672d8746112d65519</guid><pubDate>Sun, 06 Dec 2026 03:17:50 GMT</pubDate><description>&lt;p&gt;AI算力与数学能力的快速突破正在动摇现有网络安全基石，市场焦点正从“如何建设AI”转向“如何防御AI”。&lt;/p&gt;&lt;p&gt;独立研究机构Citrini Research在最新报告中指出，&lt;strong&gt;AI对数学和密码学的能力提升，可能加速现有加密体系的更新，推动企业提前更换服务器、网络安全设备和安全芯片。这场潜在的硬件升级周期，或将成为AI基础设施投资之外的一条新主线。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;（&lt;/strong&gt;后量子密码相关投资组合&lt;strong&gt;）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;报告认为，市场过去更多关注AI如何提升企业效率，却低估了同样的技术能力被网络攻击者利用的风险。美国国家安全局（NSA）和德国联邦信息安全办公室（BSI）近期相继发出加速采用后量子密码的呼吁，令这一长期技术议题开始进入企业预算和投资者视野。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini将这轮变化与“千年虫”问题相提并论。&lt;/strong&gt;上世纪末，企业为避免计算机系统在2000年出现日期识别故障，大规模投入软件改造和硬件更新。&lt;strong&gt;此次后量子密码迁移也可能产生类似的支出提前效应，尤其是银行、政府和关键基础设施等对安全要求较高的领域。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;对于投资者而言，关键是识别哪些现有设备无法通过软件升级满足新的安全要求。Citrini认为，部分网络设备、加密芯片和大型机可能迎来提前更新需求，&lt;strong&gt;而此前未充分参与AI数据中心行情的传统IT基础设施企业，有望获得新的增长催化剂。&lt;/strong&gt;&lt;/p&gt;威胁提前兑现：AI破解加密引发全球监管拉响警报&lt;p&gt;Citrini认为传统加密体系正面临来自AI的双重挤压：&lt;strong&gt;一方面&lt;/strong&gt;，前沿AI模型在数学领域的突破使得传统RSA和椭圆曲线加密算法岌岌可危；&lt;strong&gt;另一方面&lt;/strong&gt;，AI智能体（Agent）工具的普及正在降低高阶网络攻击的门槛。&lt;/p&gt;&lt;p&gt;7月26日，专注于AI驱动渗透测试的开源智能体框架ARTEX发布，尽管数月后从GitHub下架，但截至11月，微软威胁情报部门已监测到多个国家级及逐利黑客组织，包括Storm-0940、Salt Typhoon等将该工具整合进攻击武器库。&lt;/p&gt;&lt;p&gt;11月13日，美国联邦调查局发布紧急预警通报，警告恶意网络行为体正利用ARTEX以机器速度自动化执行从侦察到数据窃取的全流程入侵，目标涵盖金融、政府、半导体、能源及医疗等全球关键行业。&lt;/p&gt;&lt;p&gt;在安全事件频发与“先窃取、后解密”（harvest now, decrypt later）的长期数据风险倒逼下，各国政府彻底打破了原有的缓慢过渡节奏。&lt;/p&gt;&lt;p&gt;美国白宫此前于6月签署第14412号行政令，要求联邦机构在2030年底前完成密钥建立的PQC迁移，在2031年底前完成数字签名的迁移。而在NSA与德国BSI相继发布最高级别催促声明后，市场共识已迅速凝聚：&lt;strong&gt;PQC迁移的“零点时刻”已经到来。&lt;/strong&gt;&lt;/p&gt;堪比“千年虫”的硬件重塑：为何软件补丁无法解决危机&lt;p&gt;后量子密码迁移并不意味着所有企业都必须更换硬件。Citrini指出，部分加密功能可以通过软件更新完成，但身份认证环节面临更复杂的限制。&lt;/p&gt;&lt;p&gt;报告以TLS连接为例。传统加密体系中的签名和公钥体积较小，而后量子密码算法所需的密钥和签名明显增大。&lt;strong&gt;Citrini估算，在一个典型的TLS握手过程中，如果将现有签名和公钥全部替换为ML-DSA-44，认证数据量将从约0.4KB至1.8KB，增加至约14.7KB。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;（经典密码学与后量子密码学的密钥和签名数据对比）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;这相当于每次完整连接的认证数据量增加约8至37倍&lt;/strong&gt;。报告指出，相关数据需要经过负载均衡器、应用交付控制器和防火墙等网络设备，而这些设备中的许多加密功能，仍依赖针对RSA和椭圆曲线算法设计的专用芯片。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;新的密码算法可以在软件中运行，但原有CPU未必能够高效处理。如果企业希望维持原有性能，部分设备就需要采用新的芯片，或者直接更换硬件。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;这也是Citrini认为此次升级可能超出传统网络安全软件市场的原因。后量子密码迁移不只是软件授权和安全服务需求增长，也可能推动企业更新网络设备、加密加速器和安全芯片。&lt;/p&gt;&lt;p&gt;不过，报告同时强调，企业不会无差别淘汰所有旧设备。&lt;strong&gt;升级优先级取决于数据敏感程度、系统重要性以及设备是否能够通过软件或其他方式完成迁移。涉及高价值交易数据和关键基础设施的系统，预计将面临更强的更新压力。&lt;/strong&gt;&lt;/p&gt;&lt;strong&gt;网络安全之外，传统IT硬件企业迎来新机会&lt;/strong&gt;&lt;p&gt;Citrini认为，后量子密码迁移可能带来的投资机会，不应局限于传统网络安全公司。&lt;strong&gt;报告重点关注网络基础设施、半导体与安全芯片，以及大型企业计算设备等领域。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;报告指出这是网络设备F5与Fortinet的升级机会。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;F5的应用交付控制器负责处理TLS连接、证书和加密流量。报告指出，F5的BIG-IP产品自2025年2月起已支持后量子密钥交换，但认证环节仍可能需要更多计算能力。&lt;/p&gt;&lt;p&gt;（F5的BIG-IP应用交付控制器流程图，AI汉化翻译）&lt;/p&gt;&lt;p&gt;F5首席财务官Cooper Werner此前在RBC全球科技会议上表示，客户刚开始关注后量子密码，但随着更多容量需求出现，这一问题将变得更加紧迫。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini认为，后量子密码迁移可能成为F5重新获得增长动力的催化剂。不过，相关需求尚未纳入公司业绩指引。F5此前预计2027财年收入增长8%至9%，低于2026财年的11%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Fortinet则是另一种投资逻辑。其防火墙使用自有芯片和FortiGate硬件处理加密流量，后量子密码功能已集成于FortiOS。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini认为，Fortinet的机会不仅来自硬件更新，还来自安全服务。&lt;/strong&gt;企业需要识别现有加密系统、管理密码策略，并将相关技术落实到日常运营中，这可能推动FortiAnalyzer、FortiGuard和FortiSASE等服务需求增长。&lt;/p&gt;&lt;strong&gt;半导体：安全芯片与密码加速器需求上升&lt;/strong&gt;&lt;p&gt;&lt;strong&gt;在半导体领域，Citrini重点提及Lattice Semiconductor、Rambus、Infineon、Silicom和QuickLogic。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lattice的可编程逻辑芯片可以用于服务器、网络设备和嵌入式系统的安全保护&lt;/strong&gt;。Citrini认为，后量子密码功能可能帮助其获得新的设计订单，并推动客户采用更高端的产品。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rambus则提供可集成至系统级芯片的后量子密码IP&lt;/strong&gt;。芯片设计企业可以在新产品开发阶段引入相关功能，减少自行开发密码硬件和软件的工作。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Infineon的安全控制器、可信平台模块和微控制器，也可能在服务器、个人电脑及其他设备的身份认证和固件保护中发挥作用。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Silicom提供服务器加密加速器，能够帮助云服务商和网络设备厂商处理后量子密码带来的计算需求&lt;/strong&gt;。QuickLogic则通过可编程逻辑技术，让芯片设计企业在一定条件下调整密码功能，降低重新设计专用芯片的成本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;这些企业的共同点在于，它们提供的是实现后量子密码所需的底层硬件、芯片设计技术和加速能力。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;但Citrini也指出，相关需求未必直接转化为芯片数量增长。部分企业可能通过产品结构升级、市场份额提升或IP授权获得收益，最终影响仍取决于客户采用情况。&lt;/p&gt;&lt;strong&gt;IBM大型机：安全迁移可能触发延迟多年的更新&lt;/strong&gt;&lt;p&gt;&lt;strong&gt;Citrini认为，IBM可能是此次硬件升级周期中值得关注的企业之一。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;IBM的Crypto Express8S加密卡支持后量子密码算法，可以帮助银行在采用新密码体系的同时，将私钥保存在硬件中。该产品适用于IBM z16和z17大型机。&lt;/p&gt;&lt;p&gt;报告指出，仍在使用更早型号大型机的客户，可能需要重新评估设备更新计划。IBM z16于2022年5月推出，此前的设备在Citrini看来面临更大的安全升级压力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Citrini估计，全球约70%的交易金额仍通过IBM大型机处理。这意味着，即使只有部分客户因安全要求提前更新设备，也可能产生可观的采购需求。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;不过，大型机更新周期较长，收入确认也可能呈现较强波动。&lt;/strong&gt;Citrini认为，IBM可能先通过软件和咨询服务获得迁移订单，随后才逐步体现为硬件销售增长。&lt;/p&gt;&lt;p&gt;对IBM而言，后量子密码迁移可能为原本增长承压的大型机业务带来新的需求来源。报告同时指出，IBM在量子计算领域的长期投入，也可能增强其在量子安全产品市场的竞争力。&lt;/p&gt;&lt;strong&gt;投资机会之外，升级周期仍存在不确定性&lt;/strong&gt;&lt;p&gt;Citrini认为，此次密码体系迁移可能为此前未充分参与AI数据中心行情的IT基础设施企业带来新的增长机会。但报告也承认，部分相关股票已经出现明显上涨，市场可能提前计入了部分预期。&lt;/p&gt;&lt;p&gt;以Yubico为例，OpenAI选择其YubiKey作为访问Cyber产品的验证方式之一，成为公司股价的重要催化剂。Citrini称，截至报告撰写时，该股自相关公告发布以来已上涨452%。&lt;/p&gt;&lt;p&gt;（Yubico股价）&lt;/p&gt;&lt;p&gt;Yubico的案例体现了安全需求变化对企业订单和估值的影响，但也说明单一催化剂可能引发较大幅度的股价波动。报告提醒，部分相关股票在短期上涨后可能出现回撤。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球减重药迎来超级周期，中国企业已经抢占了产能高地</title><link>https://wallstreetcn.com/articles/3787454</link><guid>c63ecc65ab44873e9b8882c67310542dd110b950a7fe972c158f258dfd24d398</guid><pubDate>Sun, 06 Dec 2026 09:46:34 GMT</pubDate><description>&lt;p&gt;12月4日，据路透社报道，礼来（Eli Lilly）已正式在中国启动口服减重药orforglipron（美国商品名Foundayo）的商业化供应，&lt;strong&gt;首批产品正分销至全国医院、药房及获批电商平台，成为首家在中国获批GLP-1类口服减重药的跨国药企。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在礼来加速切入全球第二大医药市场口服减重赛道的背景下，全球GLP-1行业正处于需求快速扩张与产能爬坡滞后的超级周期。&lt;/p&gt;
+&lt;p&gt;汇丰前海证券发表专题报告《GLP-1价值链剖析》指出，&lt;strong&gt;GLP-1类药物去年已经成为全球销售额最高的药物大类，预计未来三年供应或持续紧张。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，口服减重药放量将显著放大上游供应链需求，汇丰前海证券认为这将利好中国的合同生产商，预计&lt;strong&gt;到2030年中国GLP-1相关合同研发与生产外包服务商（CDMO）市场规模有望超过500亿元人民币，GLP-1多肽原料药需求量有望从2025年的6.9吨增长近十倍至2030年的65.4吨&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对投资者而言，跨国药企自建工厂通常需要四至五年才能投产，&lt;strong&gt;这使得具备更快扩产爬坡节奏、规模效应与成本优势的中国领先CDMO在中期供应链中占据有利位置，药明康德、凯莱英等头部企业有望持续受益于全球订单外溢&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+口服减重药落地中国，市场竞争与渗透率同步抬升
+&lt;p&gt;据路透社报道，礼来正式在华启动供药，抢占了先于竞争对手诺和诺德的先发窗口。&lt;/p&gt;
+&lt;p&gt;这款每日一次的小分子GLP-1受体激动剂此前已于4月在美国上市、8月在英国上市，并于本周早些时候获得加拿大批准，目前礼来已在逾40个国家寻求审批。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;从全球市场看，GLP-1类药物在2018年至2025年期间销售额年复合增速超过50%，2025年全球销售额达770亿美元，2026年上半年已达约470亿美元，其中礼来替尔泊肽2026年及2030年市场一致预期销售额分别约为610亿美元和890亿美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;尽管销售规模迅速攀升，全球渗透率仍处早期阶段，汇丰前海证券援引诺和诺德数据称，全球肥胖症患者中接受品牌抗肥胖药治疗的比例尚不足1%，GLP-1约占全球糖尿病处方药总量的7%。&lt;/p&gt;
+&lt;p&gt;推动需求继续扩容的核心因素包括：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;适应症从减重和糖尿病向代谢相关脂肪性肝炎（MASH）、心血管风险降低、阻塞性睡眠呼吸暂停延伸，慢性肾病和射血分数保留的心衰等管线适应症有望在2027年至2028年获批&lt;/li&gt;
+&lt;li&gt;口服制剂、长效制剂及多靶点疗法提升依从性与便捷性，其中礼来小分子口服药奥格列龙销售额预计从2026年的6亿美元升至2030年的127亿美元&lt;/li&gt;
+&lt;li&gt;2026年7月1日美国公共医保推出“Medicare GLP-1桥接计划”试行项目，首次将减重药纳入覆盖，符合资格参保人月自付费用从逾1000美元降至50美元，礼来与诺和诺德按每月245美元向Medicare供药&lt;/li&gt;
+&lt;li&gt;随着供应短缺缓解与质量问题报告增多，美国食品药品监督管理局（FDA）已将复方或客制化混合GLP-1药物从503B大宗原料药清单移除，有助于品牌药市场份额回流&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+原料药需求增长近十倍，未来三年供需仍处紧平衡
+&lt;p&gt;口服剂型的推广正在重塑上游原料药需求结构。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;汇丰前海证券预计GLP-1口服制剂占比将从2025年的6%提升至2030年的35%&lt;/strong&gt;，同期GLP-1患者总人数预计从830万人增至3240万人，其中口服患者人数从50万人增至680万人。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;由于口服制剂胃肠道生物利用度较低，单次及年度给药剂量显著高于注射剂，对应原料药消耗量大幅增加&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;汇丰前海证券测算显示，每位患者每年使用Wegovy注射剂原料药用量为100.2毫克至124.8毫克，Zepbound注射剂约为630毫克至780毫克，而Wegovy口服片剂每位患者每年用量高达7.41克至9.13克。&lt;/p&gt;
+&lt;p&gt;在此背景下，GLP-1原料药总需求预计从2025年的6.9吨增长近十倍至2030年的65.4吨，2025年至2030年复合年增长率57%，&lt;strong&gt;其中口服药原料药需求将从3.9吨增至53.2吨，对同期原料药增速贡献达84%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;尽管FDA已于2024年10月至12月宣布替尔泊肽短缺缓解、2025年2月21日宣布注射用司美格鲁肽供给紧缺解决，但多肽API生产、无菌灌装和注射笔组装等环节扩产周期漫长。汇丰前海证券将供需演进划分为三个阶段：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;2024年至2026年为短缺或供应紧张阶段&lt;/strong&gt;，需求快速增长而关键产能爬坡缓慢。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2027年至2029年为紧平衡且缺口收窄阶段&lt;/strong&gt;，整体仍偏紧，复杂分子与新型制剂产能稀缺。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2030年及以后进入总体平衡、局部过剩阶段&lt;/strong&gt;，基本GLP-1产品供需有望在2030年左右基本匹配，但长效注射剂与肽类口服制剂等高价值量细分领域仍具稀缺性。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+药企扩产周期长，中国CDMO抢占产能与成本高地
+&lt;p&gt;研报指出，面对快速增长的商业化需求，礼来与诺和诺德采取了差异化产能策略。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;礼来&lt;/strong&gt;采用自建产能与CDMO外包相结合的双引擎模式，拟投入550亿美元扩能，包括斥资90亿美元建设美国印第安纳州一体化生产园区、35亿美元建设芬兰赫尔辛基注射与液体制剂工厂，并于2026年3月公告在中国投资30亿美元扩张本地供应链产能，主要服务奥格列龙规模化生产。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;诺和诺德&lt;/strong&gt;则更侧重内部垂直整合，2024年12月斥资110亿美元收购三处灌装制剂基地。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在工艺路径上&lt;/strong&gt;，诺和诺德的司美格鲁肽与利拉鲁肽主要采用基因工程重组发酵法，适合天然序列长肽低成本大规模生产；CDMO则普遍采用固相多肽合成（SPPS）或SPPS与液相合成（LPPS）结合的路线，礼来替尔泊肽即采用混合合成路线，在非天然氨基酸引入和复杂侧链修饰上更具灵活性。&lt;/p&gt;
+&lt;p&gt;汇丰前海证券基于替尔泊肽2030年890亿美元销售额预测进行情景分析，估测2030年仅替尔泊肽对应的CDMO市场规模约为240亿元至420亿元；叠加礼来奥格列龙、诺和诺德 Wegovy口服药及安进、罗氏等GLP-1管线后，&lt;strong&gt;2030年总体CDMO市场规模将超过500亿元，同时GLP-1超200条研发管线也将持续带动研发端需求&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;研报指出全球GLP-1 CDMO产能格局为“中国+1”，药明康德和凯莱英等领先的中国公司贡献了大量 CDMO 产能，而在海外市场，Corden Pharma、Bachem 和PolyPeptide（已被三星生物收购）是多肽 GLP-1 CDMO 产能领先企业。&lt;/p&gt;
+&lt;p&gt;汇丰前海证券指出，药明康德在产能规模、收入体量、资本开支、利润率及投资回报率方面均居行业前列；凯莱英虽然收入规模仍待进一步放大，但凭借产能扩张与在手订单，TIDES CDMO收入增速表现突出。&lt;/p&gt;
+&lt;p&gt;同时，长链肽修饰、杂质控制、定点二硫键形成及工艺放大仍构成较高技术壁垒，难以仅靠设备采购快速复制。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限</title><link>https://wallstreetcn.com/articles/3787441</link><guid>d0bf06ddd6504a4ea45bc5be76facf7e929a4873f9cfc7c4b48b46f2c6dd5559</guid><pubDate>Sun, 06 Dec 2026 01:50:56 GMT</pubDate><description>&lt;p&gt;AI正在触及互联网安全体系最核心的数学基础。OpenAI和Anthropic罕见联手确认，&lt;strong&gt;双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;12月5日，两家公司发布联合声明，&lt;strong&gt;承认近期发现涉及现有加密系统底层数学的问题，并确认已经向美国政府报告&lt;/strong&gt;。出于安全考虑，双方没有披露具体算法、攻击方法和发现时间，只表示正在加强先进模型的安全防护，防止其被用于开发针对主流密码系统的新型攻击。&lt;/p&gt;
 &lt;p&gt;这一表态也揭开了美国政府此前紧急行动的原因。12月2日，美国国家安全局（NSA）已要求国家安全系统的运营机构、供应商立即加快向后量子密码（PQC）迁移。包括苹果、谷歌、亚马逊、微软在内的科技巨头也公开支持加快全球加密基础设施升级。&lt;/p&gt;
 &lt;p&gt;不过&lt;strong&gt;两家公司强调，相关发现并不影响美国国家标准与技术研究院（NIST）制定的后量子密码标准，也不意味着公众正在使用的加密系统已经面临即时攻击。&lt;/strong&gt;&lt;/p&gt;
@@ -191,7 +232,30 @@ X上的争论：有人认为市场反应过度，有人担心信息披露不充�
 &lt;p&gt;&lt;strong&gt;但这并不意味着所有网络安全公司都能直接获得同等规模的新增收入。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;一方面&lt;/strong&gt;，企业确实需要加快迁移，但许多系统的升级可以通过软件更新完成，未必需要完全替换现有硬件。&lt;strong&gt;另一方面&lt;/strong&gt;，大型金融机构的迁移项目虽然规模庞大，但项目周期、采购预算和供应商能力都会影响收入兑现速度。&lt;/p&gt;
 &lt;p&gt;因此，市场需要区分两件事：后量子安全已经成为长期确定性需求，相关上市公司的短期估值上涨却未必已经得到新增订单和利润的充分验证。&lt;/p&gt;
-&lt;p&gt;未来真正值得关注的，是哪些企业能够提供完整的密码学资产识别、迁移工具、密钥管理和安全验证能力，以及它们能否将技术优势转化为持续的企业级收入。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛</title><link>https://wallstreetcn.com/articles/3787451</link><guid>b1635acf2e18124d7de157a0fbf89a6482dd8f6480521bc34e31612d925f73b4</guid><pubDate>Sun, 06 Dec 2026 07:58:08 GMT</pubDate><description>&lt;p&gt;美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。&lt;/p&gt;
+&lt;p&gt;未来真正值得关注的，是哪些企业能够提供完整的密码学资产识别、迁移工具、密钥管理和安全验证能力，以及它们能否将技术优势转化为持续的企业级收入。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”</title><link>https://wallstreetcn.com/articles/3787445</link><guid>7a857647542ba07bf21afdde823e6ab66cf2cb5b417d577e245e2675175d6514</guid><pubDate>Sun, 06 Dec 2026 03:08:36 GMT</pubDate><description>&lt;p&gt;半导体研究机构SemiAnalysis最新数据显示，英伟达顶级芯片B300和GB300的租赁合同价格在11月出现首次环比下跌，跌幅达10%，引发市场对人工智能算力需求见顶的担忧。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;然而，机构数据与行业一线反馈均显示，这一价格回调是新供给集中释放以及算力市场结构性分化的结果。&lt;/p&gt;
+&lt;p&gt;SpaceX首席执行官马斯克随后在社交平台X上回应称，&lt;strong&gt;当前算力市场已明显分裂为两个截然不同的定价体系&lt;/strong&gt;：&lt;strong&gt;大规模高速互联集群的租金仍在大幅上涨，仅中小规模算力价格出现回落&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，马斯克公开表示SpaceX正迫切寻求在外部租赁算力以支持旗下人工智能模型Grok的推理业务，从而将自有数据中心Colossus 2的算力全部集中于模型训练。&lt;/p&gt;
+三大新增供给入场，重塑短期租赁定价
+&lt;p&gt;SemiAnalysis指出，B300与GB300租赁价格在11月环比下降10%，是&lt;strong&gt;多数合同有记录以来的首次月度回落，但这绝不意味着下游需求走弱，市场实际上在放量成交后重新形成的出清价格。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;回顾2026年大部分时间，期限在3年以下的GPU短期租赁市场几乎处于停滞状态。由于大型AI实验室和超大规模云服务商（Hyperscalers）更易获得融资，&lt;strong&gt;几乎所有新增芯片产能都被锁定在长达5年的长期包销合同中，导致短期市场成交稀疏、价格严重扭曲。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;随着2027年多路新增产能即将上线，短期算力市场的流动性正在恢复&lt;/strong&gt;：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;英伟达AICP项目放量：&lt;/strong&gt; 该项目正联合Firmus、Zankore、SharonAI、GMI等合作伙伴推动超过600兆瓦的算力上线，其中大部分产能用于支持1至3年期的租赁合同。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;SpaceX大规模基建：&lt;/strong&gt; SpaceX正在建设高达3吉瓦的算力基础设施，并计划以“建好自然有需求”的模式投入短期算力租赁市场。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;合规调整释放存量：&lt;/strong&gt; 受美国商务部工业与安全局（BIS）最新出口管制规则影响，原本租给海外客户的约300兆瓦算力正在寻找新的承租方。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;目前，买方已能够锁定2027年2月起租、规模达2万颗GB300的算力订单，并在真实供给的支撑下进行议价。对长期被挡在核心产能之外的新兴AI实验室（Neolabs）和AI原生企业而言，市场功能的恢复将显著改善其算力获取环境。&lt;/p&gt;
+万卡集群仍一卡难求，SpaceX公开求购现货推理算力
+&lt;p&gt;针对SemiAnalysis的价格报告，马斯克指出了算力市场内部的结构性分化，强调不能仅凭单一均价判断整体供需。&lt;/p&gt;
+&lt;p&gt;据马斯克透露，SpaceX在实际业务中观察到，&lt;strong&gt;配备高质量高速互联网络的大规模GPU集群，其租赁价格仍在大幅攀升&lt;/strong&gt;；&lt;strong&gt;出现价格下跌的，主要是规模在5000颗GPU以下、且对网络传输速度要求不高的小型算力集群。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;尽管SpaceX正在自建3吉瓦的庞大算力基地，但短期内的算力缺口依然迫切。马斯克在X平台上直接向市场发出租赁邀约，表示SpaceX目前急需租用AI算力来运行Grok的推理任务。&lt;/p&gt;
+&lt;p&gt;马斯克表示，外租推理算力的核心目的，是为了让公司能够把未对外出租的Colossus 2数据中心算力，百分之百集中投入到模型训练中。&lt;/p&gt;
+&lt;p&gt;对于潜在的算力供应商，马斯克提出了极为严苛的交付标准：&lt;strong&gt;他只关注当下已经实际通电上线的GB300现货产能，任何处于规划中或未来才能交付的远期算力均不在考虑之列，同时供应商必须具备过硬的软件支持能力与物理安全保障。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛</title><link>https://wallstreetcn.com/articles/3787451</link><guid>b1635acf2e18124d7de157a0fbf89a6482dd8f6480521bc34e31612d925f73b4</guid><pubDate>Sun, 06 Dec 2026 07:58:08 GMT</pubDate><description>&lt;p&gt;美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。&lt;/p&gt;
 &lt;p&gt;尽管美国银行官方基准预测仍看好2027年实现软着陆，但&lt;strong&gt;美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。&lt;/p&gt;
 &lt;p&gt;资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周吸金963亿美元，但股票基金尚未出现投降式抛售。&lt;/p&gt;
@@ -243,30 +307,7 @@ X上的争论：有人认为市场反应过度，有人担心信息披露不充�
 &lt;p&gt;&lt;strong&gt;Hartnett指出，回顾2018年12月、2020年3月和2022年10月的市场大底，均伴随着投资级债券与股票的双重投降式抛售，而当前股市尚未出现这一特征。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;基于上述判断，Hartnett建议在明年2月14日情人节前保持防御配置，继续做多美元、布局收益率曲线趋平交易并持有硬着陆对冲头寸。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;一旦软着陆信号在明年一季度得到确认，策略将迅速转向顺周期板块，重点配置模拟芯片、消费股、铜及大宗商品&lt;/strong&gt;。其中，受AI算力价格波动影响较小、服务于工业与汽车领域的德州仪器）、亚德诺等传统模拟芯片制造商，被视为未来周期轮动中的最大潜在赢家。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”</title><link>https://wallstreetcn.com/articles/3787445</link><guid>7a857647542ba07bf21afdde823e6ab66cf2cb5b417d577e245e2675175d6514</guid><pubDate>Sun, 06 Dec 2026 03:08:36 GMT</pubDate><description>&lt;p&gt;半导体研究机构SemiAnalysis最新数据显示，英伟达顶级芯片B300和GB300的租赁合同价格在11月出现首次环比下跌，跌幅达10%，引发市场对人工智能算力需求见顶的担忧。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;然而，机构数据与行业一线反馈均显示，这一价格回调是新供给集中释放以及算力市场结构性分化的结果。&lt;/p&gt;
-&lt;p&gt;SpaceX首席执行官马斯克随后在社交平台X上回应称，&lt;strong&gt;当前算力市场已明显分裂为两个截然不同的定价体系&lt;/strong&gt;：&lt;strong&gt;大规模高速互联集群的租金仍在大幅上涨，仅中小规模算力价格出现回落&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，马斯克公开表示SpaceX正迫切寻求在外部租赁算力以支持旗下人工智能模型Grok的推理业务，从而将自有数据中心Colossus 2的算力全部集中于模型训练。&lt;/p&gt;
-三大新增供给入场，重塑短期租赁定价
-&lt;p&gt;SemiAnalysis指出，B300与GB300租赁价格在11月环比下降10%，是&lt;strong&gt;多数合同有记录以来的首次月度回落，但这绝不意味着下游需求走弱，市场实际上在放量成交后重新形成的出清价格。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;回顾2026年大部分时间，期限在3年以下的GPU短期租赁市场几乎处于停滞状态。由于大型AI实验室和超大规模云服务商（Hyperscalers）更易获得融资，&lt;strong&gt;几乎所有新增芯片产能都被锁定在长达5年的长期包销合同中，导致短期市场成交稀疏、价格严重扭曲。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;随着2027年多路新增产能即将上线，短期算力市场的流动性正在恢复&lt;/strong&gt;：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;英伟达AICP项目放量：&lt;/strong&gt; 该项目正联合Firmus、Zankore、SharonAI、GMI等合作伙伴推动超过600兆瓦的算力上线，其中大部分产能用于支持1至3年期的租赁合同。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;SpaceX大规模基建：&lt;/strong&gt; SpaceX正在建设高达3吉瓦的算力基础设施，并计划以“建好自然有需求”的模式投入短期算力租赁市场。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;合规调整释放存量：&lt;/strong&gt; 受美国商务部工业与安全局（BIS）最新出口管制规则影响，原本租给海外客户的约300兆瓦算力正在寻找新的承租方。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;目前，买方已能够锁定2027年2月起租、规模达2万颗GB300的算力订单，并在真实供给的支撑下进行议价。对长期被挡在核心产能之外的新兴AI实验室（Neolabs）和AI原生企业而言，市场功能的恢复将显著改善其算力获取环境。&lt;/p&gt;
-万卡集群仍一卡难求，SpaceX公开求购现货推理算力
-&lt;p&gt;针对SemiAnalysis的价格报告，马斯克指出了算力市场内部的结构性分化，强调不能仅凭单一均价判断整体供需。&lt;/p&gt;
-&lt;p&gt;据马斯克透露，SpaceX在实际业务中观察到，&lt;strong&gt;配备高质量高速互联网络的大规模GPU集群，其租赁价格仍在大幅攀升&lt;/strong&gt;；&lt;strong&gt;出现价格下跌的，主要是规模在5000颗GPU以下、且对网络传输速度要求不高的小型算力集群。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;尽管SpaceX正在自建3吉瓦的庞大算力基地，但短期内的算力缺口依然迫切。马斯克在X平台上直接向市场发出租赁邀约，表示SpaceX目前急需租用AI算力来运行Grok的推理任务。&lt;/p&gt;
-&lt;p&gt;马斯克表示，外租推理算力的核心目的，是为了让公司能够把未对外出租的Colossus 2数据中心算力，百分之百集中投入到模型训练中。&lt;/p&gt;
-&lt;p&gt;对于潜在的算力供应商，马斯克提出了极为严苛的交付标准：&lt;strong&gt;他只关注当下已经实际通电上线的GB300现货产能，任何处于规划中或未来才能交付的远期算力均不在考虑之列，同时供应商必须具备过硬的软件支持能力与物理安全保障。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”</title><link>https://wallstreetcn.com/articles/3787443</link><guid>4a88c8bc0c05b98c50424a68b61621c5da8ee0cceaa58762a14d088f721e80a4</guid><pubDate>Sun, 06 Dec 2026 02:16:28 GMT</pubDate><description>&lt;p&gt;全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”</title><link>https://wallstreetcn.com/articles/3787443</link><guid>4a88c8bc0c05b98c50424a68b61621c5da8ee0cceaa58762a14d088f721e80a4</guid><pubDate>Sun, 06 Dec 2026 02:16:28 GMT</pubDate><description>&lt;p&gt;全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。&lt;/p&gt;
 &lt;p&gt;高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言，&lt;strong&gt;当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;尽管美国11月非农就业人数意外减少6000人，但债券市场对此反应平淡，&lt;strong&gt;反而对OpenAI营收增长停滞的报道作出了更剧烈的定价反应。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;在此背景下，美债、美元与科技股的联动性急剧攀升，&lt;strong&gt;两年期美债收益率与纳斯达克100指数的7天滚动相关性已从夏季的深度负值飙升至0.62。&lt;/strong&gt;&lt;/p&gt;
@@ -299,78 +340,7 @@ X上的争论：有人认为市场反应过度，有人担心信息披露不充�
 &lt;p&gt;&lt;strong&gt;薪资与经济增长数据进一步强化了欧洲央行停止加息的预期。&lt;/strong&gt;德国金属行业工会近期达成的薪资协议显示，2027年5月和2028年4月的加薪幅度分别为2%和2.3%，远低于最初5%的诉求。&lt;/p&gt;
 &lt;p&gt;与此同时，欧元区经济增长放缓，法国经济今年已萎缩0.5%，消费者信心疲软，失业率升至6.6%，欧元汇率跌至20个月低点。&lt;/p&gt;
 &lt;p&gt;高盛认为，欧洲央行利率分布的右尾风险持续收窄，支持“12月加息后结束周期”的判断，并提升了5年期欧债多头的风险回报比，&lt;strong&gt;预计收益率曲线将进一步倒挂。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;不过，高盛提醒，欧洲短端利率近期亦表现出对美股的高度敏感，11月底欧元区利率期货（ERZ7）与纳斯达克100指数的7天相关性一度升至约0.8，而与布伦特原油的相关性则降至零附近。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “后量子加密”紧迫度急升，这对网安行业机遇有多大？</title><link>https://wallstreetcn.com/articles/3787450</link><guid>653a521f0fc007aa2b30bb0882c38b796f65086a4b74cbbb2cbba702bfc7a1e9</guid><pubDate>Sun, 06 Dec 2026 07:13:36 GMT</pubDate><description>&lt;p&gt;AI在数学与算法领域的最新突破正大幅拉高市场对加密安全的紧迫感，推动“后量子加密”（PQC）快速跃升为企业IT支出的优先事项，网络安全行业正迎来新一轮软件与基础设施现代化升级周期。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787441"&gt;华尔街见闻提及&lt;/a&gt;，OpenAI和Anthropic罕见联手确认，双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。&lt;/p&gt;
-&lt;p&gt;追风交易台消息，12月4日，高盛Gabriela Borges团队研报指出，&lt;strong&gt;这将显著加速本已在蓄势的软件和基础设施现代化周期，网络安全支出预算自2020年以来首次出现实质性加速，具备高创新节奏和强客户反馈闭环的行业头部厂商将直接受益。&lt;/strong&gt;&lt;/p&gt;
-AI驱动安全威胁升级，“先窃取后解密”倒逼企业加速行动
-&lt;p&gt;当前引发加密安全焦虑的直接推手是AI在算法层面的快速演进。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;高盛分析认为，近期数学领域的突破正在挑战市场对现有加密协议安全性的假设&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;与此同时，CrowdStrike与Akamai均指出，复杂的代理式攻击正在急剧增加，&lt;strong&gt;AI使技术水平较低的攻击者也能发动国家级水准的网络攻击，迫使企业向安全与基础设施现代化转型&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;更为紧迫的现实威胁在于“先窃取，后解密”（Harvest now, decrypt later）的攻击模式。&lt;/p&gt;
-&lt;p&gt;美国国家安全局（NSA）指出，攻击者目前已经在收集并存储加密数据，意图在未来量子计算或AI技术成熟后再行解密。这意味着，即便企业明年才升级加密系统，也无法保护今日已被截获的流量数据。&lt;/p&gt;
-&lt;p&gt;对于金融、医疗等需要长期保密的敏感数据而言，立即采用“后量子加密”标准已刻不容缓。&lt;/p&gt;
-迁移周期长达数年，软件升级与政府审计揭示巨大需求缺口
-&lt;p&gt;企业向PQC迁移并非一蹴而就，通常需要数个季度甚至数年的时间。&lt;/p&gt;
-&lt;p&gt;高盛指出，企业在推进迁移时将采取“内外有别”的时间表：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;外&lt;/strong&gt;&lt;strong&gt;部面向用户的产品改造相对简单&lt;/strong&gt;，只需在流量入口处升级连接方式即可；&lt;/li&gt;
-&lt;li&gt;但&lt;strong&gt;内部系统则需逐一排查旧加密协议的调用链路&lt;/strong&gt;，协调跨部门更新并等待第三方供应商提供支持，耗时漫长。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这一刚性安全需求正成为打破企业软件“推迟升级”惯性的催化剂。许多企业原本因成本和业务中断风险而继续使用老旧的本地部署软件，但若供应商仅在新版本中支持PQC，企业将被迫启动采购与升级，甚至借此契机向云端迁移。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;高盛认为，当客户必须购买新产品、转向付费云服务或扩大现有部署规模时，软件供应商将获得实实在在的增量收入。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;不同行业的推进速度存在显著分化&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;金融服务业因对安全高度重视而走在前列，而政府部门的转型需求虽庞大但转化为实际支出仍需时日。&lt;/p&gt;
-&lt;p&gt;美国政府问责局（GAO）10月的审计报告显示，在接受审查的24个联邦机构中，仅有1个机构完全制定了脆弱加密资产的优先清单，且没有任何机构完成全面测试。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;高盛认为，Palantir凭借其用于梳理复杂孤立IT资产的Foundry和Ontology平台，有望在这一政府现代化进程中占据优势，其政府业务部门第三季度客户数量已实现28%的增长。&lt;/strong&gt;&lt;/p&gt;
-网安生态多点开花：防火墙、终端安全与隔离防护率先受益
-&lt;p&gt;高盛分析指出，随着PQC迁移全面铺开，网络安全生态系统的多个细分领域将迎来明确的市场机遇：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;网络安全与防火墙硬件：&lt;/strong&gt; PQC本质上是网络加密与密钥交换问题，更复杂的算法在解密、检测和加密环节需要更高的算力，这将直接推动防火墙硬件规格的升级周期，&lt;strong&gt;Palo Alto Networks、Fortinet和Check Point等防火墙头部厂商有望率先受益&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;终端安全与资产盘点：&lt;/strong&gt; 在推进全面替换前，企业首先需要摸清家底。CrowdStrike首席执行官George Kurtz、首席技术官Mike Settonas与首席财务官Burt Podbere在12月3日的线上研讨会中表示，客户已开始利用其工具识别需要升级的加密系统。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;CrowdStrike与SentinelOne均强调，终端代理能够提供关键的底层可见性，帮助企业盘点脆弱算法、证书、密钥及软件依赖项，并通过暴露面管理排定修复优先级。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;微隔离与边缘防护：&lt;/strong&gt; 对于短期内无法立即升级的内部老旧系统，企业需要通过防护手段降低过渡期的被入侵风险。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Akamai首席执行官Dr. Tom Leighton强调，可利用Guardicore进行内部微隔离，将低安全性系统与高安全性系统隔离开来；同时，Cloudflare和Akamai主导的Web应用防火墙（WAF）和API安全产品也能有效保护公共流量入口。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-头部厂商加速卡位，产品路线图与商业化路径逐步明晰
-&lt;p&gt;面对骤然升温的PQC需求，多家科技与网安巨头已密集披露最新进展并加快商业化布局：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;网络与边缘安全厂商提速：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Cloudflare&lt;/strong&gt;于12月3日宣布，受AI进展及政府最新指南推动，决定将实现全面PQC就绪（涵盖加密与身份验证）的目标时间从2029年大幅提前至2027年，目前其网络中73%的浏览器连接已采用PQC。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Akamai&lt;/strong&gt;自2025年起部署抗量子加密，今年8月已在其增强型TLS网络全面上线PQC，上线两分钟内即录得超4.5亿次PQC连接，一家头部金融科技客户的抗量子连接比例更是高达99.4%。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Zscaler&lt;/strong&gt;则已推出PQC可见性报告，帮助客户追踪流量中的加密协议版本。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;防火墙与终端巨头推出盘点与混合加密方案：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Palo Alto Networks&lt;/strong&gt;首席执行官Nikesh Arora指出，基础模型公司未来预计将推出加密漏洞发现模型，这将创造出一个全新的加密漏洞发现潜在市场规模。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Check Point&lt;/strong&gt;与&lt;strong&gt;Fortinet&lt;/strong&gt;均已在其防火墙及VPN产品中支持结合传统加密与NIST标准ML-KEM算法的混合密钥交换，允许客户在不更换现有硬件的前提下实现平滑过渡。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;SentinelOne&lt;/strong&gt;于12月3日推出了加密暴露面与PQC就绪度仪表盘，&lt;strong&gt;CrowdStrike&lt;/strong&gt;亦指导客户利用Falcon for IT模块分阶段推进证书盘点与配置更新。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;基础软件与云厂商推进全平台兼容：&lt;/strong&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;微软&lt;/strong&gt;计划在2029年前实现量子安全能力的早期部署，并于2033年前完成全线产品覆盖，较多国政府设定的2035年期限提前两年。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;甲骨文&lt;/strong&gt;已将其AI Database 26ai的抗量子加密能力向后兼容至Database 19c版本，以便金融和医疗客户在不升级数据库大版本的情况下保护敏感记录。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ServiceNow&lt;/strong&gt;、&lt;strong&gt;Datadog&lt;/strong&gt;、&lt;strong&gt;Okta&lt;/strong&gt;、&lt;strong&gt;Salesforce&lt;/strong&gt;、&lt;strong&gt;Workday&lt;/strong&gt;及&lt;strong&gt;DigitalOcean&lt;/strong&gt;也均已推出各自的密钥盘点工具、混合密钥交换方案或多年期工程路线图。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;高盛重申，安全厂商依托网络层和终端层专有控制点收集的标注数据集训练机器学习模型，这种专有数据壁垒无法被通用大模型的合成数据所替代。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;随着AI不断加速安全漏洞的暴露，头部安全厂商凭借深厚的技术护城河，有望在未来至少一年内迎来持续的业绩预期上调周期。&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了</title><link>https://wallstreetcn.com/articles/3787444</link><guid>aaa3dd4051c43322a1fef927889766e459795ec79b5ea1372de1739cc44712a5</guid><pubDate>Sun, 06 Dec 2026 02:44:51 GMT</pubDate><description>&lt;p&gt;在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础，并重创比特币价格。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不过，高盛提醒，欧洲短端利率近期亦表现出对美股的高度敏感，11月底欧元区利率期货（ERZ7）与纳斯达克100指数的7天相关性一度升至约0.8，而与布伦特原油的相关性则降至零附近。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了</title><link>https://wallstreetcn.com/articles/3787444</link><guid>aaa3dd4051c43322a1fef927889766e459795ec79b5ea1372de1739cc44712a5</guid><pubDate>Sun, 06 Dec 2026 02:44:51 GMT</pubDate><description>&lt;p&gt;在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础，并重创比特币价格。&lt;/p&gt;
 &lt;p&gt;12月5日据彭博援引Kairos Research数据显示，&lt;strong&gt;自周四至周六上午的三天内，超过1200个至少七年未曾动用过的比特币钱包累计转移了近28000枚比特币，按当前价格计算价值约12亿美元。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;受市场对其底层代码安全性的担忧加剧影响，比特币价格在周六一度暴跌15%，逼近4万美元关口，&lt;strong&gt;总市值跌破1万亿美元大关&lt;/strong&gt;，创下2024年以来的最低水平。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -450,6 +420,77 @@ AI重塑安全边界，“信任底座”遭遇考验
 &lt;li&gt;此外，周四的美国11月CPI数据、周五美联储理事沃勒的讲话，以及同日到期的美国政府临时拨款法案，都将直接左右美元走势并进一步考验日本财务省的干预底线。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/blockquote&gt;
+
+
+
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “后量子加密”紧迫度急升，这对网安行业机遇有多大？</title><link>https://wallstreetcn.com/articles/3787450</link><guid>653a521f0fc007aa2b30bb0882c38b796f65086a4b74cbbb2cbba702bfc7a1e9</guid><pubDate>Sun, 06 Dec 2026 07:13:36 GMT</pubDate><description>&lt;p&gt;AI在数学与算法领域的最新突破正大幅拉高市场对加密安全的紧迫感，推动“后量子加密”（PQC）快速跃升为企业IT支出的优先事项，网络安全行业正迎来新一轮软件与基础设施现代化升级周期。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787441"&gt;华尔街见闻提及&lt;/a&gt;，OpenAI和Anthropic罕见联手确认，双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。&lt;/p&gt;
+&lt;p&gt;追风交易台消息，12月4日，高盛Gabriela Borges团队研报指出，&lt;strong&gt;这将显著加速本已在蓄势的软件和基础设施现代化周期，网络安全支出预算自2020年以来首次出现实质性加速，具备高创新节奏和强客户反馈闭环的行业头部厂商将直接受益。&lt;/strong&gt;&lt;/p&gt;
+AI驱动安全威胁升级，“先窃取后解密”倒逼企业加速行动
+&lt;p&gt;当前引发加密安全焦虑的直接推手是AI在算法层面的快速演进。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;高盛分析认为，近期数学领域的突破正在挑战市场对现有加密协议安全性的假设&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;与此同时，CrowdStrike与Akamai均指出，复杂的代理式攻击正在急剧增加，&lt;strong&gt;AI使技术水平较低的攻击者也能发动国家级水准的网络攻击，迫使企业向安全与基础设施现代化转型&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;更为紧迫的现实威胁在于“先窃取，后解密”（Harvest now, decrypt later）的攻击模式。&lt;/p&gt;
+&lt;p&gt;美国国家安全局（NSA）指出，攻击者目前已经在收集并存储加密数据，意图在未来量子计算或AI技术成熟后再行解密。这意味着，即便企业明年才升级加密系统，也无法保护今日已被截获的流量数据。&lt;/p&gt;
+&lt;p&gt;对于金融、医疗等需要长期保密的敏感数据而言，立即采用“后量子加密”标准已刻不容缓。&lt;/p&gt;
+迁移周期长达数年，软件升级与政府审计揭示巨大需求缺口
+&lt;p&gt;企业向PQC迁移并非一蹴而就，通常需要数个季度甚至数年的时间。&lt;/p&gt;
+&lt;p&gt;高盛指出，企业在推进迁移时将采取“内外有别”的时间表：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;外&lt;/strong&gt;&lt;strong&gt;部面向用户的产品改造相对简单&lt;/strong&gt;，只需在流量入口处升级连接方式即可；&lt;/li&gt;
+&lt;li&gt;但&lt;strong&gt;内部系统则需逐一排查旧加密协议的调用链路&lt;/strong&gt;，协调跨部门更新并等待第三方供应商提供支持，耗时漫长。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这一刚性安全需求正成为打破企业软件“推迟升级”惯性的催化剂。许多企业原本因成本和业务中断风险而继续使用老旧的本地部署软件，但若供应商仅在新版本中支持PQC，企业将被迫启动采购与升级，甚至借此契机向云端迁移。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;高盛认为，当客户必须购买新产品、转向付费云服务或扩大现有部署规模时，软件供应商将获得实实在在的增量收入。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不同行业的推进速度存在显著分化&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;金融服务业因对安全高度重视而走在前列，而政府部门的转型需求虽庞大但转化为实际支出仍需时日。&lt;/p&gt;
+&lt;p&gt;美国政府问责局（GAO）10月的审计报告显示，在接受审查的24个联邦机构中，仅有1个机构完全制定了脆弱加密资产的优先清单，且没有任何机构完成全面测试。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;高盛认为，Palantir凭借其用于梳理复杂孤立IT资产的Foundry和Ontology平台，有望在这一政府现代化进程中占据优势，其政府业务部门第三季度客户数量已实现28%的增长。&lt;/strong&gt;&lt;/p&gt;
+网安生态多点开花：防火墙、终端安全与隔离防护率先受益
+&lt;p&gt;高盛分析指出，随着PQC迁移全面铺开，网络安全生态系统的多个细分领域将迎来明确的市场机遇：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;网络安全与防火墙硬件：&lt;/strong&gt; PQC本质上是网络加密与密钥交换问题，更复杂的算法在解密、检测和加密环节需要更高的算力，这将直接推动防火墙硬件规格的升级周期，&lt;strong&gt;Palo Alto Networks、Fortinet和Check Point等防火墙头部厂商有望率先受益&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;终端安全与资产盘点：&lt;/strong&gt; 在推进全面替换前，企业首先需要摸清家底。CrowdStrike首席执行官George Kurtz、首席技术官Mike Settonas与首席财务官Burt Podbere在12月3日的线上研讨会中表示，客户已开始利用其工具识别需要升级的加密系统。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CrowdStrike与SentinelOne均强调，终端代理能够提供关键的底层可见性，帮助企业盘点脆弱算法、证书、密钥及软件依赖项，并通过暴露面管理排定修复优先级。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;微隔离与边缘防护：&lt;/strong&gt; 对于短期内无法立即升级的内部老旧系统，企业需要通过防护手段降低过渡期的被入侵风险。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Akamai首席执行官Dr. Tom Leighton强调，可利用Guardicore进行内部微隔离，将低安全性系统与高安全性系统隔离开来；同时，Cloudflare和Akamai主导的Web应用防火墙（WAF）和API安全产品也能有效保护公共流量入口。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+头部厂商加速卡位，产品路线图与商业化路径逐步明晰
+&lt;p&gt;面对骤然升温的PQC需求，多家科技与网安巨头已密集披露最新进展并加快商业化布局：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;网络与边缘安全厂商提速：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cloudflare&lt;/strong&gt;于12月3日宣布，受AI进展及政府最新指南推动，决定将实现全面PQC就绪（涵盖加密与身份验证）的目标时间从2029年大幅提前至2027年，目前其网络中73%的浏览器连接已采用PQC。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Akamai&lt;/strong&gt;自2025年起部署抗量子加密，今年8月已在其增强型TLS网络全面上线PQC，上线两分钟内即录得超4.5亿次PQC连接，一家头部金融科技客户的抗量子连接比例更是高达99.4%。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zscaler&lt;/strong&gt;则已推出PQC可见性报告，帮助客户追踪流量中的加密协议版本。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;防火墙与终端巨头推出盘点与混合加密方案：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Palo Alto Networks&lt;/strong&gt;首席执行官Nikesh Arora指出，基础模型公司未来预计将推出加密漏洞发现模型，这将创造出一个全新的加密漏洞发现潜在市场规模。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Check Point&lt;/strong&gt;与&lt;strong&gt;Fortinet&lt;/strong&gt;均已在其防火墙及VPN产品中支持结合传统加密与NIST标准ML-KEM算法的混合密钥交换，允许客户在不更换现有硬件的前提下实现平滑过渡。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;SentinelOne&lt;/strong&gt;于12月3日推出了加密暴露面与PQC就绪度仪表盘，&lt;strong&gt;CrowdStrike&lt;/strong&gt;亦指导客户利用Falcon for IT模块分阶段推进证书盘点与配置更新。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;基础软件与云厂商推进全平台兼容：&lt;/strong&gt; &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;微软&lt;/strong&gt;计划在2029年前实现量子安全能力的早期部署，并于2033年前完成全线产品覆盖，较多国政府设定的2035年期限提前两年。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;甲骨文&lt;/strong&gt;已将其AI Database 26ai的抗量子加密能力向后兼容至Database 19c版本，以便金融和医疗客户在不升级数据库大版本的情况下保护敏感记录。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;ServiceNow&lt;/strong&gt;、&lt;strong&gt;Datadog&lt;/strong&gt;、&lt;strong&gt;Okta&lt;/strong&gt;、&lt;strong&gt;Salesforce&lt;/strong&gt;、&lt;strong&gt;Workday&lt;/strong&gt;及&lt;strong&gt;DigitalOcean&lt;/strong&gt;也均已推出各自的密钥盘点工具、混合密钥交换方案或多年期工程路线图。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;高盛重申，安全厂商依托网络层和终端层专有控制点收集的标注数据集训练机器学习模型，这种专有数据壁垒无法被通用大模型的合成数据所替代。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;随着AI不断加速安全漏洞的暴露，头部安全厂商凭借深厚的技术护城河，有望在未来至少一年内迎来持续的业绩预期上调周期。&lt;/strong&gt;&lt;/p&gt;
 
 
 
