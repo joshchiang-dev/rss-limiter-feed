@@ -1,15 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 05 Dec 2026 23:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 字节Seed：未来国产算力可能会为大规模训练提供关键支撑</title><link>https://wallstreetcn.com/articles/3787439</link><guid>5f472cb7545248e6e4a5e3f64177056fb0fd4fa86d2accf66b6c2027c00d25aa</guid><pubDate>Sat, 05 Dec 2026 12:11:09 GMT</pubDate><description>&lt;p&gt;日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。&lt;/p&gt;
-&lt;p&gt;朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。&lt;/p&gt;
-&lt;p&gt;作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。”&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;他透露，早在2024年下半年，Frontier Labs就已经有了押注Test time compute的认知，找到了新的scaling law。之后AI在coding上的进步速度也比想象的更快。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;“在数据飞轮方面，他们还有更多高价值的数据回流、更好的合成数据knowhow和更大的投入。”他表示，根据行业推测，目前Frontier Labs的预训练数据量可能接近200T，“这个体量也是成倍超过国内公司的。”&lt;/p&gt;
-&lt;p&gt;活动上，朱文佳分享了字节在前沿大模型领域最新的探索成果，同时进一步阐释了团队的原则。他表示，AGI的发展还在序幕阶段，如果现在选择走捷径拿结果，可能很难接近智能上限。&lt;/p&gt;
-&lt;p&gt;他表示，目前团队的核心工作仍是要把有限的资源集中起来，让Seed下一代的模型，预训练阶段base model的参数规模能做到更大，让模型有更强的学习能力，捕获训练数据中那些稀疏的高价值信号，有更强的涌现能力。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;此次分享中，他还进一步阐述了对国产算力的看法。他表示，未来国产卡可能会为大规模训练提供关键支撑。“我们很早也有相关探索，比如去年开源的Seed-OSS系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验，也将助力我们在下一代国产卡上进行更大规模的训练。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对于AI的下一发展阶段，他认为将是走向真实世界，探索尚无标准答案的未知领域，从与真实世界的交互反馈中获得更多信息和智能。“我们也正从加速科学发现、探索持续学习、Physical AI等方向，积极探索下一代智能发展。”&lt;/p&gt;
-&lt;p&gt;他透露，目前团队正从机器人大脑的智能上限出发，选择了直接基于Seed通用基座模型进行训练的路线，让模型利用通用基座模型的多模态理解能力充分认知环境，输出机器人可执行的动作指令，同时通过算法创新保持VLA的低时延优势，从而实现高频动作输出。&lt;/p&gt;
-&lt;p&gt;“但无论如何，我们还是希望字节是一家有信念和勇气的公司。在这次人类历史上重要的技术浪潮里，敢于坚持自己的初心，保有信念和勇气。”朱文佳说道，“因为这一次，我们觉得不一样。”&lt;/p&gt;
-&lt;p&gt;本文来源：&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&amp;amp;mid=2651282702&amp;amp;idx=1&amp;amp;sn=56b38515e06cb9126e8641cc3408b279&amp;amp;chksm=bce06ca6402f5db18254d0cc337260994e069a1cf877d6a1f19fe09784e2e5b002367c490840&amp;amp;mpshare=1&amp;amp;scene=23&amp;amp;srcid=1205Xy52davR6z4SJp8Cs2qj&amp;amp;sharer_shareinfo=1890aae28374dda4ed07ed548d26a692&amp;amp;sharer_shareinfo_first=1890aae28374dda4ed07ed548d26a692#rd"&gt;上海证券报&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 06 Dec 2026 00:29:09 GMT</lastBuildDate></channel></rss>
