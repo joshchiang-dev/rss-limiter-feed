@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 07 Dec 2026 00:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 本周重磅日程：美联储加不加？加多少？</title><link>https://wallstreetcn.com/articles/3787359</link><guid>1e676e69487e1fb7cd32fe3480d6aadcc80ea846445bcfe52ba5dfa5d74e5fe9</guid><pubDate>Sun, 06 Dec 2026 16:38:38 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 07 Dec 2026 01:29:15 GMT</lastBuildDate><item><title>[华尔街见闻] 本周重磅日程：美联储加不加？加多少？</title><link>https://wallstreetcn.com/articles/3787359</link><guid>1e676e69487e1fb7cd32fe3480d6aadcc80ea846445bcfe52ba5dfa5d74e5fe9</guid><pubDate>Sun, 06 Dec 2026 16:38:38 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;见闻财经日历提醒本周重点关注：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;宏观数据方面盯住美联储与国内重磅会议。&lt;/strong&gt;12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例，&lt;strong&gt;12月上旬中共中央政治局会议即将召开。&lt;/strong&gt;&lt;/p&gt;
@@ -109,7 +109,37 @@
 &lt;p&gt;&lt;strong&gt;12月14日—15日&lt;/strong&gt;　G20领导人峰会在迈阿密举行，美国与墨西哥拟在此期间公布并签署临时贸易协议。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;12月15日&lt;/strong&gt;　中央经济工作会议预计召开，部署2027年经济工作，会期约两天。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;12月17日&lt;/strong&gt;　欧洲央行与英国央行公布利率决议。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 今天，美股开始“23小时交易”</title><link>https://wallstreetcn.com/articles/3787459</link><guid>c9275c761b09a8ed62f1576061a9e1b8ad7bc57117250dc95b085e6fbf4a6686</guid><pubDate>Mon, 07 Dec 2026 00:05:40 GMT</pubDate><description>&lt;p&gt;美国东部时间12月6日晚9时（&lt;strong&gt;北京时间12月7日上午10时&lt;/strong&gt;）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股23小时交易，对A股影响几何？</title><link>https://wallstreetcn.com/articles/3787465</link><guid>d5320e7530b04c590292fc1bbb1908e32ffdc181d0c416a312574b1c2f067ef5</guid><pubDate>Mon, 07 Dec 2026 00:49:45 GMT</pubDate><description>&lt;p&gt;美国证券交易委员会已批准五家交易所（Nasdaq、NYSEArca、CboeEDGX、MEMX、24X）实施“23/5”交易制度，计划于当地时间2026年12月6日晚正式启动：每周5天、每日23小时连续开放交易，仅保留20:00-21:00一小时维护窗口。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;美股交易时段将大幅延伸至亚洲交易时间。&lt;/strong&gt;以美东冬令时计，A股交易时段（北京时间9:30–15:00，对应美东前一日20:30至次日2:00）将与美股交易所开放时段高度重叠。&lt;strong&gt;市场上有不少声音将其解读为美国争夺全球流动性、强化资金虹吸效应的又一步棋，担心对A股造成冲击。我们认为从交易机制、市场微观结构和历史经验出发，美股延长交易时段对A股流动性的实质性冲击有限，无需过度担忧，主要基于以下四点原因：&lt;/strong&gt;&lt;/p&gt;
+第一，12月6日上线的美股夜盘，机制上更接近“盘前/盘后交易”，流动性大概率明显弱于正常交易时段
+&lt;p&gt;&lt;strong&gt;新增夜盘虽纳入交易所正式系统，但从时段属性、交易机制及跨市场报价保护来看，仍属于正常交易时段之外的扩展交易时段，其制度特征更接近现有的“盘前/盘后交易”，而非正常交易时段的简单延伸：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;一是，跨市场交易保护弱于正常交易时段。&lt;/strong&gt;夜盘/盘前/盘后期间，全市场最优买卖报价（NBBO）仍可通过SIP整合发布；但扩展交易时段并不适用正常交易时段的订单保护规则（OPR），投资者订单即使在某一交易场所成交，也可能出现其他场所存在更优报价的情况。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;二是，订单类型受到限制。&lt;/strong&gt;夜盘仅支持限价单，部分订单类型及订单属性不可用，交易功能较正常交易时段有所简化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;三是，夜盘自身不设独立开收盘集合竞价。&lt;/strong&gt;夜盘于21:00直接进入连续交易，并于次日4:00结束；届时，夜盘订单簿中仍未成交的订单将被取消，不延续至盘前时段。原有常规交易时段的开盘与收盘集合竞价机制保持不变。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;参考当前美股盘前/盘后交易时段的流动性状况，夜盘运行后其流动性亦将显著弱于正常交易时段。&lt;/strong&gt;从成交额看，以2026年8月为例，美股正常交易时段日均成交额为8413亿美元，盘前与盘后合计约900亿美元，仅占全天候成交比重的10%。从覆盖广度看，2025H1盘中成交金额&amp;gt;1万美元的全市场挂牌证券超1万只，而盘前、盘后分别为3172只与4354只，非核心交易时段实际交易的证券范围显著收窄。据此推断，夜盘的流动性水平与证券覆盖范围大概率同样明显弱于正常交易时段。&lt;/p&gt;
+第二，现有ATS夜盘已提前承接部分亚太投资者的隔夜美股交易需求，交易所夜盘更多是对既有交易模式的制度化与扩容，而非从无到有
+&lt;p&gt;&lt;strong&gt;美股的“全天候交易”并非新事物，另类交易系统（ATS）已经提供了美股隔夜交易服务，使得投资者能够在传统交易时段之外参与交易。&lt;/strong&gt;2021年6月，BlueOceanATS（BOATS）率先以测试版形式推出夜盘交易，并于同年10月正式上线；此后，BruceATS、MOONATS等也陆续布局隔夜交易市场。&lt;strong&gt;现有ATS夜盘与新增交易所夜盘在交易形式上具有较高相似性，差异主要体现在市场组织与交易保护机制：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;交易形式上&lt;/strong&gt;，两者都仅接受限价单，并设置约20%的价格保护机制（但参考价格的基准有所不同，ATS通常以单一静态参考价计算，交易所夜盘则采用16:00收盘价与19:30前最后一笔成交价作为双参考价）。超出价格带的订单将受到拒绝申报、均不设停牌恢复机制。证券覆盖方面，两者原则上均面向美国NMS证券，包括股票及ETF等。交易时间方面，现有主要ATS夜盘通常为20:00至次日4:00，交易所新增夜盘则为21:00至次日4:00。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;交易所夜盘相较现有ATS夜盘的潜在优势主要体现在报价透明度及流动性改善空间。&lt;/strong&gt;现有ATS夜盘各平台订单簿相对独立，缺乏SIP统一行情汇总。2026Q2，ATS夜盘发起券商仅118家、执行券商67家，明显低于盘前（557家/198家）及盘后（587家/236家），反映券商参与覆盖相对有限，订单流接入与执行渠道较为狭窄。交易所夜盘纳入SIP行情体系、统一发布NBBO，有望提升报价可见性与接入便利度，进而改善活跃股票的流动性及报价质量。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;参考ATS夜盘近5年运行的案例，本轮交易所夜盘对亚太市场流动性的短期冲击或相对有限。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从投资者结构看，据韩国资本市场研究院（KCMI）测算，2024H1前，ATS夜盘成交的75%-80%来自亚洲，峰值时韩国占亚洲成交量的75%以上。体量上，据NYSEResearch统计，2025H1夜盘成交仅占美股全市场总成交量的0.11%、总成交金额的0.15%，即便在2025年4月极端波动月份创纪录，也仅为0.14%和0.17%。交易品种集中于少数高市值明星股或ETF，接近外资beta式配置的习惯。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;韩国投资者作为全球最活跃的美股ATS夜盘参与者，其资金进出美股的节奏清晰地表明：夜盘只是渠道变量，难以主导配置方向。&lt;/strong&gt;我们观察了BOATS初运行及暂停前后韩国资金对美股配置的变化。刚上线时（2021年底至2022年初），确有资金逆势流入美股，可能与夜盘开通有关联，但也恰逢韩股自21H2持续调整、美联储加息预期升温，美元资产相对吸引力增强，资金自韩股流向美股由多重宏观因素驱动。&lt;strong&gt;随着时间推移，韩国投资者的交易重心或仍回归日间时段：&lt;/strong&gt;2024年8月至2025年10月韩国券商暂停使用BOATS期间，本土资金依然大幅流入美股；2025年11月重开后，并未见资金有明显的进一步流入。根据我们的估算，2026年1-11月韩国投资者夜盘交易仅占其全天交易的10%左右。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;回到本轮，交易所夜盘的推出是在现有ATS夜盘基础上的进一步制度化与市场扩容，而非从无到有地开放隔夜交易。因此，短期内其对亚太投资者配置行为的边际影响或相对有限，不太可能仅凭交易时间延长便迅速引发大规模资金从亚太市场向美股迁移。中长期而言，交易便利性提升可能逐步拓宽投资者覆盖范围、改善交易参与度，但实际资金流入规模与节奏，最终仍取决于美股相对于亚太其他资产的收益预期、估值水平及宏观环境。&lt;/strong&gt;&lt;/p&gt;
+第三，夜盘的对手方更多是做市/自营，短线博弈性价比不高
+&lt;p&gt;&lt;strong&gt;夜盘时段，外资散户的对手方并非美国本土散户或机构，主要是做市与自营盘。&lt;/strong&gt;2026Q2，ATS夜盘中境外投资者成交占比约为37%，美国本土散户与机构分别仅9%、7%，做市商与自营盘合计约48%（19%、29%）。自营盘通常具备较强的策略研发与技术交易能力，散户在信息获取、交易工具及执行效率等方面相对处于劣势，难以形成明显的交易优势。与此同时，夜盘流动性较薄，交易价差显著高于日间：2024年1月1日至2025年1月27日（剔除2024年8月服务中断期间），夜盘有效价差为28.1bp，而同期日间零售订单有效价差仅为9.9bp，接近夜盘的三分之一。&lt;strong&gt;整体而言，夜盘短线交易面临更强的专业交易对手与更高的交易摩擦，博弈性价比相对有限。&lt;/strong&gt;&lt;/p&gt;
+第四，夜盘价格并非美股“主力资金”的观点表达，对A股映射的信号意义有限
+&lt;p&gt;&lt;strong&gt;前面几点主要回应的是“不炒A股、转而炒美股”的资金分流担忧，另一个值得讨论的问题是：投资者是否会在白天依据美股夜盘表现来交易A股，尤其是海外链相关标的？&lt;/strong&gt;我们认为，这一担忧同样不必放大。正如前文所述，夜盘价格在相当程度上是亚洲资金交易的结果，韩国散户更是其中的重要力量。而我们日常关注美股，真正想观察的是美国主流机构对基本面、政策与产业趋势的观点表达，夜盘在多数时候难以充分反映这层信息。因此，对于A股投资者而言，夜盘涨跌可以作为情绪与交易层面的辅助参考，但其代表性和信息含量均不宜高估。&lt;/p&gt;
+总结与展望
+&lt;p&gt;&lt;strong&gt;总结而言，我们认为美股延长交易时段短期或存在一定情绪扰动，但对A股流动性的实际冲击有限，主要基于四点原因：其一，&lt;/strong&gt;夜盘在机制上更接近盘前盘后而非正常交易时段的延伸，流动性与证券覆盖大概率明显弱于日间；&lt;strong&gt;其二，&lt;/strong&gt;隔夜交易需求已被ATS夜盘提前承接，交易所夜盘属于存量模式的制度化扩容，历史经验亦表明其对亚太资金的边际影响有限，资金去留终究取决于资产自身逻辑；&lt;strong&gt;其三，&lt;/strong&gt;夜盘对手方以做市与自营为主、交易成本显著更高，短线博弈性价比偏低；&lt;strong&gt;其四，&lt;/strong&gt;夜盘定价由亚洲资金主导，并非美国机构观点的表达，对A股映射的信号意义有限。因此，“23/5”落地后，无论是“不炒A股转炒美股”的分流担忧，还是“盯着夜盘炒A股海外链”的定价担忧，都无需过虑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;本文来源：东吴证券&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 今天，美股开始“23小时交易”</title><link>https://wallstreetcn.com/articles/3787459</link><guid>c9275c761b09a8ed62f1576061a9e1b8ad7bc57117250dc95b085e6fbf4a6686</guid><pubDate>Mon, 07 Dec 2026 00:05:40 GMT</pubDate><description>&lt;p&gt;美国东部时间12月6日晚9时（&lt;strong&gt;北京时间12月7日上午10时&lt;/strong&gt;）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。&lt;/p&gt;
 &lt;p&gt;按北京时间计算，美股新的交易时段从本周一上午10点开始，一直持续到周六上午9点，其间每天上午9点至10点休市一小时。而A股常规交易时间为北京时间09:30–11:30和13:00–15:00（共 4 小时）。&lt;strong&gt;每天两个市场的重叠时间合计3.5小时，均落在美股隔夜交易时段。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一安排已获美国证券交易委员会（SEC）今年批准。纽交所首席产品官Kevin Tyrrell表示，交易所已设置隔夜时段的涨跌幅限制与熔断机制，但触发阈值宽于常规时段。传统的美股市场常规时段保持不变，开市与收市钟照常敲响。&lt;/p&gt;
@@ -140,30 +170,7 @@
 &lt;p&gt;Robinhood已允许用户在工作日24小时交易，并与Bruce Markets合作，从明年1月起对部分股票和ETF提供包括周末在内的连续交易。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;“毫无疑问，”Schiffrin说，23/5只是通往24/7的“中转站”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;对Carpenter这样的交易员来说，眼下要做的调整很有限。他打算用Claude搭一个AI代理，在自己离线时提示重大行情。但多数时候，他还是会在纽约时间上午9点左右上线。&lt;/p&gt;
-&lt;p&gt;“市场的黄金时段还是那个时段，”他说，“我不确定大家会不会为晚上9点或者凌晨两点发生的事操心。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 纵火者来卖灭火器！银行业怒斥AI巨头</title><link>https://wallstreetcn.com/articles/3787462</link><guid>6b9f2bdaff266c2c8ef4f03655fa14f55886b0b62bc153698435da822a788aa0</guid><pubDate>Mon, 07 Dec 2026 00:24:06 GMT</pubDate><description>&lt;p&gt;摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。&lt;/p&gt;
-&lt;p&gt;据英国《金融时报》12月6日报道，知情人士透露，Dimon在上月一次活动上作出上述表态，而就在几天前，摩根大通刚发生一起影响消费者业务的重大系统故障。另有两家大型银行的高管私下表示，他们同样对为修补AI暴露出的漏洞而向前沿模型厂商付费感到不满。&lt;/p&gt;
-&lt;p&gt;据报道，这已形成一种模式：&lt;strong&gt;AI先制造问题，科技公司再以收费方式提供解决方案。&lt;/strong&gt;一位资深银行顾问形容，银行高管们的情绪&lt;strong&gt;“用恼火来形容都算轻的”&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;事态在上周进一步升温。&lt;/strong&gt;美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”。&lt;strong&gt;银行业正为提前启动网络安全系统大修而准备数十亿美元的账单&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;提及，波士顿咨询公司（BCG）最新估计，&lt;strong&gt;全球银行业将在更短时间内面临250亿美元的成本&lt;/strong&gt;。有大型美国银行高管警告，系统升级成本预计将超过AI带来的生产率提升所节省的开支。&lt;/p&gt;
-“纵火犯卖灭火器”：戴蒙的尖锐比喻引发共鸣
-&lt;p&gt;据报道，知情人士透露，摩根大通首席执行官戴蒙在上月一次活动中，&lt;strong&gt;将使用前沿AI模型防御网络安全威胁比作“从纵火犯手里买灭火器”&lt;/strong&gt;（buying a fire extinguisher from the arsonists）。这一表态发生在该行一场影响消费者业务的重大系统故障后仅数天。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;戴蒙的不满并非孤例。&lt;/strong&gt;另有两家大型银行的掌门人在要求匿名的情况下表示，他们对为前沿模型付费、以修补相关技术所暴露漏洞的做法同样心怀怨气。&lt;/p&gt;
-&lt;p&gt;一位长期为美国大型银行提供咨询的资深顾问表示：“对银行和其他机构来说，这是一种模式——AI制造问题，然后科技公司说，我们可以帮你解决，但要付费。”他补充称，&lt;strong&gt;用“恼火”来形容银行高管们的感受“都算温和了”，“网络威胁正占据银行过多的时间”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;一位首席执行官表示，其所在银行已在几乎所有业务环节转向使用更便宜的模型，唯独在应对前沿实验室所暴露的网络防御弱点时例外。&lt;/p&gt;
-成本激增吞噬AI红利，行业准备严重不足
-&lt;p&gt;&lt;strong&gt;成本问题正成为银行业愤怒的核心。&lt;/strong&gt;一位大型美国银行的高管表示，更新这些系统的成本之高，预计将超过银行此前承诺的AI相关生产率提升所带来的节省。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;提及，波士顿咨询公司（BCG）最新估计显示，如果被迫在较短时间内完成系统重构，全球银行业将面临高达250亿美元的账单。相比之下，若按照原计划进行有序过渡，总成本可控制在120亿美元左右。&lt;/p&gt;
-&lt;p&gt;多位美国和欧洲的银行高管表示，更新这些系统的成本极高。一位知名的欧洲银行投资者指出，银行从人工智能中获得的成本节约，将被高昂的网络安全支出完全吞噬。&lt;/p&gt;
-&lt;p&gt;据报道，汇丰银行首席信息官 Stuart Riley上周已告知员工，银行将把技术团队的精力重新定向到保护银行免受网络攻击上。该人士补充称，这一“优先级调整”并非针对某一具体威胁。&lt;/p&gt;
-&lt;p&gt;另一位高管则提醒，目前难以判断这些威胁的潜在最终规模，也难以确定应对威胁的最终成本。上述长期为美国大型银行提供咨询的资深顾问表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“问题就在这里：你可以投入大量资源，但由于AI，网络威胁正从四面八方涌向银行，这令人深感忧虑。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;还写道，面对突如其来的技术威胁，金融业的防御现状显得极为脆弱。今年早些时候，由美国财政部和英国央行牵头的G7网络专家组曾设定2035年的最后期限，要求金融业将IT系统全面迁移至抗量子加密技术。&lt;/p&gt;
-&lt;p&gt;然而，多数银行的准备工作仍处于初级阶段。香港金管局今年对银行业量子准备情况的初步评分仅为2.3分（满分10分），半数机构尚未制定正式规划；欧洲银行业管理局（EBA）的数据也显示，仅有8%的欧盟银行制定了相关实施路线图。&lt;/p&gt;
-AI巨头辩护：Anthropic称已采取“利于安全但商业代价高昂”之举
-&lt;p&gt;面对银行业的指责，AI公司为其做法进行了辩护，并列举了管理相关技术风险的行动。&lt;/p&gt;
-&lt;p&gt;Anthropic首席执行官Dario Amodei表示，该集团已采取“利于安全但商业代价高昂”（pro-safety and commercially costly）的行动，包括今年推迟发布其强大的Mythos模型，以便在网络防御方面开展更多工作。&lt;/p&gt;
-&lt;p&gt;自Mythos于今年4月发布以来，银行业一直对AI相关的网络安全风险保持高度警惕。据称，该模型暴露了主流操作系统中的数千个严重漏洞。技术的快速演进使大型银行陷入与时间的赛跑，必须在漏洞被利用之前修补脆弱性。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作</title><link>https://wallstreetcn.com/articles/3787463</link><guid>c61ececca958bbd5fcc8c8577ddb9d895cff94f33e776ab7e9d825f5e2c9a83a</guid><pubDate>Mon, 07 Dec 2026 00:35:12 GMT</pubDate><description>&lt;p&gt;美国国家安全局（NSA）正考虑对人工智能企业开展密码学研究施加全面限制，涉及安全许可、成果预审等多项要求。&lt;/p&gt;
+&lt;p&gt;“市场的黄金时段还是那个时段，”他说，“我不确定大家会不会为晚上9点或者凌晨两点发生的事操心。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作</title><link>https://wallstreetcn.com/articles/3787463</link><guid>c61ececca958bbd5fcc8c8577ddb9d895cff94f33e776ab7e9d825f5e2c9a83a</guid><pubDate>Mon, 07 Dec 2026 00:35:12 GMT</pubDate><description>&lt;p&gt;美国国家安全局（NSA）正考虑对人工智能企业开展密码学研究施加全面限制，涉及安全许可、成果预审等多项要求。&lt;/p&gt;
 &lt;p&gt;12月7日，据路透社援引两名知情人士报道，此前谷歌、OpenAI和Anthropic已应NSA要求暂停相关研究。若相关规则落地，将是美国自上世纪90年代以来对密码技术最严格的管控。&lt;/p&gt;
 &lt;p&gt;知情人士称，NSA拟议的规则包括：&lt;strong&gt;要求从事敏感密码学研究的AI行业人员取得美国政府签发的安全许可；限制商业AI用户发现加密算法弱点的能力；AI辅助破译工作若取得重大发现，NSA有权先行审阅。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;谷歌、OpenAI和Anthropic已暂停AI驱动的密码学研究。&lt;strong&gt;实际上，据知情人士，谷歌的相关研究在11月基本停摆，Anthropic自10月起处于搁置状态。NSA已向上述企业通报了拟议规则。&lt;/strong&gt;路透社未能确认这些方案是否会成为美国政府的正式要求，也未确认由哪个机构负责执行、适用范围有多广。&lt;/p&gt;
@@ -199,7 +206,30 @@ AI巨头辩护：Anthropic称已采取“利于安全但商业代价高昂”之
 &lt;p&gt;据媒体报道，面对即将失去权力的局面，内塔尼亚胡及其支持者正在向右翼反对派政治人物施加巨大压力，试图破坏艾森科特的组阁机会。&lt;/p&gt;
 &lt;p&gt;利库德集团发表声明，&lt;strong&gt;强烈抨击这个潜在的联盟是“由支持恐怖主义的合作伙伴、国家敌人控制的少数派政府”，并警告任何支持、辞职或弃权以协助该政府成立的人，都将“永远被钉在耻辱柱上”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;在激烈的国内政治博弈之外，地缘安全风险同样是市场关注的焦点。报道指出，目前存在对潜在安全危机的持续担忧，这可能涉及伊朗，并可能反过来影响以色列的国内政治辩论。&lt;/p&gt;
-&lt;p&gt;报道称，艾森科特在上周日晚间暗示了这一风险，&lt;strong&gt;他指责现任领导层“毫不顾忌地将推动军事行动作为谈判筹码”。&lt;/strong&gt;他强调，大多数以色列人希望改变国家的发展路线，而这一切必须从结束即将卸任政府的任期开始。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 2027年一季度：锂电的春天</title><link>http://www.xueqiu.com/8277599180/420003386</link><guid>69e01a0199294b85b48a0300e3e7867c41cf14a86d9a61e04dec0ce20b0bffc9</guid><pubDate>Sun, 06 Dec 2026 15:03:02 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;鹰隼之翼2020&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;2019年以来锂电走了两轮周期：第一轮是政策驱动转向产品驱动的估值重塑，第二轮是储能点火带来的景气加速；本轮自今年六月开始，跌幅过半。市场把这一轮定性为交易2027年增速见顶，而不是交易26年的业绩，2026年的业绩其实不差。&lt;/p&gt;</description></item><item><title>[今日雪球] 下周大事件有点多</title><link>http://www.xueqiu.com/7977283243/420011295</link><guid>6186887b95fd29b186eb43845dd25795eda0930bbfc17b8efee65cc7b529307d</guid><pubDate>Sun, 06 Dec 2026 15:03:17 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;淡淡的相思林&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;当下只能用屋漏偏逢雨来形容了，本来周五反弹的好好的，华尔街日报突然来个openAI 营收不及预期，直接带崩了整个亚盘。这几个西方媒体背后多少都有点athropic的背影，逮住咱们，OAI和NVDIA就是黑。&lt;/p&gt;</description></item><item><title>[今日雪球] 白酒越跌越赚？被99%持有人忽略的复利加速器</title><link>http://www.xueqiu.com/7163602268/419993454</link><guid>4861e848adb437422e21eccf1b29674d1cd98b63591d662d42ae9571b49bee8a</guid><pubDate>Sun, 06 Dec 2026 15:03:07 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;大道徐来&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;虽然近日白酒貌似反弹了一些，但白酒投资者这两年习惯了在一种拧巴的情绪里做决策。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街见闻早餐FM-Radio | 2026年12月7日</title><link>https://wallstreetcn.com/articles/3787457</link><guid>467c134d5ea2f4d0327e95931b450f751479b035705589ae713707e56bab5ed1</guid><pubDate>Sun, 06 Dec 2026 23:03:20 GMT</pubDate><description>华见早安之声
+&lt;p&gt;报道称，艾森科特在上周日晚间暗示了这一风险，&lt;strong&gt;他指责现任领导层“毫不顾忌地将推动军事行动作为谈判筹码”。&lt;/strong&gt;他强调，大多数以色列人希望改变国家的发展路线，而这一切必须从结束即将卸任政府的任期开始。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 纵火者来卖灭火器！银行业怒斥AI巨头</title><link>https://wallstreetcn.com/articles/3787462</link><guid>6b9f2bdaff266c2c8ef4f03655fa14f55886b0b62bc153698435da822a788aa0</guid><pubDate>Mon, 07 Dec 2026 00:24:06 GMT</pubDate><description>&lt;p&gt;摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。&lt;/p&gt;
+&lt;p&gt;据英国《金融时报》12月6日报道，知情人士透露，Dimon在上月一次活动上作出上述表态，而就在几天前，摩根大通刚发生一起影响消费者业务的重大系统故障。另有两家大型银行的高管私下表示，他们同样对为修补AI暴露出的漏洞而向前沿模型厂商付费感到不满。&lt;/p&gt;
+&lt;p&gt;据报道，这已形成一种模式：&lt;strong&gt;AI先制造问题，科技公司再以收费方式提供解决方案。&lt;/strong&gt;一位资深银行顾问形容，银行高管们的情绪&lt;strong&gt;“用恼火来形容都算轻的”&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;事态在上周进一步升温。&lt;/strong&gt;美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”。&lt;strong&gt;银行业正为提前启动网络安全系统大修而准备数十亿美元的账单&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;提及，波士顿咨询公司（BCG）最新估计，&lt;strong&gt;全球银行业将在更短时间内面临250亿美元的成本&lt;/strong&gt;。有大型美国银行高管警告，系统升级成本预计将超过AI带来的生产率提升所节省的开支。&lt;/p&gt;
+“纵火犯卖灭火器”：戴蒙的尖锐比喻引发共鸣
+&lt;p&gt;据报道，知情人士透露，摩根大通首席执行官戴蒙在上月一次活动中，&lt;strong&gt;将使用前沿AI模型防御网络安全威胁比作“从纵火犯手里买灭火器”&lt;/strong&gt;（buying a fire extinguisher from the arsonists）。这一表态发生在该行一场影响消费者业务的重大系统故障后仅数天。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;戴蒙的不满并非孤例。&lt;/strong&gt;另有两家大型银行的掌门人在要求匿名的情况下表示，他们对为前沿模型付费、以修补相关技术所暴露漏洞的做法同样心怀怨气。&lt;/p&gt;
+&lt;p&gt;一位长期为美国大型银行提供咨询的资深顾问表示：“对银行和其他机构来说，这是一种模式——AI制造问题，然后科技公司说，我们可以帮你解决，但要付费。”他补充称，&lt;strong&gt;用“恼火”来形容银行高管们的感受“都算温和了”，“网络威胁正占据银行过多的时间”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;一位首席执行官表示，其所在银行已在几乎所有业务环节转向使用更便宜的模型，唯独在应对前沿实验室所暴露的网络防御弱点时例外。&lt;/p&gt;
+成本激增吞噬AI红利，行业准备严重不足
+&lt;p&gt;&lt;strong&gt;成本问题正成为银行业愤怒的核心。&lt;/strong&gt;一位大型美国银行的高管表示，更新这些系统的成本之高，预计将超过银行此前承诺的AI相关生产率提升所带来的节省。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;提及，波士顿咨询公司（BCG）最新估计显示，如果被迫在较短时间内完成系统重构，全球银行业将面临高达250亿美元的账单。相比之下，若按照原计划进行有序过渡，总成本可控制在120亿美元左右。&lt;/p&gt;
+&lt;p&gt;多位美国和欧洲的银行高管表示，更新这些系统的成本极高。一位知名的欧洲银行投资者指出，银行从人工智能中获得的成本节约，将被高昂的网络安全支出完全吞噬。&lt;/p&gt;
+&lt;p&gt;据报道，汇丰银行首席信息官 Stuart Riley上周已告知员工，银行将把技术团队的精力重新定向到保护银行免受网络攻击上。该人士补充称，这一“优先级调整”并非针对某一具体威胁。&lt;/p&gt;
+&lt;p&gt;另一位高管则提醒，目前难以判断这些威胁的潜在最终规模，也难以确定应对威胁的最终成本。上述长期为美国大型银行提供咨询的资深顾问表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“问题就在这里：你可以投入大量资源，但由于AI，网络威胁正从四面八方涌向银行，这令人深感忧虑。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;还写道，面对突如其来的技术威胁，金融业的防御现状显得极为脆弱。今年早些时候，由美国财政部和英国央行牵头的G7网络专家组曾设定2035年的最后期限，要求金融业将IT系统全面迁移至抗量子加密技术。&lt;/p&gt;
+&lt;p&gt;然而，多数银行的准备工作仍处于初级阶段。香港金管局今年对银行业量子准备情况的初步评分仅为2.3分（满分10分），半数机构尚未制定正式规划；欧洲银行业管理局（EBA）的数据也显示，仅有8%的欧盟银行制定了相关实施路线图。&lt;/p&gt;
+AI巨头辩护：Anthropic称已采取“利于安全但商业代价高昂”之举
+&lt;p&gt;面对银行业的指责，AI公司为其做法进行了辩护，并列举了管理相关技术风险的行动。&lt;/p&gt;
+&lt;p&gt;Anthropic首席执行官Dario Amodei表示，该集团已采取“利于安全但商业代价高昂”（pro-safety and commercially costly）的行动，包括今年推迟发布其强大的Mythos模型，以便在网络防御方面开展更多工作。&lt;/p&gt;
+&lt;p&gt;自Mythos于今年4月发布以来，银行业一直对AI相关的网络安全风险保持高度警惕。据称，该模型暴露了主流操作系统中的数千个严重漏洞。技术的快速演进使大型银行陷入与时间的赛跑，必须在漏洞被利用之前修补脆弱性。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 2027年一季度：锂电的春天</title><link>http://www.xueqiu.com/8277599180/420003386</link><guid>69e01a0199294b85b48a0300e3e7867c41cf14a86d9a61e04dec0ce20b0bffc9</guid><pubDate>Sun, 06 Dec 2026 15:03:02 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;鹰隼之翼2020&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;2019年以来锂电走了两轮周期：第一轮是政策驱动转向产品驱动的估值重塑，第二轮是储能点火带来的景气加速；本轮自今年六月开始，跌幅过半。市场把这一轮定性为交易2027年增速见顶，而不是交易26年的业绩，2026年的业绩其实不差。&lt;/p&gt;</description></item><item><title>[今日雪球] 下周大事件有点多</title><link>http://www.xueqiu.com/7977283243/420011295</link><guid>6186887b95fd29b186eb43845dd25795eda0930bbfc17b8efee65cc7b529307d</guid><pubDate>Sun, 06 Dec 2026 15:03:17 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;淡淡的相思林&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;当下只能用屋漏偏逢雨来形容了，本来周五反弹的好好的，华尔街日报突然来个openAI 营收不及预期，直接带崩了整个亚盘。这几个西方媒体背后多少都有点athropic的背影，逮住咱们，OAI和NVDIA就是黑。&lt;/p&gt;</description></item><item><title>[今日雪球] 白酒越跌越赚？被99%持有人忽略的复利加速器</title><link>http://www.xueqiu.com/7163602268/419993454</link><guid>4861e848adb437422e21eccf1b29674d1cd98b63591d662d42ae9571b49bee8a</guid><pubDate>Sun, 06 Dec 2026 15:03:07 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;大道徐来&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;虽然近日白酒貌似反弹了一些，但白酒投资者这两年习惯了在一种拧巴的情绪里做决策。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街见闻早餐FM-Radio | 2026年12月7日</title><link>https://wallstreetcn.com/articles/3787457</link><guid>467c134d5ea2f4d0327e95931b450f751479b035705589ae713707e56bab5ed1</guid><pubDate>Sun, 06 Dec 2026 23:03:20 GMT</pubDate><description>华见早安之声
 
 &lt;p&gt;&lt;/p&gt;
 要闻精选
