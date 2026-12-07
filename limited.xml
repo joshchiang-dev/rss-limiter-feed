@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 07 Dec 2026 01:59:12 GMT</lastBuildDate><item><title>[华尔街见闻] 本周重磅日程：美联储加不加？加多少？</title><link>https://wallstreetcn.com/articles/3787359</link><guid>1e676e69487e1fb7cd32fe3480d6aadcc80ea846445bcfe52ba5dfa5d74e5fe9</guid><pubDate>Sun, 06 Dec 2026 16:38:38 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 07 Dec 2026 02:29:14 GMT</lastBuildDate><item><title>[华尔街见闻] 本周重磅日程：美联储加不加？加多少？</title><link>https://wallstreetcn.com/articles/3787359</link><guid>1e676e69487e1fb7cd32fe3480d6aadcc80ea846445bcfe52ba5dfa5d74e5fe9</guid><pubDate>Sun, 06 Dec 2026 16:38:38 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;见闻财经日历提醒本周重点关注：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;宏观数据方面盯住美联储与国内重磅会议。&lt;/strong&gt;12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例，&lt;strong&gt;12月上旬中共中央政治局会议即将召开。&lt;/strong&gt;&lt;/p&gt;
@@ -218,22 +218,7 @@
 &lt;p&gt;Robinhood已允许用户在工作日24小时交易，并与Bruce Markets合作，从明年1月起对部分股票和ETF提供包括周末在内的连续交易。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;“毫无疑问，”Schiffrin说，23/5只是通往24/7的“中转站”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;对Carpenter这样的交易员来说，眼下要做的调整很有限。他打算用Claude搭一个AI代理，在自己离线时提示重大行情。但多数时候，他还是会在纽约时间上午9点左右上线。&lt;/p&gt;
-&lt;p&gt;“市场的黄金时段还是那个时段，”他说，“我不确定大家会不会为晚上9点或者凌晨两点发生的事操心。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] LG新能源遭网络攻击：全球IT系统先行关停，两小时后全球工厂停产</title><link>https://wallstreetcn.com/articles/3787466</link><guid>94cb731c32ed2dbfac505ffb9498e1381b3b95f123154aad528e8ddd11974d60</guid><pubDate>Mon, 07 Dec 2026 01:26:23 GMT</pubDate><description>&lt;p&gt;LG Energy Solution（LG新能源）在检测到外部网络攻击后，选择先切断全球IT系统，再让全球工厂停产。&lt;/p&gt;
-&lt;p&gt;据彭博报道，该公司于12月6日凌晨检测到网络攻击，&lt;strong&gt;约两小时三十分钟后封锁了韩国及海外的网络系统，随后暂停了包括忠清北道梧仓1、2号工厂在内的所有全球生产基地的运转&lt;/strong&gt;。公司在一份声明和监管文件中表示，&lt;strong&gt;主动下线系统是为了防止损害进一步扩散。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;公司称已获得应对此次网络事件的技术方案，并完成了在所有系统上的部署，目前正进行系统恢复与安全验证。复产将按各厂区安全检查结果分阶段推进，具体重启时间表待确认后公布。公司预计可在较短时间内恢复正常生产。&lt;/p&gt;
-&lt;p&gt;事件已上报韩国互联网与安全局等相关机构，公司正就攻击原因和影响范围展开调查，并维持24小时应急响应。业内消息称，此次攻击疑似为勒索软件攻击。&lt;/p&gt;
-关停顺序：系统先断，产线后停
-&lt;p&gt;&lt;strong&gt;攻击发生在12月6日凌晨，公司在约两个半小时后切断国内外网络系统，生产随之中断。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这一顺序说明，全球工厂停产更接近系统隔离带来的被动结果。对一家在全球布局多条产线的电池制造商而言，&lt;strong&gt;切断IT系统与停掉产线几乎是同一动作的两面&lt;/strong&gt;——制造执行、物料调度与质量追溯均依赖网络，网络一断，产线便无法维持正常运转。&lt;/p&gt;
-&lt;p&gt;韩国业内指出，韩国大型制造企业因网络攻击而停掉全球全部生产设施，属于罕见情形。这从侧面反映出公司在事发初期对攻击范围缺乏把握，因而选择了成本最高的处置方式。&lt;/p&gt;
-一周内第二起安全事件
-&lt;p&gt;&lt;strong&gt;此次攻击发生在此前一起数据泄露事件仅一周多之后。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;据海国媒体报道，11月27日，公司虚拟账户注册系统出现安全漏洞，部分员工的电子邮箱地址可能被泄露。客户数据未受影响，员工的居民登记号码与财务信息也未遭泄露。&lt;/p&gt;
-&lt;p&gt;公司正在核查两起事件是否存在关联。若确认相关，则意味着同一攻击面在短时间内被重复利用，安全整改的时效性将受到审视。&lt;/p&gt;
-复产节奏与市场关注点
-&lt;p&gt;公司表示已准备好应对方案并完成部署，复产将分阶段进行。但具体时间表尚未确认，这一不确定性是当前投资者面对的核心变量。&lt;/p&gt;
-&lt;p&gt;需要观察的要点包括：&lt;strong&gt;各厂区安全检查和系统验证所需时长、停产期间对客户交付的实际影响，以及调查结论是否指向数据外泄。公司维持全天候应急响应，表明事件处置尚未收尾。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对电池供应链而言，单次停产的影响取决于持续时间。公司预计短期内恢复常态，但这一判断仍需复产时间表来验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 纵火者来卖灭火器！银行业怒斥AI巨头</title><link>https://wallstreetcn.com/articles/3787462</link><guid>6b9f2bdaff266c2c8ef4f03655fa14f55886b0b62bc153698435da822a788aa0</guid><pubDate>Mon, 07 Dec 2026 00:24:06 GMT</pubDate><description>&lt;p&gt;摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。&lt;/p&gt;
+&lt;p&gt;“市场的黄金时段还是那个时段，”他说，“我不确定大家会不会为晚上9点或者凌晨两点发生的事操心。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 纵火者来卖灭火器！银行业怒斥AI巨头</title><link>https://wallstreetcn.com/articles/3787462</link><guid>6b9f2bdaff266c2c8ef4f03655fa14f55886b0b62bc153698435da822a788aa0</guid><pubDate>Mon, 07 Dec 2026 00:24:06 GMT</pubDate><description>&lt;p&gt;摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。&lt;/p&gt;
 &lt;p&gt;据英国《金融时报》12月6日报道，知情人士透露，Dimon在上月一次活动上作出上述表态，而就在几天前，摩根大通刚发生一起影响消费者业务的重大系统故障。另有两家大型银行的高管私下表示，他们同样对为修补AI暴露出的漏洞而向前沿模型厂商付费感到不满。&lt;/p&gt;
 &lt;p&gt;据报道，这已形成一种模式：&lt;strong&gt;AI先制造问题，科技公司再以收费方式提供解决方案。&lt;/strong&gt;一位资深银行顾问形容，银行高管们的情绪&lt;strong&gt;“用恼火来形容都算轻的”&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;事态在上周进一步升温。&lt;/strong&gt;美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”。&lt;strong&gt;银行业正为提前启动网络安全系统大修而准备数十亿美元的账单&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787330"&gt;华尔街见闻文章&lt;/a&gt;提及，波士顿咨询公司（BCG）最新估计，&lt;strong&gt;全球银行业将在更短时间内面临250亿美元的成本&lt;/strong&gt;。有大型美国银行高管警告，系统升级成本预计将超过AI带来的生产率提升所节省的开支。&lt;/p&gt;
@@ -276,7 +261,22 @@ AI巨头辩护：Anthropic称已采取“利于安全但商业代价高昂”之
 &lt;strong&gt;执行难题与历史参照&lt;/strong&gt;
 &lt;p&gt;路透社未能查明NSA将如何执行安全许可要求。此类要求通常针对承接美国政府敏感工作的私营部门雇员，鲜少用于限制理论研究。&lt;/p&gt;
 &lt;p&gt;历史上，美国商务部才是防范美国技术与密码学外流的政府部门。商务部未立即回应置评请求。&lt;/p&gt;
-&lt;p&gt;若美国政府真的要求AI辅助破译工作须持安全许可，将是自上世纪90年代以来最严格的密码技术限制。当时美国政府曾试图管控多种先进加密程序的使用与出口，最终未能成功。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治</title><link>https://wallstreetcn.com/articles/3787464</link><guid>f278648db2f175a2b271916b9ec4b2361c0750555349dab164748e7c1a77d6d7</guid><pubDate>Mon, 07 Dec 2026 00:38:30 GMT</pubDate><description>&lt;p&gt;以色列前军方负责人艾森科特已正式向以色列总统通报其成功组建新一届政府，这一历史性动作标志着内塔尼亚胡长达数十年的政治主导地位即将终结。&lt;/p&gt;
+&lt;p&gt;若美国政府真的要求AI辅助破译工作须持安全许可，将是自上世纪90年代以来最严格的密码技术限制。当时美国政府曾试图管控多种先进加密程序的使用与出口，最终未能成功。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] LG新能源遭网络攻击：全球IT系统先行关停，两小时后全球工厂停产</title><link>https://wallstreetcn.com/articles/3787466</link><guid>94cb731c32ed2dbfac505ffb9498e1381b3b95f123154aad528e8ddd11974d60</guid><pubDate>Mon, 07 Dec 2026 01:26:23 GMT</pubDate><description>&lt;p&gt;LG Energy Solution（LG新能源）在检测到外部网络攻击后，选择先切断全球IT系统，再让全球工厂停产。&lt;/p&gt;
+&lt;p&gt;据彭博报道，该公司于12月6日凌晨检测到网络攻击，&lt;strong&gt;约两小时三十分钟后封锁了韩国及海外的网络系统，随后暂停了包括忠清北道梧仓1、2号工厂在内的所有全球生产基地的运转&lt;/strong&gt;。公司在一份声明和监管文件中表示，&lt;strong&gt;主动下线系统是为了防止损害进一步扩散。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;公司称已获得应对此次网络事件的技术方案，并完成了在所有系统上的部署，目前正进行系统恢复与安全验证。复产将按各厂区安全检查结果分阶段推进，具体重启时间表待确认后公布。公司预计可在较短时间内恢复正常生产。&lt;/p&gt;
+&lt;p&gt;事件已上报韩国互联网与安全局等相关机构，公司正就攻击原因和影响范围展开调查，并维持24小时应急响应。业内消息称，此次攻击疑似为勒索软件攻击。&lt;/p&gt;
+关停顺序：系统先断，产线后停
+&lt;p&gt;&lt;strong&gt;攻击发生在12月6日凌晨，公司在约两个半小时后切断国内外网络系统，生产随之中断。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一顺序说明，全球工厂停产更接近系统隔离带来的被动结果。对一家在全球布局多条产线的电池制造商而言，&lt;strong&gt;切断IT系统与停掉产线几乎是同一动作的两面&lt;/strong&gt;——制造执行、物料调度与质量追溯均依赖网络，网络一断，产线便无法维持正常运转。&lt;/p&gt;
+&lt;p&gt;韩国业内指出，韩国大型制造企业因网络攻击而停掉全球全部生产设施，属于罕见情形。这从侧面反映出公司在事发初期对攻击范围缺乏把握，因而选择了成本最高的处置方式。&lt;/p&gt;
+一周内第二起安全事件
+&lt;p&gt;&lt;strong&gt;此次攻击发生在此前一起数据泄露事件仅一周多之后。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;据海国媒体报道，11月27日，公司虚拟账户注册系统出现安全漏洞，部分员工的电子邮箱地址可能被泄露。客户数据未受影响，员工的居民登记号码与财务信息也未遭泄露。&lt;/p&gt;
+&lt;p&gt;公司正在核查两起事件是否存在关联。若确认相关，则意味着同一攻击面在短时间内被重复利用，安全整改的时效性将受到审视。&lt;/p&gt;
+复产节奏与市场关注点
+&lt;p&gt;公司表示已准备好应对方案并完成部署，复产将分阶段进行。但具体时间表尚未确认，这一不确定性是当前投资者面对的核心变量。&lt;/p&gt;
+&lt;p&gt;需要观察的要点包括：&lt;strong&gt;各厂区安全检查和系统验证所需时长、停产期间对客户交付的实际影响，以及调查结论是否指向数据外泄。公司维持全天候应急响应，表明事件处置尚未收尾。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对电池供应链而言，单次停产的影响取决于持续时间。公司预计短期内恢复常态，但这一判断仍需复产时间表来验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治</title><link>https://wallstreetcn.com/articles/3787464</link><guid>f278648db2f175a2b271916b9ec4b2361c0750555349dab164748e7c1a77d6d7</guid><pubDate>Mon, 07 Dec 2026 00:38:30 GMT</pubDate><description>&lt;p&gt;以色列前军方负责人艾森科特已正式向以色列总统通报其成功组建新一届政府，这一历史性动作标志着内塔尼亚胡长达数十年的政治主导地位即将终结。&lt;/p&gt;
 &lt;p&gt;据&lt;a href="https://www.news.cn/world/20261207/9207289fe3ec4a89a136250eebb9e74c/c.html"&gt;新华社&lt;/a&gt;报道，在午夜最后期限到来的前几小时，&lt;strong&gt;获授权组阁的正直党领导人艾森科特于12月6日晚间正式通知总统赫尔佐格，他已完成组阁任务，并将于未来一周内提交议会进行信任投票。&lt;/strong&gt;艾森科特在声明中指责即将卸任的内塔尼亚胡政府将政治利益置于国家利益之上，并表示现在是“拉下紧急制动闸”的时候。赫尔佐格则回应呼吁，必须避免再次举行选举，以防止国家陷入分裂。&lt;/p&gt;
 &lt;p&gt;据媒体报道，如果议会投票通过，这将是以色列历史上首次由少数派政府在议会任期伊始就直接掌权。&lt;strong&gt;目前，该联盟的生存完全取决于即将到来的议会投票中微弱的票数优势&lt;/strong&gt;，各方正在进行密集的政治博弈。&lt;/p&gt;
 &lt;p&gt;对于区域投资者和金融市场而言，此次政权更迭开启了一个充满清晰度与脆弱性并存的关键窗口。&lt;strong&gt;由左翼、中间派和右翼政党组成的多元化少数派政府取代极右翼联盟，可能会重新校准该地区的政治风险溢价，尤其是在涉及伊朗的潜在安全危机方面。&lt;/strong&gt;然而，少数派政府对外部支持的依赖意味着立法的可预测性依然较低，以色列国内的政治摩擦将继续成为影响市场情绪的核心变量。&lt;/p&gt;
