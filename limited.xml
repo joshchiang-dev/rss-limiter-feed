@@ -1,5 +1,35 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 07 Dec 2026 06:59:23 GMT</lastBuildDate><item><title>[华尔街见闻] 本周美联储决议最大焦点：2027年加息几次？</title><link>https://wallstreetcn.com/articles/3787487</link><guid>c177feed453433d6b9c80c6621d9b6b0b9e4cf90645b14f3aa8374ff33a544b3</guid><pubDate>Mon, 07 Dec 2026 06:28:50 GMT</pubDate><description>&lt;p&gt;美联储本周料将宣布加息25个基点，但全球市场的真正焦点已越过眼前的决议，直指2027年的利率路径。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 07 Dec 2026 07:29:14 GMT</lastBuildDate><item><title>[华尔街见闻] MiniMax M4性能翻身，低价API却未必带来低成本！摩根大通：变现与融资仍是关键</title><link>https://wallstreetcn.com/articles/3787488</link><guid>615bccd54cfa27644dcb169994fe0b3695e03637031bde8d58f734f2b95434db</guid><pubDate>Mon, 07 Dec 2026 07:14:41 GMT</pubDate><description>&lt;p&gt;摩根大通认为，M4让MiniMax重回中国开放权重模型第一梯队，但单Token低价不等于单任务低成本，收入与资本能否支撑自给自足，才是决定股价能走多远的关键变量。分析师维持MiniMax“中性”评级，目标价200港元。&lt;/p&gt;
+&lt;p&gt;M4发布后，MiniMax股价连续两日大涨。在12月3日收涨19%后，12月4日再涨18%。摩根大通在12月6日的报告中称，这一表现说明市场对“MiniMax模型能力落后”的担忧已明显缓解。但该行并未因此转多。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;摩根大通认为，目前的核心问题在于，MiniMax靠什么为下一阶段提供资金——M4产生的收入、新募资本，还是两者兼有。在转持更乐观态度前，分析师希望看到M4在实际工作中的Token效率证据，以及在中国和海外的使用量与收入快速增长，从而为其自有算力提供资金支持。&lt;/p&gt;
+
+一款2.74万亿参数模型，重新排位开放权重赛道
+
+&lt;p&gt;M4于12月3日发布，是一款原生多模态混合专家（MoE）模型，总参数2.74万亿，单Token激活660亿参数。上一代M3的两项数据分别为4280亿和230亿。M4支持100万Token上下文，最多输出262,144 Token，每一层均采用MSA2稀疏注意力机制，推理深度分五级，API默认最高一级。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;能力层面，M4使MiniMax重回中国开放权重模型公司前列。按公司官方基准，M4在多数测试中领先国产同类；独立Vals指数将其排在国产开放权重模型之前；在Arena众包排行榜上，M4位居Agent Arena Index和Code Arena WebDev两项开放模型之首。Artificial Analysis给出47分，与Kimi K3 Pro相当。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;表现最强的是前端设计和金融，长程编码仍是主要差距。&lt;/strong&gt;摩根大通提示，多数公开数据来自MiniMax自身，且模型启用了最高推理深度，因此该行给予Vals、Arena排行榜和开发者测试更高的权重。&lt;/p&gt;
+
+标价便宜，单任务成本却说不清
+
+&lt;p&gt;按海外API每百万输入/输出Token 0.80美元/3.10美元、缓存读取0.05美元计算，M4的标价稳居性价比前列。按输入输出3:1比例折算的综合价格为每百万Token 1.38美元，约为GPT-6.2 Sol和Kimi K3.1 Pro的三分之一，低于GLM-5.3和Qwen4 Max，但仍是DeepSeek V4.1 Flash的2.6倍，也远高于自家M3.1 Flash。国内API为每百万Token输入5元、输出20元。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;问题出在单任务成本上，几项独立测试结论并不一致。Arena的智能体短任务测试将M4列为单任务成本最便宜的开放模型之一；Artificial Analysis测算其单任务成本为1.74美元，不到Kimi K3.1 Pro的一半，但比GPT-6.2 Sol高出约70%，而后者得分高出10个点。Vals指数的初期数据则显示，以最高推理级别运行较长任务时，M4执行单个任务所需Token约为GPT-6.2 Sol的两倍，却只拿到较低分数。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;开发者测试还显示，在最高推理深度下，模型会耗尽全部输出预算。摩根大通据此认为，在生产数据显示M4基于普通提示完成实际工作需要多少Token之前，不宜赋予其面向企业买家的价格优势。&lt;/p&gt;
+&lt;p&gt;核心约束是算力，其中最紧的是国产芯片上有限的高带宽内存（HBM），公司称这一约束塑造了新架构。&lt;/p&gt;
+&lt;p&gt;部署上，M4跑在华为昇腾950DT和阿里平头哥真武M890超节点上。950DT的HBM容量为144GB，约为英伟达GB300的一半。&lt;/p&gt;
+&lt;p&gt;即便如此，MiniMax报告单用户100 Token/秒输出下单芯片解码吞吐达1589 Token/秒，公司称这媲美运行在GB300上的DeepSeek-V4-Pro、GLM-5.3和Kimi K3.1，并超越所有跑在GB200上的基线模型。&lt;strong&gt;摩根大通认为，这进一步证明中国大模型能在国产硬件上有效推理。&lt;/strong&gt;&lt;/p&gt;
+
+自给自足的两道门槛
+
+&lt;p&gt;摩根大通认为，&lt;strong&gt;M4必须以足够快的速度提升中国和海外收入，以覆盖运营费用；公司还必须为后续轮次的训练提供资金，才能留在前沿附近。摩根大通以智谱今年的ARR增长为例，说明一款强模型可以快速变现，路径是开放的，但它希望先看到MiniMax的数据同样增长。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;MiniMax在7月募资约20亿美元，6月底募资13亿美元。摩根大通称这奠定了扎实基础，但对比同业仍有不及。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;分析师列出了可能改变观点的观察点：更多现实数据显示M4能以具备成本效益的方式完成单项任务，来源可以是独立基准测试，也可以是在生产环境中使用它的客户。此外，目前良好的结果多来自长单一提示、大输出上限和调优过的Harness（如MiniMax Code），M4处理日常企业工作中更混乱的多轮提示的能力，数据仍然有限。可预测的单任务成本、可接受的延迟和稳定的输出，是打动企业买家更广泛采用的前提。&lt;/p&gt;
+ 
+&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 本周美联储决议最大焦点：2027年加息几次？</title><link>https://wallstreetcn.com/articles/3787487</link><guid>c177feed453433d6b9c80c6621d9b6b0b9e4cf90645b14f3aa8374ff33a544b3</guid><pubDate>Mon, 07 Dec 2026 06:28:50 GMT</pubDate><description>&lt;p&gt;美联储本周料将宣布加息25个基点，但全球市场的真正焦点已越过眼前的决议，直指2027年的利率路径。&lt;/p&gt;
 &lt;p&gt;据追风交易台消息，高盛在12月6日的研报中预计，&lt;strong&gt;最新公布的点阵图中位数将显示明年仅有一次加息&lt;/strong&gt;，这或将标志着本轮紧缩周期正步入尾声。&lt;/p&gt;
 &lt;p&gt;高盛认为，面对连续三个月超预期的通胀数据，美联储近期的内部表态已明显趋于鹰派。尽管本周的政策声明大概率将维持现状，但&lt;strong&gt;部分官员已显露更激进的倾向&lt;/strong&gt;，理事沃勒甚至可能以支持加息50个基点而投下反对票。&lt;/p&gt;
 &lt;p&gt;这一决议将直接重塑市场对未来利率的定价基准。&lt;strong&gt;目前债券市场预期2027年将有超过两次的加息&lt;/strong&gt;，而高盛的预测更为温和（明年一次加息），并指出&lt;strong&gt;近期金融条件的收紧完全在美联储的预期之内，不会阻碍其近期的紧缩行动&lt;/strong&gt;。&lt;/p&gt;
@@ -125,7 +155,22 @@
 万卡集群一卡难求，SpaceX急寻现货推理算力
 &lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3787445"&gt;华尔街见闻文章&lt;/a&gt;写道，针对市场的价格波动，马斯克明确指出了算力市场内部的结构性分化。他透露，&lt;strong&gt;出现价格下跌的主要是规模在5000颗GPU以下、且对网络传输速度要求不高的小型算力集群&lt;/strong&gt;。而配备高质量高速互联网络的大规模GPU集群，其租赁价格仍在大幅攀升。&lt;/p&gt;
 &lt;p&gt;面对紧缺的大集群资源，SpaceX正在采取积极的应对策略。马斯克公开表示，&lt;strong&gt;SpaceX正迫切寻求在外部租赁算力以支持旗下人工智能模型Grok的推理业务，目的是将自有数据中心Colossus 2的算力百分之百集中投入到模型训练中&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;对于潜在的供应商，马斯克提出了极为严苛的交付标准。&lt;strong&gt;他明确表示只关注当下已经实际通电上线的GB300现货产能，不考虑任何规划中或远期的算力&lt;/strong&gt;，同时要求供应商必须具备过硬的软件支持能力与物理安全保障。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 对冲基金借反弹抛售大型科技股！摩根士丹利：没人追高，反弹成色不足</title><link>https://wallstreetcn.com/articles/3787478</link><guid>e7a828762cc06727b909f199548ffaa5660678c15f95fe904fad92add01920fd</guid><pubDate>Mon, 07 Dec 2026 06:03:04 GMT</pubDate><description>&lt;p&gt;在近期市场看似热闹的表象下，华尔街顶级机构正向投资者发出明确的风险预警。&lt;/p&gt;
+&lt;p&gt;对于潜在的供应商，马斯克提出了极为严苛的交付标准。&lt;strong&gt;他明确表示只关注当下已经实际通电上线的GB300现货产能，不考虑任何规划中或远期的算力&lt;/strong&gt;，同时要求供应商必须具备过硬的软件支持能力与物理安全保障。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达GPU曝出安全漏洞！韩国关键数据中心遭黑客攻陷</title><link>https://wallstreetcn.com/articles/3787492</link><guid>ec7c57d93be7988c3077b3387e63865ef0b2bf22a5649899e44cc020fc0ab41d</guid><pubDate>Mon, 07 Dec 2026 07:14:28 GMT</pubDate><description>&lt;p&gt;韩国云计算服务商NHN Cloud运营的关键数据中心遭到黑客攻击，攻击者利用了&lt;strong&gt;英伟达GPU驱动程序的安全漏洞&lt;/strong&gt;，导致客户的虚拟服务器暴露于外部威胁之中。&lt;/p&gt;
+&lt;p&gt;综合韩国媒体etnews及The Herald Business 12月7日报道，此次入侵事件针对的是&lt;strong&gt;光州（Gwangju）数据中心&lt;/strong&gt;。黑客成功获取了未经授权的访问权限并&lt;strong&gt;安装了恶意软件&lt;/strong&gt;，目前相关机构正在对具体的入侵路径和受损范围展开全面调查。&lt;/p&gt;
+&lt;p&gt;NHN Cloud于&lt;strong&gt;12月5日正式确认了此次安全漏洞&lt;/strong&gt;，并表示虽然目前尚未证实有个人数据泄露，但&lt;strong&gt;客户租赁服务器上运行的服务内容已暴露于外部&lt;/strong&gt;。该公司已采取紧急安全措施，并向韩国网络安全监管机构报告了该事件。&lt;/p&gt;
+&lt;p&gt;这一事件直接引发了市场对云基础设施底层硬件漏洞风险的关注。为将客户损失降至最低，&lt;strong&gt;NHN Cloud目前已设立损害救济索赔中心&lt;/strong&gt;，并要求受影响客户排查特定的外部IP地址通信记录。&lt;/p&gt;
+攻击路径：利用GPU驱动漏洞潜入
+&lt;p&gt;根据NHN Cloud最新在官网发布的《关于安全漏洞及损害的通知》，最初的入侵尝试发生在&lt;strong&gt;11月29日凌晨5点25分左右&lt;/strong&gt;。攻击者利用了&lt;strong&gt;特定英伟达GPU驱动程序中的漏洞&lt;/strong&gt;，成功突破了光州数据中心内的一个容器（container）。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;此次未经授权的外部访问和恶意软件安装活动&lt;strong&gt;持续至12月5日&lt;/strong&gt;，NHN Cloud在当天最终确认了云服务的安全防线已被突破。&lt;/p&gt;
+影响范围：底层架构感染波及客户实例
+&lt;p&gt;在攻击过程中，黑客的恶意软件感染了部分&lt;strong&gt;虚拟机管理程序（hypervisor）&lt;/strong&gt;。虚拟机管理程序是一种将单一物理服务器划分为多个虚拟服务器进行运行和管理的软件工具。&lt;/p&gt;
+&lt;p&gt;NHN Cloud的一位官员解释称，底层架构的感染意味着&lt;strong&gt;客户租赁的虚拟服务器（即客户实例）上的服务内容已被暴露&lt;/strong&gt;。调查人员在受损的虚拟机管理程序上，发现了部分客户实例与外部进行通信的痕迹。&lt;/p&gt;
+&lt;p&gt;尽管系统遭到深度入侵，但NHN Cloud在声明中强调，&lt;strong&gt;截至目前尚未确认发生个人数据泄露&lt;/strong&gt;。公司正在进一步核实事件的具体原因和确切的受损规模。&lt;/p&gt;
+紧急响应：封锁恶意IP并启动理赔程序
+&lt;p&gt;在确认遭遇黑客攻击后，NHN Cloud立即实施了紧急安全干预。措施包括&lt;strong&gt;封锁用于攻击的外部服务器IP地址、隔离攻击经过的传输节点、应用安全补丁以及更换认证凭据&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;公司公布了涉事的两个外部通信IP地址，分别为&lt;strong&gt;“84.32.70.155”和“66.165.226.43”&lt;/strong&gt;。NHN Cloud提示客户，若确认与这些IP存在通信记录，公司将提供进一步的验证和分析支持。&lt;/p&gt;
+&lt;p&gt;目前，NHN Cloud已依法向&lt;strong&gt;韩国互联网振兴院（KISA）&lt;/strong&gt;提交了违规报告。同时，公司正在向受影响的客户发送单独通知，并&lt;strong&gt;运营一个损害救济索赔中心&lt;/strong&gt;以处理后续事宜。NHN Cloud对此次安全漏洞引发的担忧致歉，并承诺将加强安全系统以防止类似问题再次发生。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 对冲基金借反弹抛售大型科技股！摩根士丹利：没人追高，反弹成色不足</title><link>https://wallstreetcn.com/articles/3787478</link><guid>e7a828762cc06727b909f199548ffaa5660678c15f95fe904fad92add01920fd</guid><pubDate>Mon, 07 Dec 2026 06:03:04 GMT</pubDate><description>&lt;p&gt;在近期市场看似热闹的表象下，华尔街顶级机构正向投资者发出明确的风险预警。&lt;/p&gt;
 &lt;p&gt;摩根士丹利首席策略师Nick Savone在最新一期“Global Reflections”周报中揭示了一个残酷的真相：&lt;strong&gt;近期的股市反弹极具欺骗性，对冲基金不仅没有追高买入，反而在利用这一波反弹疯狂抛售支撑美股大盘的大型科技股（Hyperscalers）。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;与此同时，AI科技篮子与Hyperscalers篮子之间出现明显分化，AI卖铲人上涨，掏钱的金主却下跌。净杠杆率虽从低点回升3个百分点至46%，但这一改善几乎全部来自市值被动抬升与空头回补，而非主动建仓。报告称，对于投资者而言，目前的核心警示在于：&lt;strong&gt;市场的上涨主要由散户的被动承接和空头回补驱动，缺乏真实的新增机构资金入场。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;此外，随着市场对2027年盈利衰退的定价依然存在，以及美联储在非农数据极为疲软的情况下仍大概率坚持加息，当前的市场行情极度脆弱。人工智能（AI）的宏大叙事正在面临基本面的严苛审视，基础设施投资与实际变现之间的巨大鸿沟，正促使“聪明钱”加速离场。&lt;/p&gt;
@@ -191,18 +236,26 @@ AI叙事分裂：卖铲人涨，掏钱的跌
 反弹有了，但买盘在哪里？
 &lt;p&gt;Savone以一贯的克制口吻收尾：技术面的损伤需要谨慎，盈利背景提供了重新审视的理由，而美联储的沟通基调或将决定投资者是否愿意在年底前行动。&lt;/p&gt;
 &lt;p&gt;摩根士丹利自家数据所呈现的图景是：&lt;strong&gt;净杠杆靠被动上涨，机构用反弹卖Hyperscalers，市场仍定价盈利萎缩，支撑牛市预期的最大单一贡献者还无法完成10-Q申报，美联储正在非农为负的背景下加息&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;买盘在哪里？散户、CTA和对冲基金三方均未给出明确答案。一旦有一句偏鸽的信号，低持仓的市场完全可能在技术上快速拉升。但如高盛交易台所言，反弹是供应消退的结果，真正的上涨行情需要需求现身——而这一点，摩根士丹利自己的数据还没有看到。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指午后跌幅扩大，创业板跌3%，大消费逆势走强，AI硬件大幅回落，恒科指涨近1%，MINIMAX再涨16%</title><link>https://wallstreetcn.com/articles/3787471</link><guid>3d84c79623421a7fbe79d1ef553c34aea6b8bd9d86a456255aeef4ca341bac64</guid><pubDate>Mon, 07 Dec 2026 05:52:55 GMT</pubDate><description>&lt;p&gt;12月7日，A股午后跌势加剧，三大股指纷纷扩大跌幅，创业板一度跌3%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。&lt;/p&gt;
-&lt;p&gt;港股午后震荡拉升，恒指、恒科指再度双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，芯片半导体等科技股亦拉升，AI大模型股MINIMAX再度暴涨超10%。债市方面，国债期货集体反弹。商品方面，国内商品期货多数下跌，金属期货逆势走高，核心市场走势：&lt;/p&gt;
+&lt;p&gt;买盘在哪里？散户、CTA和对冲基金三方均未给出明确答案。一旦有一句偏鸽的信号，低持仓的市场完全可能在技术上快速拉升。但如高盛交易台所言，反弹是供应消退的结果，真正的上涨行情需要需求现身——而这一点，摩根士丹利自己的数据还没有看到。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指午后齐跌，创业板一度跌3%，地产股爆发、万科触及涨停，AI硬件大幅回落，恒科指涨近2%，MINIMAX再涨17%</title><link>https://wallstreetcn.com/articles/3787471</link><guid>3d84c79623421a7fbe79d1ef553c34aea6b8bd9d86a456255aeef4ca341bac64</guid><pubDate>Mon, 07 Dec 2026 06:22:37 GMT</pubDate><description>&lt;p&gt;12月7日，A股午后跌势加剧，三大股指一度扩大跌幅，创业板跌3%，随后跌幅收窄，沪指跌0.5%，此前一度跌超1%。地产股爆发，万科A触及涨停。黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。&lt;/p&gt;
+&lt;p&gt;港股午后持续拉升，恒指、恒科指再度双双上涨，恒科指涨超2%，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，芯片半导体等科技股亦拉升，AI大模型股MINIMAX再度暴涨超10%。债市方面，国债期货集体反弹。商品方面，国内商品期货多数下跌，金属期货逆势走高，核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.88%，深成指跌1.27%，创业板指跌2.67%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.62%，深成指跌0.87%，创业板指跌2.24%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌0.03%，恒科指涨0.51%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指涨0.72%，恒科指涨1.88%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货全线上涨，截至发稿，30年期主力合约涨0.31%，10年期主力合约涨0.07%，5年期主力合约涨0.03%，2年期主力合约涨0.02%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数下跌，截至发稿，化工品跌幅居前，纯碱跌2.79%；非金属建材全部下跌，玻璃跌2.39%；农副产品全部下跌，苹果跌2.37%；黑色系全部下跌，焦煤跌2.31%；基本金属多数下跌，氧化铝跌2.14%；新能源材料多数下跌，工业硅跌1.76%；航运期货全部下跌，集运指数(欧线)跌1.35%；贵金属涨幅居前，铂涨4.83%；油脂油料多数上涨，豆一涨0.91%；能源品涨跌参半，燃油涨0.89%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;14:16&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;港股快速拉升，恒生指数涨幅扩大至1%，恒生科技指数涨约2.5%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;地产板块快速拉升，我爱我家涨停，万科A涨7%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;港股内房股午后拉升，融创中国涨超7％，万科企业、雅居乐集团、世茂集团等个股跟涨。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;多只地产ETF直线拉升涨超3％，地产ETF华宝、房地产ETF银华、房地产ETF华夏涨超3％。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;13:49&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;沪指、深成指午后均跌超1%，创业板指跌超3%，全市场超4200股下跌。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -251,41 +304,7 @@ AI叙事分裂：卖铲人涨，掏钱的跌
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:26&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;上证指数低开0.35%，创业板指跌1.28%。AI硬件侧普跌，光芯片、覆铜板指数跌幅居前；黄金、消费板块逆市上涨。美股今日迈入“23小时交易”时代，与A股将重合3.5小时。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街在睡觉，亚洲散户在狂欢，美股变“不夜城赌场”？</title><link>https://wallstreetcn.com/articles/3787482</link><guid>4fef1730ccf14667c05d3ff23bfc128ebab70df4cb8a2c9ec231675a155dcdd9</guid><pubDate>Mon, 07 Dec 2026 06:11:25 GMT</pubDate><description>&lt;p&gt;美股市场正式迈入“全天候”时代，五大交易所启动每周五天、每天23小时的交易机制。然而，在华尔街主流机构普遍缺席的背景下，夜盘时段正演变为由亚洲散户、高频交易公司和少数做市商主导的流动性洼地。&lt;/p&gt;
-&lt;p&gt;美国东部时间本周日晚9点起，纳斯达克及纽交所Arca等平台开始执行新交易时间表。此前夜盘交易量已呈现激增态势，但在新机制下&lt;strong&gt;，主要流动性极度集中于英伟达等约15只巨头股票以及大量仙股，买卖价差较常规时段激增近10倍。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;最具争议的动态在于，美国证券交易委员会（SEC）在夜盘启动前临时豁免了做空交易的“融券定位（locate）”要求。这一为期一年的豁免引发了市场对无保护裸做空风险的担忧，高盛等主经纪商已紧急向对冲基金客户发出合规警告，提示潜在的强制平仓风险依然存在。&lt;/p&gt;
-&lt;p&gt;随着交易时间的急剧延长，美股市场的定价逻辑和价格发现机制正面临重构。突发新闻将直接在夜间反映于股价中，重塑传统的开盘跳空规律；同时，缺乏机构资金压舱的夜盘，正因流动性稀薄而面临剧烈波动的系统性挑战。&lt;/p&gt;
-
-机构缺席与流动性隐忧
-
-&lt;p&gt;尽管交易所大幅延长了交易时间，但掌握市场主要资金的华尔街机构已明确表示不会积极参与。&lt;/p&gt;
-&lt;p&gt;根据彭博行业研究（Bloomberg Intelligence）的调查，&lt;strong&gt;超过四分之三的美国买方交易员反对全天候市场，理由是流动性差、人员配备困难以及波动性问题。&lt;/strong&gt;法国巴黎银行现金股票交易全球主管 Ryan O&amp;#x27;Sullivan 在SEC的圆桌会议上直言，没有交易员愿意独自在纽约漆黑的办公室里熬夜工作。&lt;/p&gt;
-&lt;p&gt;机构缺席的直接后果是夜盘流动性极度匮乏。&lt;/p&gt;
-&lt;p&gt;在常规交易时段，机构交易量约占30%，但在夜盘，这一比例萎缩至个位数。贝莱德（BlackRock）对旗下活跃ETF的研究显示，&lt;strong&gt;夜盘的买卖价差平均扩大了近10倍。以亚洲散户最青睐的半导体ETF（SOXX）为例，其价差从约2个基点飙升至22个基点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;贝莱德电子交易研究主管 Hubert De Jesus 指出，当夜盘流动性仅集中在15只股票时，指数基金根本无法进行包含200只股票的常规调仓。这意味着在情况发生根本改变之前，&lt;strong&gt;真正的机构资金只会像对待凌晨3点的期货市场一样，仅在发生突发事件时才会使用夜盘，而这仅仅是将现有的流动性摊薄了。&lt;/strong&gt;&lt;/p&gt;
-
-亚洲资金涌入与仙股博弈
-
-&lt;p&gt;在华尔街入睡之际，跨越12个时区的亚洲市场却展现出极高的热情。&lt;/p&gt;
-&lt;p&gt;盈透证券（Interactive Brokers）的 Steve Sosnick 对彭博表示，新时段向数十亿亚洲人开放了美股市场，且正值他们的工作时间。日本SBI证券已将美股保证金交易佣金降至零，Saxo、Tiger Brokers 等券商也在积极扩充后勤或升级订单路由以备战夜盘。&lt;/p&gt;
-&lt;p&gt;目前的夜盘市场呈现出高度投机的特征。&lt;/p&gt;
-&lt;p&gt;根据SEC第二季度的数据，夜盘52%的交易量集中在价格低于1美元的仙股上，而白天这一比例仅为11%。据彭博策略师 Sebastian Boyd 观察，亚洲散户对杠杆的偏好已经导致大型AI概念股在今年出现更剧烈的波动，夜盘的开放可能会鼓励更多针对杠杆单只股票基金的押注。&lt;/p&gt;
-&lt;p&gt;在这个时段，市场的参与主体已经演变为手握免佣金杠杆的亚洲散户、美国的自营交易公司和做市商，而通常负责充当价格裁判的美国机构投资者则全线缺席。&lt;/p&gt;
-
-监管豁免触发做空风险警告
-
-&lt;p&gt;为了适应夜盘运转，SEC在11月23日批准了一项临时豁免，允许经纪交易商在美东时间常规交易时段之外执行做空交易时，无需提前定位融券（locate）。该豁免有效期至2027年11月。SEC交易与市场部主任 Jamie Selway 表示，这主要是为了缓解夜盘初期的运营阵痛。&lt;/p&gt;
-&lt;p&gt;然而，这一放宽引发了业界的警惕。Themis Trading 的 Joe Saluzzi 对彭博表示，此举是鲁莽的，将市场置于风险之中。他指出，在2021年定位规则生效的情况下，GameStop 仍曾出现单日超百万股未能交收的情况。&lt;/p&gt;
-&lt;p&gt;作为主经纪商，高盛在其发给客户的内部备忘录中给出了明确的警告。高盛提示客户，虽然可以利用豁免跳过融券定位，但这并不能保护做空者免受规则第204条的强制平仓影响。此外，高盛强调，&lt;strong&gt;无论股票在凌晨2点如何波动，账户的保证金仍将按照下午4点的收盘价计算，这为利用杠杆进行夜盘交易的投资者带来了巨大的潜在风险。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-
-定价逻辑重塑与全天候趋势
-
-&lt;p&gt;夜盘的全面铺开正在改变美股的交易生态，但市场策略师对其最终影响存在分歧。&lt;/p&gt;
-&lt;p&gt;彭博策略师 Sebastian Boyd 认为，夜盘将使突发新闻在发生时即刻被定价，从而缩小美国市场开盘时的跳空缺口，并降低首发几分钟的波动性。这也意味着量化基金长期以来依赖的“隔夜漂移”（即利用下午4点至次日早晨9点半之间的价差获利）策略将面临失效。&lt;/p&gt;
-&lt;p&gt;另一位彭博策略师 Brendan Fagan 则指出，延长交易时间提高了可访问性，但并未改变交易的经济学本质。他以全天候交易的外汇市场为例：&lt;strong&gt;外汇市场虽24小时运转，但流动性依然仅集中在伦敦和纽约时段。基准定价、收盘拍卖和指数调整仍发生在下午4点，因此机构资金依然会固守常规时段。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;尽管如此，向24/7全天候市场演进的步伐已不可阻挡。纽交所和纳斯达克正在布局可全天候交易的代币化股票，Robinhood 计划推出周末交易，而 Liquid 平台已于近期推出了支持盘后和周末交易的期权产品。正如 Liquid 创始人 Franklyn Wang 接受华尔街日报采访时所说，世界并不会在下午4点停止运转。但对投资者而言，真正的考验将发生在某个深夜——当突发黑天鹅事件降临，而纽约的风控经理们都在熟睡时，这个由少数股票和宽松规则构成的夜盘，将不得不独自承担起全球核心资产的价格发现重任。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 今天，美股开始“23小时交易”</title><link>https://wallstreetcn.com/articles/3787459</link><guid>c9275c761b09a8ed62f1576061a9e1b8ad7bc57117250dc95b085e6fbf4a6686</guid><pubDate>Mon, 07 Dec 2026 00:05:40 GMT</pubDate><description>&lt;p&gt;美国东部时间12月6日晚9时（&lt;strong&gt;北京时间12月7日上午10时&lt;/strong&gt;）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 今天，美股开始“23小时交易”</title><link>https://wallstreetcn.com/articles/3787459</link><guid>c9275c761b09a8ed62f1576061a9e1b8ad7bc57117250dc95b085e6fbf4a6686</guid><pubDate>Mon, 07 Dec 2026 00:05:40 GMT</pubDate><description>&lt;p&gt;美国东部时间12月6日晚9时（&lt;strong&gt;北京时间12月7日上午10时&lt;/strong&gt;）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。&lt;/p&gt;
 &lt;p&gt;按北京时间计算，美股新的交易时段从本周一上午10点开始，一直持续到周六上午9点，其间每天上午9点至10点休市一小时。而A股常规交易时间为北京时间09:30–11:30和13:00–15:00（共 4 小时）。&lt;strong&gt;每天两个市场的重叠时间合计3.5小时，均落在美股隔夜交易时段。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一安排已获美国证券交易委员会（SEC）今年批准。纽交所首席产品官Kevin Tyrrell表示，交易所已设置隔夜时段的涨跌幅限制与熔断机制，但触发阈值宽于常规时段。传统的美股市场常规时段保持不变，开市与收市钟照常敲响。&lt;/p&gt;
@@ -333,7 +352,41 @@ RL占预训练20%，RSI尚属初步
 &lt;p&gt;M4将强化学习算力扩大至预训练算力的20%，并训练28个领域专属专家模型后整合进主模型。大摩认为，这一RL规模化路径是M4能力提升的重要支撑。&lt;/p&gt;
 &lt;p&gt;在研发侧，AI辅助的模型迭代约占研发算力的15%。报告将此描述为向递归自我改进迈出的“初步进展”，并未认定该能力已经成熟。&lt;/p&gt;
 &lt;p&gt;大摩对MiniMax采用现金流折现法估值，关键假设为18%的加权平均资本成本与3%的永续增长率，&lt;strong&gt;300港元目标价对应2027年预测市销率8倍&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;财务预测方面，该行预计公司2026年收入5亿美元，2027年增至14.97亿美元，2028年达37.27亿美元；EBITDA在2026至2028年分别为-7.75亿、-12.21亿和-11.78亿美元。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限</title><link>https://wallstreetcn.com/articles/3787472</link><guid>d86513373b39fc9cde5b68ef0252be31a818db1e475de4e4103ae74f74d924f7</guid><pubDate>Mon, 07 Dec 2026 04:34:10 GMT</pubDate><description>&lt;p&gt;OpenAI首席执行官Sam Altman在a16z播客中表示，人类正处在“奇点前夜”，而最反常的体验不是技术本身，是时间感的崩塌——他已经无法对2029年做出有把握的预测。他同时透露，OpenAI正在与其他实验室讨论为AI相对人类的智能设定共同上限，并已发布以“困惑度”为门槛的提案。&lt;/p&gt;
+&lt;p&gt;财务预测方面，该行预计公司2026年收入5亿美元，2027年增至14.97亿美元，2028年达37.27亿美元；EBITDA在2026至2028年分别为-7.75亿、-12.21亿和-11.78亿美元。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街在睡觉，亚洲散户在狂欢，美股变“不夜城赌场”？</title><link>https://wallstreetcn.com/articles/3787482</link><guid>4fef1730ccf14667c05d3ff23bfc128ebab70df4cb8a2c9ec231675a155dcdd9</guid><pubDate>Mon, 07 Dec 2026 06:11:25 GMT</pubDate><description>&lt;p&gt;美股市场正式迈入“全天候”时代，五大交易所启动每周五天、每天23小时的交易机制。然而，在华尔街主流机构普遍缺席的背景下，夜盘时段正演变为由亚洲散户、高频交易公司和少数做市商主导的流动性洼地。&lt;/p&gt;
+&lt;p&gt;美国东部时间本周日晚9点起，纳斯达克及纽交所Arca等平台开始执行新交易时间表。此前夜盘交易量已呈现激增态势，但在新机制下&lt;strong&gt;，主要流动性极度集中于英伟达等约15只巨头股票以及大量仙股，买卖价差较常规时段激增近10倍。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;最具争议的动态在于，美国证券交易委员会（SEC）在夜盘启动前临时豁免了做空交易的“融券定位（locate）”要求。这一为期一年的豁免引发了市场对无保护裸做空风险的担忧，高盛等主经纪商已紧急向对冲基金客户发出合规警告，提示潜在的强制平仓风险依然存在。&lt;/p&gt;
+&lt;p&gt;随着交易时间的急剧延长，美股市场的定价逻辑和价格发现机制正面临重构。突发新闻将直接在夜间反映于股价中，重塑传统的开盘跳空规律；同时，缺乏机构资金压舱的夜盘，正因流动性稀薄而面临剧烈波动的系统性挑战。&lt;/p&gt;
+
+机构缺席与流动性隐忧
+
+&lt;p&gt;尽管交易所大幅延长了交易时间，但掌握市场主要资金的华尔街机构已明确表示不会积极参与。&lt;/p&gt;
+&lt;p&gt;根据彭博行业研究（Bloomberg Intelligence）的调查，&lt;strong&gt;超过四分之三的美国买方交易员反对全天候市场，理由是流动性差、人员配备困难以及波动性问题。&lt;/strong&gt;法国巴黎银行现金股票交易全球主管 Ryan O&amp;#x27;Sullivan 在SEC的圆桌会议上直言，没有交易员愿意独自在纽约漆黑的办公室里熬夜工作。&lt;/p&gt;
+&lt;p&gt;机构缺席的直接后果是夜盘流动性极度匮乏。&lt;/p&gt;
+&lt;p&gt;在常规交易时段，机构交易量约占30%，但在夜盘，这一比例萎缩至个位数。贝莱德（BlackRock）对旗下活跃ETF的研究显示，&lt;strong&gt;夜盘的买卖价差平均扩大了近10倍。以亚洲散户最青睐的半导体ETF（SOXX）为例，其价差从约2个基点飙升至22个基点。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;贝莱德电子交易研究主管 Hubert De Jesus 指出，当夜盘流动性仅集中在15只股票时，指数基金根本无法进行包含200只股票的常规调仓。这意味着在情况发生根本改变之前，&lt;strong&gt;真正的机构资金只会像对待凌晨3点的期货市场一样，仅在发生突发事件时才会使用夜盘，而这仅仅是将现有的流动性摊薄了。&lt;/strong&gt;&lt;/p&gt;
+
+亚洲资金涌入与仙股博弈
+
+&lt;p&gt;在华尔街入睡之际，跨越12个时区的亚洲市场却展现出极高的热情。&lt;/p&gt;
+&lt;p&gt;盈透证券（Interactive Brokers）的 Steve Sosnick 对彭博表示，新时段向数十亿亚洲人开放了美股市场，且正值他们的工作时间。日本SBI证券已将美股保证金交易佣金降至零，Saxo、Tiger Brokers 等券商也在积极扩充后勤或升级订单路由以备战夜盘。&lt;/p&gt;
+&lt;p&gt;目前的夜盘市场呈现出高度投机的特征。&lt;/p&gt;
+&lt;p&gt;根据SEC第二季度的数据，夜盘52%的交易量集中在价格低于1美元的仙股上，而白天这一比例仅为11%。据彭博策略师 Sebastian Boyd 观察，亚洲散户对杠杆的偏好已经导致大型AI概念股在今年出现更剧烈的波动，夜盘的开放可能会鼓励更多针对杠杆单只股票基金的押注。&lt;/p&gt;
+&lt;p&gt;在这个时段，市场的参与主体已经演变为手握免佣金杠杆的亚洲散户、美国的自营交易公司和做市商，而通常负责充当价格裁判的美国机构投资者则全线缺席。&lt;/p&gt;
+
+监管豁免触发做空风险警告
+
+&lt;p&gt;为了适应夜盘运转，SEC在11月23日批准了一项临时豁免，允许经纪交易商在美东时间常规交易时段之外执行做空交易时，无需提前定位融券（locate）。该豁免有效期至2027年11月。SEC交易与市场部主任 Jamie Selway 表示，这主要是为了缓解夜盘初期的运营阵痛。&lt;/p&gt;
+&lt;p&gt;然而，这一放宽引发了业界的警惕。Themis Trading 的 Joe Saluzzi 对彭博表示，此举是鲁莽的，将市场置于风险之中。他指出，在2021年定位规则生效的情况下，GameStop 仍曾出现单日超百万股未能交收的情况。&lt;/p&gt;
+&lt;p&gt;作为主经纪商，高盛在其发给客户的内部备忘录中给出了明确的警告。高盛提示客户，虽然可以利用豁免跳过融券定位，但这并不能保护做空者免受规则第204条的强制平仓影响。此外，高盛强调，&lt;strong&gt;无论股票在凌晨2点如何波动，账户的保证金仍将按照下午4点的收盘价计算，这为利用杠杆进行夜盘交易的投资者带来了巨大的潜在风险。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+
+定价逻辑重塑与全天候趋势
+
+&lt;p&gt;夜盘的全面铺开正在改变美股的交易生态，但市场策略师对其最终影响存在分歧。&lt;/p&gt;
+&lt;p&gt;彭博策略师 Sebastian Boyd 认为，夜盘将使突发新闻在发生时即刻被定价，从而缩小美国市场开盘时的跳空缺口，并降低首发几分钟的波动性。这也意味着量化基金长期以来依赖的“隔夜漂移”（即利用下午4点至次日早晨9点半之间的价差获利）策略将面临失效。&lt;/p&gt;
+&lt;p&gt;另一位彭博策略师 Brendan Fagan 则指出，延长交易时间提高了可访问性，但并未改变交易的经济学本质。他以全天候交易的外汇市场为例：&lt;strong&gt;外汇市场虽24小时运转，但流动性依然仅集中在伦敦和纽约时段。基准定价、收盘拍卖和指数调整仍发生在下午4点，因此机构资金依然会固守常规时段。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;尽管如此，向24/7全天候市场演进的步伐已不可阻挡。纽交所和纳斯达克正在布局可全天候交易的代币化股票，Robinhood 计划推出周末交易，而 Liquid 平台已于近期推出了支持盘后和周末交易的期权产品。正如 Liquid 创始人 Franklyn Wang 接受华尔街日报采访时所说，世界并不会在下午4点停止运转。但对投资者而言，真正的考验将发生在某个深夜——当突发黑天鹅事件降临，而纽约的风控经理们都在熟睡时，这个由少数股票和宽松规则构成的夜盘，将不得不独自承担起全球核心资产的价格发现重任。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限</title><link>https://wallstreetcn.com/articles/3787472</link><guid>d86513373b39fc9cde5b68ef0252be31a818db1e475de4e4103ae74f74d924f7</guid><pubDate>Mon, 07 Dec 2026 04:34:10 GMT</pubDate><description>&lt;p&gt;OpenAI首席执行官Sam Altman在a16z播客中表示，人类正处在“奇点前夜”，而最反常的体验不是技术本身，是时间感的崩塌——他已经无法对2029年做出有把握的预测。他同时透露，OpenAI正在与其他实验室讨论为AI相对人类的智能设定共同上限，并已发布以“困惑度”为门槛的提案。&lt;/p&gt;
 &lt;p&gt;Altman在节目中称，&lt;strong&gt;数学模型的快速进步改变了他对密码学的判断。他预计全球会有大量模型在数学上变得极强，而这些模型将发现现有加密体系的严重漏洞。&lt;/strong&gt;OpenAI已联合另外七家公司呼吁加快向后量子加密迁移。&lt;/p&gt;
 &lt;p&gt;Altman提到，华尔街在按“回报递减”定价，旧金山在讨论“递归自我改进前夜”，两种判断的分歧极端到难以用传统方式给资产定价。他还表示，AI对经济是强通缩力量，社会会变得更富，但GDP可能下降。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -402,59 +455,4 @@ RL占预训练20%，RSI尚属初步
 &lt;p&gt;他批评了行业的推销方式：“AI行业一个根本性的推销话术一直是，我们用物质财富换你的自由、能动性和书写未来的能力。美国人整体上已经相当富有，但他们真的很爱自由和自主决定未来的能力。当AI公司暗示你可以做一只快乐的宠物，那对大多数美国人来说听起来很糟糕。这不只是信息传达问题，这是一个糟糕的方向。”&lt;/p&gt;
 &lt;p&gt;节目最后，Altman提到一位亲近的人给他的建议：“你进展顺利。我观察过很多在AI公司工作的人，你需要成功的那件事，就是不要发疯。而大多数做AI的人似乎都发疯了。所以，就别做那一件事。”他说当时笑了，但看得越多，越觉得这条建议比看起来更重要。&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型</title><link>https://wallstreetcn.com/articles/3787470</link><guid>e8604fd50e7eba123317b5c3f70634937ee6bd28dd98ae24f52523de86b2dddf</guid><pubDate>Mon, 07 Dec 2026 02:42:52 GMT</pubDate><description>&lt;p&gt;MiniMax举办2026伙伴日，创始人闫俊杰正面复盘M3失利，并详述M4技术路径与下一步计划。&lt;/p&gt;
-&lt;p&gt;MiniMax创始人闫俊杰周日在上海西岸举办的2026伙伴日上发表主旨演讲，题为“Dare to Dream, Build in the Open”。他坦承旗下上一代语言模型M3“做得不好”，并披露M4的研发过程。&lt;/p&gt;
-&lt;p&gt;他表示，M4目前“在我们内部认为可能只做到了50分”，但认定这是国内当前最好的语言模型。在&lt;strong&gt;国产算力上的推理吞吐“几乎是超过了所有国内其他量级的模型在最先进芯片上推理的速度，基本上是2-3倍的关系”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他说道：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;过去一年在 IO 看来跌宕起伏，&lt;strong&gt;现在整个公司在一起优化“把智能推向更前沿”这个唯一目标。H3 和 M4 的推出是我们的一大步，但只能算是行业里的一小步。&lt;/strong&gt;希望接下来，我们的模型能做到越来越智能，让我们的一大步也能变成整个行业的一大步。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;在网络安全方面，MiniMax安全负责人Atum分享称，MiniMax已组建高度专业的安全团队，成员均来自一线安全、攻防与漏洞研究岗位。其判断“密码学是整个赛博世界的底座”，一旦失守将带来海啸级影响。在成果层面，MiniMax此前已对外公布发现多项密码算法问题，部分可实现端到端破解，且涉事算法均经过严格的人类同行评审。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;与此同时，Atum正式预告MiniMax将发布一款专门面向网络安全方向的大模型，称其有望成为中国最前沿、安全能力最强、参数规模最大的网络安全模型，目标是帮助企业实现主动防御落地。&lt;/strong&gt;&lt;/p&gt;
-M3为何失败：整个公司只有一个部门在做语言模型
-&lt;p&gt;闫俊杰在演讲中直接给出了M3失利的原因。他说：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;我们首先是一个大模型公司，之前做M3的时候，公司里面只有一个部门在做语言模型。&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;意识到这个问题后，MiniMax在过去五个月将公司整体目标收拢到语言模型这一条主线，同步重构了组织、技术和基础设施。&lt;/p&gt;
-&lt;p&gt;他借用硅谷流行的“Founder Mode”来描述这次转变，但给出了自己的解释：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;真正的Founder Mode其实是整个公司一起优化单一的目标，是怎么样能够鼓励整个公司来追求同一件事。&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这件事，在他看来就是“把智能推向更前沿”。&lt;/p&gt;
-&lt;strong&gt;M4：一年前开始设计，两个月前才做完预训练&lt;/strong&gt;
-&lt;p&gt;M4的设计从一年前启动。闫俊杰称，当时全球最好的模型是Opus 4.6，生物制药、机器人操作这类高价值问题开始变得可解，MiniMax由此判断模型规模必须足够大。&lt;/p&gt;
-&lt;p&gt;算力、架构、强化学习系统和高质量数据当时都不具备，公司花了一年时间补齐。过去一年，MiniMax构建了约80%的基建，包括集群、沙盒系统和存储系统。&lt;/p&gt;
-&lt;p&gt;M4的预训练在两个月前基本完成，发布时间推后，是因为这两个月一直在做强化学习。闫俊杰称，这是“有可能是国内最大量级的强化学习的系统”，期间在2.7T的基础模型上训练了二十几个专家模型，再通过一套机制整合。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;目前强化学习只占整体算力的20%。闫俊杰称“发现它远远没有到头”，下一版计划把这一比例推到50%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-国产算力跑出2-3倍吞吐优势
-&lt;p&gt;在异构算力方面，闫俊杰给出了一组对比数据：&lt;strong&gt;M4虽有2.7T规模，但在国产算力上的推理吞吐“几乎是超过了所有国内其他量级的模型在最先进芯片上推理的速度，基本上是2-3倍的关系”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他的推算是：M4在国产芯片上已有2-3倍领先，若换用更先进的芯片，还可再有约3倍提升，两者叠加约为9倍，意味着强化学习的速度可以快9倍。他认为，这使得MiniMax在强化学习规模化方面受算力类型制约的程度大幅降低。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-绕开HBM瓶颈：把KV计算搬进SSD
-&lt;p&gt;MiniMax的技术路径围绕一个约束展开：HBM容量不足。闫俊杰称，模型越大、Agent任务越长，对HBM的需求越高，而HBM容量成为算力利用率的唯一瓶颈，整套系统设计的目标就是尽可能少依赖HBM。&lt;/p&gt;
-&lt;p&gt;公司为此自研了稀疏注意力机制MSA2，目前已更新两个版本。闫俊杰举例称，长程Agent任务中真正需要计算的数据约为千分之二，对应500倍的效率提升。&lt;/p&gt;
-&lt;p&gt;即便如此，千分之二的KV对超大模型仍占用过多HBM。MiniMax进一步把KV计算放到SSD上。闫俊杰称这“应该是全世界第一次做这件事”，此前SSD只用于存储已算好的KV Cache。配套的MFlashKV系统会提前两层预判需要读取的数据，在当前层计算时从SSD搬运后续数据，以缓解带宽压力。&lt;/p&gt;
-&lt;p&gt;“这个事情使得我们非常昂贵的HBM，转移到超级便宜的SSD，并且SSD的容量可以无限大。理论上我们几乎可以通过这种方式训练一个无限大的语言模型。”闫俊杰称。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;强化学习系统：吞吐提升5倍&lt;/strong&gt;
-&lt;p&gt;过去两个月，MiniMax用万卡级算力同时训练三四十个模型或实验，每个模型2.7T，实时读写达到几十T量级。&lt;/p&gt;
-&lt;p&gt;闫俊杰称，强化学习过程约70%是推理。团队最初想直接复用线上推理系统，后来发现线上流量不可预测，而强化学习的数据和轮次完全可控，相当于拥有全局视角。仅这一项调整，吞吐提高约50%。&lt;/p&gt;
-&lt;p&gt;针对长程任务拖慢整体进度的问题，团队用MegaKernel在推理框架间做调度，让快任务跑慢框架、慢任务跑快框架，并支持Prefill与Decoding任意切换，效率再提升20%。两项叠加，强化学习系统吞吐相比两个月前提升5倍。&lt;/p&gt;
-&lt;p&gt;异构算力是下一步扩张的前提。闫俊杰称，不同专家模型可以跑在不同类型芯片上，只要芯片类型足够多，强化学习“几乎可以无限的来Scaling”。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;H3：两个月下载2亿次，DiT是语言模型的可视化工具&lt;/strong&gt;
-&lt;p&gt;H3是过去四个月全球下载量最大的开源模型。闫俊杰称，过去两个月H3被下载2亿次，平均每秒26次，衍生出接近两千个模型，超过100个高校和实验室以其为基础做研究。&lt;/p&gt;
-&lt;p&gt;他把DiT定位为语言模型的Realizer（实现器）。语言模型像一个蕴含世界知识的宇宙，人类目前只能通过文字做一维交互；DiT是进入这个宇宙的可视化、可交互工具。&lt;/p&gt;
-&lt;p&gt;由此推出两个判断：生成能力会随理解能力提升而增强；生成将变得实时可交互，闫俊杰称“可能在几个月之后就会发生”。&lt;/p&gt;
-&lt;strong&gt;组织与基建：专业人士参与迭代模型&lt;/strong&gt;
-&lt;p&gt;闫俊杰称，仅招专业人士不足以让模型变好。MiniMax调整了组织形式，让专业人士从只迭代数据，转为参与迭代模型，芯片、安全领域的进展都依赖这套机制。&lt;/p&gt;
-&lt;p&gt;针对用户反馈M4“效果很好，但是价格偏高”，MiniMax在Harness上做了ToolSearch索引、Prefix-Cache和PTC模式等优化，以降低前沿模型的推理成本。闫俊杰称该Harness很快会开源。&lt;/p&gt;
-&lt;p&gt;基建方面，闫俊杰称AI所需的基础设施与公有云不完全一样。强化学习约30%的时间跑在CPU上，沙盒速度直接决定训练效率；集群需要支持异构，同一模型的不同部分可跑在不同芯片上；存储要支撑多任务并行下的权重快速切换。&lt;/p&gt;
-&lt;p&gt;“极致效率不光是为了省钱，也是能够持续来推动智能前沿的前提条件。”闫俊杰称。&lt;/p&gt;
-&lt;p&gt;他在结尾表示：“H3和M4的推出是我们的一大步，但只能算整个行业的一小步。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 2027见闻历，财经人的桌面必备“神历”</title><link>https://wallstreetcn.com/articles/3782813</link><guid>06afadf1ec4cc80eba738e1667ed8355bea53f028238d323d1c32caaea3c9013</guid><pubDate>Mon, 07 Dec 2026 06:15:28 GMT</pubDate><description>&lt;p&gt; &lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000400"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000400"&gt;&lt;/a&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000400"&gt;&lt;br&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
