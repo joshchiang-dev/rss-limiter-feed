@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 09 Dec 2026 12:59:12 GMT</lastBuildDate><item><title>[华尔街见闻] SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成</title><link>https://wallstreetcn.com/articles/3787681</link><guid>bda1abdb0e8110f66ee0a4cfd1fa26218d01d465f951fff1a2874edd7ae5ffa4</guid><pubDate>Wed, 09 Dec 2026 08:01:59 GMT</pubDate><description>&lt;p&gt;知名研究机构SemiAnalysis日前大幅下调2028年全球（除中国外）AI算力需求预测，预计新增部署量将锐减12.5GW，加速器相关的资本支出较2027年将下降19%。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 09 Dec 2026 13:29:12 GMT</lastBuildDate><item><title>[华尔街见闻] SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成</title><link>https://wallstreetcn.com/articles/3787681</link><guid>bda1abdb0e8110f66ee0a4cfd1fa26218d01d465f951fff1a2874edd7ae5ffa4</guid><pubDate>Wed, 09 Dec 2026 08:01:59 GMT</pubDate><description>&lt;p&gt;知名研究机构SemiAnalysis日前大幅下调2028年全球（除中国外）AI算力需求预测，预计新增部署量将锐减12.5GW，加速器相关的资本支出较2027年将下降19%。&lt;/p&gt;
 &lt;p&gt;此次需求下修的核心冲击来自OpenAI和Meta。据SemiAnalysis报告，由于财务状况迅速恶化，OpenAI面临的算力需求削减量高达6GW，占据总下调规模的近一半；同时，业内传言显示，Meta正计划将其2028年资本开支大幅削减约40%，带动算力需求预期减少2GW。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;这一预期的急转直下主要源于AI行业收入增速的持续放缓。尽管AI代币（Token）的使用量仍在大幅增长，但由于定价通缩加剧以及编程市场趋于饱和，行业新增强劲收入的势头正在衰退，这一趋势直接动摇了市场对AI基础设施支出持续高增长的底层逻辑。&lt;/strong&gt;&lt;/p&gt;
@@ -254,7 +254,71 @@ AI板块信心全面动摇
 &lt;p&gt;历史上，会计机构因担忧管理层可靠性而拒绝为公司账目签字的先例确实存在。&lt;/p&gt;
 &lt;p&gt;据曾在美国国际集团（AIG）董事会任职的前美国国防部长、参议员William Cohen后来的证词，2005年，普华永道告知AIG董事会，只要Hank Greenberg担任CEO，就不会为该保险公司的业绩出具认证。董事会随后要求Greenberg退休。三年后，AIG需要政府救助。&lt;/p&gt;
 &lt;p&gt;更近的例子是，安永于2024年10月辞去超微电脑审计机构一职，称无法再依赖管理层或董事会审计委员会所作的陈述。&lt;/p&gt;
-&lt;p&gt;两家公司的命运如今交织在一起。英伟达在周五的申报文件中表示，其董事会正在调查一名前高级高管与一名曾在超微电脑任职高管之间的关系，而超微电脑是英伟达的重要客户。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 亚马逊Trainium3是英伟达GB300“平替”？</title><link>https://wallstreetcn.com/articles/3787699</link><guid>991833c917be6a82cdf0c47a49a1053464f9757dc4e0447aa363731b0852c4c5</guid><pubDate>Wed, 09 Dec 2026 10:01:59 GMT</pubDate><description>&lt;p&gt;亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。&lt;/p&gt;
+&lt;p&gt;两家公司的命运如今交织在一起。英伟达在周五的申报文件中表示，其董事会正在调查一名前高级高管与一名曾在超微电脑任职高管之间的关系，而超微电脑是英伟达的重要客户。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌最新研究：破解比特币私钥需13台量子计算机协调，最早也要2030年</title><link>https://wallstreetcn.com/articles/3787713</link><guid>28e3ac8aaf6a35c757bb38aefcf784810216b3ca42c27aec15400a3546498410</guid><pubDate>Wed, 09 Dec 2026 13:24:34 GMT</pubDate><description>&lt;p&gt;量子计算机对加密货币的威胁，正在从遥远的理论风险向更具体的攻击场景推进。&lt;/p&gt;
+&lt;p&gt;当地时间8日，谷歌量子人工智能团队发布最新研究论文，提出一种利用多台量子计算机协同运行肖尔算法（Shor&amp;#x27;s algorithm）的新方法。&lt;strong&gt;研究估算，未来一套采用超导量子比特的高速量子计算系统，只需13台通过量子网络连接的计算机，便有望在约21秒内恢复比特币所使用的椭圆曲线密码私钥。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一速度意味着，量子攻击者理论上可以在比特币交易被打包进区块之前，抢先恢复交易者的私钥。论文估算，在这一计算速度下，针对比特币待确认交易的攻击成功概率将从此前研究中的约61.4%提高至96.6%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;然而，目前并不存在这样的设备；专家预计此类技术最早也要到2030年之后才可能实现，且量子网络技术本身也尚未解决。因此，比特币目前并不面临迫在眉睫的风险。&lt;/strong&gt;&lt;/p&gt;
+13台量子计算机协同，将破解时间压缩至21秒
+&lt;p&gt;这项研究题为《Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies》（在多数加密货币区块时间内攻击椭圆曲线密码学），由谷歌量子人工智能团队的Tanuj Khattar、Adam Zalcman、Ryan Babbush、Craig Gidney，以及瑞典皇家理工学院的Martin Ekerå共同完成，论文于12月8日上传至arXiv。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;研究的核心突破，并不是重新发明量子破解算法，而是改进了肖尔算法的执行方式。&lt;/p&gt;
+&lt;p&gt;比特币使用的secp256k1椭圆曲线密码体系，依赖椭圆曲线离散对数问题的计算难度来保护私钥。简单来说，用户可以利用私钥生成对应的公钥，但在传统计算机上，想要从公钥反推出私钥，在计算上几乎不可行。&lt;/p&gt;
+&lt;p&gt;而肖尔算法能够利用量子计算机解决这一类数学问题，从理论上破解椭圆曲线密码体系。&lt;/p&gt;
+&lt;p&gt;此前的研究已经逐步降低了执行这一算法所需的量子计算资源，但&lt;strong&gt;实际攻击仍面临一个关键障碍：计算耗时。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;谷歌团队此次提出的解决方案，是将肖尔算法拆分为两个阶段：预备阶段（pre-key phase）和目标计算阶段（post-key phase）。&lt;/p&gt;
+&lt;p&gt;在预备阶段，量子计算机可以提前完成与目标公钥无关的计算。等到目标公钥出现后，再执行针对该公钥的计算，从而恢复对应的私钥。&lt;/p&gt;
+&lt;p&gt;研究人员进一步设计了两种多机协同方案。&lt;/p&gt;
+&lt;p&gt;第一种方案只需要经典网络连接，通过多台量子计算机分别运行计算任务，再利用经典算法整合结果。&lt;strong&gt;对于比特币使用的secp256k1曲线，研究估算需要37台量子计算机。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;第二种方案则利用量子网络，在预备阶段通过量子纠缠技术分配计算任务，使多台机器能够协同完成计算。&lt;strong&gt;采用这一方案，所需机器数量可以降至13台。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;两种方案都能将获得目标公钥后的关键计算压缩至一次窗口化点加运算（Windowed Point Addition），耗时约21秒。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;论文还指出，完成预备阶段后，相关量子计算状态在保持相干性的前提下可以重复使用，针对不同目标私钥时，只需要再次执行目标计算阶段。这意味着，预备计算成本有望分摊至多个攻击目标。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+比特币待确认交易面临更直接的理论风险
+&lt;p&gt;21秒之所以重要，在于它已经接近比特币交易确认机制所提供的时间窗口。&lt;/p&gt;
+&lt;p&gt;比特币平均每10分钟产生一个新区块。用户发起交易后，交易会先进入待确认交易池（mempool），等待矿工将其打包上链。&lt;/p&gt;
+&lt;p&gt;在这一过程中，交易签名所涉及的公钥可能暴露给外部观察者。攻击者如果拥有足够强大的量子计算能力，就可以尝试利用公开的公钥恢复私钥，并在原交易得到确认之前发起另一笔交易。&lt;/p&gt;
+&lt;p&gt;这类攻击被称为“交易进行中攻击”（on-spend attack）。&lt;/p&gt;
+&lt;p&gt;此前研究认为，单台量子计算机完成相关计算所需时间较长，攻击者很难赶在比特币交易确认之前完成私钥恢复。&lt;/p&gt;
+&lt;p&gt;而谷歌团队的新方案将这一阶段压缩至约21秒，显著改变了攻击的时间条件。&lt;/p&gt;
+&lt;p&gt;论文根据不同加密货币的平均区块时间，对攻击成功概率进行了估算。在高速超导量子计算架构的假设下：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;比特币：攻击成功概率从61.4%提高至96.6%；&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;比特币现金：从61.4%提高至96.6%；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;莱特币：从14.2%提高至87.0%；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Zcash：从2.0%提高至75.7%；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;狗狗币：从0.8%提高至70.6%；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;以太坊：从0提高至9.8%。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;需要注意的是，这些数字是研究人员基于计算耗时、区块生成机制及历史交易确认数据建立的模型估算，并不意味着现实中已经存在能够实施这些攻击的量子计算机。&lt;/p&gt;
+&lt;p&gt;以太坊的情况也有所不同。其区块时间约为12秒，短于21秒，因此这类交易进行中攻击面临更大的时间限制。不过，论文指出，以太坊账户的公钥在首次发起交易后会被记录在链上，因此其长期暴露于量子攻击的风险并不会因为较短的区块时间而消失。&lt;/p&gt;
+真正的瓶颈仍是量子计算硬件
+&lt;p&gt;尽管研究给出了令人警惕的时间估算，但距离真正破解比特币私钥，仍然存在巨大的工程鸿沟。&lt;/p&gt;
+&lt;p&gt;首先，21秒的结果建立在高速量子计算架构之上。研究假设采用超导量子比特等快速时钟架构，其量子纠错周期约为1微秒，控制系统反应时间约为10微秒。&lt;/p&gt;
+&lt;p&gt;其次，论文估算，执行相关椭圆曲线离散对数计算，需要约1457个逻辑量子比特，并执行约140万次Toffoli门运算，才能完成一次关键的窗口化点加运算。&lt;/p&gt;
+&lt;p&gt;这里的逻辑量子比特并不等同于实际硬件中的物理量子比特。由于量子比特容易受到噪声干扰，实际系统还需要通过量子纠错，将多个物理量子比特组合成能够可靠执行运算的逻辑量子比特。因此，实际硬件所需的物理量子比特数量将远高于上述数字。&lt;/p&gt;
+&lt;p&gt;此外，13台机器的方案还需要提前建立量子纠缠连接，并完成相关预备计算。这些条件都对量子硬件的稳定性、纠错能力以及多机协同提出了极高要求。&lt;/p&gt;
+&lt;p&gt;换句话说，谷歌论文展示的是一种未来量子计算机可能具备的攻击能力，而不是现有设备已经能够实现的技术。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+量子安全迁移已成为加密货币长期课题
+&lt;p&gt;谷歌团队认为，这项研究的意义并不局限于比特币。&lt;/p&gt;
+&lt;p&gt;由于secp256k1等椭圆曲线密码体系被广泛应用于数字签名和身份验证，类似的攻击方法还可能影响以太坊、互联网安全通信协议TLS，以及部分物联网设备。&lt;/p&gt;
+&lt;p&gt;研究人员特别强调，&lt;strong&gt;单纯缩短交易确认时间、使用一次性账户，或者尽量减少公钥暴露时间，都不足以从根本上解决量子攻击风险。真正的长期解决方案，是向后量子密码学（Post-Quantum Cryptography）迁移，采用能够抵御量子计算攻击的新型密码体系。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;事实上，谷歌团队今年3月发布的另一项研究，已经将利用量子计算机攻击比特币secp256k1密码体系所需的资源估算降低至50万个物理量子比特以下。此次新论文则进一步聚焦攻击速度，通过多机协同，将关键计算时间压缩至21秒。&lt;/p&gt;
+&lt;p&gt;从资源需求到攻击速度，相关研究正在逐步勾勒量子计算对现有加密体系的潜在冲击。&lt;/p&gt;
+&lt;p&gt;当然，距离量子计算机真正具备这样的攻击能力，仍有很长的路要走。但对于比特币等依赖椭圆曲线密码体系的加密货币而言，量子威胁已经不再只是一个抽象的数学问题，而是需要提前纳入长期安全设计的现实课题。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 亚马逊Trainium3是英伟达GB300“平替”？</title><link>https://wallstreetcn.com/articles/3787699</link><guid>991833c917be6a82cdf0c47a49a1053464f9757dc4e0447aa363731b0852c4c5</guid><pubDate>Wed, 09 Dec 2026 10:01:59 GMT</pubDate><description>&lt;p&gt;亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。&lt;/p&gt;
 &lt;p&gt;据SemiAnalysis近日播客节目，&lt;strong&gt;亚马逊Trainium3被形容为“Amazon Basics GB300”。其中，Trainium3SR单封装集成4GB SRAM，约为英伟达Groq LP30的八倍；下一代Trainium4则宣称算力提升10倍，并支持最多1152颗芯片互联。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;不过，性能参数之外，亚马逊自研芯片的组织定位也在发生变化。Amazon Silicon正逐步脱离AWS独立运作，显示芯片业务在亚马逊整体战略中的地位进一步提升。这场竞争的关键，不仅是能否挑战英伟达的产品性能，也在于能否改变AI算力的成本结构和供应商议价格局。&lt;/p&gt;
 4GB SRAM与每秒4000个Token
@@ -332,7 +396,7 @@ Amazon Silicon不再只是AWS的配套业务
 &lt;p&gt;当然，我们必须保持冷静的科学审视：目前这颗天体在学术流程上仍属于“矮行星候选体”，要获得国际天文学联合会的正式确认与命名，还需要未来数年的持续追踪观测以进一步锁定轨道参数&lt;/p&gt;
 &lt;p&gt;同时，AI也远未到取代人类科学家的地步——在整个发现过程中，如果没有科布利施克对天体物理边界条件的准确设定、没有资深专家指点去调用斯巴鲁望远镜文件进行独立真验，AI的计算结果依然无法转化为公认的科学发现。&lt;/p&gt;
 &lt;p&gt;但毫无疑问，&lt;strong&gt;科学发现的算力杠杆已经被彻底撬动&lt;/strong&gt;。人工智能夺取了最具记忆力的代码工程试错与海量盲区穷举，而人类科学家则得以居幕后，专注于提出更多想象力的物理问题与最终的交叉验证。&lt;/p&gt;
-&lt;p&gt;本文来源：&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&amp;amp;mid=2247670106&amp;amp;idx=1&amp;amp;sn=826f609639d4ac111ad011303d4eea01&amp;amp;chksm=fa9200f7c94f58b95eb440577f282db0ef6bfc1335c055138e5112d21210482fab005cf80b6a&amp;amp;scene=0&amp;amp;xtrack=1#rd"&gt;AI前线&lt;/a&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从缓存下沉谈谈AI存储分层与周期定价</title><link>http://www.xueqiu.com/5332385101/420342374</link><guid>0bd637c9b9a60cee937264b5e275b8decfdaf719bd4e12e675581a32cb3dd93f</guid><pubDate>Wed, 09 Dec 2026 10:03:27 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;昨晚美股科技涨跌不一，纳指收涨0.84%。板块内部延续分化，网络安全与软件领涨，半导体则相对承压。费半收跌0.65%，英伟达录得五连跌，美光在前一日下跌6.73%后再跌1.93%。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%</title><link>https://wallstreetcn.com/articles/3787665</link><guid>51397d690146b8fd8d6e2b655510d7df5ba8dd1645e6a96125c121b160e4e8e6</guid><pubDate>Wed, 09 Dec 2026 08:14:19 GMT</pubDate><description>&lt;p&gt;12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。&lt;/p&gt;
+&lt;p&gt;本文来源：&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&amp;amp;mid=2247670106&amp;amp;idx=1&amp;amp;sn=826f609639d4ac111ad011303d4eea01&amp;amp;chksm=fa9200f7c94f58b95eb440577f282db0ef6bfc1335c055138e5112d21210482fab005cf80b6a&amp;amp;scene=0&amp;amp;xtrack=1#rd"&gt;AI前线&lt;/a&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%</title><link>https://wallstreetcn.com/articles/3787665</link><guid>51397d690146b8fd8d6e2b655510d7df5ba8dd1645e6a96125c121b160e4e8e6</guid><pubDate>Wed, 09 Dec 2026 08:14:19 GMT</pubDate><description>&lt;p&gt;12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。&lt;/p&gt;
 &lt;p&gt;今日，多只宽基ETF成交额环比显著放大。中证500ETF嘉实成交52.1亿元，环比增近20倍，创历史天量；创业板ETF广发成交37.7亿元，环比增超1.6倍；科创50ETF易方达成交109.6亿元，环比增近1倍。&lt;/p&gt;
 &lt;p&gt;港股全天维持弱势，早盘低开低走，恒指、恒科指盘中一度双双下跌超1%，午后延续跌势。权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货多数下跌，商品方面，国内商品期货涨跌参半。核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
@@ -413,20 +477,4 @@ PPI环比由涨转降，同比涨幅有所回落
 &lt;p&gt;工业生产者购进价格中，燃料动力类价格上涨21.8%，化工原料类价格上涨19.0%，有色金属材料及电线类价格上涨12.6%，纺织原料类价格上涨5.9%，农副产品类价格上涨0.5%；黑色金属材料类价格下降1.6%，建筑材料及非金属类价格下降1.0%。&lt;/p&gt;
 &lt;p&gt;二、工业生产者价格环比变动情况&lt;/p&gt;
 &lt;p&gt;11月份，工业生产者出厂价格中，生产资料价格环比下降0.3%，影响工业生产者出厂价格总水平下降约0.27个百分点。其中，采掘工业价格下降2.0%，原材料工业价格下降0.3%，加工工业价格下降0.2%。生活资料价格下降0.3%，影响工业生产者出厂价格总水平下降约0.06个百分点。其中，食品价格下降0.1%，衣着和一般日用品价格均持平，耐用消费品价格下降0.6%。&lt;/p&gt;
-&lt;p&gt;工业生产者购进价格中，燃料动力类价格上涨2.5%，化工原料类价格上涨1.0%，建筑材料及非金属类价格上涨0.6%，纺织原料类价格上涨0.2%；有色金属材料及电线类价格下降2.0%，黑色金属材料类价格下降0.8%，农副产品类价格下降0.3%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达10-Q披露倒计时：若再度逾期，公司将面临合规风险</title><link>https://wallstreetcn.com/articles/3787708</link><guid>dbea2fea105a236051a1bc4919a9643726273f2f6ce56a39c1d66a2f87d224a8</guid><pubDate>Wed, 09 Dec 2026 11:53:51 GMT</pubDate><description>&lt;p&gt;英伟达10-Q季度报告的提交期限进入最后倒计时，能否按时完成披露，正成为市场关注的焦点。&lt;/p&gt;
-&lt;p&gt;据报道，英伟达上周五提交迟报通知，承认财务报告内部控制存在“重大缺陷”，董事会审计委员会已无法依赖管理层对相关控制的评估，以及普华永道此前出具的报告。&lt;strong&gt;若公司未能在本周三前提交10-Q，将被视为不合规，并可能面临融资工具使用限制。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;英伟达表示，相关内控缺陷预计不会导致此前财报出现错报。但此次事件的影响已超出财务披露本身，审计委员会对内部控制的信任出现问题，也让公司的治理机制和审计流程受到审视。&lt;strong&gt;会计分析师Olga Usvyatsky指出，逾期申报的企业可能被限制提交储架注册声明。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，围绕公司管理层的独立调查仍在推进。分析师认为，虽然此次迟报未必意味着财务数据存在问题，但如果申报继续延误，审计师无法完成签字，投资者对公司治理和运营稳定性的担忧可能进一步加剧。&lt;/p&gt;
-10-Q逾期在即，融资工具使用或受限
-&lt;p&gt;按照美国证券交易委员会（SEC）规则，企业在原定申报截止日之后有五个自然日的宽限期。英伟达原定截止日已于上周五过去，本周三是最后期限。若届时仍未提交，公司将进入不合规状态，并可能失去提交储架注册声明等文件的资格。&lt;/p&gt;
-&lt;p&gt;此次迟报通知披露的核心问题在于内部控制。英伟达承认，管理层未能自上而下确立适当基调，审计委员会也无法继续依赖管理层对财务报告内部控制（ICFR）的评估，以及普华永道在上一份年报中出具的相关报告。&lt;/p&gt;
-&lt;p&gt;不过，公司预计这些缺陷不会导致此前财报出现错报。&lt;strong&gt;Wedbush分析师Matt Bryson认为，迟报原因指向流程与内控，而非财务数据本身，因此不认为文件问题会长期持续。但他更担心的是，相关问题是否会影响公司的高效运营能力。&lt;/strong&gt;&lt;/p&gt;
-管理层调查持续，治理风险受到审视
-&lt;p&gt;英伟达董事会正在调查CEO黄仁勋与前Megaspeed高管Alice Huang的关系，以及相关情况是否违反公司行为准则。调查还涉及前全球现场运营执行副总裁Ajay Puri与超微电脑一名前销售高管的关系。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bernstein分析师Stacy Rasgon同样认为，英伟达面临的问题更多属于行为和治理层面，而非实际财务报告问题。但他提醒，投资者可能在弄清全部情况之前就采取行动。审计委员会对管理层及此前审计报告失去信任，也使此次事件不再只是一次普通的申报延误。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;英伟达曾在2006年因10-Q报告迟报数周，面临纳斯达克摘牌风险。此次市场关注的则是公司能否在本周完成申报。分析师Dan Ives表示，如果英伟达继续拖延，且审计师无法签字，华尔街的担忧将进一步加剧。&lt;/p&gt;
-股价回吐涨幅，市场等待申报与调查结果
-&lt;p&gt;黄仁勋于11月底复任首席执行官，当日英伟达股价上涨31%，创下23年来最佳单日表现。&lt;strong&gt;但此后，随着相关调查持续推进，股价几乎回吐此前全部涨幅。管理层稳定性与内部治理问题，正成为投资者重新评估公司的重要因素。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;除了10-Q能否按时提交，市场还将关注审计师是否完成签字，以及董事会独立调查的后续结果。此外，英伟达在迟报文件中还表示，将重新评估部分受监管出货业务的合规情况，这也为公司后续披露增加了不确定性。&lt;/p&gt;
-&lt;p&gt;对英伟达而言，本周三不仅是季度报告的最后提交期限，也是公司缓解市场疑虑的重要节点。即使相关内控缺陷不会导致财报错报，能否完成审计程序、恢复审计委员会对内部控制的信任，仍将影响投资者对公司治理风险的判断。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 筹码图是一面有裂纹的镜子</title><link>http://www.xueqiu.com/7271353740/420388846</link><guid>53fed3490e55f38fbe1fd756f057bb2d943c8a9dfc00d72035de1de561657726</guid><pubDate>Wed, 09 Dec 2026 10:00:35 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;KAIZEN投资之道&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;最近有股友跟我讨论筹码的事情，我分享一下个人看法。很多人一上来就问“这票筹码集中不集中、是不是单峰密集”，我一般不太接这个话。筹码图越当成主力底牌看，越容易看偏；它真正有用的地方，是逼你想清楚三件事：图上画的是什么，图上漏了什么，凭这张图你到底能判断到什么程度。&lt;/p&gt;</description></item><item><title>[今日雪球] 底部不操作就是最好的操作</title><link>http://www.xueqiu.com/7913104177/420341407</link><guid>912d48d0dd0aa572c2ff142dddf81f864c570fdfc9a3a472a82112ffabde5d4f</guid><pubDate>Wed, 09 Dec 2026 10:00:30 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;酒金岁月&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;        人如何才能成熟，所有的错都犯一遍，所有的坑都踩一遍。聪明的投资者，善于从别人的错误中得到教训，不聪明的投资者，无数次踏入同一条河流。巴菲特的价投体系，实际上就是让人少犯错的方法。赚到大钱是结果，而不是最初的目的。&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;工业生产者购进价格中，燃料动力类价格上涨2.5%，化工原料类价格上涨1.0%，建筑材料及非金属类价格上涨0.6%，纺织原料类价格上涨0.2%；有色金属材料及电线类价格下降2.0%，黑色金属材料类价格下降0.8%，农副产品类价格下降0.3%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 从缓存下沉谈谈AI存储分层与周期定价</title><link>http://www.xueqiu.com/5332385101/420342374</link><guid>0bd637c9b9a60cee937264b5e275b8decfdaf719bd4e12e675581a32cb3dd93f</guid><pubDate>Wed, 09 Dec 2026 10:03:27 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;陆家嘴幽灵&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;昨晚美股科技涨跌不一，纳指收涨0.84%。板块内部延续分化，网络安全与软件领涨，半导体则相对承压。费半收跌0.65%，英伟达录得五连跌，美光在前一日下跌6.73%后再跌1.93%。&lt;/p&gt;</description></item><item><title>[今日雪球] 筹码图是一面有裂纹的镜子</title><link>http://www.xueqiu.com/7271353740/420388846</link><guid>53fed3490e55f38fbe1fd756f057bb2d943c8a9dfc00d72035de1de561657726</guid><pubDate>Wed, 09 Dec 2026 10:00:35 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;KAIZEN投资之道&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;最近有股友跟我讨论筹码的事情，我分享一下个人看法。很多人一上来就问“这票筹码集中不集中、是不是单峰密集”，我一般不太接这个话。筹码图越当成主力底牌看，越容易看偏；它真正有用的地方，是逼你想清楚三件事：图上画的是什么，图上漏了什么，凭这张图你到底能判断到什么程度。&lt;/p&gt;</description></item><item><title>[今日雪球] 底部不操作就是最好的操作</title><link>http://www.xueqiu.com/7913104177/420341407</link><guid>912d48d0dd0aa572c2ff142dddf81f864c570fdfc9a3a472a82112ffabde5d4f</guid><pubDate>Wed, 09 Dec 2026 10:00:30 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;酒金岁月&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;        人如何才能成熟，所有的错都犯一遍，所有的坑都踩一遍。聪明的投资者，善于从别人的错误中得到教训，不聪明的投资者，无数次踏入同一条河流。巴菲特的价投体系，实际上就是让人少犯错的方法。赚到大钱是结果，而不是最初的目的。&lt;/p&gt;</description></item></channel></rss>
