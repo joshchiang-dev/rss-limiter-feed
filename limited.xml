@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 10 Dec 2026 07:29:23 GMT</lastBuildDate><item><title>[华尔街见闻] 今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%</title><link>https://wallstreetcn.com/articles/3787760</link><guid>af56b96c208b6a7cfe63fd20b9e2f2d95d1e6464f4d55c248682957014aa5428</guid><pubDate>Thu, 10 Dec 2026 07:04:54 GMT</pubDate><description>&lt;p&gt;美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 10 Dec 2026 08:29:12 GMT</lastBuildDate><item><title>[华尔街见闻] 今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%</title><link>https://wallstreetcn.com/articles/3787760</link><guid>af56b96c208b6a7cfe63fd20b9e2f2d95d1e6464f4d55c248682957014aa5428</guid><pubDate>Thu, 10 Dec 2026 08:14:58 GMT</pubDate><description>&lt;p&gt;美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。&lt;/p&gt;
 &lt;p&gt;周四，美股期货走弱，纳斯达克100指数期货转跌1.1%；MSCI亚太股指早盘涨幅收窄至0.5%。美国国债延续涨势，10年期美债收益率下行1个基点至4.94%。沃什的言论令投资者相信，通胀有望在无需大幅进一步紧缩的情况下得到控制。&lt;/p&gt;
 &lt;p&gt;日经225指数收盘上涨0.8%，报59814.04点。日本东证指数收盘上涨0.6%，报3894.61点。韩国首尔综指收盘上涨1.7%，报5351.09点。风险资产整体承压：比特币跌2.9%至约48560美元，黄金跌1.3%至每盎司约3785美元。&lt;/p&gt;
 &lt;p&gt;投资者将于晚间获得更多通胀线索，&lt;a href="https://wallstreetcn.com/articles/3787773"&gt;美国11月CPI将于周四21:30公布&lt;/a&gt;，市场预期整体环比降0.1%、核心涨0.22%。由于天平偏向鹰派，即便数据偏软，单月降温或仍不足以让美联储暂停加息。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;ul&gt;
 &lt;li&gt;标普500期货跌0.7%，纳斯达克100指数期货转跌1.1%&lt;/li&gt;
+&lt;li&gt;欧洲斯托克50指数开盘跌0.3%，德国DAX指数跌0.3%，英国富时100指数涨0.1%，法国CAC 40指数跌0.1%。&lt;/li&gt;
 &lt;li&gt;日本东证指数涨0.6%报3，894.61点，日经225指数涨0.8%报59，814.04点；韩国首尔综指涨1.7%报5，351.09点。&lt;/li&gt;
-&lt;li&gt;美元即期指数基本持平；欧元跌0.1%至1.0881美元；日元基本持平于160.96；&lt;/li&gt;
+&lt;li&gt;欧元兑美元跌幅扩大至0.3%，触及日内低点1.0860。&lt;/li&gt;
 &lt;li&gt;10年期美债收益率基本持平于4.95%。&lt;/li&gt;
 &lt;li&gt;WTI原油基本持平；现货黄金跌1.4%至每盎司3，779.89美元。&lt;/li&gt;
 &lt;li&gt;比特币跌2.7%至48，630.43美元；以太坊跌1.7%至1，476.91美元。&lt;/li&gt;
@@ -693,38 +694,6 @@ GDP增长预期全面上调 明后年PCE通胀预期上调 此后三年失业率
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 宇树王兴兴：具身智能“GPT时刻”基本接近临界点，非常看好太空算力</title><link>https://wallstreetcn.com/articles/3787775</link><guid>f44ff7b4a004be5c2f7c7252e58c4bfa2def60fb1a952fa83f2e89e01e9da66f</guid><pubDate>Thu, 10 Dec 2026 06:53:43 GMT</pubDate><description>&lt;p&gt;通用机器人产业的爆发窗口或许比外界预期的更近。&lt;/p&gt;
-&lt;p&gt;宇树科技创始人、董事长兼首席执行官王兴兴12月10日表示，&lt;strong&gt;具身智能的&amp;quot;GPT时刻&amp;quot;已接近临界点，而太空算力有望在未来数年内推动人类文明迈入&amp;quot;星际文明&amp;quot;阶段。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;在当日于杭州举办的国际人工智能开放创新会议上，王兴兴将海外头部大模型公司在机器人领域的大规模投入列为最直接的证据，称这些企业正&amp;quot;疯狂地&amp;quot;自建机器人、采集海量数据，国内大模型公司也在跟进。他判断，&lt;strong&gt;&amp;quot;大概率明年会给大家带来很多惊喜&amp;quot;。&lt;/strong&gt;这一表态将他此前&amp;quot;快则两到三年&amp;quot;的预期大幅提前。&lt;/p&gt;
-&lt;p&gt;消息对宇树科技股价形成提振，截至发稿，该股涨0.79%，总市值超2900亿元。值得注意的是，12月9日，王兴兴当选浙江省科协第十二届委员会副主席，成为本届15名副主席中唯一来自科技企业的代表。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-
-时间表持续前移，临界点或在明年
-
-&lt;p&gt;王兴兴对具身智能&amp;quot;GPT时刻&amp;quot;的判断经历了明显的加速演进。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;他曾在2026年8月的世界机器人大会上预估，这一节点&amp;quot;快则两到三年，慢则五到十年&amp;quot;；11月30日的第九届中国企业论坛上，他将口径提前至&amp;quot;明年可能真正实现&amp;quot;；12月10日，他进一步表态，这一时刻&amp;quot;基本已接近临界点&amp;quot;。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;王兴兴给出的判断标准是：机器人能进入任意陌生环境，凭语音或文字指令自主完成约80%的日常任务。他认为，这是通用机器人产业真正爆发的临界点。&lt;/p&gt;
-&lt;p&gt;他将最直接的证据指向海外头部大模型企业——这些公司不仅亲自入场造机器人，还同步采集海量数据，国内大模型企业也在加速跟进。&lt;/p&gt;
-
-
-
-规模化普及的关键仍在降本
-
-&lt;p&gt;王兴兴同时指出，机器人从&amp;quot;临界点突破&amp;quot;到真正实现规模化普及，&lt;strong&gt;还需迈过成本与使用门槛两道关。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他表示，降低机器人成本与使用门槛，是推动机器人进一步提升社会生产力的关键所在。这一判断与当前行业对硬件成本压降路径的普遍关注一致。&lt;/p&gt;
-&lt;p&gt;从出货数据来看，据市场研究机构Counterpoint Research报告，2026年第三季度，全球人形机器人出货量超过1.6万台，前三季度累计出货量突破3.8万台。其中，宇树科技以26.1%的季度出货量份额位居全球第二，G1系列仍为其出货主力。&lt;/p&gt;
-
-
-
-太空算力：不止于算力供给，更是文明边界的拓展
-
-&lt;p&gt;王兴兴在会上就太空算力作出了颇具前瞻性的判断，认为其意义远超算力供给本身。&lt;/p&gt;
-&lt;p&gt;他表示，太空算力最深层的价值在于拓展人类文明的边界。他相信，未来几年，人类完全有可能发射一台完全用于算力的火箭或飞船，飞出太阳系、抵达银河系之外：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;人类的肉体也许出不去，但在某种意义上，人类文明在未来几年就可以变成星际文明——这件事的概率非常大。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;就在前一日，据浙江省科学技术协会发布的消息，王兴兴当选浙江省科协第十二届委员会副主席及常务委员会委员，成为本届15名副主席中唯一任职于科技企业的代表。&lt;/p&gt;
 &lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻</title><link>https://wallstreetcn.com/articles/3787735</link><guid>d29525a336d684c351e73fcfb670619a2b08ef05b918606524e76bceb608d5fc</guid><pubDate>Thu, 10 Dec 2026 01:12:32 GMT</pubDate><description>&lt;p&gt;博通第四财季将AI数据中心的巨额资本开支转化为实打实的收入，并在与英伟达的芯片主导权争夺中取得进展。除了定制芯片继续蚕食英伟达GPU的地盘，基础设施软件业务也在成为新的增量来源。&lt;/p&gt;
 &lt;p&gt;美东时间12月9日周三美股盘后，英伟达劲敌博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，不仅连续刷新单季营收纪录，也创将近十年最高单季增速，和每股收益（EPS）、AI半导体收入均超过分析师预期。AI半导体收入同比大增245%，继续成为公司增长的核心引擎。&lt;/p&gt;
 &lt;p&gt;更令市场振奋的是，博通给出当前财季、即2027财年第一财季的营收和AI半导体收入展望也较华尔街预期更强劲，&lt;strong&gt;预计第一财季营收达到约387亿美元，高于分析师平均预期的376亿美元，较第四财季增速进一步提升、势创十年来增速新高。&lt;/strong&gt;&lt;/p&gt;
@@ -781,4 +750,41 @@ GDP增长预期全面上调 明后年PCE通胀预期上调 此后三年失业率
 
 &lt;p&gt;对投资者而言，最直接的影响来自财务层面。4000万至4500万欧元的第四季度重组费用，将全额冲减公司此前给出的8.2亿欧元营业利润指引。这意味着该季度的利润表现将低于市场原先的预期，但费用属一次性性质，主要为遣散支出。&lt;/p&gt;
 &lt;p&gt;市场的初步反应偏正面。股价在消息公布后触及52周新高，显示投资者更倾向于将这轮裁员解读为主动提效，而非需求走弱的信号。今年以来11%的涨幅也表明，市场对Spotify在增长与成本之间寻求平衡的策略仍持认可态度。&lt;/p&gt;
-&lt;p&gt;真正的变量在于2027年。那250个岗位的削减需经员工委员会协商，规模和时间均悬而未决。若协商顺利推进，Spotify的组织重心将进一步向少数枢纽城市和AI原生模式倾斜；若遇阻力，重组节奏则可能放缓。对这家全球最大音乐流媒体公司来说，如何在行业剧变前主动瘦身，同时不伤及支撑增长的创新能力，将是接下来几个季度的核心考题。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;真正的变量在于2027年。那250个岗位的削减需经员工委员会协商，规模和时间均悬而未决。若协商顺利推进，Spotify的组织重心将进一步向少数枢纽城市和AI原生模式倾斜；若遇阻力，重组节奏则可能放缓。对这家全球最大音乐流媒体公司来说，如何在行业剧变前主动瘦身，同时不伤及支撑增长的创新能力，将是接下来几个季度的核心考题。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Adobe大跌！Q4营收增超预期，全年AI收入翻逾三倍，但2027年指引逊于预期｜财报见闻</title><link>https://wallstreetcn.com/articles/3787736</link><guid>2093d4294e1eddf534358a21bead2c063e265ae3c9884534680b43353906480e</guid><pubDate>Wed, 09 Dec 2026 22:38:35 GMT</pubDate><description>&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Adobe第四季度营收和调整后每股收益双双超过市场预期，全年营收创下纪录，AI原生产品收入更是同比增长逾三倍。然而，公司对2027财年的营收增长预期偏谨慎，尤其是核心创意订阅业务预计基本持平，加剧了市场对AI冲击传统软件商业模式的担忧。&lt;/p&gt;
+&lt;p&gt;美东时间周三，Adobe公布2026财年第四季度及全年业绩。财报显示，&lt;strong&gt;公司当季营收达到68.66亿美元，同比增长11%，高于分析师预期的68.3亿美元；非GAAP调整后每股收益为6.38美元，同比增长16%，也超过市场预期的6.33美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI业务成为本次财报的一大亮点。Adobe表示，&lt;strong&gt;2026财年AI-first收入同比增长超过三倍，达到4.5亿美元以上。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，这一增长尚未改变公司对下一财年的谨慎判断：&lt;strong&gt;Adobe预计2027财年营收为279亿至281亿美元，低于华尔街约290.5亿至291亿美元的预期；全年末经常性收入（ARR）预计仅增长约3%。&lt;/strong&gt;财报公布后，Adobe股价盘后一度下跌超过7%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;市场担忧的焦点正在从Adobe能否推出AI产品，转向这些产品能否带来足够的增量收入，以及AI工具普及是否会削弱Photoshop、Illustrator等传统创意软件的竞争壁垒。新任CEO Anil Chakravarthy上任后的首份财报，未能完全打消投资者疑虑。&lt;/p&gt;
+&lt;strong&gt;季度营收和盈利双双超预期，全年收入创纪录&lt;/strong&gt;
+&lt;p&gt;Adobe第四季度营收达到68.66亿美元，同比增长11%，按固定汇率计算增长10%；订阅收入为66.75亿美元，同比增长约11%。&lt;/p&gt;
+&lt;p&gt;盈利方面，公司第四季度GAAP摊薄每股收益为4.80美元，上年同期为4.45美元，同比增长约8%；非GAAP调整后每股收益为6.38美元，上年同期为5.50美元，同比增长约16%。&lt;/p&gt;
+&lt;p&gt;从全年表现来看，&lt;strong&gt;Adobe 2026财年实现营收266.42亿美元，同比增长12%&lt;/strong&gt;；GAAP摊薄每股收益为18.27美元，非GAAP调整后每股收益为24.52美元。全年经营活动现金流达到104.5亿美元，年度末ARR达到281亿美元，同比增长9.5%。&lt;/p&gt;
+&lt;p&gt;不过，部分经营指标已经显露出增长放缓的迹象。&lt;strong&gt;第四季度营收同比增速从上一季度的13%降至11%，期末ARR为281亿美元，也低于市场此前约282.7亿美元的预期。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这意味着，尽管Adobe仍在实现两位数营收增长，但订阅业务的增长速度和未来收入可见度，正成为投资者评估公司估值的重要变量。&lt;/p&gt;
+&lt;strong&gt;AI收入同比增长逾三倍，但创意订阅业务面临增长压力&lt;/strong&gt;
+&lt;p&gt;AI业务是Adobe本次财报中最值得关注的增长来源之一。&lt;/p&gt;
+&lt;p&gt;公司披露，2026财年AI-first收入同比增长超过三倍，达到4.5亿美元以上。该指标涵盖Adobe旗下AI原生产品产生的订阅收入、点数套餐收入以及企业授权收入，覆盖创意、生产力和客户体验业务。&lt;/p&gt;
+&lt;p&gt;这表明Adobe正在将生成式AI从产品功能逐步转化为独立收入来源。通过Firefly等产品，公司试图将AI图像生成、视频创作和内容编辑能力整合进原有工作流程，并向个人用户和企业客户提供付费服务。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;但AI业务增长与传统订阅业务之间仍存在明显差异。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Adobe第四季度Creativity订阅收入为30.1亿美元，同比增长6%；Productivity订阅收入为19.5亿美元，同比增长14%；客户体验业务CXO订阅收入为16.9亿美元，同比增长20%。&lt;/p&gt;
+&lt;p&gt;其中，Creativity业务增速明显低于另外两大业务板块。Photoshop、Illustrator和Premiere等产品构成Adobe传统创意软件业务的核心，也是生成式AI可能改变用户工作方式、影响软件付费需求的主要领域。&lt;/p&gt;
+&lt;p&gt;AI工具降低了图像、视频和设计内容的生产门槛，部分用户可以借助新兴工具完成过去需要专业软件技能才能实现的任务。Adobe虽然能够将AI能力整合进现有产品，但仍需要证明这些功能能够推动客户增加付费，而不仅仅是替代原有软件的部分使用场景。&lt;/p&gt;
+&lt;strong&gt;2027年营收指引低于预期，核心创意业务预计基本持平&lt;/strong&gt;
+&lt;p&gt;相比本季度超预期的业绩，Adobe对2027财年的展望更令市场关注。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;公司预计2027财年营收为279亿至281亿美元，区间中值为280亿美元，低于华尔街约290.5亿美元的预期。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;盈利指引则相对乐观。Adobe预计2027财年非GAAP调整后每股收益为28.00至28.20美元，高于分析师此前约27.56美元的预期。&lt;/p&gt;
+&lt;p&gt;值得注意的是，Adobe对不同业务板块给出了差异明显的增长预期。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;公司预计2027财年末ARR增长约3%；Creativity订阅收入同比基本持平；Productivity订阅收入预计实现高个位数增长；CXO订阅收入预计实现低两位数增长。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这组数据揭示了Adobe未来增长面临的结构性挑战：生产力和客户体验业务仍保持相对较快增长，但占据重要地位的创意订阅业务可能停滞。&lt;/p&gt;
+&lt;p&gt;此外，2027财年为53周财年，比通常的52周财年多出一周。Adobe预计额外一周将为第一季度和全年营收分别贡献约5.2亿美元。因此，2027财年名义营收增长还需要考虑额外一周带来的影响，不能简单视为核心业务增长加速。&lt;/p&gt;
+&lt;strong&gt;新任CEO首次交卷，Adobe面临AI时代商业模式转型&lt;/strong&gt;
+&lt;p&gt;此次财报也是Adobe新任CEO Anil Chakravarthy上任后的首次业绩发布。&lt;/p&gt;
+&lt;p&gt;Chakravarthy于12月1日正式出任公司CEO，接替长期担任这一职务的Shantanu Narayen，后者转任执行董事长。&lt;/p&gt;
+&lt;p&gt;Adobe表示，公司将围绕创造力、生产力和客户体验编排（CXO）三大领域调整产品、市场拓展和商业模式，以适应智能体AI时代的变化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;公司还宣布，从2027财年开始，将按照Creativity、Productivity和CXO三个业务类别披露订阅收入，以更清晰地反映不同业务的发展情况。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对Adobe而言，AI转型的关键不只是推出更多功能，而是能否在维持传统专业软件客户基础的同时，建立新的收入增长来源。&lt;/p&gt;
+&lt;p&gt;目前，AI-first收入虽然已经实现快速增长，但相对于Adobe全年266亿美元的营收规模，仍然只是较小的一部分。与此同时，核心创意订阅业务预计基本持平，意味着AI带来的新增收入能否抵消传统业务增长放缓，仍有待观察。&lt;/p&gt;
+&lt;p&gt;Adobe本季度交出的仍是一份营收和盈利双增长的成绩单，但市场显然更关心增长的可持续性。AI收入翻逾三倍证明公司正在打开新的商业化渠道，而2027财年ARR仅增长约3%、Creativity订阅收入预计基本持平，则凸显出传统软件业务面临的转型压力。&lt;/p&gt;
+&lt;p&gt;对于新任CEO而言，如何将AI技术优势转化为足以支撑整体业务增长的收入，将是接下来最重要的考验。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
