@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 11 Dec 2026 03:59:11 GMT</lastBuildDate><item><title>[华尔街见闻] 得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成</title><link>https://wallstreetcn.com/articles/3787869</link><guid>534670d5f261915ddba19b7d77ff74d9cf3848c8fc99bf49302ab712efa586ca</guid><pubDate>Fri, 11 Dec 2026 03:31:42 GMT</pubDate><description>&lt;p&gt;得州电力可靠性委员会（ERCOT）针对数据中心并网排队的全面审计结果落地。官方数据显示，&lt;strong&gt;344个项目、约180吉瓦的容量通过审计&lt;/strong&gt;。然而，据华尔街机构伯恩斯坦（Bernstein）的可信度模型测算，&lt;strong&gt;得州真正具备建成条件的产能仅约43吉瓦&lt;/strong&gt;。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 11 Dec 2026 04:29:09 GMT</lastBuildDate><item><title>[华尔街见闻] 得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成</title><link>https://wallstreetcn.com/articles/3787869</link><guid>534670d5f261915ddba19b7d77ff74d9cf3848c8fc99bf49302ab712efa586ca</guid><pubDate>Fri, 11 Dec 2026 03:31:42 GMT</pubDate><description>&lt;p&gt;得州电力可靠性委员会（ERCOT）针对数据中心并网排队的全面审计结果落地。官方数据显示，&lt;strong&gt;344个项目、约180吉瓦的容量通过审计&lt;/strong&gt;。然而，据华尔街机构伯恩斯坦（Bernstein）的可信度模型测算，&lt;strong&gt;得州真正具备建成条件的产能仅约43吉瓦&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据彭博报道，ERCOT此次将18个AI项目（约11吉瓦）“推迟”。但69页的申报文件使用了更强硬的措辞“取消资格（disqualified）”，并披露了一个标题之外的关键数字：&lt;strong&gt;344个项目、180072兆瓦（180吉瓦）通过审核&lt;/strong&gt;，约占ERCOT全部审查对象的94%，&lt;strong&gt;接近得州电网历史最高用电负荷的两倍&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;伯恩斯坦的判断是，&lt;strong&gt;审计通过只证明开发商补齐了土地、设备和押金材料，并不证明有客户愿意为这些电力付费&lt;/strong&gt;。按其项目级可信度模型，&lt;strong&gt;得州约150吉瓦的公告容量中，只有约43吉瓦被视为真实需求&lt;/strong&gt;。这意味着约100吉瓦属于“嘴上容量”（bragawatts），而ERCOT这轮审计只剔除了11吉瓦。&lt;/p&gt;
@@ -104,14 +104,14 @@ AI融资担忧引发市场动荡，避险买盘为美元再添支撑
 &lt;p&gt;对于开发者，两款模型已通过Gemini API和Google AI Studio开放使用。实时语音平台Pipecat、Agora、LiveKit和Stream已经开始集成Gemini Transcribe Live 1，使开发者能够将实时转录能力接入语音代理、电话系统和网页应用。&lt;/p&gt;
 &lt;p&gt;对于企业客户，两款模型已通过Gemini for business正式提供，支持API和控制台调用。谷歌还表示，早期使用者正在将模型应用于多语言语音治疗、有声读物质量控制、客户服务中心及实时语音代理字幕等领域。&lt;/p&gt;
 &lt;p&gt;在消费者产品方面，Gemini Transcribe Live 1已上线Gemini应用；Gemini Transcribe 1则已用于YouTube自动字幕，覆盖普通视频和Shorts短视频。Chrome和Google Antigravity的相关功能也将陆续推出。&lt;/p&gt;
-&lt;p&gt;此次发布是谷歌在此前Gemini 3.5 Transcribe基础上的进一步升级。谷歌表示，这也是其首次采用新的音频模型命名体系，意味着其音频模型产品线进入新的迭代阶段。随着实时语音代理和企业自动化应用的发展，语音转录正逐渐从基础的语音转文字工具，延伸至客服自动化、内容处理和AI代理交互等更广泛的业务环节。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板早盘跌超2%，Deepseek概念股逆势拉升，算力硬件下挫，恒指、恒科指均跌超1%，科网股普跌</title><link>https://wallstreetcn.com/articles/3787864</link><guid>0163e02513bf67007913e2cda35d930855a29db5e4f1143d47fb26e5b8397c7e</guid><pubDate>Fri, 11 Dec 2026 03:54:22 GMT</pubDate><description>&lt;p&gt;A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;
+&lt;p&gt;此次发布是谷歌在此前Gemini 3.5 Transcribe基础上的进一步升级。谷歌表示，这也是其首次采用新的音频模型命名体系，意味着其音频模型产品线进入新的迭代阶段。随着实时语音代理和企业自动化应用的发展，语音转录正逐渐从基础的语音转文字工具，延伸至客服自动化、内容处理和AI代理交互等更广泛的业务环节。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板早盘跌超2%，Deepseek概念股逆势拉升，算力硬件下挫，恒科指跌幅大幅收窄至0.2%，MINIMAX暴涨16%</title><link>https://wallstreetcn.com/articles/3787864</link><guid>0163e02513bf67007913e2cda35d930855a29db5e4f1143d47fb26e5b8397c7e</guid><pubDate>Fri, 11 Dec 2026 04:03:47 GMT</pubDate><description>&lt;p&gt;A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;
 &lt;p&gt;12月11日，A股早盘大幅低开，三大股指集体下跌，盘中延续跌势，沪指跌1%，创业板一度跌超3%，光模块、光通信、存储芯片、电路板等算力硬件股集体调整。贵金属、基本金属亦大跌，跟随隔夜国际黄金、白银的跌势。餐饮旅游、旅游出行、线下消费等大消费板块活跃。Deepseek概念股盘中异动拉升。&lt;/p&gt;
-&lt;p&gt;港股亦低开低走，恒指、恒科指早盘双双跌超2%，权重科网股普跌，快手、腾讯、阿里、京东、小米等跌幅居前。光模块、光纤、芯片半导体等纷纷下挫。AI大模型股同样回落，智谱跌超5%。债市方面，国债期货全线反弹，商品方面，国内商品期货普跌，金属期货领跌。&lt;/p&gt;
+&lt;p&gt;港股早盘一度低开低走，恒指、恒科指早盘双双跌超2%，在部分科网股的反弹下，恒科指显著收窄跌幅，午盘微跌0.3%。权重科网股局部反弹，美团涨5%，快手、哔哩哔哩、网易等走高，腾讯、阿里、京东、小米等跌幅亦收窄。光模块、光纤、芯片半导体等多数下挫。AI大模型股拉升，MINIMAX暴涨超16%。债市方面，国债期货全线反弹，商品方面，国内商品期货普跌，金属期货领跌。&lt;/p&gt;
 &lt;p&gt;核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌1.02%，深成指跌1.91%，创业板指跌2.14%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌1.62%，恒科指跌1.82%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌1.04%，恒科指跌0.27%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货全线下跌，截至发稿，30年期主力合约涨0.14%，10年期主力合约涨0.07%，5年期主力合约涨0.05%，2年期主力合约涨0.02%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -157,7 +157,46 @@ AI融资担忧引发市场动荡，避险买盘为美元再添支撑
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;恒生指数开盘跌1.7%，恒生科技指数跌2.34%。AI产业链多数下跌，黄金股疲软。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌</title><link>https://wallstreetcn.com/articles/3787870</link><guid>ddba6c7049b7ab32fda383d8d95f12ef3acd8a4511c24a8d65be1c5e31e566ec</guid><pubDate>Fri, 11 Dec 2026 03:23:50 GMT</pubDate><description>&lt;p&gt;由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五亚太股市全线下挫，避险买盘推动主权债券价格走高。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 加息已被定价！日本央行下周的议息会议该看什么?</title><link>https://wallstreetcn.com/articles/3787867</link><guid>76f4ec9b3b576ab101ee1eb8f2e82269c24419e2e5fbcd1d283b4655928f5c27</guid><pubDate>Fri, 11 Dec 2026 03:59:42 GMT</pubDate><description>&lt;p&gt;日本央行下周将政策利率上调25个基点至1.5%，几乎已成定局。&lt;/p&gt;
+&lt;p&gt;追风交易台消息，12月10日，摩根大通日本经济研究Ayako Fujita团队报告指出，日本行长植田和男自10月会议以来反复使用&amp;quot;在每次会议上做出适当决定，包括下一次会议&amp;quot;这一表述，这应被视为刻意的沟通策略。&lt;/p&gt;
+&lt;p&gt;市场已完全消化本次12月加息，焦点转向之后的路径。报告预计，&lt;strong&gt;日本央行将维持季度加息节奏，继12月加息后，下一次加息将在明年3月进行。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;市场目前大致已计入3月或4月加息，但对3月行动的定价约为五五开，显示信心并不充足。&lt;/p&gt;
+&lt;p&gt;摩根大通认为，&lt;strong&gt;考虑到全球主要央行预期中的加息，加上近期汇率走势令日本央行难以采取谨慎立场，本次会议上的鹰派信息大概率会被保留。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对投资者而言，真正的信号在措辞与投票。&lt;/strong&gt;报告指出，市场对日本央行转向&amp;quot;加息周期&amp;quot;的怀疑依然根深蒂固，尽管该行已承认2%通胀目标达成并开始释放&amp;quot;阶段转换&amp;quot;的信号。&lt;strong&gt;这种预期差，将是未来数个季度日债收益率与日元走势的主要驱动。&lt;/strong&gt;&lt;/p&gt;
+焦点一：“魔法短语”与下一次加息的节奏信号
+&lt;p&gt;摩根大通将植田和男反复使用的“包括下次会议（including the next meeting）”称为“魔法短语”。&lt;/p&gt;
+&lt;p&gt;在10月会议后的记者会上，曾有记者专门就这一表述提问，指出该措辞在历史上往往预示着随后的会议将采取加息行动。植田和男持续沿用这一措辞，属于日本央行有意为之的沟通策略。&lt;/p&gt;
+&lt;p&gt;在下周加息至1.5%已被完全计入价格后，市场将聚焦于接下来的利率路径。目前市场虽然普遍计入了明年3月或4月加息的预期，但对3月加息的定价概率仅为50%左右，显示出较强的不确定性。&lt;/p&gt;
+&lt;p&gt;报告指出，近期的汇率波动已几乎没有给日本央行留下采取谨慎观望的空间，且相对于其他央行而言，日本央行尚未达到理想的位置。因此，摩根大通预计日本央行将在下周会议上继续维持鹰派基调。&lt;/p&gt;
+焦点二：两位异议委员的投票动向与政策协调信号
+&lt;p&gt;&lt;strong&gt;日本央行政策委员会成员Asada和Sato的投票立场，将是下周会议消除市场对进一步加息疑虑的关键风向标&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;在9月的货币政策会议上，这两位委员曾对加息投下反对票。&lt;/p&gt;
+&lt;p&gt;当时，Asada和Sato反对加息的理由是，计入政府补贴影响后的通胀率仍低于2%，或者尚未出现加速迹象。&lt;strong&gt;然而，鉴于此后日本通胀已开始呈现走高趋势，两人此前反对加息的依据似乎已经削弱&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，&lt;strong&gt;报告也提示了另一重变量&lt;/strong&gt;：如果这两位委员将短期经济增长视为日本央行职责的一部分，那么2026年第三季度GDP出现的疲软态势，仍可能为他们再次投下反对票提供理由。&lt;/p&gt;
+&lt;p&gt;无论最终结果如何，这两张选票都将提供重要线索，帮助市场判断近期旨在遏制日元贬值的举措，究竟反映了日本政府与央行之间的协同行动，还是双方之间依然存在紧张关系。&lt;/p&gt;
+焦点三：突破2%中性利率预期的长期沟通演变
+&lt;p&gt;在包括下周会议在内的未来几次议息会议中，日本央行的信息传递可能会引导市场逐步消化更长周期的加息前景。&lt;/p&gt;
+&lt;p&gt;自今年秋季以来，日本央行已承认实现了2%的通胀目标，并开始使用“阶段性转变”一词，释放出摆脱长期宽松偏向的政策转向信号。&lt;/p&gt;
+&lt;p&gt;尽管如此，市场对这一政策转向的怀疑情绪依然根深蒂固。虽然日本央行评估认为通胀风险相对于2%的目标偏向于上行，但市场普遍预期本轮加息的终点仅在2%左右（即被视为中性利率的水平）或略低于该水平。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;摩根大通分析认为，这种市场定价与植田和男目前尚未强烈暗示会将政策利率提高至2%以上是一致的。但考虑到日本央行迄今为止的沟通方式旨在避免给市场带来意外并采取渐进引导策略，其表态未来很可能会发生演变。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;报告指出，只有在极其有利的条件下，通胀上行风险才能在利率仅升至中性利率情况下得到遏制。因此，&lt;strong&gt;摩根大通预计日本央行在继续加息的同时将保持鹰派基调，逐步引导市场对政策利率的预期向更高水平迈进&lt;/strong&gt;&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事</title><link>https://wallstreetcn.com/articles/3787846</link><guid>dc0ca288f6dc9f97bf1fa5deb511ee094dfa31a000ab1208553fb349bc36889b</guid><pubDate>Thu, 10 Dec 2026 22:51:45 GMT</pubDate><description>&lt;p&gt;卡特彼勒（Caterpillar）周四股价大跌7.8%，收于530.20美元。此前，一家数据中心开发商暂停了西弗吉尼亚州项目的建设，这令市场对人工智能支出热潮能否持续产生新的怀疑。这轮支出热潮曾在今年早些时候推动工业类股票创下新高。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;卡特彼勒已为Monarch Compute Campus项目宣布了2吉瓦发电机的订单，而云计算公司Nscale Plc已以融资延迟为由暂停了该项目的建设。据Baird估算，环境监管文件中披露的设备，可能占卡特彼勒781亿美元订单积压中的至多14亿美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;尽管直接冲击或许可控，但分析师表示，更大的担忧在于Nscale的停工可能只是数据中心建设更广泛放缓的开端。&lt;/strong&gt;Bloom Energy Corp.、GE Vernova Inc.和Vertiv Holdings Co.等数据中心供应商股价同步下跌，芯片制造商和云计算公司也一同走低。&lt;/p&gt;
+&lt;p&gt;“这是一个具体的例子，说明人们一直担忧的融资问题，”持有卡特彼勒股票的Globalt投资组合经理Thomas Martin表示，“它只是增加了不确定性。”&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+AI订单盛宴退潮，工业股回吐涨幅
+&lt;p&gt;今年上半年，随着与AI相关的项目订单涌入，工业类股票一路飙升。&lt;/p&gt;
+&lt;p&gt;但最近几周，这轮涨势已经瓦解，投资者开始质疑开发商将如何为项目融资，以及这些项目能否产生足够的收入来支撑巨额支出。&lt;strong&gt;卡特彼勒今年以来已下跌7.5%，此前一度录得高达86%的涨幅，随后全部回吐。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这不是卡特彼勒一家的问题。数据中心供应商Bloom Energy、GE Vernova与Vertiv Holdings的股价同步走低，芯片股与云计算股也未能幸免。市场正在重新评估整个AI基础设施链条的估值逻辑。&lt;/p&gt;
+融资瓶颈浮现，Baird警示需求前景
+&lt;p&gt;Baird分析师Mircea Dobre在给客户的报告中写道，现在判断Nscale的订单是否会落空还为时过早，即便落空，卡特彼勒也可以为这批设备寻找其他客户。&lt;strong&gt;但“融资可得性现在显然在制约AI基础设施领域的活动”，这令未来几年的需求打上问号。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Dobre曾在7月下调卡特彼勒评级，理由是数据中心建设监管可能损害公司的订单储备。这些担忧在美国中期选举后蔓延至整个华尔街，当时承诺实施新限制的民主党人在得克萨斯州和佐治亚州等州赢得权力。&lt;/p&gt;
+&lt;p&gt;投资者还在担忧英伟达（Nvidia）陷入的动荡，该公司参与了对部分AI相关企业的融资。&lt;/p&gt;
+&lt;p&gt;经历抛售后，卡特彼勒股价看起来便宜了许多。其股票目前交易价格不到未来12个月预期盈利的17倍，而今年夏天这一估值曾高达39倍，为三十年来最贵水平。&lt;/p&gt;
+&lt;p&gt;“估值此前就是个问题，现在这个问题小多了，”Globalt的Martin表示。问题在于“最终对盈利的影响会是什么，而我们并不知道”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌</title><link>https://wallstreetcn.com/articles/3787870</link><guid>ddba6c7049b7ab32fda383d8d95f12ef3acd8a4511c24a8d65be1c5e31e566ec</guid><pubDate>Fri, 11 Dec 2026 03:23:50 GMT</pubDate><description>&lt;p&gt;由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五亚太股市全线下挫，避险买盘推动主权债券价格走高。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;周五MSCI亚太指数下跌3.1%，韩国、日本及中国台湾地区股市领跌，其中作为AI交易风向标的&lt;strong&gt;韩国综合指数跌幅4%&lt;/strong&gt;。盘中韩国交易所一度启动“SIDECAR”机制，暂停KOSPI程序化卖盘，&lt;strong&gt;日经225指数早盘收盘下跌3.2%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;市场情绪恶化源于多重利空交织。&lt;strong&gt;一方面&lt;/strong&gt;，Nscale暂停了与Anthropic PBC相关的西弗吉尼亚州数据中心园区建设，引发外界对人工智能融资链条断裂的恐慌，得克萨斯州推迟18个相关项目以及英伟达收紧技术控制进一步加剧了不安。&lt;/p&gt;
@@ -200,21 +239,7 @@ AI融资担忧引发市场动荡，避险买盘为美元再添支撑
 &lt;p&gt;&lt;strong&gt;现货黄金下跌1%&lt;/strong&gt;至每盎司3645美元，延续前一交易日近4%的跌势。&lt;strong&gt;现货白银跌1.37%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;伦敦期铜下挫2%&lt;/strong&gt;，重回每吨12000美元下方。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事</title><link>https://wallstreetcn.com/articles/3787846</link><guid>dc0ca288f6dc9f97bf1fa5deb511ee094dfa31a000ab1208553fb349bc36889b</guid><pubDate>Thu, 10 Dec 2026 22:51:45 GMT</pubDate><description>&lt;p&gt;卡特彼勒（Caterpillar）周四股价大跌7.8%，收于530.20美元。此前，一家数据中心开发商暂停了西弗吉尼亚州项目的建设，这令市场对人工智能支出热潮能否持续产生新的怀疑。这轮支出热潮曾在今年早些时候推动工业类股票创下新高。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;卡特彼勒已为Monarch Compute Campus项目宣布了2吉瓦发电机的订单，而云计算公司Nscale Plc已以融资延迟为由暂停了该项目的建设。据Baird估算，环境监管文件中披露的设备，可能占卡特彼勒781亿美元订单积压中的至多14亿美元。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;尽管直接冲击或许可控，但分析师表示，更大的担忧在于Nscale的停工可能只是数据中心建设更广泛放缓的开端。&lt;/strong&gt;Bloom Energy Corp.、GE Vernova Inc.和Vertiv Holdings Co.等数据中心供应商股价同步下跌，芯片制造商和云计算公司也一同走低。&lt;/p&gt;
-&lt;p&gt;“这是一个具体的例子，说明人们一直担忧的融资问题，”持有卡特彼勒股票的Globalt投资组合经理Thomas Martin表示，“它只是增加了不确定性。”&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-AI订单盛宴退潮，工业股回吐涨幅
-&lt;p&gt;今年上半年，随着与AI相关的项目订单涌入，工业类股票一路飙升。&lt;/p&gt;
-&lt;p&gt;但最近几周，这轮涨势已经瓦解，投资者开始质疑开发商将如何为项目融资，以及这些项目能否产生足够的收入来支撑巨额支出。&lt;strong&gt;卡特彼勒今年以来已下跌7.5%，此前一度录得高达86%的涨幅，随后全部回吐。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这不是卡特彼勒一家的问题。数据中心供应商Bloom Energy、GE Vernova与Vertiv Holdings的股价同步走低，芯片股与云计算股也未能幸免。市场正在重新评估整个AI基础设施链条的估值逻辑。&lt;/p&gt;
-融资瓶颈浮现，Baird警示需求前景
-&lt;p&gt;Baird分析师Mircea Dobre在给客户的报告中写道，现在判断Nscale的订单是否会落空还为时过早，即便落空，卡特彼勒也可以为这批设备寻找其他客户。&lt;strong&gt;但“融资可得性现在显然在制约AI基础设施领域的活动”，这令未来几年的需求打上问号。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Dobre曾在7月下调卡特彼勒评级，理由是数据中心建设监管可能损害公司的订单储备。这些担忧在美国中期选举后蔓延至整个华尔街，当时承诺实施新限制的民主党人在得克萨斯州和佐治亚州等州赢得权力。&lt;/p&gt;
-&lt;p&gt;投资者还在担忧英伟达（Nvidia）陷入的动荡，该公司参与了对部分AI相关企业的融资。&lt;/p&gt;
-&lt;p&gt;经历抛售后，卡特彼勒股价看起来便宜了许多。其股票目前交易价格不到未来12个月预期盈利的17倍，而今年夏天这一估值曾高达39倍，为三十年来最贵水平。&lt;/p&gt;
-&lt;p&gt;“估值此前就是个问题，现在这个问题小多了，”Globalt的Martin表示。问题在于“最终对盈利的影响会是什么，而我们并不知道”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</title><link>https://wallstreetcn.com/articles/3787760</link><guid>af56b96c208b6a7cfe63fd20b9e2f2d95d1e6464f4d55c248682957014aa5428</guid><pubDate>Thu, 10 Dec 2026 23:00:22 GMT</pubDate><description>&lt;p&gt;受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;&lt;p&gt;英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。&lt;/p&gt;&lt;p&gt;美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%；纳斯达克综合指数报23,334.34点，跌3.03%；道琼斯工业平均指数报49,148.47点，跌3.13%。英伟达与卡特彼勒跌幅居前。纳斯达克100跌3.25%，罗素2000跌2.99%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;AI数据中心的融资问题叠加上一交易日美联储加息后的余波，开盘前纳指期货一度跌1.4%。美国11月核心CPI同比涨2.9%，仍高于9月的2.6%，通胀压力没有明显缓解，也没有给多头带来支撑。&lt;/p&gt;&lt;p&gt;美股市场正式开盘后走出了一段急涨。期权交易启动时出现一轮集中买入，纳指期货在几分钟内由跌转涨0.5%，随后再度回落，午后跌破日内低点，尾盘跌幅扩大到约3%。前一天刚刚回补的空头，几小时里又被套住。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;这场波动扩散到了美元和大宗商品。美元指数创下2025年3月以来的最高水平，现货黄金跌破3,700美元，白银和铜同步走低，比特币回吐了前一交易日的全部涨幅。&lt;strong&gt;美债市场先因通胀数据遭抛售，随后在股票被卖出的过程中转为避险买盘。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美股三大指数尾盘跳水，AI融资担忧从芯片蔓延至信用市场&lt;p&gt;周四美股盘初一度出现短暂反弹，但随着数据中心资金链紧张的消息发酵，科技股迅速转跌并扩大跌幅。&lt;/p&gt;&lt;p&gt;标普500信息技术板块重挫3.8%，成为拖累大盘的最大阻力；费城半导体指数收跌4.7%，纳斯达克100指数下跌3.2%。&lt;strong&gt;纳指年内涨幅再次回吐、接近0%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;市场焦虑的直接导火索来自AI基础设施项目的资金困境&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787763"&gt;华尔街见闻提及&lt;/a&gt;，英伟达支持的Nscale暂停了为Anthropic建设的&amp;quot;Monarch&amp;quot;项目，这座位于西弗吉尼亚州、造价450亿美元的数据中心进入所谓的&amp;quot;有序缩减&amp;quot;阶段，理由是融资安排尚未落实。&lt;/p&gt;&lt;p&gt;当天晚间，&lt;a href="https://wallstreetcn.com/articles/3787842"&gt;英国《金融时报》又报道称Nscale董事会考虑出售这处旗舰站点&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;英伟达是当天抛售最集中的方向，收盘跌5.46%，股价逼近年内低点，几乎抹去了黄仁勋重返首席执行官职位以来的全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI相关股票整体跑输大盘，剔除AI成分后的标普500同样下跌2%。&lt;/strong&gt;超威半导体跌6.94%，ARM控股跌5.60%，超微电脑跌6.28%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;彭博的Frank Monkam认为，英伟达季度报告发布后，眼前的消息风险已经过去，但调查程序仍会维持较高的风险溢价。他提到，AI相关资产的重新定价还处在早期，尤其是支撑这套体系的循环融资安排，12个月隐含波动率所处的统计位置比短期波动率更极端。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;抛售很快从芯片公司扩散到数据中心的建造方。&lt;/strong&gt;卡特彼勒跌7.77%，领跌道指成分股；联合租赁跌10.27%，应用材料跌8.88%，闪迪跌8.54%。这些公司此前受益于AI资本开支，融资链条一旦收紧，订单预期也随之承压。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;银行股全年涨幅被抹去&lt;/strong&gt;，材料与工业板块成为当天跌幅靠前的方向。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;少数个股逆势走高&lt;/strong&gt;。Meta当天跌0.28%，在大型科技股中相对抗跌。博通涨1.99%，公司此前表示定制AI加速芯片正在抢占通用GPU的市场份额。同一批资产中出现分化，说明资金并未整体撤离科技板块。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信用市场同步走弱。数据中心相关的信用违约互换价差升至纪录高位。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;投资级与高收益债利差都回到本轮周期的高点。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;云计算巨头的信用风险定价也处于纪录水平。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;股价快速下跌之后，市场开始争论这轮调整是否接近尾声。&lt;/strong&gt;高盛的Robert Quinn指出，最近的抛售成交量低于5日均线，价格也已经从低点有所回升。他统计一周内131亿美元的卖出之后认为&lt;strong&gt;，空头手里的筹码在减少，继续砸盘的力量有限。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;彭博的Cameron Crise提醒，价格不会一直直线下跌，2000年互联网泡沫破裂时，思科也曾在中途反弹过。&lt;/strong&gt;他计算，如果按思科当年回撤61.8%的幅度推算，英伟达对应的价格约为198美元，但思科在那次反弹之后的走势并不好。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美债盘中逼近5%后回落，加息定价与信用利差成下一关口&lt;p&gt;债券市场当天先是跟随通胀数据走弱，随后在股票被抛售的过程中转为避险资产，长端收益率回落幅度更大，收益率曲线趋于平坦。&lt;/p&gt;&lt;p&gt;10年期美债收益率收在4.93%，盘中一度上探到4.99%附近后迎来买盘。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;美国劳工统计局当天公布，11月CPI环比下降0.1%、同比上涨3.7%，核心CPI环比上涨0.2%，四项数据都符合预期。&lt;/p&gt;&lt;p&gt;数据公布后，市场对美联储2027年1月再次加息的押注从约74%升至80%。周五公布的就业数据会成为新的检验。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美元避险涌入创21个月新高，黄金跌破3700、白银重挫7%&lt;p&gt;美元指数在纽约汇市尾市收于105.670，涨0.97%，创2025年3月以来新高。欧元兑美元从1.0881跌到1.0766，美元兑日元从161.17升到161.65。彭博美元现货指数录得2025年5月以来最大单日涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;原油表现相对平静，WTI原油1月合约结算价81.91美元/桶，跌0.12%；布伦特原油2月合约结算价90.18美元/桶，涨0.54%。&lt;/p&gt;&lt;p&gt;避险资金涌入美元的同时，贵金属遭遇抛售。&lt;strong&gt;现货黄金收在3,695.84美元/盎司，跌3.57%，盘中最大回撤超过140美元。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;现货白银收在43.63美元/盎司，跌7.11%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;比特币跌破4.8万美元，回吐前一交易日全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大</title><link>https://wallstreetcn.com/articles/3787839</link><guid>68f3976876eb5ded56c0a853006f79138c7453ab3ab7cf4d94086439e074a743</guid><pubDate>Thu, 10 Dec 2026 21:44:40 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;美国监管机构正式敲定巴塞尔III终局规则，为华尔街大型银行释放约600亿美元资本，标志着2008年金融危机后最严资本约束的一次系统性松绑。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</title><link>https://wallstreetcn.com/articles/3787760</link><guid>af56b96c208b6a7cfe63fd20b9e2f2d95d1e6464f4d55c248682957014aa5428</guid><pubDate>Thu, 10 Dec 2026 23:00:22 GMT</pubDate><description>&lt;p&gt;受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;&lt;p&gt;英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。&lt;/p&gt;&lt;p&gt;美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%；纳斯达克综合指数报23,334.34点，跌3.03%；道琼斯工业平均指数报49,148.47点，跌3.13%。英伟达与卡特彼勒跌幅居前。纳斯达克100跌3.25%，罗素2000跌2.99%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;AI数据中心的融资问题叠加上一交易日美联储加息后的余波，开盘前纳指期货一度跌1.4%。美国11月核心CPI同比涨2.9%，仍高于9月的2.6%，通胀压力没有明显缓解，也没有给多头带来支撑。&lt;/p&gt;&lt;p&gt;美股市场正式开盘后走出了一段急涨。期权交易启动时出现一轮集中买入，纳指期货在几分钟内由跌转涨0.5%，随后再度回落，午后跌破日内低点，尾盘跌幅扩大到约3%。前一天刚刚回补的空头，几小时里又被套住。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;这场波动扩散到了美元和大宗商品。美元指数创下2025年3月以来的最高水平，现货黄金跌破3,700美元，白银和铜同步走低，比特币回吐了前一交易日的全部涨幅。&lt;strong&gt;美债市场先因通胀数据遭抛售，随后在股票被卖出的过程中转为避险买盘。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美股三大指数尾盘跳水，AI融资担忧从芯片蔓延至信用市场&lt;p&gt;周四美股盘初一度出现短暂反弹，但随着数据中心资金链紧张的消息发酵，科技股迅速转跌并扩大跌幅。&lt;/p&gt;&lt;p&gt;标普500信息技术板块重挫3.8%，成为拖累大盘的最大阻力；费城半导体指数收跌4.7%，纳斯达克100指数下跌3.2%。&lt;strong&gt;纳指年内涨幅再次回吐、接近0%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;市场焦虑的直接导火索来自AI基础设施项目的资金困境&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787763"&gt;华尔街见闻提及&lt;/a&gt;，英伟达支持的Nscale暂停了为Anthropic建设的&amp;quot;Monarch&amp;quot;项目，这座位于西弗吉尼亚州、造价450亿美元的数据中心进入所谓的&amp;quot;有序缩减&amp;quot;阶段，理由是融资安排尚未落实。&lt;/p&gt;&lt;p&gt;当天晚间，&lt;a href="https://wallstreetcn.com/articles/3787842"&gt;英国《金融时报》又报道称Nscale董事会考虑出售这处旗舰站点&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;英伟达是当天抛售最集中的方向，收盘跌5.46%，股价逼近年内低点，几乎抹去了黄仁勋重返首席执行官职位以来的全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI相关股票整体跑输大盘，剔除AI成分后的标普500同样下跌2%。&lt;/strong&gt;超威半导体跌6.94%，ARM控股跌5.60%，超微电脑跌6.28%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;彭博的Frank Monkam认为，英伟达季度报告发布后，眼前的消息风险已经过去，但调查程序仍会维持较高的风险溢价。他提到，AI相关资产的重新定价还处在早期，尤其是支撑这套体系的循环融资安排，12个月隐含波动率所处的统计位置比短期波动率更极端。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;抛售很快从芯片公司扩散到数据中心的建造方。&lt;/strong&gt;卡特彼勒跌7.77%，领跌道指成分股；联合租赁跌10.27%，应用材料跌8.88%，闪迪跌8.54%。这些公司此前受益于AI资本开支，融资链条一旦收紧，订单预期也随之承压。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;银行股全年涨幅被抹去&lt;/strong&gt;，材料与工业板块成为当天跌幅靠前的方向。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;少数个股逆势走高&lt;/strong&gt;。Meta当天跌0.28%，在大型科技股中相对抗跌。博通涨1.99%，公司此前表示定制AI加速芯片正在抢占通用GPU的市场份额。同一批资产中出现分化，说明资金并未整体撤离科技板块。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信用市场同步走弱。数据中心相关的信用违约互换价差升至纪录高位。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;投资级与高收益债利差都回到本轮周期的高点。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;云计算巨头的信用风险定价也处于纪录水平。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;股价快速下跌之后，市场开始争论这轮调整是否接近尾声。&lt;/strong&gt;高盛的Robert Quinn指出，最近的抛售成交量低于5日均线，价格也已经从低点有所回升。他统计一周内131亿美元的卖出之后认为&lt;strong&gt;，空头手里的筹码在减少，继续砸盘的力量有限。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;彭博的Cameron Crise提醒，价格不会一直直线下跌，2000年互联网泡沫破裂时，思科也曾在中途反弹过。&lt;/strong&gt;他计算，如果按思科当年回撤61.8%的幅度推算，英伟达对应的价格约为198美元，但思科在那次反弹之后的走势并不好。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美债盘中逼近5%后回落，加息定价与信用利差成下一关口&lt;p&gt;债券市场当天先是跟随通胀数据走弱，随后在股票被抛售的过程中转为避险资产，长端收益率回落幅度更大，收益率曲线趋于平坦。&lt;/p&gt;&lt;p&gt;10年期美债收益率收在4.93%，盘中一度上探到4.99%附近后迎来买盘。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;美国劳工统计局当天公布，11月CPI环比下降0.1%、同比上涨3.7%，核心CPI环比上涨0.2%，四项数据都符合预期。&lt;/p&gt;&lt;p&gt;数据公布后，市场对美联储2027年1月再次加息的押注从约74%升至80%。周五公布的就业数据会成为新的检验。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美元避险涌入创21个月新高，黄金跌破3700、白银重挫7%&lt;p&gt;美元指数在纽约汇市尾市收于105.670，涨0.97%，创2025年3月以来新高。欧元兑美元从1.0881跌到1.0766，美元兑日元从161.17升到161.65。彭博美元现货指数录得2025年5月以来最大单日涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;原油表现相对平静，WTI原油1月合约结算价81.91美元/桶，跌0.12%；布伦特原油2月合约结算价90.18美元/桶，涨0.54%。&lt;/p&gt;&lt;p&gt;避险资金涌入美元的同时，贵金属遭遇抛售。&lt;strong&gt;现货黄金收在3,695.84美元/盎司，跌3.57%，盘中最大回撤超过140美元。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;现货白银收在43.63美元/盎司，跌7.11%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;比特币跌破4.8万美元，回吐前一交易日全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大</title><link>https://wallstreetcn.com/articles/3787839</link><guid>68f3976876eb5ded56c0a853006f79138c7453ab3ab7cf4d94086439e074a743</guid><pubDate>Thu, 10 Dec 2026 21:44:40 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;美国监管机构正式敲定巴塞尔III终局规则，为华尔街大型银行释放约600亿美元资本，标志着2008年金融危机后最严资本约束的一次系统性松绑。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;美联储、货币监理署和联邦存款保险公司于周四先后通过这一备受期待的方案。&lt;strong&gt;美联储以4比3的投票结果予以批准，三家机构同步落地，规则将于2028年1月1日生效。与其他近期改革措施合并计算，美国最大银行的资本要求将下降4.1%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一结果为华尔街银行业历时数年的游说战画上阶段性句号。银行团体成功阻击了2023年那份会令资本要求上升19%的提案，如今基本拿到了它们想要的东西。释放的资本可用于股票回购、分红，也可用于放贷。&lt;/p&gt;
 &lt;p&gt;对市场而言，直接影响是大型银行的资本回报空间扩大，股东回购与分红能力增强，同时信贷投放能力提升，尤其是在住宅抵押贷款和人工智能数据中心等大型借款项目上。&lt;/p&gt;
@@ -326,41 +351,4 @@ AI订单盛宴退潮，工业股回吐涨幅
 &lt;p&gt;微软还提醒管理员，除了安装安全更新，还应检查服务器是否已经遭到入侵。对于已经遭到入侵的系统，仅安装补丁或更换密钥并不足以彻底消除风险，企业还需要进一步调查并处置已有入侵痕迹。&lt;/p&gt;
 &lt;p&gt;微软建议企业优先修补暴露于互联网的IIS服务器，以及运行敏感信息和关键业务应用程序的系统，并在必要时重启服务器、确认更新成功安装。&lt;/p&gt;
 &lt;p&gt;从更广泛的网络安全形势来看，漏洞遭到主动利用的情况仍在增加。据美国网络安全和基础设施安全局（CISA）数据库，截至12月9日，该机构今年已将337个漏洞列入已知遭利用漏洞目录（KEV），高于2025年同期的233个。&lt;/p&gt;
-&lt;p&gt;对于依赖Windows服务器运行核心业务的企业而言，漏洞披露与攻击者实际利用之间的时间窗口正在成为重要的安全风险。微软此次打破常规补丁周期发布紧急更新，也凸显了企业及时修补互联网暴露系统、排查既有入侵活动的重要性。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”</title><link>https://wallstreetcn.com/articles/3787857</link><guid>b3acc9ef38955a3daae14dbe28183284012c1b439c516a0c72c62de8808395b5</guid><pubDate>Fri, 11 Dec 2026 00:23:14 GMT</pubDate><description>&lt;p&gt;美股周四大幅下跌，&lt;strong&gt;标普500指数跌2.9%，为11月20日以来最大单日跌幅，道指重挫逾1500点，纳斯达克指数跌3%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此前数周由人工智能板块引发的回调不同，&lt;strong&gt;此次跌势覆盖零售、银行、科技全线板块，标普500指数11个板块无一幸免。&lt;/strong&gt;市场恐慌情绪急剧升温，每个板块跌幅均至少达1.5%，连消费必需品和公用事业等传统避险板块也未能幸免，标普500成分股中上涨的个股不足30只。&lt;/p&gt;
-&lt;p&gt;市场恐慌情绪急剧升温，芝加哥期权交易所波动率指数（VIX）突破25，为两周来首次。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;据《华尔街日报》报道，周四公布的通胀数据显示，美国消费者价格指数同比上涨3.7%，冷却幅度未超出经济学家预期。&lt;strong&gt;这份数据进一步强化了市场对美联储将持续加息的押注，利率期货市场显示1月加息概率约75%。&lt;/strong&gt;在此之前，美联储主席沃什周三主持会议，利率预测点阵图显示多数官员预计明年还将加息两次，部分官员甚至预期三次——这一鹰派立场远超投资者此前的预期。&lt;/p&gt;
-&lt;p&gt;此次股市重挫的背后，华尔街正面临一个核心担忧：&lt;strong&gt;美联储是否会在压制通胀的过程中，同时扼杀这场持续四年的牛市。&lt;/strong&gt;晨星首席多资产策略师Dominic Pappalardo表示：“如果今天这份报告传递的信息是通胀更具结构性、可能比预期更顽固，那么美联储很可能不得不比此前预期更快、更多地加息。”他还指出，一旦美联储（继续）加息，这“相当于对经济加征一道税”，将打压消费支出、借贷能力以及AI企业的融资，而这些恰恰是市场增长的主要来源。&lt;/p&gt;
-&lt;p&gt;此外，&lt;strong&gt;市场崩跌的另一导火索是：英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设。&lt;/strong&gt;融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。&lt;/p&gt;
-“美联储终结牛市？”市场为何把这次下跌看得不一样
-&lt;p&gt;Aptus Capital Advisors股票主管兼组合经理David Wagner说：&lt;strong&gt;“‘牛市不会老死，它们是被美联储杀死的’——这句老话正是令投资者胆寒的原因所在。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;过去数周，美股的波动主要由人工智能相关板块主导，市场将之视为结构性调整。但周四的跌势性质不同：零售商、AI超大规模数据中心运营商、银行股齐齐下挫，标普500指数正经历自1980年以来最差的12月开局。这让部分投资者认为，市场已不再是在消化行业风险，而是在重新定价宏观利率路径。&lt;/p&gt;
-&lt;p&gt;连美国总统特朗普也在周四下午通过Truth Social发帖：&lt;strong&gt;“美联储委员会刚刚让股市跌了1500点，损失2.3万亿美元。他们的利率政策简直疯了！”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;沃什周三在被问及加息对股市的影响时表示，他“并不特别关注股票市场本身”。这句话在随后的交易时段中，被市场解读为美联储当前不会因股价下跌而改变政策方向的信号。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-通胀仍顽固，美联储失去等待的耐心
-&lt;p&gt;周四的CPI数据，是这场争论的最新注脚。整体价格同比上涨3.7%，仍远高于美联储2%的目标。通胀在目标之上已连续五年有余，官员们不再愿意等待其自行回落。&lt;/p&gt;
-&lt;p&gt;据“新美联储通讯社”Nick Timiraos分析，美联储周三的加息决定以全票通过，明年的点阵图中多数官员预期再加息两至三次，这一高度鹰派的共识在委员会内部已相当稳固。&lt;/p&gt;
-&lt;p&gt;摩根大通首席美国经济学家Michael Feroli表示，委员会此次“明确表明立场”，传递出不再愿意通过微调应对通胀的信号。&lt;/p&gt;
-&lt;p&gt;推升通胀的一个重要因素是人工智能投资热潮。数据中心建设持续拉动经济活动，企业得以更容易地将成本转嫁给消费者，使得需求降温的速度慢于预期。&lt;/p&gt;
-AI融资隐忧加剧，纳指已从高点跌逾15%
-&lt;p&gt;周四的卖压还来自另一条消息：&lt;strong&gt;英伟达支持的AI数据中心建设商Nscale宣布，因融资尚未落实，暂停了一个支持Anthropic的关键数据中心项目的建设。与此同时，Rowan Digital Infrastructure也暂停了德克萨斯州一座400兆瓦数据中心的施工。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这加剧了市场对AI生态系统资本压力的担忧，使得各方开始质疑AI企业与云计算服务商之间的数十亿美元协议能否如期推进。&lt;/p&gt;
-&lt;p&gt;纳斯达克综合指数目前已从10月高点跌逾15%，年内涨幅几乎悉数回吐。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Nationwide首席市场策略师Mark Hackett说：“&lt;strong&gt;科技板块领跌，Nscale暂停其Monarch数据中心项目施工后，市场对融资风险的担忧再度升温。鉴于市场对英伟达已存在疑虑，外界对供应商融资模式的忧虑相当深重。这是一次技术性下跌，而非对CPI数据的反应。&lt;/strong&gt;我们正在重测11月下旬的低点，这与11月20日的暴跌如出一辙——急速、广泛、贯穿全天，并非由某一特定新闻事件引发。”&lt;/p&gt;
-美国衰退争论分化加剧
-&lt;p&gt;债券市场同样在传递信息。2年期美债收益率周四一度高于5年期，这种收益率曲线形态通常暗示投资者认为美联储最终将被迫降息。短端美债收益率自美联储决议公布后整体小幅下行，说明市场对进一步大幅加息的空间并不看好。&lt;/p&gt;
-&lt;p&gt;Annex Wealth Management首席经济策略师Brian Jacobsen说：“只要经济增长出现一点放缓的气味，股票就可能大幅下跌。”&lt;/p&gt;
-&lt;p&gt;Globalt Investments高级组合经理Thomas Martin说：&lt;strong&gt;“以前的操作是从AI交易轮出，转入消费必需品和医疗保健，觉得跌过头了再转回来。但现在的情形不同——当你看到所有东西都在被卖出，那传达的是&amp;#x27;我不想持有风险资产，我要持有美债&amp;#x27;。这才是你现在看到的。标普500没有一个行业板块今天是涨的。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对于美联储能否在控制通胀的同时避免衰退，经济学界存在明显分歧。GlobalData TS Lombard驻伦敦经济学家Dario Perkins对软着陆持怀疑态度，他认为美国经济只有两种可能：要么繁荣延续但通胀持续高于目标，要么更高的利率最终刺破繁荣。法国巴黎银行首席美国经济学家James Egelhof则相对温和，预计美联储将在1月和3月各加息一次，经济仍可维持稳健增长，但通胀到2028年底可能仍在2.75%左右。&lt;/p&gt;
-&lt;p&gt;前房利美首席经济学家Mark Palim将眼下的困境概括得更为直白：&lt;strong&gt;美联储必须在两种风险中择一——因股市下跌和失业率上升受到指责，还是继续容忍通胀在3%附近运行超过一年。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;“他们必须选择吞下哪种毒药。”&lt;/p&gt;
-华尔街如何解读这次暴跌？
-&lt;p&gt;NewEdge Wealth首席投资官Cameron Dawson说：“此次市场波动恰恰是美联储政策的用意所在——收紧金融条件，压制总需求，对通胀施压。从定义上说，收紧金融条件就意味着股价下跌、股票波动率上升、信用利差走阔。”&lt;/p&gt;
-&lt;p&gt;IG首席市场分析师Chris Beauchamp说：“昨天的加息、美联储对2027年的鹰派表态、今天偏高的核心CPI——这些其实都在预料之中，早已是市场公开的秘密。但合在一起，叠加在本就表现不佳的股市年末，已足以让投资者切换到&amp;#x27;利好出尽即卖出&amp;#x27;的模式。”&lt;/p&gt;
-&lt;p&gt;Northlight Asset Management首席投资官Chris Zaccarelli说：“既然美联储已走上加息通道，很多人开始担忧这对整体经济乃至股市意味着什么。眼下的处境是，没有任何一个板块能保证你免受损失。如果你是短线交易者，我认为应该转向现金；如果你是长线投资者，只能希望你的组合配置足够稳健，能够扛过这一关。”&lt;/p&gt;
-&lt;p&gt;AlphaSense市场情报策略师Ed Moya说：“今天的价格走势更像是清算，而非轮动——投资者全面削减风险敞口。股票、黄金、比特币齐跌，同时美债走强，加之30年期国债拍卖需求旺盛，这些信号共同指向经济放缓担忧正在加剧。华尔街对美联储政策失误的担忧与日俱增，尤其是考虑到明年经济增长前景很大程度上寄托于AI投资周期。”&lt;/p&gt;
-&lt;p&gt;LPL Financial首席跨资产策略师Adam Turnquist说：“今天感觉资金真的在离场。令人担忧的是，此前短暂突破200日均线的反弹已宣告失败。回顾历史上类似情形，参照系并不乐观：2025年3月、2022年初、2020年2月。而现在所有人都在对标的，是2018年12月初。”&lt;/p&gt;
-&lt;p&gt;LVW Advisors联席首席投资官Joseph Zappia说：“市场担心这（加息）可能是一个政策失误。向一个本已走弱的经济体继续收紧，不是明智之举。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;对于依赖Windows服务器运行核心业务的企业而言，漏洞披露与攻击者实际利用之间的时间窗口正在成为重要的安全风险。微软此次打破常规补丁周期发布紧急更新，也凸显了企业及时修补互联网暴露系统、排查既有入侵活动的重要性。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
