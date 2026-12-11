@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 11 Dec 2026 09:29:15 GMT</lastBuildDate><item><title>[华尔街见闻] 美股遭一年来最广抛售后，高盛交易台警告：若标普持续失守7164点，CTA将转为净卖家</title><link>https://wallstreetcn.com/articles/3787886</link><guid>03f84013de42d2efb3d16a580903a4cf436c5f56f13d509481e3394a0b15eea1</guid><pubDate>Fri, 11 Dec 2026 07:34:36 GMT</pubDate><description>&lt;p&gt;美股遭遇逾一年以来最广泛的一轮抛售，市场压力正从科技股向各个板块蔓延。通胀数据偏热、AI基础设施融资风险浮现，再叠加流动性收缩，投资者的风险偏好明显降温。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 11 Dec 2026 09:59:09 GMT</lastBuildDate><item><title>[华尔街见闻] 美股遭一年来最广抛售后，高盛交易台警告：若标普持续失守7164点，CTA将转为净卖家</title><link>https://wallstreetcn.com/articles/3787886</link><guid>03f84013de42d2efb3d16a580903a4cf436c5f56f13d509481e3394a0b15eea1</guid><pubDate>Fri, 11 Dec 2026 07:34:36 GMT</pubDate><description>&lt;p&gt;美股遭遇逾一年以来最广泛的一轮抛售，市场压力正从科技股向各个板块蔓延。通胀数据偏热、AI基础设施融资风险浮现，再叠加流动性收缩，投资者的风险偏好明显降温。&lt;/p&gt;
 &lt;p&gt;12月10日，美股主要股指全线下跌，标普500指数下跌2.91%，收于7046点；纳指100下跌3.25%，报25980点；罗素2000指数下跌2.84%，报2659点；道指下跌3.13%，收于49148点。&lt;strong&gt;标普500全部板块单日跌幅均超过1%，这是2025年4月以来首次出现这一情况，也是逾一年多来市场覆盖面最广的一次抛售。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;高盛交易台指出，本轮下跌背后有三重压力：CPI数据强化了利率维持高位的预期，AI数据中心融资接连出现负面信号，而市场流动性不足进一步放大了抛售冲击。&lt;strong&gt;更值得关注的是，标普500已经跌破CTA模型的长期趋势阈值7164点，若持续处于这一水平下方，趋势跟踪策略可能从买入转向卖出，为市场带来额外的机械性抛压。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;波动率指标也迅速升温。VIX单日上涨27%，升至26.34；纳指波动率指数VXN重新站上30，显示投资者正在重新评估短期市场风险。&lt;/p&gt;
@@ -164,55 +164,7 @@ M4旗舰模型借国产芯片重回第一梯队
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 大供应冲击的时代：全球央行集体转向，通胀不能再“等一等”了</title><link>https://wallstreetcn.com/articles/3787879</link><guid>389f23e030698af574dcdda684e87196b38bfd65c43e1fa772ea13567a33d30f</guid><pubDate>Fri, 11 Dec 2026 08:56:30 GMT</pubDate><description>&lt;p&gt;六年来，新冠疫情、两场战争与大规模关税浪潮接连冲击全球物价。面对这一局面，各大央行正在放弃沿用数十年的&amp;quot;静待供应冲击自然消退&amp;quot;的惯常做法，转而主动加息应对。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;美联储与加拿大央行本周相继上调基准利率，均将通胀压力高于舒适区间列为直接动因。欧洲央行、英格兰银行与日本银行预计将于下周跟进。&lt;/strong&gt;美联储主席沃什在新闻发布会上表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;我们并非孤立行动。其他主要央行似乎正在作出与我们相似的判断。通胀并非仅限于美国境内，因此同步收紧是意料之中的事。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这一轮政策转向将带来现实代价。&lt;strong&gt;彭博经济研究预测，明年全球GDP增速将从今年的3.3%放缓至3.1%，低于疫情前3.5%的平均水平，利率上升是重要拖累因素之一。&lt;/strong&gt;与此同时，特朗普政府持续向美联储施压，警告加息是&amp;quot;严重错误&amp;quot;。&lt;/p&gt;
-
-一再爆发的冲击，动摇&amp;quot;暂时论&amp;quot;根基
-
-&lt;p&gt;各大央行对供应冲击引发的物价上涨，向来采取&amp;quot;暂时性看穿&amp;quot;的处理方式：既然价格压力终将自行消退，紧缩政策便无须跟进。这一共识建立在两个前提之上——冲击影响持续时间有限，以及公众对央行控制通胀的能力保持信心。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;如今，这两个前提都在动摇。伊朗战争引发的能源与大宗商品价格扰动，叠加贸易壁垒、航运瓶颈以及中美芯片竞争，价格压力呈现出持续累积的态势。与此同时，人工智能热潮推高了电力与计算硬件的需求。&lt;/strong&gt;英格兰银行行长Andrew Bailey在9月的讲话中直接点明：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;现实情况是，我们正处于大供应冲击的时代。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;美联储9月以通胀加速并蔓延至机票等服务领域为由，三年来首次上调利率。美联储首选通胀指标——个人消费支出价格指数（PCE）——10月同比上涨3.8%，远超2%的目标；11月公布的消费者价格指数（CPI）同比上涨3.7%，工资购买力受到明显侵蚀。&lt;/p&gt;
-&lt;p&gt;芝加哥联储主席Austan Goolsbee表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;一旦通胀受供应冲击的影响变得持续，&amp;#x27;静待其消散&amp;#x27;背后的部分逻辑便不再成立。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-通胀预期面临&amp;quot;脱锚&amp;quot;风险
-
-&lt;p&gt;在当前这轮加息浪潮背后，&lt;strong&gt;央行官员越来越担忧的是第二个前提正在松动——公众对通胀预期的锚定。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美联储官员日益警告，通胀预期存在&amp;quot;脱锚&amp;quot;风险，尽管他们也承认，尤其是市场化的长期指标目前尚未出现大幅跳升。欧洲央行行长Christine Lagarde在3月的政策讲话中提出更深层的担忧：&amp;quot;整整一代人如今经历了他们人生中第一轮高通胀——而第二次到来时，他们的反应可能不会那么迟缓。&amp;quot;她明确指出，只有规模小、一次性且短暂的供应冲击才可以被忽视，&amp;quot;随着通胀偏离目标的幅度越来越大、持续时间越来越长，采取行动的理由就越来越充分。&amp;quot;&lt;/p&gt;
-&lt;p&gt;研究也支持这种担忧。麻省理工学院斯隆管理学院教授、前英国央行货币政策委员会成员Kristin Forbes的研究显示，供应侧冲击如今更具全球性，其引发二次效应的风险远高于通常的国内性冲击。Forbes认为，央行必须发出明确信号，防止企业和消费者将涨价视为新常态：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;他们需要说清楚：&amp;#x27;我们不会再等五年，我们会尽快让通胀回到目标。&amp;#x27;但光说还不够，还必须采取行动。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;彭博经济研究经济学家Ana Galvao的建模测算显示，今年二、三季度的供应链压力冲击，可能推动2027年底全球通胀上升约0.46个百分点，这为央行&amp;quot;提前加息、以抵御即将到来的通胀浪潮&amp;quot;的逻辑提供了量化依据。&lt;/p&gt;
-
-多国央行同步收紧，日本、加拿大跟进
-
-&lt;p&gt;此轮政策转向呈现出罕见的全球同步性。加拿大央行行长Tiff Macklem与同事在本周的会议上连续第二次上调利率，指出中东持续冲突、美国关税影响以及企业对成本上升的传导行为，是重要的不确定因素，并预警&amp;quot;较高的生产者与进口价格通胀&amp;quot;预计将在未来数月内传导至消费者价格。&lt;/p&gt;
-&lt;p&gt;据彭博此前援引知情人士报道，日本银行官员认为本月晚些时候加息的概率较高——届时利率将从已是1995年以来最高水平的基础上进一步上调，以防止通胀超调。&lt;/p&gt;
-&lt;p&gt;市场已将上述预期充分消化。&lt;strong&gt;针对负责监管七国集团经济体的五家央行，市场目前定价2027年底前将累计加息约十二次，每次25个基点。花旗集团经济学家预测，在其追踪的27家央行中，明年将有14家选择加息。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;例外是瑞士国家银行——其周四维持基准利率不变，仍为零。但行长Martin Schlegel也表示，当局正&amp;quot;看到更广泛通胀动态的初步迹象&amp;quot;。&lt;/p&gt;
-
-政治压力与滞胀阴影
-
-&lt;p&gt;加息并非没有代价，政策层内部的分歧也因此浮出水面。特朗普政府的反对立场最为直接。白宫国家经济委员会主任Kevin Hassett在接受彭博电视采访时表示，货币理论认为，在供应冲击发生后不应加息，并指出随着能源价格趋于降温，此次冲击可能&amp;quot;接近尾声&amp;quot;。&lt;/p&gt;
-&lt;p&gt;美联储内部的担忧同样存在。Goolsbee提示，加息在打压通胀的同时，可能冲击就业市场，触碰美联储&amp;quot;促进充分就业&amp;quot;的另一项核心使命。&amp;quot;这正是滞胀冲击总是强加给央行的那种痛苦权衡，&amp;quot;他说，&amp;quot;不幸的是，在这种环境中，唯一的出路就是走难走的那条路。&amp;quot;&lt;/p&gt;
-&lt;p&gt;KPMG首席经济学家Diane Swonk认为，&lt;strong&gt;当前局面与其亲历的1970年代通胀与低增长并存——也就是经济学家所称的&amp;quot;滞胀&amp;quot;——在某些方面极为相似&lt;/strong&gt;：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;我们可以看到，反复发生的冲击变得越来越根深蒂固，它们形成了自己的节奏。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;前美联储副主席Don Kohn对这一政策转变作出简洁概括：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;他们的耐心已经耗尽。他们决定，不能再对这些事情置之不理。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事</title><link>https://wallstreetcn.com/articles/3787846</link><guid>dc0ca288f6dc9f97bf1fa5deb511ee094dfa31a000ab1208553fb349bc36889b</guid><pubDate>Thu, 10 Dec 2026 22:51:45 GMT</pubDate><description>&lt;p&gt;卡特彼勒（Caterpillar）周四股价大跌7.8%，收于530.20美元。此前，一家数据中心开发商暂停了西弗吉尼亚州项目的建设，这令市场对人工智能支出热潮能否持续产生新的怀疑。这轮支出热潮曾在今年早些时候推动工业类股票创下新高。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事</title><link>https://wallstreetcn.com/articles/3787846</link><guid>dc0ca288f6dc9f97bf1fa5deb511ee094dfa31a000ab1208553fb349bc36889b</guid><pubDate>Thu, 10 Dec 2026 22:51:45 GMT</pubDate><description>&lt;p&gt;卡特彼勒（Caterpillar）周四股价大跌7.8%，收于530.20美元。此前，一家数据中心开发商暂停了西弗吉尼亚州项目的建设，这令市场对人工智能支出热潮能否持续产生新的怀疑。这轮支出热潮曾在今年早些时候推动工业类股票创下新高。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;卡特彼勒已为Monarch Compute Campus项目宣布了2吉瓦发电机的订单，而云计算公司Nscale Plc已以融资延迟为由暂停了该项目的建设。据Baird估算，环境监管文件中披露的设备，可能占卡特彼勒781亿美元订单积压中的至多14亿美元。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;尽管直接冲击或许可控，但分析师表示，更大的担忧在于Nscale的停工可能只是数据中心建设更广泛放缓的开端。&lt;/strong&gt;Bloom Energy Corp.、GE Vernova Inc.和Vertiv Holdings Co.等数据中心供应商股价同步下跌，芯片制造商和云计算公司也一同走低。&lt;/p&gt;
 &lt;p&gt;“这是一个具体的例子，说明人们一直担忧的融资问题，”持有卡特彼勒股票的Globalt投资组合经理Thomas Martin表示，“它只是增加了不确定性。”&lt;/p&gt;
@@ -309,7 +261,95 @@ DeepSeek概念：多股涨停，IPO消息仍属&amp;quot;据报道&amp;quot;
 &lt;p&gt;此外，英伟达投资的数据中心开发商Nscale因融资问题暂缓美国西弗吉尼亚州数据中心项目，重新引发市场对AI资本开支可持续性的担忧。&lt;/p&gt;
 &lt;p&gt;贵金属、基本金属全天低开低走，盛达资源跌超7%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！</title><link>https://wallstreetcn.com/articles/3787877</link><guid>e4b8d33c6d35181b4dc44cddbc9ab3cfad9fefed732ef63cfbda54c7ab6a7d05</guid><pubDate>Fri, 11 Dec 2026 06:16:57 GMT</pubDate><description>&lt;p&gt;美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出，&lt;strong&gt;人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 算力融资担忧蔓延，全球股市下跌，纳指100期货跌1%，油价重挫5%，金银走高</title><link>https://wallstreetcn.com/articles/3787870</link><guid>ddba6c7049b7ab32fda383d8d95f12ef3acd8a4511c24a8d65be1c5e31e566ec</guid><pubDate>Fri, 11 Dec 2026 08:54:38 GMT</pubDate><description>&lt;p&gt;由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五全球股市下挫，避险买盘推动主权债券价格走高。&lt;/p&gt;
+&lt;p&gt;周五，美股期货下跌，标普500指数期货跌0.7%，纳斯达克100指数期货跌1.1%；欧洲股市低开，韩国综合股价指数收盘大跌5.4%。贵金属价格走高，WTI原油日内跌幅达到5.0%。&lt;/p&gt;
+&lt;p&gt;市场抛售主要受到两方面因素冲击。一方面，AI基础设施投资的融资风险持续发酵。Nscale暂停与Anthropic相关的西弗吉尼亚州数据中心园区建设，引发市场对AI融资链条稳定性的担忧。与此同时，得克萨斯州推迟18个相关项目，以及英伟达收紧技术控制，进一步加剧了投资者对AI产业扩张节奏和资金可持续性的疑虑。&lt;/p&gt;
+&lt;p&gt;另一方面，美国通胀黏性令货币政策预期再度转向鹰派。美国11月CPI同比上涨3.7%，接近美联储2%目标的两倍，强化了市场对美联储进一步加息的押注。货币市场目前已加大对明年1月加息25个基点的预期。&lt;/p&gt;
+&lt;p&gt;在风险资产遭遇抛售之际，避险需求推动美国国债价格上涨。10年期美债收益率下跌3个基点，降至4.88%，反映出投资者正在降低风险敞口，转向相对安全的资产。&lt;/p&gt;
+&lt;p&gt;核心市场走势如下：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;标普500指数期货下跌0.7%；纳斯达克100指数期货下跌1.1%。&lt;/li&gt;
+&lt;li&gt;欧洲斯托克50指数开盘跌1.8%，德国DAX指数跌1.8%，英国富时100指数跌1.4%，法国CAC 40指数跌1.6%。德国DAX指数跌幅扩大至2%。&lt;/li&gt;
+&lt;li&gt;日经225指数收盘下跌3.8%，报57,564.61点。日本东证指数收盘下跌3%，报3,779.24点。韩国首尔综指收盘下跌5.4%，报5,064.32点。&lt;/li&gt;
+&lt;li&gt;10年期美国国债收益率下降3个基点至4.88%。&lt;/li&gt;
+&lt;li&gt;彭博美元现货指数下跌0.4%。&lt;/li&gt;
+&lt;li&gt;WTI原油日内跌幅达5.0%，报77.78美元/桶；布伦特原油日内跌幅达5.0%，报85.66美元/桶。&lt;/li&gt;
+&lt;li&gt;现货黄金日内涨幅达0.8%，报3714美元/盎司。&lt;/li&gt;
+&lt;li&gt;现货白银日内涨幅达1.0%，报43.58美元/盎司。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+伊朗战事降级预期重燃，油价重挫
+&lt;p&gt;布伦特原油期货跌幅达5%，报每桶85.74美元；美国西德克萨斯中质原油（WTI）期货下跌超5%，报每桶77.73美元。&lt;/p&gt;
+&lt;p&gt;据&lt;a href="https://wallstreetcn.com/articles/3787856"&gt;每日经济新闻&lt;/a&gt;，以色列议会周三以58票赞成、50票反对的投票结果，批准前军事首长加迪·埃森科特（Gadi Eisenkot）领导的少数派政府组建方案，埃森科特随即宣誓就职，结束内塔尼亚胡的总理任期。市场预期，埃森科特对伊路线趋向温和。&lt;/p&gt;
+&lt;p&gt;与此同时，美国众议院周四以微弱多数通过一项决议，寻求在未获国会授权的情况下叫停对伊朗的军事行动。两项政治信号叠加，令市场对中东局势走向重新定价。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+数据中心项目停工，美联储鹰派前景
+&lt;p&gt;&lt;strong&gt;本轮科技股抛售的核心导火索，在于市场对人工智能算力基建资金链的质疑显著升温。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;华尔街见闻提及，Nscale因需要确保融资而暂停了与Anthropic相关的西弗吉尼亚州数据中心建设，这一消息直接冲击了算力供应链和新型云服务商。&lt;/p&gt;
+&lt;p&gt;盈透证券首席策略师Steve Sosnick表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nscale的消息对那些将投资逻辑建立在人工智能持续扩张基础上的人来说是个坏消息，该公司基本承认无法获得融资，这表明市场对最薄弱信用主体的担忧正在变为现实。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;宏观货币政策预期的转向同样令投资者神经紧绷。&lt;/strong&gt;美国周四公布的11月CPI数据虽然符合经济学家预期，环比下降0.1%，但同比涨幅仍高达3.7%。就在该数据发布前一天，美联储刚刚宣布将隔夜基准利率上调25个基点，并暗示2027年可能再加息两次。&lt;/p&gt;
+&lt;p&gt;丰业银行副总裁兼资本市场经济主管Derek Holt指出，&lt;strong&gt;这些偏热的通胀数据延续了令联邦公开市场委员会（FOMC）感到不安的趋势，进一步强化了美联储的鹰派倾向。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+避险买盘涌入，美债与黄金走高
+&lt;p&gt;在股市剧烈动荡的背景下，投资者纷纷转向高评级资产寻求资本保全。&lt;/p&gt;
+&lt;p&gt;尽管面临加息预期，美国10年期国债收益率仍下行至4.88%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;日本10年期和5年期国债收益率分别下行8个基点和7个基点，报2.555%和2.00%；澳大利亚10年期国债收益率下行3个基点至4.70%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;日本首相高市早苗周五表态称，将妥善管理年度债券发行，并将补充预算严格限制在真正必要的支出范围内。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;现货黄金日内涨幅达0.8%，报3714美元/盎司。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 大供应冲击的时代：全球央行集体转向，通胀不能再“等一等”了</title><link>https://wallstreetcn.com/articles/3787879</link><guid>389f23e030698af574dcdda684e87196b38bfd65c43e1fa772ea13567a33d30f</guid><pubDate>Fri, 11 Dec 2026 08:56:30 GMT</pubDate><description>&lt;p&gt;六年来，新冠疫情、两场战争与大规模关税浪潮接连冲击全球物价。面对这一局面，各大央行正在放弃沿用数十年的&amp;quot;静待供应冲击自然消退&amp;quot;的惯常做法，转而主动加息应对。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;美联储与加拿大央行本周相继上调基准利率，均将通胀压力高于舒适区间列为直接动因。欧洲央行、英格兰银行与日本银行预计将于下周跟进。&lt;/strong&gt;美联储主席沃什在新闻发布会上表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;我们并非孤立行动。其他主要央行似乎正在作出与我们相似的判断。通胀并非仅限于美国境内，因此同步收紧是意料之中的事。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这一轮政策转向将带来现实代价。&lt;strong&gt;彭博经济研究预测，明年全球GDP增速将从今年的3.3%放缓至3.1%，低于疫情前3.5%的平均水平，利率上升是重要拖累因素之一。&lt;/strong&gt;与此同时，特朗普政府持续向美联储施压，警告加息是&amp;quot;严重错误&amp;quot;。&lt;/p&gt;
+
+一再爆发的冲击，动摇&amp;quot;暂时论&amp;quot;根基
+
+&lt;p&gt;各大央行对供应冲击引发的物价上涨，向来采取&amp;quot;暂时性看穿&amp;quot;的处理方式：既然价格压力终将自行消退，紧缩政策便无须跟进。这一共识建立在两个前提之上——冲击影响持续时间有限，以及公众对央行控制通胀的能力保持信心。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;如今，这两个前提都在动摇。伊朗战争引发的能源与大宗商品价格扰动，叠加贸易壁垒、航运瓶颈以及中美芯片竞争，价格压力呈现出持续累积的态势。与此同时，人工智能热潮推高了电力与计算硬件的需求。&lt;/strong&gt;英格兰银行行长Andrew Bailey在9月的讲话中直接点明：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;现实情况是，我们正处于大供应冲击的时代。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;美联储9月以通胀加速并蔓延至机票等服务领域为由，三年来首次上调利率。美联储首选通胀指标——个人消费支出价格指数（PCE）——10月同比上涨3.8%，远超2%的目标；11月公布的消费者价格指数（CPI）同比上涨3.7%，工资购买力受到明显侵蚀。&lt;/p&gt;
+&lt;p&gt;芝加哥联储主席Austan Goolsbee表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;一旦通胀受供应冲击的影响变得持续，&amp;#x27;静待其消散&amp;#x27;背后的部分逻辑便不再成立。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+通胀预期面临&amp;quot;脱锚&amp;quot;风险
+
+&lt;p&gt;在当前这轮加息浪潮背后，&lt;strong&gt;央行官员越来越担忧的是第二个前提正在松动——公众对通胀预期的锚定。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美联储官员日益警告，通胀预期存在&amp;quot;脱锚&amp;quot;风险，尽管他们也承认，尤其是市场化的长期指标目前尚未出现大幅跳升。欧洲央行行长Christine Lagarde在3月的政策讲话中提出更深层的担忧：&amp;quot;整整一代人如今经历了他们人生中第一轮高通胀——而第二次到来时，他们的反应可能不会那么迟缓。&amp;quot;她明确指出，只有规模小、一次性且短暂的供应冲击才可以被忽视，&amp;quot;随着通胀偏离目标的幅度越来越大、持续时间越来越长，采取行动的理由就越来越充分。&amp;quot;&lt;/p&gt;
+&lt;p&gt;研究也支持这种担忧。麻省理工学院斯隆管理学院教授、前英国央行货币政策委员会成员Kristin Forbes的研究显示，供应侧冲击如今更具全球性，其引发二次效应的风险远高于通常的国内性冲击。Forbes认为，央行必须发出明确信号，防止企业和消费者将涨价视为新常态：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;他们需要说清楚：&amp;#x27;我们不会再等五年，我们会尽快让通胀回到目标。&amp;#x27;但光说还不够，还必须采取行动。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;彭博经济研究经济学家Ana Galvao的建模测算显示，今年二、三季度的供应链压力冲击，可能推动2027年底全球通胀上升约0.46个百分点，这为央行&amp;quot;提前加息、以抵御即将到来的通胀浪潮&amp;quot;的逻辑提供了量化依据。&lt;/p&gt;
+
+多国央行同步收紧，日本、加拿大跟进
+
+&lt;p&gt;此轮政策转向呈现出罕见的全球同步性。加拿大央行行长Tiff Macklem与同事在本周的会议上连续第二次上调利率，指出中东持续冲突、美国关税影响以及企业对成本上升的传导行为，是重要的不确定因素，并预警&amp;quot;较高的生产者与进口价格通胀&amp;quot;预计将在未来数月内传导至消费者价格。&lt;/p&gt;
+&lt;p&gt;据彭博此前援引知情人士报道，日本银行官员认为本月晚些时候加息的概率较高——届时利率将从已是1995年以来最高水平的基础上进一步上调，以防止通胀超调。&lt;/p&gt;
+&lt;p&gt;市场已将上述预期充分消化。&lt;strong&gt;针对负责监管七国集团经济体的五家央行，市场目前定价2027年底前将累计加息约十二次，每次25个基点。花旗集团经济学家预测，在其追踪的27家央行中，明年将有14家选择加息。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;例外是瑞士国家银行——其周四维持基准利率不变，仍为零。但行长Martin Schlegel也表示，当局正&amp;quot;看到更广泛通胀动态的初步迹象&amp;quot;。&lt;/p&gt;
+
+政治压力与滞胀阴影
+
+&lt;p&gt;加息并非没有代价，政策层内部的分歧也因此浮出水面。特朗普政府的反对立场最为直接。白宫国家经济委员会主任Kevin Hassett在接受彭博电视采访时表示，货币理论认为，在供应冲击发生后不应加息，并指出随着能源价格趋于降温，此次冲击可能&amp;quot;接近尾声&amp;quot;。&lt;/p&gt;
+&lt;p&gt;美联储内部的担忧同样存在。Goolsbee提示，加息在打压通胀的同时，可能冲击就业市场，触碰美联储&amp;quot;促进充分就业&amp;quot;的另一项核心使命。&amp;quot;这正是滞胀冲击总是强加给央行的那种痛苦权衡，&amp;quot;他说，&amp;quot;不幸的是，在这种环境中，唯一的出路就是走难走的那条路。&amp;quot;&lt;/p&gt;
+&lt;p&gt;KPMG首席经济学家Diane Swonk认为，&lt;strong&gt;当前局面与其亲历的1970年代通胀与低增长并存——也就是经济学家所称的&amp;quot;滞胀&amp;quot;——在某些方面极为相似&lt;/strong&gt;：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;我们可以看到，反复发生的冲击变得越来越根深蒂固，它们形成了自己的节奏。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;前美联储副主席Don Kohn对这一政策转变作出简洁概括：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;他们的耐心已经耗尽。他们决定，不能再对这些事情置之不理。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！</title><link>https://wallstreetcn.com/articles/3787877</link><guid>e4b8d33c6d35181b4dc44cddbc9ab3cfad9fefed732ef63cfbda54c7ab6a7d05</guid><pubDate>Fri, 11 Dec 2026 06:16:57 GMT</pubDate><description>&lt;p&gt;美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出，&lt;strong&gt;人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;根据美银最新发布的基金经理调查，&lt;strong&gt;市场共识目前呈现出极度的分歧与悲观。&lt;/strong&gt;调查显示，&lt;strong&gt;高达47%的投资者预计未来12个月将出现滞胀&lt;/strong&gt;（低增长伴随高通胀），&lt;strong&gt;41%的投资者预计将迎来经济繁荣&lt;/strong&gt;（高增长伴随高通胀）。相比之下，&lt;strong&gt;仅有4%的受访者认为会出现“金发姑娘”经济&lt;/strong&gt;。这一数据凸显出市场定位与历史概率之间的巨大反差。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;与基金经理调查结果相反，美银量化团队负责人&lt;strong&gt;Savita Subramanian&lt;/strong&gt;及其团队认为，拉长的AI资本开支周期能够维持经济增长，同时降低过度建设风险并控制通胀与资本成本。对于投资者而言，这一宏观预期的转变直接指向了明确的市场策略：&lt;strong&gt;在资本开支放缓的环境下，市场应当持有那些正在大举投资的大型科技公司，避开处于下游的硬件供应商&lt;/strong&gt;。&lt;/p&gt;
@@ -340,4 +380,4 @@ AI交易降温：资本开支放缓成为破局关键
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;美银在报告中直接点名英伟达，自11月初以来，该股相对标普指数已下跌约35%。伴随美国证券交易委员会（SEC）对潜在会计问题的调查以及参议院银行委员会的质询，这类争议股票即使在“金发姑娘”经济中也可能难以重返前期高点。&lt;/p&gt;
 &lt;p&gt;总体而言，美银对后市保持谨慎乐观，维持标普500指数在2027年底达到7800点的目标。随着经济模型向周期后期滑动，美银建议投资者转向高质量、低风险和高股息收益率的股票，并指出接近5%的10年期美国国债提供了可观的实际收益率。&lt;/p&gt;
-&lt;p&gt;正如美银在报告中所总结的：&lt;strong&gt;“派对尚未结束，但或许是时候把酒换成水了。”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</title><link>https://wallstreetcn.com/articles/3787760</link><guid>af56b96c208b6a7cfe63fd20b9e2f2d95d1e6464f4d55c248682957014aa5428</guid><pubDate>Thu, 10 Dec 2026 23:00:22 GMT</pubDate><description>&lt;p&gt;受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;&lt;p&gt;英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。&lt;/p&gt;&lt;p&gt;美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%；纳斯达克综合指数报23,334.34点，跌3.03%；道琼斯工业平均指数报49,148.47点，跌3.13%。英伟达与卡特彼勒跌幅居前。纳斯达克100跌3.25%，罗素2000跌2.99%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;AI数据中心的融资问题叠加上一交易日美联储加息后的余波，开盘前纳指期货一度跌1.4%。美国11月核心CPI同比涨2.9%，仍高于9月的2.6%，通胀压力没有明显缓解，也没有给多头带来支撑。&lt;/p&gt;&lt;p&gt;美股市场正式开盘后走出了一段急涨。期权交易启动时出现一轮集中买入，纳指期货在几分钟内由跌转涨0.5%，随后再度回落，午后跌破日内低点，尾盘跌幅扩大到约3%。前一天刚刚回补的空头，几小时里又被套住。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;这场波动扩散到了美元和大宗商品。美元指数创下2025年3月以来的最高水平，现货黄金跌破3,700美元，白银和铜同步走低，比特币回吐了前一交易日的全部涨幅。&lt;strong&gt;美债市场先因通胀数据遭抛售，随后在股票被卖出的过程中转为避险买盘。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美股三大指数尾盘跳水，AI融资担忧从芯片蔓延至信用市场&lt;p&gt;周四美股盘初一度出现短暂反弹，但随着数据中心资金链紧张的消息发酵，科技股迅速转跌并扩大跌幅。&lt;/p&gt;&lt;p&gt;标普500信息技术板块重挫3.8%，成为拖累大盘的最大阻力；费城半导体指数收跌4.7%，纳斯达克100指数下跌3.2%。&lt;strong&gt;纳指年内涨幅再次回吐、接近0%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;市场焦虑的直接导火索来自AI基础设施项目的资金困境&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787763"&gt;华尔街见闻提及&lt;/a&gt;，英伟达支持的Nscale暂停了为Anthropic建设的&amp;quot;Monarch&amp;quot;项目，这座位于西弗吉尼亚州、造价450亿美元的数据中心进入所谓的&amp;quot;有序缩减&amp;quot;阶段，理由是融资安排尚未落实。&lt;/p&gt;&lt;p&gt;当天晚间，&lt;a href="https://wallstreetcn.com/articles/3787842"&gt;英国《金融时报》又报道称Nscale董事会考虑出售这处旗舰站点&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;英伟达是当天抛售最集中的方向，收盘跌5.46%，股价逼近年内低点，几乎抹去了黄仁勋重返首席执行官职位以来的全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI相关股票整体跑输大盘，剔除AI成分后的标普500同样下跌2%。&lt;/strong&gt;超威半导体跌6.94%，ARM控股跌5.60%，超微电脑跌6.28%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;彭博的Frank Monkam认为，英伟达季度报告发布后，眼前的消息风险已经过去，但调查程序仍会维持较高的风险溢价。他提到，AI相关资产的重新定价还处在早期，尤其是支撑这套体系的循环融资安排，12个月隐含波动率所处的统计位置比短期波动率更极端。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;抛售很快从芯片公司扩散到数据中心的建造方。&lt;/strong&gt;卡特彼勒跌7.77%，领跌道指成分股；联合租赁跌10.27%，应用材料跌8.88%，闪迪跌8.54%。这些公司此前受益于AI资本开支，融资链条一旦收紧，订单预期也随之承压。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;银行股全年涨幅被抹去&lt;/strong&gt;，材料与工业板块成为当天跌幅靠前的方向。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;少数个股逆势走高&lt;/strong&gt;。Meta当天跌0.28%，在大型科技股中相对抗跌。博通涨1.99%，公司此前表示定制AI加速芯片正在抢占通用GPU的市场份额。同一批资产中出现分化，说明资金并未整体撤离科技板块。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信用市场同步走弱。数据中心相关的信用违约互换价差升至纪录高位。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;投资级与高收益债利差都回到本轮周期的高点。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;云计算巨头的信用风险定价也处于纪录水平。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;股价快速下跌之后，市场开始争论这轮调整是否接近尾声。&lt;/strong&gt;高盛的Robert Quinn指出，最近的抛售成交量低于5日均线，价格也已经从低点有所回升。他统计一周内131亿美元的卖出之后认为&lt;strong&gt;，空头手里的筹码在减少，继续砸盘的力量有限。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;彭博的Cameron Crise提醒，价格不会一直直线下跌，2000年互联网泡沫破裂时，思科也曾在中途反弹过。&lt;/strong&gt;他计算，如果按思科当年回撤61.8%的幅度推算，英伟达对应的价格约为198美元，但思科在那次反弹之后的走势并不好。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美债盘中逼近5%后回落，加息定价与信用利差成下一关口&lt;p&gt;债券市场当天先是跟随通胀数据走弱，随后在股票被抛售的过程中转为避险资产，长端收益率回落幅度更大，收益率曲线趋于平坦。&lt;/p&gt;&lt;p&gt;10年期美债收益率收在4.93%，盘中一度上探到4.99%附近后迎来买盘。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;美国劳工统计局当天公布，11月CPI环比下降0.1%、同比上涨3.7%，核心CPI环比上涨0.2%，四项数据都符合预期。&lt;/p&gt;&lt;p&gt;数据公布后，市场对美联储2027年1月再次加息的押注从约74%升至80%。周五公布的就业数据会成为新的检验。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美元避险涌入创21个月新高，黄金跌破3700、白银重挫7%&lt;p&gt;美元指数在纽约汇市尾市收于105.670，涨0.97%，创2025年3月以来新高。欧元兑美元从1.0881跌到1.0766，美元兑日元从161.17升到161.65。彭博美元现货指数录得2025年5月以来最大单日涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;原油表现相对平静，WTI原油1月合约结算价81.91美元/桶，跌0.12%；布伦特原油2月合约结算价90.18美元/桶，涨0.54%。&lt;/p&gt;&lt;p&gt;避险资金涌入美元的同时，贵金属遭遇抛售。&lt;strong&gt;现货黄金收在3,695.84美元/盎司，跌3.57%，盘中最大回撤超过140美元。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;现货白银收在43.63美元/盎司，跌7.11%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;比特币跌破4.8万美元，回吐前一交易日全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;正如美银在报告中所总结的：&lt;strong&gt;“派对尚未结束，但或许是时候把酒换成水了。”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
