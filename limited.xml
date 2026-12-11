@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 11 Dec 2026 08:59:13 GMT</lastBuildDate><item><title>[华尔街见闻] 美股遭一年来最广抛售后，高盛交易台警告：若标普持续失守7164点，CTA将转为净卖家</title><link>https://wallstreetcn.com/articles/3787886</link><guid>03f84013de42d2efb3d16a580903a4cf436c5f56f13d509481e3394a0b15eea1</guid><pubDate>Fri, 11 Dec 2026 07:34:36 GMT</pubDate><description>&lt;p&gt;美股遭遇逾一年以来最广泛的一轮抛售，市场压力正从科技股向各个板块蔓延。通胀数据偏热、AI基础设施融资风险浮现，再叠加流动性收缩，投资者的风险偏好明显降温。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Fri, 11 Dec 2026 09:29:15 GMT</lastBuildDate><item><title>[华尔街见闻] 美股遭一年来最广抛售后，高盛交易台警告：若标普持续失守7164点，CTA将转为净卖家</title><link>https://wallstreetcn.com/articles/3787886</link><guid>03f84013de42d2efb3d16a580903a4cf436c5f56f13d509481e3394a0b15eea1</guid><pubDate>Fri, 11 Dec 2026 07:34:36 GMT</pubDate><description>&lt;p&gt;美股遭遇逾一年以来最广泛的一轮抛售，市场压力正从科技股向各个板块蔓延。通胀数据偏热、AI基础设施融资风险浮现，再叠加流动性收缩，投资者的风险偏好明显降温。&lt;/p&gt;
 &lt;p&gt;12月10日，美股主要股指全线下跌，标普500指数下跌2.91%，收于7046点；纳指100下跌3.25%，报25980点；罗素2000指数下跌2.84%，报2659点；道指下跌3.13%，收于49148点。&lt;strong&gt;标普500全部板块单日跌幅均超过1%，这是2025年4月以来首次出现这一情况，也是逾一年多来市场覆盖面最广的一次抛售。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;高盛交易台指出，本轮下跌背后有三重压力：CPI数据强化了利率维持高位的预期，AI数据中心融资接连出现负面信号，而市场流动性不足进一步放大了抛售冲击。&lt;strong&gt;更值得关注的是，标普500已经跌破CTA模型的长期趋势阈值7164点，若持续处于这一水平下方，趋势跟踪策略可能从买入转向卖出，为市场带来额外的机械性抛压。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;波动率指标也迅速升温。VIX单日上涨27%，升至26.34；纳指波动率指数VXN重新站上30，显示投资者正在重新评估短期市场风险。&lt;/p&gt;
@@ -20,44 +20,7 @@
 &lt;p&gt;市场波动上升的同时，衍生品市场也在重新定价风险。当日标普500实际波动幅度达到日内双向跨式期权隐含波动的三倍，CPI公布后一度急跌、短暂反弹，随后波动率再度走高。标普和纳指的伽马期限结构均上行逾一个波动率单位，显示短期风险定价明显抬升。&lt;/p&gt;
 &lt;p&gt;区域性银行相关风险对冲交易也较为活跃。有客户买入1万张KRE 12月到期、行权价60美元的认沽期权，同时调整明年3月到期的认沽期权头寸，进一步增加对该板块下行风险的保护。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;更值得关注的是CTA策略可能出现方向切换。&lt;/strong&gt;高盛数据显示，开盘前CTA模型原本预计将买入美股，但标普500收于7046点，已经跌破7164点的长期趋势阈值。若指数持续处于这一水平下方，趋势跟踪策略可能由买入转为卖出，为市场带来额外的机械性抛压。&lt;/p&gt;
-&lt;p&gt;标普500下一交易日的隐含波动区间为±1.32%。在通胀压力、AI融资风险与流动性收缩叠加的背景下，7164点已成为短期关键观察位，指数能否重新站回这一水平，将影响CTA资金后续的交易方向。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] MiniMax宣布分级开放大模型，M4内部版已攻破多项密码学难题！</title><link>https://wallstreetcn.com/articles/3787882</link><guid>b334ffa0675a588f709157f22e302fcda27305bde55da54f5158c98112010e48</guid><pubDate>Fri, 11 Dec 2026 08:07:43 GMT</pubDate><description>&lt;p&gt;MiniMax最新内部模型在密码分析领域展现出超预期能力，能够系统性破解多项此前停留于理论层面的密码学攻击方案。公司已对公开版本实施能力限制，并将更强版本仅向受信任机构开放内测。&lt;/p&gt;
-&lt;p&gt;12月11日，该公司表示，面向公众的M4正式版已限制部分前沿能力，以防范技术滥用风险。&lt;strong&gt;内部模型MIM（MiniMax Internal Model）将保留完整能力，仅供经审核的研究机构、企业和开发者小范围内测。&lt;/strong&gt;MiniMax同时披露，其研究团队参与了哥德巴赫猜想开放协作项目，并在国际排行榜上取得国产模型首位。&lt;/p&gt;
-&lt;p&gt;在此前的11月22日，MiniMax就披露了内部模型MIM的密码分析评估成果，&lt;strong&gt;宣布其研究团队利用最新内部模型系统性对现代密码方案开展了系统性的自动化密码分析，将多项原本仅停留在论文理论层面的攻击，推进至秒级至分钟级的可执行破解。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;MiniMax股价在公告发布后一度大涨逾21%，随后有所回落，截至午盘仍较开盘上涨约16%。自12月3日旗舰模型M4发布以来，该股累计涨幅已达约60%，公司市值接近100亿美元。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;MiniMax此举与Anthropic等美国前沿实验室近期在高能力开源模型中针对网络滥用实施定向防护的做法相似。包括MiniMax在内的全球20家AI机构已联署《前沿AI安全承诺》，承诺在部署前评估前沿模型风险，并持续检验防护措施有效性。&lt;/p&gt;
-
-
-密码分析能力突破学术边界
-
-&lt;p&gt;在此前的11月22日，MiniMax就披露了内部模型MIM的密码分析评估成果，引发海内外广泛关注。&lt;/p&gt;
-&lt;p&gt;据MiniMax技术博客，&lt;strong&gt;该模型针对历届NIST国际密码标准化竞赛，首次实际攻破多个此前&amp;quot;尚无已知实际攻击&amp;quot;的候选算法；对多个经同行评审的前沿密码构造实现高效密文伪造或密钥恢复，并刷新新型分组密码最高破解轮数纪录；在求解公钥密码体系所依赖的经典数学困难问题上，于国际公开挑战赛中首次攻克数十个高阶实例，较当前最优算法实现数百至数万倍实测加速。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;MiniMax强调，相关成果仅针对学术前沿方案、历史竞赛候选设计与公开参数挑战，不影响AES、RSA 、SHA-256等现行主流密码标准安全。公司已提前将分析结果同步给相关方案作者，并将模型推理轨迹以技术报告和代码形式公开。&lt;/p&gt;
-
-
-
-M4旗舰模型借国产芯片重回第一梯队
-
-&lt;p&gt;MiniMax于12月3日正式发布M4，以2.74万亿总参数、单Token激活660亿的规模，使自身重新跻身DeepSeek、Moonshot AI等中国开源模型第一梯队，扭转了此前M3系列表现不及预期的颓势。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;M4的架构创新尤为值得关注&lt;/strong&gt;。&lt;strong&gt;该模型优先采用华为、阿里巴巴等国内厂商的国产芯片，并以固态硬盘替代成本高昂的高带宽存储芯片（HBM），大幅降低了对进口高端硬件的依赖。&lt;/strong&gt;据公开基准数据，在每位用户生成速度100 Token/秒的条件下，M4在华为昇腾950DT上的单芯片解码吞吐达到1589 Token/秒，是部署在英伟达GB300上同等输出速度下Kimi-K3.1的约3倍，而950DT的FP4算力仅为GB300的13%。&lt;/p&gt;
-&lt;p&gt;在能力评测方面，官方口径显示M4在30项测试中有27项位列参与对比的开源模型第一，代码类11项中10项第一。第三方平台Arena.ai的Agent Arena Index给出1194分，位居开放模型榜首。MiniMax同时承认，距离海外最顶尖闭源模型仍有差距。&lt;/p&gt;
-
-
-
-分级发布策略：能力管控形成行业共识
-
-&lt;p&gt;MiniMax此次采取&amp;quot;分级开放&amp;quot;策略，将M4的前沿能力在公开版与内部版之间做出明确切割，是中国AI企业在开放路径上的一次显著转变。&lt;/p&gt;
-&lt;p&gt;在监管背景下，这一做法与美国前沿实验室的管控逻辑趋于一致。Anthropic采用ASL分级框架，OpenAI设有高风险与关键风险两级评估机制，DeepSeek也于同期发布了《AI系统性风险管理政策摘要》，以L1至L3三级标准为开源权重设置门槛。&lt;/p&gt;
-&lt;p&gt;此前，美国白宫国家网络总监办公室、国家安全局（NSA）及网络安全与基础设施安全局（CISA）的联合声明认为，近期AI技术进步不会对主流加密技术构成直接且广泛的威胁；但NSA随后单独发出警告，敦促国家安全系统运营方立即加快向后量子密码体制的迁移，并指出攻击者已在收集加密信息以备日后解密之用。英国国家网络安全中心也随即发文，呼吁相关组织紧急行动。&lt;/p&gt;
-
-
-
-权重开放时间表悬而未决
-
-&lt;p&gt;尽管M4在能力与定价层面均已明牌，权重开放的具体时间仍未确定，构成当前发布节奏中最大的不确定项。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;MiniMax表示，将在完成内部及第三方安全评测后继续开放模型权重，但评测机构、评估标准及许可证条款均尚未披露。国内API定价已率先落地：输入每百万Token 5元，输出20元，缓存读取0.3元；海外对应为0.8美元、3.1美元和0.05美元。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;MiniMax股价自M4发布以来累计上涨约60%，当前市值接近100亿美元，距其香港上市约两个月后创下的近500亿美元峰值仍有较大距离。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] CPI降温无碍加息押注、避险风潮加把火，美元大涨1%创一年多最佳表现</title><link>https://wallstreetcn.com/articles/3787844</link><guid>c9d6e55e8d09ce4609e5d6152f2c702db62f34c662ff710869d7b15f8f899a62</guid><pubDate>Thu, 10 Dec 2026 22:50:52 GMT</pubDate><description>&lt;p&gt;美国11月CPI报告未能动摇市场对美联储继续加息的押注，美元在CPI公布当天强势上行。&lt;/p&gt;
+&lt;p&gt;标普500下一交易日的隐含波动区间为±1.32%。在通胀压力、AI融资风险与流动性收缩叠加的背景下，7164点已成为短期关键观察位，指数能否重新站回这一水平，将影响CTA资金后续的交易方向。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] CPI降温无碍加息押注、避险风潮加把火，美元大涨1%创一年多最佳表现</title><link>https://wallstreetcn.com/articles/3787844</link><guid>c9d6e55e8d09ce4609e5d6152f2c702db62f34c662ff710869d7b15f8f899a62</guid><pubDate>Thu, 10 Dec 2026 22:50:52 GMT</pubDate><description>&lt;p&gt;美国11月CPI报告未能动摇市场对美联储继续加息的押注，美元在CPI公布当天强势上行。&lt;/p&gt;
 &lt;p&gt;美东时间12月10日周四汇市尾盘，ICE美元指数（DXY）报105.71，日内涨约1%，创2025年5月以来最大单日涨幅，并且在周三美联储宣布加息后，连续第二日刷新2025年3月以来盘中高位。&lt;/p&gt;
 &lt;p&gt;美元周四的走势颇为曲折：美国CPI公布时，美元指数一度快速跳水，刷新日内低点104.444，随后迅速反弹至105上方，美股开盘后涨势进一步扩大，午盘涨幅达到约1%，尾盘涨破150.70，日内涨幅略超1%。&lt;/p&gt;
 &lt;p&gt;CPI降温美元仍走强表明，市场最终更看重美联储释放的鹰派政策信号，而非单月通胀数据的温和表现。此外，周四当天AI融资担忧重新升温，美股大跌，市场波动和信用风险指标同步走高，避险资金流入美元，为美元涨势再添动力。&lt;/p&gt;
@@ -96,7 +59,44 @@ AI融资担忧引发市场动荡，避险买盘为美元再添支撑
 &lt;p&gt;此外，Vera Rubin NVL72通过NVLink-C2C连接Vera CPU与GPU，使优化器状态能够卸载至CPU内存，从而让一个8160亿参数的模型完整放入单个机架中。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;生态开放方面，Meta与英伟达表示，PyTorch和TorchTitan的相关改进已经合并至上游代码，模型权重与训练代码均已开放。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Meta PyTorch工程总监Jana van Greunen在博客中称，&lt;strong&gt;与英伟达合作将Muse Spark Open预训练方案引入Vera Rubin，表明开放技术栈已为下一代AI基础设施做好准备。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;英伟达AI及HPC框架与库副总裁Ujval Kapasi则表示，开放模型需要能够跟上最新硬件步伐的开放工具，这些早期结果只是开始。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成</title><link>https://wallstreetcn.com/articles/3787869</link><guid>534670d5f261915ddba19b7d77ff74d9cf3848c8fc99bf49302ab712efa586ca</guid><pubDate>Fri, 11 Dec 2026 03:31:42 GMT</pubDate><description>&lt;p&gt;得州电力可靠性委员会（ERCOT）针对数据中心并网排队的全面审计结果落地。官方数据显示，&lt;strong&gt;344个项目、约180吉瓦的容量通过审计&lt;/strong&gt;。然而，据华尔街机构伯恩斯坦（Bernstein）的可信度模型测算，&lt;strong&gt;得州真正具备建成条件的产能仅约43吉瓦&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;英伟达AI及HPC框架与库副总裁Ujval Kapasi则表示，开放模型需要能够跟上最新硬件步伐的开放工具，这些早期结果只是开始。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] MiniMax宣布分级开放大模型，M4内部版已攻破多项密码学难题！</title><link>https://wallstreetcn.com/articles/3787882</link><guid>b334ffa0675a588f709157f22e302fcda27305bde55da54f5158c98112010e48</guid><pubDate>Fri, 11 Dec 2026 08:07:43 GMT</pubDate><description>&lt;p&gt;MiniMax最新内部模型在密码分析领域展现出超预期能力，能够系统性破解多项此前停留于理论层面的密码学攻击方案。公司已对公开版本实施能力限制，并将更强版本仅向受信任机构开放内测。&lt;/p&gt;
+&lt;p&gt;12月11日，该公司表示，面向公众的M4正式版已限制部分前沿能力，以防范技术滥用风险。&lt;strong&gt;内部模型MIM（MiniMax Internal Model）将保留完整能力，仅供经审核的研究机构、企业和开发者小范围内测。&lt;/strong&gt;MiniMax同时披露，其研究团队参与了哥德巴赫猜想开放协作项目，并在国际排行榜上取得国产模型首位。&lt;/p&gt;
+&lt;p&gt;在此前的11月22日，MiniMax就披露了内部模型MIM的密码分析评估成果，&lt;strong&gt;宣布其研究团队利用最新内部模型系统性对现代密码方案开展了系统性的自动化密码分析，将多项原本仅停留在论文理论层面的攻击，推进至秒级至分钟级的可执行破解。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;MiniMax股价在公告发布后一度大涨逾21%，随后有所回落，截至午盘仍较开盘上涨约16%。自12月3日旗舰模型M4发布以来，该股累计涨幅已达约60%，公司市值接近100亿美元。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;MiniMax此举与Anthropic等美国前沿实验室近期在高能力开源模型中针对网络滥用实施定向防护的做法相似。包括MiniMax在内的全球20家AI机构已联署《前沿AI安全承诺》，承诺在部署前评估前沿模型风险，并持续检验防护措施有效性。&lt;/p&gt;
+
+
+密码分析能力突破学术边界
+
+&lt;p&gt;在此前的11月22日，MiniMax就披露了内部模型MIM的密码分析评估成果，引发海内外广泛关注。&lt;/p&gt;
+&lt;p&gt;据MiniMax技术博客，&lt;strong&gt;该模型针对历届NIST国际密码标准化竞赛，首次实际攻破多个此前&amp;quot;尚无已知实际攻击&amp;quot;的候选算法；对多个经同行评审的前沿密码构造实现高效密文伪造或密钥恢复，并刷新新型分组密码最高破解轮数纪录；在求解公钥密码体系所依赖的经典数学困难问题上，于国际公开挑战赛中首次攻克数十个高阶实例，较当前最优算法实现数百至数万倍实测加速。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;MiniMax强调，相关成果仅针对学术前沿方案、历史竞赛候选设计与公开参数挑战，不影响AES、RSA 、SHA-256等现行主流密码标准安全。公司已提前将分析结果同步给相关方案作者，并将模型推理轨迹以技术报告和代码形式公开。&lt;/p&gt;
+
+
+
+M4旗舰模型借国产芯片重回第一梯队
+
+&lt;p&gt;MiniMax于12月3日正式发布M4，以2.74万亿总参数、单Token激活660亿的规模，使自身重新跻身DeepSeek、Moonshot AI等中国开源模型第一梯队，扭转了此前M3系列表现不及预期的颓势。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;M4的架构创新尤为值得关注&lt;/strong&gt;。&lt;strong&gt;该模型优先采用华为、阿里巴巴等国内厂商的国产芯片，并以固态硬盘替代成本高昂的高带宽存储芯片（HBM），大幅降低了对进口高端硬件的依赖。&lt;/strong&gt;据公开基准数据，在每位用户生成速度100 Token/秒的条件下，M4在华为昇腾950DT上的单芯片解码吞吐达到1589 Token/秒，是部署在英伟达GB300上同等输出速度下Kimi-K3.1的约3倍，而950DT的FP4算力仅为GB300的13%。&lt;/p&gt;
+&lt;p&gt;在能力评测方面，官方口径显示M4在30项测试中有27项位列参与对比的开源模型第一，代码类11项中10项第一。第三方平台Arena.ai的Agent Arena Index给出1194分，位居开放模型榜首。MiniMax同时承认，距离海外最顶尖闭源模型仍有差距。&lt;/p&gt;
+
+
+
+分级发布策略：能力管控形成行业共识
+
+&lt;p&gt;MiniMax此次采取&amp;quot;分级开放&amp;quot;策略，将M4的前沿能力在公开版与内部版之间做出明确切割，是中国AI企业在开放路径上的一次显著转变。&lt;/p&gt;
+&lt;p&gt;在监管背景下，这一做法与美国前沿实验室的管控逻辑趋于一致。Anthropic采用ASL分级框架，OpenAI设有高风险与关键风险两级评估机制，DeepSeek也于同期发布了《AI系统性风险管理政策摘要》，以L1至L3三级标准为开源权重设置门槛。&lt;/p&gt;
+&lt;p&gt;此前，美国白宫国家网络总监办公室、国家安全局（NSA）及网络安全与基础设施安全局（CISA）的联合声明认为，近期AI技术进步不会对主流加密技术构成直接且广泛的威胁；但NSA随后单独发出警告，敦促国家安全系统运营方立即加快向后量子密码体制的迁移，并指出攻击者已在收集加密信息以备日后解密之用。英国国家网络安全中心也随即发文，呼吁相关组织紧急行动。&lt;/p&gt;
+
+
+
+权重开放时间表悬而未决
+
+&lt;p&gt;尽管M4在能力与定价层面均已明牌，权重开放的具体时间仍未确定，构成当前发布节奏中最大的不确定项。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;MiniMax表示，将在完成内部及第三方安全评测后继续开放模型权重，但评测机构、评估标准及许可证条款均尚未披露。国内API定价已率先落地：输入每百万Token 5元，输出20元，缓存读取0.3元；海外对应为0.8美元、3.1美元和0.05美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;MiniMax股价自M4发布以来累计上涨约60%，当前市值接近100亿美元，距其香港上市约两个月后创下的近500亿美元峰值仍有较大距离。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成</title><link>https://wallstreetcn.com/articles/3787869</link><guid>534670d5f261915ddba19b7d77ff74d9cf3848c8fc99bf49302ab712efa586ca</guid><pubDate>Fri, 11 Dec 2026 03:31:42 GMT</pubDate><description>&lt;p&gt;得州电力可靠性委员会（ERCOT）针对数据中心并网排队的全面审计结果落地。官方数据显示，&lt;strong&gt;344个项目、约180吉瓦的容量通过审计&lt;/strong&gt;。然而，据华尔街机构伯恩斯坦（Bernstein）的可信度模型测算，&lt;strong&gt;得州真正具备建成条件的产能仅约43吉瓦&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据彭博报道，ERCOT此次将18个AI项目（约11吉瓦）“推迟”。但69页的申报文件使用了更强硬的措辞“取消资格（disqualified）”，并披露了一个标题之外的关键数字：&lt;strong&gt;344个项目、180072兆瓦（180吉瓦）通过审核&lt;/strong&gt;，约占ERCOT全部审查对象的94%，&lt;strong&gt;接近得州电网历史最高用电负荷的两倍&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;伯恩斯坦的判断是，&lt;strong&gt;审计通过只证明开发商补齐了土地、设备和押金材料，并不证明有客户愿意为这些电力付费&lt;/strong&gt;。按其项目级可信度模型，&lt;strong&gt;得州约150吉瓦的公告容量中，只有约43吉瓦被视为真实需求&lt;/strong&gt;。这意味着约100吉瓦属于“嘴上容量”（bragawatts），而ERCOT这轮审计只剔除了11吉瓦。&lt;/p&gt;
@@ -131,38 +131,7 @@ AI融资担忧引发市场动荡，避险买盘为美元再添支撑
 &lt;p&gt;ERCOT将于12月17日向PUC提交审计结论与拟议的Batch Zero研究排期。研究阶段需判定电网实际能承接那107吉瓦待研究负荷中的多少，真正的削减将发生在这一步。ERCOT报告亦提示，随着项目退出与争议解决，相关数字仍可能变动。&lt;/p&gt;
 &lt;p&gt;2027年1月19日，审计的推动者将离任，接任的候任州长在竞选中主张，在议会制定新规则前维持暂停。据高盛此前提示，全美约45%的规划容量可能因州级暂停令而冻结，得州是其中最大的一块。&lt;/p&gt;
 &lt;p&gt;得州数据中心交易在周四得到了它想要的：&lt;strong&gt;94%的通过率、一份短小且匿名的淘汰名单，以及一份融资部门可以拿去给信贷委员会看的文件&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;它没有得到的，是一个月前就已提出的那个问题的答案——&lt;strong&gt;这些吉瓦里，有多少拥有付得起账的客户。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌推出两款AI语音转录模型，针对实时语音识别和长音频批转录，转录准确率明显提升</title><link>https://wallstreetcn.com/articles/3787835</link><guid>9e0eb5c243be6da7208ac593676a92e0c766353ab819517c481f385a2a27ea48</guid><pubDate>Thu, 10 Dec 2026 21:11:34 GMT</pubDate><description>&lt;p&gt;谷歌周四宣布推出两款新型AI语音转录模型Gemini Transcribe Live 1和Gemini Transcribe 1，分别面向实时流式语音识别和长音频批量转录场景。&lt;/p&gt;
-&lt;p&gt;新模型在多语言识别、复杂背景噪声处理和专业术语识别方面进行了升级，&lt;strong&gt;其中实时转录模型支持88种语言，批量转录模型支持93种语言，后者能够处理最长8小时的录音，并提供词级时间戳。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;谷歌表示，两款模型在外部基准测试中均较上一代产品取得准确率提升。根据Artificial Analysis的数据，&lt;strong&gt;Gemini Transcribe Live 1的实时转录词错误率（WER）为2.6%，Gemini Transcribe 1的非实时转录词错误率进一步降至2.2%，低于上一代模型的2.6%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;在应用层面，谷歌正将新模型引入开发者工具、企业服务及旗下消费级产品，覆盖智能语音代理、客户服务电话、会议记录、视频字幕等场景。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;两款模型已通过Gemini API和Google AI Studio向开发者开放，并在Gemini for business中正式商用。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;周四截至发稿，谷歌盘中下跌3.67%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-两款模型分工：实时语音交互与长音频转录
-&lt;p&gt;此次发布的两款模型分别针对不同的语音处理需求。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gemini Transcribe Live 1主要面向实时流式语音识别，尤其针对需要连续语音输入的智能语音代理和实时电话通话场景。&lt;/strong&gt;谷歌表示，该模型能够处理8kHz电话音频，在背景噪声较大的情况下识别简短语音回复，并改善字母、数字及账户代码等内容的识别准确性。&lt;/p&gt;
-&lt;p&gt;对于客服中心而言，电话音频通常经过压缩，同时存在背景交谈声、线路噪声以及用户简短回答等情况。谷歌称，新模型能够适应实时语音代理快速轮流对话的节奏，避免过早截断说话人的语音，并准确识别口头报出的字母数字组合。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Gemini Transcribe 1则面向预先录制音频的批量处理，支持最长8小时的连续音频，无需将长录音拆分成多个文件进行转录。&lt;/strong&gt;模型提供词级时间戳，可用于字幕同步、音视频对齐及合规审查等场景。&lt;/p&gt;
-&lt;p&gt;谷歌称，与上一代Gemini 3.5 Transcribe相比，新模型处理预录音频的速度提高约30%。对于时长不足15分钟的录音，还可以在单次请求中区分最多8位说话人。&lt;/p&gt;
-词错误率降至2.2%，多语言识别覆盖93种语言
-&lt;p&gt;在模型性能方面，谷歌披露了两项外部基准测试结果。&lt;/p&gt;
-&lt;p&gt;根据Voice Arena的数据，Gemini Transcribe Live 1在实时转录的词错误率和实体识别准确率两项指标上均排名第一，在预录音频测试中排名第三。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在Artificial Analysis的测试中，Gemini Transcribe Live 1的实时转录词错误率达到2.6%，整体排名第三；Gemini Transcribe 1的非实时转录词错误率为2.2%，低于上一代Gemini 3.5 Transcribe的2.6%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;词错误率（WER）是衡量语音识别准确度的常用指标，数值越低通常意味着转录错误越少。&lt;/p&gt;
-&lt;p&gt;多语言能力也是此次升级的重点。Gemini Transcribe Live 1支持88种语言，Gemini Transcribe 1支持93种语言。在涵盖25种主要语言的FLEURS测试中，两款模型均表现出较低的词错误率，其中19种语言的词错误率或字符错误率低于5%。&lt;/p&gt;
-&lt;p&gt;此外，两款模型能够自动识别音频所使用的语言，并返回相应的语言标签。这使得下游应用可以根据识别结果自动切换语言、调整地区格式，以及触发相应的区域合规流程，无需用户事先手动选择语言。&lt;/p&gt;
-支持1000个自定义术语，强化金融、医疗等专业场景
-&lt;p&gt;针对金融、法律和客户服务等专业领域，谷歌还为两款模型加入了自定义词汇偏置功能。&lt;/p&gt;
-&lt;p&gt;开发者可以在单次请求中提供最多1000个领域专属术语，帮助模型准确识别药物名称、股票代码和法律条文引用等内容。&lt;/p&gt;
-&lt;p&gt;谷歌表示，这项功能不仅能够提高专业词汇的拼写准确性，也能够根据语境避免错误插入用户并未实际说出的术语。&lt;/p&gt;
-&lt;p&gt;对于金融行业而言，股票代码、账户号码以及公司名称往往包含字母和数字组合，一旦转录错误，可能直接影响后续数据处理和业务判断。自定义词汇功能有望改善这类场景下的识别表现。&lt;/p&gt;
-已接入开发者平台和企业服务，YouTube自动字幕同步升级
-&lt;p&gt;在商业化部署方面，谷歌正通过多个渠道推广两款模型。&lt;/p&gt;
-&lt;p&gt;对于开发者，两款模型已通过Gemini API和Google AI Studio开放使用。实时语音平台Pipecat、Agora、LiveKit和Stream已经开始集成Gemini Transcribe Live 1，使开发者能够将实时转录能力接入语音代理、电话系统和网页应用。&lt;/p&gt;
-&lt;p&gt;对于企业客户，两款模型已通过Gemini for business正式提供，支持API和控制台调用。谷歌还表示，早期使用者正在将模型应用于多语言语音治疗、有声读物质量控制、客户服务中心及实时语音代理字幕等领域。&lt;/p&gt;
-&lt;p&gt;在消费者产品方面，Gemini Transcribe Live 1已上线Gemini应用；Gemini Transcribe 1则已用于YouTube自动字幕，覆盖普通视频和Shorts短视频。Chrome和Google Antigravity的相关功能也将陆续推出。&lt;/p&gt;
-&lt;p&gt;此次发布是谷歌在此前Gemini 3.5 Transcribe基础上的进一步升级。谷歌表示，这也是其首次采用新的音频模型命名体系，意味着其音频模型产品线进入新的迭代阶段。随着实时语音代理和企业自动化应用的发展，语音转录正逐渐从基础的语音转文字工具，延伸至客服自动化、内容处理和AI代理交互等更广泛的业务环节。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”</title><link>https://wallstreetcn.com/articles/3787860</link><guid>a839841beb5666a625a7c69af0c80431c5db904ba7e577cb45f50c3dfd43c213</guid><pubDate>Fri, 11 Dec 2026 08:38:34 GMT</pubDate><description>&lt;p&gt;高盛最新警告，&lt;strong&gt;英伟达主导的AI基础设施融资模式正出现结构性裂缝。&lt;/strong&gt;Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临&lt;strong&gt;8%至10%的进一步压缩&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;它没有得到的，是一个月前就已提出的那个问题的答案——&lt;strong&gt;这些吉瓦里，有多少拥有付得起账的客户。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”</title><link>https://wallstreetcn.com/articles/3787860</link><guid>a839841beb5666a625a7c69af0c80431c5db904ba7e577cb45f50c3dfd43c213</guid><pubDate>Fri, 11 Dec 2026 08:38:34 GMT</pubDate><description>&lt;p&gt;高盛最新警告，&lt;strong&gt;英伟达主导的AI基础设施融资模式正出现结构性裂缝。&lt;/strong&gt;Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临&lt;strong&gt;8%至10%的进一步压缩&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;据追风交易台，高盛新加坡FICC及股票部门分析师Peter Sheren指出，&lt;strong&gt;Nscale事件的核心不在于项目停工本身，而在于英伟达的信用担保迟迟未到位。&lt;/strong&gt;他将此定性为“供应商支持的项目融资循环陷入停滞的首个可观测案例”。就在同一周，英伟达自身的季报（12月9日提交的10-Q文件）也罕见承认：&lt;a href="https://wallstreetcn.com/articles/3787737"&gt;旗下新兴云计算客户的融资难度已明显“上升”&lt;/a&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;市场已有所反应，但高盛认为风险尚未出清。&lt;/strong&gt;自10月6日以来，高盛AI相关篮子的远期市盈率均已大幅收缩，英伟达股价较11月4日高点下跌逾三成，AI领先企业篮子下跌约11%，亚洲AI瓶颈篮子跌幅接近15%。Sheren认为，如果Nscale事件演变为系统性现象，当前纳斯达克期货盘中出现的2.7%反弹能否延续将是关键观察点，&lt;strong&gt;届时AI估值倍数仍有8%至10%的下行空间&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -195,7 +164,102 @@ AI融资担忧引发市场动荡，避险买盘为美元再添支撑
 
 
 
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%</title><link>https://wallstreetcn.com/articles/3787864</link><guid>0163e02513bf67007913e2cda35d930855a29db5e4f1143d47fb26e5b8397c7e</guid><pubDate>Fri, 11 Dec 2026 08:17:33 GMT</pubDate><description>&lt;p&gt;今天，A股和H股的AI硬件、芯片半导体等科技股调整，午后跌幅有所收窄，此前亚太股市大跌，日经225指数跌超3%，韩国KOSPI指数跌5%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 大供应冲击的时代：全球央行集体转向，通胀不能再“等一等”了</title><link>https://wallstreetcn.com/articles/3787879</link><guid>389f23e030698af574dcdda684e87196b38bfd65c43e1fa772ea13567a33d30f</guid><pubDate>Fri, 11 Dec 2026 08:56:30 GMT</pubDate><description>&lt;p&gt;六年来，新冠疫情、两场战争与大规模关税浪潮接连冲击全球物价。面对这一局面，各大央行正在放弃沿用数十年的&amp;quot;静待供应冲击自然消退&amp;quot;的惯常做法，转而主动加息应对。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;美联储与加拿大央行本周相继上调基准利率，均将通胀压力高于舒适区间列为直接动因。欧洲央行、英格兰银行与日本银行预计将于下周跟进。&lt;/strong&gt;美联储主席沃什在新闻发布会上表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;我们并非孤立行动。其他主要央行似乎正在作出与我们相似的判断。通胀并非仅限于美国境内，因此同步收紧是意料之中的事。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这一轮政策转向将带来现实代价。&lt;strong&gt;彭博经济研究预测，明年全球GDP增速将从今年的3.3%放缓至3.1%，低于疫情前3.5%的平均水平，利率上升是重要拖累因素之一。&lt;/strong&gt;与此同时，特朗普政府持续向美联储施压，警告加息是&amp;quot;严重错误&amp;quot;。&lt;/p&gt;
+
+一再爆发的冲击，动摇&amp;quot;暂时论&amp;quot;根基
+
+&lt;p&gt;各大央行对供应冲击引发的物价上涨，向来采取&amp;quot;暂时性看穿&amp;quot;的处理方式：既然价格压力终将自行消退，紧缩政策便无须跟进。这一共识建立在两个前提之上——冲击影响持续时间有限，以及公众对央行控制通胀的能力保持信心。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;如今，这两个前提都在动摇。伊朗战争引发的能源与大宗商品价格扰动，叠加贸易壁垒、航运瓶颈以及中美芯片竞争，价格压力呈现出持续累积的态势。与此同时，人工智能热潮推高了电力与计算硬件的需求。&lt;/strong&gt;英格兰银行行长Andrew Bailey在9月的讲话中直接点明：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;现实情况是，我们正处于大供应冲击的时代。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;美联储9月以通胀加速并蔓延至机票等服务领域为由，三年来首次上调利率。美联储首选通胀指标——个人消费支出价格指数（PCE）——10月同比上涨3.8%，远超2%的目标；11月公布的消费者价格指数（CPI）同比上涨3.7%，工资购买力受到明显侵蚀。&lt;/p&gt;
+&lt;p&gt;芝加哥联储主席Austan Goolsbee表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;一旦通胀受供应冲击的影响变得持续，&amp;#x27;静待其消散&amp;#x27;背后的部分逻辑便不再成立。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+通胀预期面临&amp;quot;脱锚&amp;quot;风险
+
+&lt;p&gt;在当前这轮加息浪潮背后，&lt;strong&gt;央行官员越来越担忧的是第二个前提正在松动——公众对通胀预期的锚定。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美联储官员日益警告，通胀预期存在&amp;quot;脱锚&amp;quot;风险，尽管他们也承认，尤其是市场化的长期指标目前尚未出现大幅跳升。欧洲央行行长Christine Lagarde在3月的政策讲话中提出更深层的担忧：&amp;quot;整整一代人如今经历了他们人生中第一轮高通胀——而第二次到来时，他们的反应可能不会那么迟缓。&amp;quot;她明确指出，只有规模小、一次性且短暂的供应冲击才可以被忽视，&amp;quot;随着通胀偏离目标的幅度越来越大、持续时间越来越长，采取行动的理由就越来越充分。&amp;quot;&lt;/p&gt;
+&lt;p&gt;研究也支持这种担忧。麻省理工学院斯隆管理学院教授、前英国央行货币政策委员会成员Kristin Forbes的研究显示，供应侧冲击如今更具全球性，其引发二次效应的风险远高于通常的国内性冲击。Forbes认为，央行必须发出明确信号，防止企业和消费者将涨价视为新常态：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;他们需要说清楚：&amp;#x27;我们不会再等五年，我们会尽快让通胀回到目标。&amp;#x27;但光说还不够，还必须采取行动。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;彭博经济研究经济学家Ana Galvao的建模测算显示，今年二、三季度的供应链压力冲击，可能推动2027年底全球通胀上升约0.46个百分点，这为央行&amp;quot;提前加息、以抵御即将到来的通胀浪潮&amp;quot;的逻辑提供了量化依据。&lt;/p&gt;
+
+多国央行同步收紧，日本、加拿大跟进
+
+&lt;p&gt;此轮政策转向呈现出罕见的全球同步性。加拿大央行行长Tiff Macklem与同事在本周的会议上连续第二次上调利率，指出中东持续冲突、美国关税影响以及企业对成本上升的传导行为，是重要的不确定因素，并预警&amp;quot;较高的生产者与进口价格通胀&amp;quot;预计将在未来数月内传导至消费者价格。&lt;/p&gt;
+&lt;p&gt;据彭博此前援引知情人士报道，日本银行官员认为本月晚些时候加息的概率较高——届时利率将从已是1995年以来最高水平的基础上进一步上调，以防止通胀超调。&lt;/p&gt;
+&lt;p&gt;市场已将上述预期充分消化。&lt;strong&gt;针对负责监管七国集团经济体的五家央行，市场目前定价2027年底前将累计加息约十二次，每次25个基点。花旗集团经济学家预测，在其追踪的27家央行中，明年将有14家选择加息。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;例外是瑞士国家银行——其周四维持基准利率不变，仍为零。但行长Martin Schlegel也表示，当局正&amp;quot;看到更广泛通胀动态的初步迹象&amp;quot;。&lt;/p&gt;
+
+政治压力与滞胀阴影
+
+&lt;p&gt;加息并非没有代价，政策层内部的分歧也因此浮出水面。特朗普政府的反对立场最为直接。白宫国家经济委员会主任Kevin Hassett在接受彭博电视采访时表示，货币理论认为，在供应冲击发生后不应加息，并指出随着能源价格趋于降温，此次冲击可能&amp;quot;接近尾声&amp;quot;。&lt;/p&gt;
+&lt;p&gt;美联储内部的担忧同样存在。Goolsbee提示，加息在打压通胀的同时，可能冲击就业市场，触碰美联储&amp;quot;促进充分就业&amp;quot;的另一项核心使命。&amp;quot;这正是滞胀冲击总是强加给央行的那种痛苦权衡，&amp;quot;他说，&amp;quot;不幸的是，在这种环境中，唯一的出路就是走难走的那条路。&amp;quot;&lt;/p&gt;
+&lt;p&gt;KPMG首席经济学家Diane Swonk认为，&lt;strong&gt;当前局面与其亲历的1970年代通胀与低增长并存——也就是经济学家所称的&amp;quot;滞胀&amp;quot;——在某些方面极为相似&lt;/strong&gt;：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;我们可以看到，反复发生的冲击变得越来越根深蒂固，它们形成了自己的节奏。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;前美联储副主席Don Kohn对这一政策转变作出简洁概括：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;他们的耐心已经耗尽。他们决定，不能再对这些事情置之不理。&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事</title><link>https://wallstreetcn.com/articles/3787846</link><guid>dc0ca288f6dc9f97bf1fa5deb511ee094dfa31a000ab1208553fb349bc36889b</guid><pubDate>Thu, 10 Dec 2026 22:51:45 GMT</pubDate><description>&lt;p&gt;卡特彼勒（Caterpillar）周四股价大跌7.8%，收于530.20美元。此前，一家数据中心开发商暂停了西弗吉尼亚州项目的建设，这令市场对人工智能支出热潮能否持续产生新的怀疑。这轮支出热潮曾在今年早些时候推动工业类股票创下新高。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;卡特彼勒已为Monarch Compute Campus项目宣布了2吉瓦发电机的订单，而云计算公司Nscale Plc已以融资延迟为由暂停了该项目的建设。据Baird估算，环境监管文件中披露的设备，可能占卡特彼勒781亿美元订单积压中的至多14亿美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;尽管直接冲击或许可控，但分析师表示，更大的担忧在于Nscale的停工可能只是数据中心建设更广泛放缓的开端。&lt;/strong&gt;Bloom Energy Corp.、GE Vernova Inc.和Vertiv Holdings Co.等数据中心供应商股价同步下跌，芯片制造商和云计算公司也一同走低。&lt;/p&gt;
+&lt;p&gt;“这是一个具体的例子，说明人们一直担忧的融资问题，”持有卡特彼勒股票的Globalt投资组合经理Thomas Martin表示，“它只是增加了不确定性。”&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+AI订单盛宴退潮，工业股回吐涨幅
+&lt;p&gt;今年上半年，随着与AI相关的项目订单涌入，工业类股票一路飙升。&lt;/p&gt;
+&lt;p&gt;但最近几周，这轮涨势已经瓦解，投资者开始质疑开发商将如何为项目融资，以及这些项目能否产生足够的收入来支撑巨额支出。&lt;strong&gt;卡特彼勒今年以来已下跌7.5%，此前一度录得高达86%的涨幅，随后全部回吐。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这不是卡特彼勒一家的问题。数据中心供应商Bloom Energy、GE Vernova与Vertiv Holdings的股价同步走低，芯片股与云计算股也未能幸免。市场正在重新评估整个AI基础设施链条的估值逻辑。&lt;/p&gt;
+融资瓶颈浮现，Baird警示需求前景
+&lt;p&gt;Baird分析师Mircea Dobre在给客户的报告中写道，现在判断Nscale的订单是否会落空还为时过早，即便落空，卡特彼勒也可以为这批设备寻找其他客户。&lt;strong&gt;但“融资可得性现在显然在制约AI基础设施领域的活动”，这令未来几年的需求打上问号。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Dobre曾在7月下调卡特彼勒评级，理由是数据中心建设监管可能损害公司的订单储备。这些担忧在美国中期选举后蔓延至整个华尔街，当时承诺实施新限制的民主党人在得克萨斯州和佐治亚州等州赢得权力。&lt;/p&gt;
+&lt;p&gt;投资者还在担忧英伟达（Nvidia）陷入的动荡，该公司参与了对部分AI相关企业的融资。&lt;/p&gt;
+&lt;p&gt;经历抛售后，卡特彼勒股价看起来便宜了许多。其股票目前交易价格不到未来12个月预期盈利的17倍，而今年夏天这一估值曾高达39倍，为三十年来最贵水平。&lt;/p&gt;
+&lt;p&gt;“估值此前就是个问题，现在这个问题小多了，”Globalt的Martin表示。问题在于“最终对盈利的影响会是什么，而我们并不知道”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 融资、交易、电力审批接连亮起红灯，AI基建繁荣遭遇严峻考验</title><link>https://wallstreetcn.com/articles/3787874</link><guid>a49b6878d66a679c4c04dcec5be89f8cd4c03e49cbb3207d4dbafa761d67cedb</guid><pubDate>Fri, 11 Dec 2026 06:04:19 GMT</pubDate><description>&lt;p&gt;AI数据中心建设潮正面临多重阻力的同步冲击。短短24小时内，融资断链、并购搁置与电网审批延误三大风险相继引爆，市场对AI基础设施投资周期的信心出现明显动摇。&lt;/p&gt;
+&lt;p&gt;据媒体11日报道，&lt;strong&gt;德克萨斯州数据中心开发商Rowan Digital Infrastructure宣布暂停其位于Temple市的400兆瓦项目，原因是德州电网管理机构ERCOT的重新分类审计导致该项目失去并网时间确定性。&lt;/strong&gt;这是德州州长Greg Abbott于8月下令开展电网队列审计以来，首个被公开点名受到影响的项目。&lt;/p&gt;
+&lt;p&gt;日前，Nscale因Anthropic 450亿美元西弗吉尼亚州园区所需融资未能到位而宣布冻结施工；Blue Owl旗下Stack Infrastructure的250亿美元出售计划也宣告搁置。&lt;/p&gt;
+&lt;p&gt;上述事件引发市场广泛担忧。美国大盘股周四因AI前景忧虑而整体下挫，建筑设备巨头卡特彼勒仅因Nscale一条消息便出现下跌。正如一位行业顾问向彭博表示的那样，AI基础设施投资周期的瓶颈不仅在于资金充裕度或计算需求，更在于变现所需的物理基础设施能否在预设时间线和经济模型内按时交付。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+电网审计将Rowan项目打入&amp;quot;慢车道&amp;quot;
+
+&lt;p&gt;Rowan Digital Infrastructure由Quinbrook Infrastructure Partners和Birch Infrastructure于2021年共同创立，总部位于丹佛，在Temple已有两年深耕历史。&lt;/p&gt;
+&lt;p&gt;该公司于2023年在当地开设首个数据中心，今年1月为紧邻的300兆瓦&amp;quot;Temple项目&amp;quot;破土动工，5月完成30亿美元建设融资。此次暂停的&amp;quot;Stampede项目&amp;quot;是Rowan在Temple约42亿美元整体投资计划中的下一步，占地约270英亩，规划建设两栋楼，已租赁给一家美国大型科技公司。德州公开数据显示，该项目承租方Polmer LLC已被Temple市政记录认定为Meta。&lt;/p&gt;
+&lt;p&gt;问题出在ERCOT今年9月对项目的重新分类上。ERCOT的&amp;quot;Batch Zero&amp;quot;审计将电网队列项目分为两类：已通过前置审查、被视为确定性需求的&amp;quot;基础负荷&amp;quot;可获优先并网研究；其余项目则归入&amp;quot;研究负荷&amp;quot;，须等基础负荷研究完成后方可分配剩余容量。Stampede原先位于前者，审计后被移入后者。&lt;/p&gt;
+&lt;p&gt;根据高盛分析师Adam Wijaya周四早间的分析，&lt;strong&gt;研究负荷最早需等到2027年4月后才能获得任何容量分配，且分配规模尚不确定。&lt;/strong&gt;Rowan CEO Charley Daitch对此直接点名批评ERCOT，表示重新分类使项目失去了全容量并网的时间确定性，并于10月14日通过旗下子公司在德州公用事业委员会提起投诉，主张ERCOT&amp;quot;非法作废&amp;quot;了此前已获批准逾一年的稳态及稳定性研究报告。&lt;/p&gt;
+
+一打投诉，逾5.3吉瓦悬而未决
+
+&lt;p&gt;Rowan并非孤例。&lt;strong&gt;Rowan及其他开发商已就ERCOT审计流程向公用事业委员会提出至少十二起投诉，主张被错误归类，涉及项目至少包含十家数据中心及一家电网设备制造厂，合计需求规模不低于5.3吉瓦。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从整个审计结果来看，ERCOT周四公布的数据显示，共有344个项目通过审核，涉及180吉瓦；18个项目、合计11.2吉瓦未通过，相关名单目前保密。通过审核的208个基础负荷项目合计72.8吉瓦，规模超出市场此前30至35吉瓦的普遍预期。与此同时，136个研究负荷幸存项目共107吉瓦全部悬而未决，等候同一份研究报告的结论。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;以伯恩斯坦研究所援引的每吉瓦70亿至150亿美元建设成本区间估算，这107吉瓦研究负荷对应的潜在投资规模高达7500亿至1.6万亿美元。目前其中多数尚未破土，账面损失为主；但Rowan的案例表明，部分开发商已基于ERCOT早先的指引投入实质建设，待2027年4月前无法并网，沉淀于土地、设计和钢材中的资金将持续空转。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+钢材已订，并网遥遥无期
+
+&lt;p&gt;Rowan的尴尬之处还在于时间节点的交错。今年8月，该公司CEO Daitch曾公开致信Abbott，表态支持州长下令的审计；数日后，州长办公室还将Rowan与谷歌、Meta、甲骨文和OpenAI并列，作为提交材料已获合规认证的开发商予以公示。四个月后，Rowan却成为首个公开将项目暂停归咎于该审计的开发商。&lt;/p&gt;
+&lt;p&gt;在项目推进层面，Stampede的结构钢计划于明年1月第二周运抵，Daitch表示，一旦ERCOT重新分类问题得到解决，公司将立即启动垂直建设。但在此之前，工地将维持停工状态，待向公用事业委员会提出的投诉获得回应。与此同时，Temple当地居民此前已对Rowan在该市建设第六座数据中心的计划表示抵制，构成额外阻力。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+三重风险叠加，AI交易逻辑遭受检验
+
+&lt;p&gt;彭博将当前数据中心建设放缓的诱因归结为三条并行脉络：&lt;strong&gt;公众对电费上涨的强烈反弹、行业内部的融资压力，以及Rowan此次暴露出的监管时间风险。三者相互叠加，共同构成对AI基建投资逻辑的考验。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;高盛商品团队周三指出，德州正在依据SB6法案制定大型负荷并网规则，越来越多的开发商开始转向自建电源、以&amp;quot;表后供电&amp;quot;模式绕过电网队列。但分析师Wijaya同样坦言，&amp;quot;涨潮托起所有船&amp;quot;的交易逻辑已明显过时，市场对新协议的价格敏感度持续走高，企业层面的&amp;quot;全速前进&amp;quot;表态与股价走势之间的落差正在扩大。&lt;/p&gt;
+&lt;p&gt;后续关键节点包括：18个被取消资格项目将于周一收到通知函；12月17日，ERCOT将向公用事业委员会汇报审计结果及拟议研究时间表；明年1月19日，德州州长更迭，候任州长曾在竞选期间主张维持暂停令直至立法机构立新规，这一立场此前已足以令纳斯达克期货应声下跌。&lt;/p&gt;
+&lt;p&gt;从更宏观的视角看，本轮连锁暂停中被公开点名的案例，原因各异：Nscale是钱没到位，Rowan是快速并网通道受阻。两者外在呈现相似，内在逻辑不同。但对市场而言，半截而止的工地、停摆的吊车和CEO声明，已足以传递同等的不确定信号。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%</title><link>https://wallstreetcn.com/articles/3787864</link><guid>0163e02513bf67007913e2cda35d930855a29db5e4f1143d47fb26e5b8397c7e</guid><pubDate>Fri, 11 Dec 2026 08:17:33 GMT</pubDate><description>&lt;p&gt;今天，A股和H股的AI硬件、芯片半导体等科技股调整，午后跌幅有所收窄，此前亚太股市大跌，日经225指数跌超3%，韩国KOSPI指数跌5%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;
 &lt;p&gt;12月11日，A股全天低开回升，三大指数集体收跌，早盘跌幅较深，午后震荡回升，创业板指尾盘一度翻红，万得微盘股指数涨超1%。光模块、光通信、存储芯片、电路板等算力硬件股局部陷入调整。贵金属、基本金属大跌，跟随隔夜国际黄金、白银的跌势。餐饮旅游、旅游出行、线下消费等大消费板块活跃。Deepseek概念股盘中异动拉升。&lt;/p&gt;
 &lt;p&gt;多股尾盘集合竞价放量异动，江河集团、宋城演艺、益方生物、居然智家等快速拉升超2%，太辰光、罗莱生活、金城医药、罗博特科等多股快速下跌超1%。消息面上，上证50、上证180、上证380、科创50、沪深300、中证500、中证1000、中证A50、中证A100、中证A500等指数样本迎季度调整，调整结果于2026年12月11日收市后生效。&lt;/p&gt;
 &lt;p&gt;港股全天震荡分化，恒指低开低走，收跌近1%，恒科指盘中震荡回升，在部分科网股的反弹下，恒科指午后翻红转涨。权重科网股局部反弹，美团涨6%，快手、哔哩哔哩、网易、京东等走高。光模块、光纤、芯片半导体等多数下挫。AI大模型股拉升，MINIMAX暴涨超22%。债市方面，国债期货全线反弹，商品方面，国内商品期货普跌，金属期货领跌。&lt;/p&gt;
@@ -245,122 +309,7 @@ DeepSeek概念：多股涨停，IPO消息仍属&amp;quot;据报道&amp;quot;
 &lt;p&gt;此外，英伟达投资的数据中心开发商Nscale因融资问题暂缓美国西弗吉尼亚州数据中心项目，重新引发市场对AI资本开支可持续性的担忧。&lt;/p&gt;
 &lt;p&gt;贵金属、基本金属全天低开低走，盛达资源跌超7%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 大供应冲击的时代：全球央行集体转向，通胀不能再“等一等”了</title><link>https://wallstreetcn.com/articles/3787879</link><guid>389f23e030698af574dcdda684e87196b38bfd65c43e1fa772ea13567a33d30f</guid><pubDate>Fri, 11 Dec 2026 08:56:30 GMT</pubDate><description>&lt;p&gt;六年来，新冠疫情、两场战争与大规模关税浪潮接连冲击全球物价。面对这一局面，各大央行正在放弃沿用数十年的&amp;quot;静待供应冲击自然消退&amp;quot;的惯常做法，转而主动加息应对。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;美联储与加拿大央行本周相继上调基准利率，均将通胀压力高于舒适区间列为直接动因。欧洲央行、英格兰银行与日本银行预计将于下周跟进。&lt;/strong&gt;美联储主席沃什在新闻发布会上表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;我们并非孤立行动。其他主要央行似乎正在作出与我们相似的判断。通胀并非仅限于美国境内，因此同步收紧是意料之中的事。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这一轮政策转向将带来现实代价。&lt;strong&gt;彭博经济研究预测，明年全球GDP增速将从今年的3.3%放缓至3.1%，低于疫情前3.5%的平均水平，利率上升是重要拖累因素之一。&lt;/strong&gt;与此同时，特朗普政府持续向美联储施压，警告加息是&amp;quot;严重错误&amp;quot;。&lt;/p&gt;
-
-一再爆发的冲击，动摇&amp;quot;暂时论&amp;quot;根基
-
-&lt;p&gt;各大央行对供应冲击引发的物价上涨，向来采取&amp;quot;暂时性看穿&amp;quot;的处理方式：既然价格压力终将自行消退，紧缩政策便无须跟进。这一共识建立在两个前提之上——冲击影响持续时间有限，以及公众对央行控制通胀的能力保持信心。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;如今，这两个前提都在动摇。伊朗战争引发的能源与大宗商品价格扰动，叠加贸易壁垒、航运瓶颈以及中美芯片竞争，价格压力呈现出持续累积的态势。与此同时，人工智能热潮推高了电力与计算硬件的需求。&lt;/strong&gt;英格兰银行行长Andrew Bailey在9月的讲话中直接点明：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;现实情况是，我们正处于大供应冲击的时代。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;美联储9月以通胀加速并蔓延至机票等服务领域为由，三年来首次上调利率。美联储首选通胀指标——个人消费支出价格指数（PCE）——10月同比上涨3.8%，远超2%的目标；11月公布的消费者价格指数（CPI）同比上涨3.7%，工资购买力受到明显侵蚀。&lt;/p&gt;
-&lt;p&gt;芝加哥联储主席Austan Goolsbee表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;一旦通胀受供应冲击的影响变得持续，&amp;#x27;静待其消散&amp;#x27;背后的部分逻辑便不再成立。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-通胀预期面临&amp;quot;脱锚&amp;quot;风险
-
-&lt;p&gt;在当前这轮加息浪潮背后，&lt;strong&gt;央行官员越来越担忧的是第二个前提正在松动——公众对通胀预期的锚定。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美联储官员日益警告，通胀预期存在&amp;quot;脱锚&amp;quot;风险，尽管他们也承认，尤其是市场化的长期指标目前尚未出现大幅跳升。欧洲央行行长Christine Lagarde在3月的政策讲话中提出更深层的担忧：&amp;quot;整整一代人如今经历了他们人生中第一轮高通胀——而第二次到来时，他们的反应可能不会那么迟缓。&amp;quot;她明确指出，只有规模小、一次性且短暂的供应冲击才可以被忽视，&amp;quot;随着通胀偏离目标的幅度越来越大、持续时间越来越长，采取行动的理由就越来越充分。&amp;quot;&lt;/p&gt;
-&lt;p&gt;研究也支持这种担忧。麻省理工学院斯隆管理学院教授、前英国央行货币政策委员会成员Kristin Forbes的研究显示，供应侧冲击如今更具全球性，其引发二次效应的风险远高于通常的国内性冲击。Forbes认为，央行必须发出明确信号，防止企业和消费者将涨价视为新常态：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;他们需要说清楚：&amp;#x27;我们不会再等五年，我们会尽快让通胀回到目标。&amp;#x27;但光说还不够，还必须采取行动。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;彭博经济研究经济学家Ana Galvao的建模测算显示，今年二、三季度的供应链压力冲击，可能推动2027年底全球通胀上升约0.46个百分点，这为央行&amp;quot;提前加息、以抵御即将到来的通胀浪潮&amp;quot;的逻辑提供了量化依据。&lt;/p&gt;
-
-多国央行同步收紧，日本、加拿大跟进
-
-&lt;p&gt;此轮政策转向呈现出罕见的全球同步性。加拿大央行行长Tiff Macklem与同事在本周的会议上连续第二次上调利率，指出中东持续冲突、美国关税影响以及企业对成本上升的传导行为，是重要的不确定因素，并预警&amp;quot;较高的生产者与进口价格通胀&amp;quot;预计将在未来数月内传导至消费者价格。&lt;/p&gt;
-&lt;p&gt;据彭博此前援引知情人士报道，日本银行官员认为本月晚些时候加息的概率较高——届时利率将从已是1995年以来最高水平的基础上进一步上调，以防止通胀超调。&lt;/p&gt;
-&lt;p&gt;市场已将上述预期充分消化。&lt;strong&gt;针对负责监管七国集团经济体的五家央行，市场目前定价2027年底前将累计加息约十二次，每次25个基点。花旗集团经济学家预测，在其追踪的27家央行中，明年将有14家选择加息。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;例外是瑞士国家银行——其周四维持基准利率不变，仍为零。但行长Martin Schlegel也表示，当局正&amp;quot;看到更广泛通胀动态的初步迹象&amp;quot;。&lt;/p&gt;
-
-政治压力与滞胀阴影
-
-&lt;p&gt;加息并非没有代价，政策层内部的分歧也因此浮出水面。特朗普政府的反对立场最为直接。白宫国家经济委员会主任Kevin Hassett在接受彭博电视采访时表示，货币理论认为，在供应冲击发生后不应加息，并指出随着能源价格趋于降温，此次冲击可能&amp;quot;接近尾声&amp;quot;。&lt;/p&gt;
-&lt;p&gt;美联储内部的担忧同样存在。Goolsbee提示，加息在打压通胀的同时，可能冲击就业市场，触碰美联储&amp;quot;促进充分就业&amp;quot;的另一项核心使命。&amp;quot;这正是滞胀冲击总是强加给央行的那种痛苦权衡，&amp;quot;他说，&amp;quot;不幸的是，在这种环境中，唯一的出路就是走难走的那条路。&amp;quot;&lt;/p&gt;
-&lt;p&gt;KPMG首席经济学家Diane Swonk认为，&lt;strong&gt;当前局面与其亲历的1970年代通胀与低增长并存——也就是经济学家所称的&amp;quot;滞胀&amp;quot;——在某些方面极为相似&lt;/strong&gt;：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;我们可以看到，反复发生的冲击变得越来越根深蒂固，它们形成了自己的节奏。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;前美联储副主席Don Kohn对这一政策转变作出简洁概括：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;quot;他们的耐心已经耗尽。他们决定，不能再对这些事情置之不理。&amp;quot;&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 融资、交易、电力审批接连亮起红灯，AI基建繁荣遭遇严峻考验</title><link>https://wallstreetcn.com/articles/3787874</link><guid>a49b6878d66a679c4c04dcec5be89f8cd4c03e49cbb3207d4dbafa761d67cedb</guid><pubDate>Fri, 11 Dec 2026 06:04:19 GMT</pubDate><description>&lt;p&gt;AI数据中心建设潮正面临多重阻力的同步冲击。短短24小时内，融资断链、并购搁置与电网审批延误三大风险相继引爆，市场对AI基础设施投资周期的信心出现明显动摇。&lt;/p&gt;
-&lt;p&gt;据媒体11日报道，&lt;strong&gt;德克萨斯州数据中心开发商Rowan Digital Infrastructure宣布暂停其位于Temple市的400兆瓦项目，原因是德州电网管理机构ERCOT的重新分类审计导致该项目失去并网时间确定性。&lt;/strong&gt;这是德州州长Greg Abbott于8月下令开展电网队列审计以来，首个被公开点名受到影响的项目。&lt;/p&gt;
-&lt;p&gt;日前，Nscale因Anthropic 450亿美元西弗吉尼亚州园区所需融资未能到位而宣布冻结施工；Blue Owl旗下Stack Infrastructure的250亿美元出售计划也宣告搁置。&lt;/p&gt;
-&lt;p&gt;上述事件引发市场广泛担忧。美国大盘股周四因AI前景忧虑而整体下挫，建筑设备巨头卡特彼勒仅因Nscale一条消息便出现下跌。正如一位行业顾问向彭博表示的那样，AI基础设施投资周期的瓶颈不仅在于资金充裕度或计算需求，更在于变现所需的物理基础设施能否在预设时间线和经济模型内按时交付。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-电网审计将Rowan项目打入&amp;quot;慢车道&amp;quot;
-
-&lt;p&gt;Rowan Digital Infrastructure由Quinbrook Infrastructure Partners和Birch Infrastructure于2021年共同创立，总部位于丹佛，在Temple已有两年深耕历史。&lt;/p&gt;
-&lt;p&gt;该公司于2023年在当地开设首个数据中心，今年1月为紧邻的300兆瓦&amp;quot;Temple项目&amp;quot;破土动工，5月完成30亿美元建设融资。此次暂停的&amp;quot;Stampede项目&amp;quot;是Rowan在Temple约42亿美元整体投资计划中的下一步，占地约270英亩，规划建设两栋楼，已租赁给一家美国大型科技公司。德州公开数据显示，该项目承租方Polmer LLC已被Temple市政记录认定为Meta。&lt;/p&gt;
-&lt;p&gt;问题出在ERCOT今年9月对项目的重新分类上。ERCOT的&amp;quot;Batch Zero&amp;quot;审计将电网队列项目分为两类：已通过前置审查、被视为确定性需求的&amp;quot;基础负荷&amp;quot;可获优先并网研究；其余项目则归入&amp;quot;研究负荷&amp;quot;，须等基础负荷研究完成后方可分配剩余容量。Stampede原先位于前者，审计后被移入后者。&lt;/p&gt;
-&lt;p&gt;根据高盛分析师Adam Wijaya周四早间的分析，&lt;strong&gt;研究负荷最早需等到2027年4月后才能获得任何容量分配，且分配规模尚不确定。&lt;/strong&gt;Rowan CEO Charley Daitch对此直接点名批评ERCOT，表示重新分类使项目失去了全容量并网的时间确定性，并于10月14日通过旗下子公司在德州公用事业委员会提起投诉，主张ERCOT&amp;quot;非法作废&amp;quot;了此前已获批准逾一年的稳态及稳定性研究报告。&lt;/p&gt;
-
-一打投诉，逾5.3吉瓦悬而未决
-
-&lt;p&gt;Rowan并非孤例。&lt;strong&gt;Rowan及其他开发商已就ERCOT审计流程向公用事业委员会提出至少十二起投诉，主张被错误归类，涉及项目至少包含十家数据中心及一家电网设备制造厂，合计需求规模不低于5.3吉瓦。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从整个审计结果来看，ERCOT周四公布的数据显示，共有344个项目通过审核，涉及180吉瓦；18个项目、合计11.2吉瓦未通过，相关名单目前保密。通过审核的208个基础负荷项目合计72.8吉瓦，规模超出市场此前30至35吉瓦的普遍预期。与此同时，136个研究负荷幸存项目共107吉瓦全部悬而未决，等候同一份研究报告的结论。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;以伯恩斯坦研究所援引的每吉瓦70亿至150亿美元建设成本区间估算，这107吉瓦研究负荷对应的潜在投资规模高达7500亿至1.6万亿美元。目前其中多数尚未破土，账面损失为主；但Rowan的案例表明，部分开发商已基于ERCOT早先的指引投入实质建设，待2027年4月前无法并网，沉淀于土地、设计和钢材中的资金将持续空转。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-钢材已订，并网遥遥无期
-
-&lt;p&gt;Rowan的尴尬之处还在于时间节点的交错。今年8月，该公司CEO Daitch曾公开致信Abbott，表态支持州长下令的审计；数日后，州长办公室还将Rowan与谷歌、Meta、甲骨文和OpenAI并列，作为提交材料已获合规认证的开发商予以公示。四个月后，Rowan却成为首个公开将项目暂停归咎于该审计的开发商。&lt;/p&gt;
-&lt;p&gt;在项目推进层面，Stampede的结构钢计划于明年1月第二周运抵，Daitch表示，一旦ERCOT重新分类问题得到解决，公司将立即启动垂直建设。但在此之前，工地将维持停工状态，待向公用事业委员会提出的投诉获得回应。与此同时，Temple当地居民此前已对Rowan在该市建设第六座数据中心的计划表示抵制，构成额外阻力。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-三重风险叠加，AI交易逻辑遭受检验
-
-&lt;p&gt;彭博将当前数据中心建设放缓的诱因归结为三条并行脉络：&lt;strong&gt;公众对电费上涨的强烈反弹、行业内部的融资压力，以及Rowan此次暴露出的监管时间风险。三者相互叠加，共同构成对AI基建投资逻辑的考验。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;高盛商品团队周三指出，德州正在依据SB6法案制定大型负荷并网规则，越来越多的开发商开始转向自建电源、以&amp;quot;表后供电&amp;quot;模式绕过电网队列。但分析师Wijaya同样坦言，&amp;quot;涨潮托起所有船&amp;quot;的交易逻辑已明显过时，市场对新协议的价格敏感度持续走高，企业层面的&amp;quot;全速前进&amp;quot;表态与股价走势之间的落差正在扩大。&lt;/p&gt;
-&lt;p&gt;后续关键节点包括：18个被取消资格项目将于周一收到通知函；12月17日，ERCOT将向公用事业委员会汇报审计结果及拟议研究时间表；明年1月19日，德州州长更迭，候任州长曾在竞选期间主张维持暂停令直至立法机构立新规，这一立场此前已足以令纳斯达克期货应声下跌。&lt;/p&gt;
-&lt;p&gt;从更宏观的视角看，本轮连锁暂停中被公开点名的案例，原因各异：Nscale是钱没到位，Rowan是快速并网通道受阻。两者外在呈现相似，内在逻辑不同。但对市场而言，半截而止的工地、停摆的吊车和CEO声明，已足以传递同等的不确定信号。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 沪铝期货创疫情以来最大单周跌幅，市场押注供应增加</title><link>https://wallstreetcn.com/articles/3787889</link><guid>e546f1504b7e9db547f242083ac5ead596f4c2bb668970f373e8b3be9b4f9a3d</guid><pubDate>Fri, 11 Dec 2026 08:04:22 GMT</pubDate><description>&lt;p&gt;沪铝期货本周遭遇疫情以来最大单周下跌幅度，&lt;strong&gt;交易员正在大举押注全球供应即将放量&lt;/strong&gt;，以此终结眼下的短期挤仓格局。&lt;/p&gt;
-&lt;p&gt;周五（12月11日），&lt;strong&gt;沪铝主力合约收跌2.9%，报每吨19225元，全周累计下挫8.3%，创下2021年10月以来最大单周跌幅&lt;/strong&gt;。分析认为，空头逻辑十分明确：中东产能恢复叠加印尼新一轮供应涌入，&lt;strong&gt;全球市场明年预计转为过剩。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;本轮下跌发生在现货极度紧缺的背景之下。上海期货交易所与伦敦金属交易所此前均出现严重的现货金属短缺，中国国内又叠加出口强劲等因素。但市场结构正在快速松动，&lt;strong&gt;上海铝锭现货升水与沪铝近月合约价差本周双双大幅回落&lt;/strong&gt;，显示近期供应紧张的局面趋于缓解。&lt;/p&gt;
-&lt;p&gt;分析人士与部分对冲基金已将目标价下看至每吨16000至17000元。然而，相较于沪铝的大幅下跌，伦敦市场跌幅相对温和：伦铝期货周五一度下跌1.1%，至&lt;strong&gt;每吨2724美元&lt;/strong&gt;，进一步印证供应偏紧的现实。现货价格则再度逼近促使该交易所上月出手干预的水平，周四现货铝较三个月期价的升水一度高达每吨267美元。&lt;/p&gt;
-&lt;p&gt;花旗分析师Wenyu Yao带领的团队周四在报告中预计，&lt;strong&gt;近期价格下跌尚未刺激需求回暖，伦铝将在六至十二个月内跌至每吨2500美元&lt;/strong&gt;。但他们同时补充，“可交割金属有限以及库存集中，仍令近月价差风险维持高位”。换言之，远期过剩与近期挤仓风险在伦铝市场上并存。&lt;/p&gt;
-现货紧张骤然松动，市场结构快速逆转
-&lt;p&gt;过去数月，铝期货与其他工业金属一道走低，背后是市场对人工智能相关资金投入的担忧以及美国货币政策收紧。但与价格疲软形成对照的是，即期供应一直难以获得，沪期所与伦交所都经历了严重的现货金属短缺。在中国，强劲的出口等因素进一步加剧了供应的紧张。&lt;/p&gt;
-&lt;p&gt;这一格局本周出现明显变化。&lt;strong&gt;中国库存目前仍接近历史低位，市场部分环节由此孕育出剧烈波动&lt;/strong&gt;。上海铝锭现货升水周四连续第七个交易日下跌，从12月1日每吨640元的高点跌至每吨120元，周五又反弹至620元。&lt;/p&gt;
-&lt;p&gt;与此同时，据彭博数据，&lt;strong&gt;沪铝第一个月与第二个月期货合约之间的价差周五降至每吨20元，而11月底该价差一度超过每吨600元&lt;/strong&gt;，表明近月供应条件正在趋于宽松。交&lt;/p&gt;
-&lt;p&gt;易员的目光由此转向明年全球市场预计出现的过剩，其驱动因素是&lt;strong&gt;中东产量的恢复以及印尼源源不断的新增供应，中资冶炼厂正在当地加速扩产。&lt;/strong&gt;&lt;/p&gt;
-交易逻辑转向：基本面最清晰的空头
-&lt;p&gt;据彭博，朔和资产管理公司分析师 Gao Yin 直言：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“从基本面角度看，铝是最清晰的空头品种。看空信号全部到位，市场上已经没有多头，没有人愿意在这个位置抄底。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;部分中国对冲基金则给出了更具体的下行目标。&lt;/strong&gt;据山东艾泽商务信息咨询有限公司总经理Zhang Meng介绍，这些基金以铝的生产成本为依据，押注价格跌至&lt;strong&gt;每吨16000至17000元&lt;/strong&gt;。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;“这完全是由情绪驱动的，库存仍在下降，基本面并没有坏。”&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这一分歧构成了当前市场的核心张力：一边是仍然偏紧的现货与持续去化的库存，另一边是汹涌而来的远期供应预期。&lt;strong&gt;从盘面表现看，后者暂时占据了主导。&lt;/strong&gt;&lt;/p&gt;
-印尼产能狂飙：中资主导的扩张超出预期
-&lt;p&gt;远期供应预期的最大变量来自印尼。中国企业正在以超出市场预期的速度重塑印尼铝产业，这场建设热潮可能加剧即将到来的供应激增。&lt;/p&gt;
-&lt;p&gt;据彭博行业研究汇总的分析师共识，&lt;strong&gt;印尼原生铝产量预计到2027年将升至290万吨，大约是两年前水平的四倍&lt;/strong&gt;。这一数字已经逼近高盛去年6月预测本年代末才会达到的水平，该行当时还预计到2029年将有六座冶炼厂投运，而这一里程碑今年便已达成。&lt;/p&gt;
-&lt;p&gt;“我认为我们将面临大规模的供应过剩，”Fastmarkets 铝分析师 Andy Farida 表示，“最大的变化是新冶炼厂拔地而起的速度，这确实让所有人都感到意外。”&lt;/p&gt;
-&lt;p&gt;据报道，青山控股在印尼已建成四座铝冶炼厂，另一座很可能于明年投产，其旗下一个印尼品牌已获准在伦交所交割，成为该交易所缓解历史性供应紧张的举措之一。南山铝业国际、博赛矿业集团、山东信发铝业等中国集团也在纷纷入局，以电池材料业务闻名的中伟股份则正在评估在印尼新建一座工厂。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;“印尼人正在全力提速，这些材料将以非常非常快的速度进入市场，”Farida 说，“印尼现在将成为关键玩家。”&lt;/strong&gt;&lt;/p&gt;
-镍的启示：路径已清，闸门已开
-&lt;p&gt;印尼铝扩张的轨迹，与该国镍产业的崛起如出一辙。不到十年间，青山控股集团及其竞争对手掀起的一轮产能建设浪潮，令这个原本只有低品位矿藏的国家一跃成为遥遥领先于全球的镍生产国，&lt;strong&gt;2025年其供应量占到全球的三分之二&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;“镍产业已经铺平了道路，”金属咨询机构 CM Group 董事 Alan Clark 表示，“闸门已经打开，印尼成了新的热点。”&lt;/p&gt;
-&lt;p&gt;不过，铝难以完全复制镍的成功，原因在于印尼的铝土矿储量相对有限，且中国本土拥有庞大的冶炼产能基础。即便如此，在买家经历了全年短期供应严重吃紧之后，印尼的扩张速度已经成为市场关注的焦点。&lt;/p&gt;
-&lt;p&gt;据麦格理集团分析师估计，市场2027年预计将出现&lt;strong&gt;至少七年来最大的供应过剩&lt;/strong&gt;。至于本年代末的图景则更为模糊，若印尼增产快于预期，供应可能大幅跑在需求前面。&lt;/p&gt;
-&lt;p&gt;“市场对印尼政府已出台的政策措施存在大量担忧，”美国银行金属研究主管 Michael Widmer 表示，“其中一个焦点在于，印尼政府是否真的希望铝市场重演镍产业正在发生的一切。”&lt;/p&gt;
-&lt;p&gt;在部分机构看来，市场对这场扩张的定价仍不充分。“市场已经在计入更多印尼供应，但我认为它尚未充分考虑镍式扩张重演的可能性，”ING 银行大宗商品策略师 Ewa Manthey 表示，“如果这种情况发生，我们将看到幅度大得多的铝供应过剩、更低的价格，以及高成本冶炼厂承受的与日俱增的压力。”&lt;/p&gt;
-&lt;p&gt;分析指出，眼下沪铝的暴跌并非对当前基本面的确认，&lt;strong&gt;库存仍在去化，现货仍在紧俏&lt;/strong&gt;。真正的赌注押在一年之后：当中东复产与印尼新产能同时抵达市场，眼下支撑价格的短缺格局还能维持多久。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！</title><link>https://wallstreetcn.com/articles/3787877</link><guid>e4b8d33c6d35181b4dc44cddbc9ab3cfad9fefed732ef63cfbda54c7ab6a7d05</guid><pubDate>Fri, 11 Dec 2026 06:16:57 GMT</pubDate><description>&lt;p&gt;美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出，&lt;strong&gt;人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！</title><link>https://wallstreetcn.com/articles/3787877</link><guid>e4b8d33c6d35181b4dc44cddbc9ab3cfad9fefed732ef63cfbda54c7ab6a7d05</guid><pubDate>Fri, 11 Dec 2026 06:16:57 GMT</pubDate><description>&lt;p&gt;美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出，&lt;strong&gt;人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;根据美银最新发布的基金经理调查，&lt;strong&gt;市场共识目前呈现出极度的分歧与悲观。&lt;/strong&gt;调查显示，&lt;strong&gt;高达47%的投资者预计未来12个月将出现滞胀&lt;/strong&gt;（低增长伴随高通胀），&lt;strong&gt;41%的投资者预计将迎来经济繁荣&lt;/strong&gt;（高增长伴随高通胀）。相比之下，&lt;strong&gt;仅有4%的受访者认为会出现“金发姑娘”经济&lt;/strong&gt;。这一数据凸显出市场定位与历史概率之间的巨大反差。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;与基金经理调查结果相反，美银量化团队负责人&lt;strong&gt;Savita Subramanian&lt;/strong&gt;及其团队认为，拉长的AI资本开支周期能够维持经济增长，同时降低过度建设风险并控制通胀与资本成本。对于投资者而言，这一宏观预期的转变直接指向了明确的市场策略：&lt;strong&gt;在资本开支放缓的环境下，市场应当持有那些正在大举投资的大型科技公司，避开处于下游的硬件供应商&lt;/strong&gt;。&lt;/p&gt;
@@ -391,4 +340,4 @@ AI交易降温：资本开支放缓成为破局关键
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;美银在报告中直接点名英伟达，自11月初以来，该股相对标普指数已下跌约35%。伴随美国证券交易委员会（SEC）对潜在会计问题的调查以及参议院银行委员会的质询，这类争议股票即使在“金发姑娘”经济中也可能难以重返前期高点。&lt;/p&gt;
 &lt;p&gt;总体而言，美银对后市保持谨慎乐观，维持标普500指数在2027年底达到7800点的目标。随着经济模型向周期后期滑动，美银建议投资者转向高质量、低风险和高股息收益率的股票，并指出接近5%的10年期美国国债提供了可观的实际收益率。&lt;/p&gt;
-&lt;p&gt;正如美银在报告中所总结的：&lt;strong&gt;“派对尚未结束，但或许是时候把酒换成水了。”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;正如美银在报告中所总结的：&lt;strong&gt;“派对尚未结束，但或许是时候把酒换成水了。”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</title><link>https://wallstreetcn.com/articles/3787760</link><guid>af56b96c208b6a7cfe63fd20b9e2f2d95d1e6464f4d55c248682957014aa5428</guid><pubDate>Thu, 10 Dec 2026 23:00:22 GMT</pubDate><description>&lt;p&gt;受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。&lt;/p&gt;&lt;p&gt;英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。&lt;/p&gt;&lt;p&gt;美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%；纳斯达克综合指数报23,334.34点，跌3.03%；道琼斯工业平均指数报49,148.47点，跌3.13%。英伟达与卡特彼勒跌幅居前。纳斯达克100跌3.25%，罗素2000跌2.99%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;AI数据中心的融资问题叠加上一交易日美联储加息后的余波，开盘前纳指期货一度跌1.4%。美国11月核心CPI同比涨2.9%，仍高于9月的2.6%，通胀压力没有明显缓解，也没有给多头带来支撑。&lt;/p&gt;&lt;p&gt;美股市场正式开盘后走出了一段急涨。期权交易启动时出现一轮集中买入，纳指期货在几分钟内由跌转涨0.5%，随后再度回落，午后跌破日内低点，尾盘跌幅扩大到约3%。前一天刚刚回补的空头，几小时里又被套住。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;这场波动扩散到了美元和大宗商品。美元指数创下2025年3月以来的最高水平，现货黄金跌破3,700美元，白银和铜同步走低，比特币回吐了前一交易日的全部涨幅。&lt;strong&gt;美债市场先因通胀数据遭抛售，随后在股票被卖出的过程中转为避险买盘。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美股三大指数尾盘跳水，AI融资担忧从芯片蔓延至信用市场&lt;p&gt;周四美股盘初一度出现短暂反弹，但随着数据中心资金链紧张的消息发酵，科技股迅速转跌并扩大跌幅。&lt;/p&gt;&lt;p&gt;标普500信息技术板块重挫3.8%，成为拖累大盘的最大阻力；费城半导体指数收跌4.7%，纳斯达克100指数下跌3.2%。&lt;strong&gt;纳指年内涨幅再次回吐、接近0%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;市场焦虑的直接导火索来自AI基础设施项目的资金困境&lt;/strong&gt;。&lt;a href="https://wallstreetcn.com/articles/3787763"&gt;华尔街见闻提及&lt;/a&gt;，英伟达支持的Nscale暂停了为Anthropic建设的&amp;quot;Monarch&amp;quot;项目，这座位于西弗吉尼亚州、造价450亿美元的数据中心进入所谓的&amp;quot;有序缩减&amp;quot;阶段，理由是融资安排尚未落实。&lt;/p&gt;&lt;p&gt;当天晚间，&lt;a href="https://wallstreetcn.com/articles/3787842"&gt;英国《金融时报》又报道称Nscale董事会考虑出售这处旗舰站点&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;英伟达是当天抛售最集中的方向，收盘跌5.46%，股价逼近年内低点，几乎抹去了黄仁勋重返首席执行官职位以来的全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI相关股票整体跑输大盘，剔除AI成分后的标普500同样下跌2%。&lt;/strong&gt;超威半导体跌6.94%，ARM控股跌5.60%，超微电脑跌6.28%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;彭博的Frank Monkam认为，英伟达季度报告发布后，眼前的消息风险已经过去，但调查程序仍会维持较高的风险溢价。他提到，AI相关资产的重新定价还处在早期，尤其是支撑这套体系的循环融资安排，12个月隐含波动率所处的统计位置比短期波动率更极端。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;抛售很快从芯片公司扩散到数据中心的建造方。&lt;/strong&gt;卡特彼勒跌7.77%，领跌道指成分股；联合租赁跌10.27%，应用材料跌8.88%，闪迪跌8.54%。这些公司此前受益于AI资本开支，融资链条一旦收紧，订单预期也随之承压。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;银行股全年涨幅被抹去&lt;/strong&gt;，材料与工业板块成为当天跌幅靠前的方向。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;少数个股逆势走高&lt;/strong&gt;。Meta当天跌0.28%，在大型科技股中相对抗跌。博通涨1.99%，公司此前表示定制AI加速芯片正在抢占通用GPU的市场份额。同一批资产中出现分化，说明资金并未整体撤离科技板块。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;信用市场同步走弱。数据中心相关的信用违约互换价差升至纪录高位。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;投资级与高收益债利差都回到本轮周期的高点。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;云计算巨头的信用风险定价也处于纪录水平。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;股价快速下跌之后，市场开始争论这轮调整是否接近尾声。&lt;/strong&gt;高盛的Robert Quinn指出，最近的抛售成交量低于5日均线，价格也已经从低点有所回升。他统计一周内131亿美元的卖出之后认为&lt;strong&gt;，空头手里的筹码在减少，继续砸盘的力量有限。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;彭博的Cameron Crise提醒，价格不会一直直线下跌，2000年互联网泡沫破裂时，思科也曾在中途反弹过。&lt;/strong&gt;他计算，如果按思科当年回撤61.8%的幅度推算，英伟达对应的价格约为198美元，但思科在那次反弹之后的走势并不好。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美债盘中逼近5%后回落，加息定价与信用利差成下一关口&lt;p&gt;债券市场当天先是跟随通胀数据走弱，随后在股票被抛售的过程中转为避险资产，长端收益率回落幅度更大，收益率曲线趋于平坦。&lt;/p&gt;&lt;p&gt;10年期美债收益率收在4.93%，盘中一度上探到4.99%附近后迎来买盘。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;美国劳工统计局当天公布，11月CPI环比下降0.1%、同比上涨3.7%，核心CPI环比上涨0.2%，四项数据都符合预期。&lt;/p&gt;&lt;p&gt;数据公布后，市场对美联储2027年1月再次加息的押注从约74%升至80%。周五公布的就业数据会成为新的检验。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;美元避险涌入创21个月新高，黄金跌破3700、白银重挫7%&lt;p&gt;美元指数在纽约汇市尾市收于105.670，涨0.97%，创2025年3月以来新高。欧元兑美元从1.0881跌到1.0766，美元兑日元从161.17升到161.65。彭博美元现货指数录得2025年5月以来最大单日涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;原油表现相对平静，WTI原油1月合约结算价81.91美元/桶，跌0.12%；布伦特原油2月合约结算价90.18美元/桶，涨0.54%。&lt;/p&gt;&lt;p&gt;避险资金涌入美元的同时，贵金属遭遇抛售。&lt;strong&gt;现货黄金收在3,695.84美元/盎司，跌3.57%，盘中最大回撤超过140美元。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;现货白银收在43.63美元/盎司，跌7.11%。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;比特币跌破4.8万美元，回吐前一交易日全部涨幅。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
