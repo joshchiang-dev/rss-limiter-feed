@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 12 Dec 2026 19:29:09 GMT</lastBuildDate><item><title>[华尔街见闻] 周末刷屏！Claude的老板不问Claude，重大决策先问一匹马</title><link>https://wallstreetcn.com/articles/3787959</link><guid>bc8622291d3fc919b7e5ef61b5da7276dca7fa7e847d6c0c9987507cd9070c14</guid><pubDate>Sat, 12 Dec 2026 11:38:07 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 12 Dec 2026 19:59:20 GMT</lastBuildDate><item><title>[华尔街见闻] 周末刷屏！Claude的老板不问Claude，重大决策先问一匹马</title><link>https://wallstreetcn.com/articles/3787959</link><guid>bc8622291d3fc919b7e5ef61b5da7276dca7fa7e847d6c0c9987507cd9070c14</guid><pubDate>Sat, 12 Dec 2026 11:38:07 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？&lt;/p&gt;
 &lt;p&gt;Claude？公司的顶级研究员？董事会？还是华尔街的投资人？&lt;/p&gt;
 &lt;p&gt;Anthropic CEO Dario Amodei给出的答案，可能会让所有人意外：一匹马。&lt;/p&gt;
@@ -860,30 +860,7 @@
 IPO前景与商业化压力
 &lt;p&gt;这款设备的命运与OpenAI明年预期的IPO进程紧密相连。作为估值1.25万亿美元的公司，OpenAI正寻求同时撬动消费端与企业端收入。一款消费级硬件有助于进一步深化其在12亿ChatGPT周活跃用户中的存在感，但也可能在激烈的AI模型竞争中分散资源。&lt;/p&gt;
 &lt;p&gt;据《财富》报道，OpenAI CFO Sarah Friar本月在一场Axios活动上表示，公司90%的ChatGPT用户尚未订阅付费计划，OpenAI目前正努力扩大广告业务以从免费用户中获取收入。此外，据知情人士向《财富》透露，OpenAI正在为该硬件设备规划算力配置，并可能优先向Pro付费用户开放。&lt;/p&gt;
-&lt;p&gt;这是OpenAI首次涉足硬件领域。尽管公司的硬件部门运作方式近似独立公司，Jony Ive在苹果积累的设计经验及其带来的团队也提供了相当的专业背书，但外界期待值居高不下，每一次时间线的变动都将持续受到市场审视。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 存储价格明年上半年见顶，NAND先于DRAM走弱？摩根大通：存储利润率有望穿越周期</title><link>https://wallstreetcn.com/articles/3787953</link><guid>3465e17bec26d7ded5e111ce82c54e58554fb36a7d353e3be4ba48b246c93098</guid><pubDate>Sat, 12 Dec 2026 07:43:32 GMT</pubDate><description>&lt;p&gt;存储行业正站在新一轮景气周期的转折点上：价格上涨或将告一段落，但这一轮繁荣留下的盈利能力，未必会随之消退。&lt;/p&gt;
-&lt;p&gt;摩根大通在12月12日发布的全球存储市场深度报告中预计，&lt;strong&gt;DRAM和NAND价格将在2027年上半年见顶，NAND将先于DRAM走弱。&lt;/strong&gt;随着供给逐步增加、需求增速放缓，两大市场预计在2028年转向供需平衡或轻度过剩，存储价格也将由涨转跌。&lt;/p&gt;
-&lt;p&gt;价格周期转向的迹象已经显现。过去一轮涨价推高了手机、PC等终端产品的存储成本，部分消费电子厂商开始面临配置调整压力；与此同时，摩根大通也下调了部分AI系统的存储需求增速预期，认为此前高度紧张的供需关系将逐步缓解。&lt;/p&gt;
-&lt;p&gt;但摩根大通并不认为价格回落会重演过去几轮周期中的盈利大幅收缩。&lt;strong&gt;长期供应协议（LTA）能够提高厂商出货和收入的可见性，HBM需求则推动产能向高利润率产品倾斜，服务器需求占比提升也有助于改善存储产品结构。这些因素可能共同抬高行业在下行周期中的利润率底部。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;现金流预期进一步强化了这一判断。报告预计，五大存储厂商2027至2028年累计自由现金流将达到约1.5万亿美元，其中约9000亿美元将通过分红和回购返还股东，对应超过40%的累计股东总回报率（TSR）。在摩根大通看来，市场仍在以传统周期股的眼光评估存储企业，却可能低估了这一轮行业结构变化带来的长期盈利韧性。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-价格周期转向：NAND先于DRAM走弱，2028年供需趋于平衡
-&lt;p&gt;摩根大通预计，存储价格上涨动能将从2027年第二季度开始减弱，进入下半年后，价格走势将对供需变化更加敏感。到2028年，DRAM和NAND市场都可能转向供需平衡或轻度过剩，意味着本轮涨价周期逐步接近尾声。&lt;/p&gt;
-&lt;p&gt;NAND面临的压力可能更早显现。&lt;strong&gt;报告预计，2028年NAND供需将转向宽松，价格同比下跌约23%；传统DRAM价格则预计下跌约10%。相比之下，HBM仍将保持相对强劲，2028年平均售价预计继续上涨15%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从全年价格预测看，摩根大通预计，&lt;strong&gt;2027年传统DRAM、HBM和NAND的平均售价分别上涨38%、96%和24%；到2028年，三者走势将明显分化，传统DRAM和NAND转为下跌，HBM则继续上涨。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;需求端也出现一些变化。过去18个月存储价格大幅上涨，正在推高手机和PC等终端产品的成本，进而抑制部分消费电子产品的内存配置增长。与此同时，报告也下调了部分AI系统的存储需求增速预期，认为供需紧张程度可能逐步缓解。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-LTA与HBM：两大因素抬高存储行业利润率底部
-&lt;p&gt;摩根大通认为，本轮周期与以往最大的不同之一，是长期供应协议（LTA）的普及。报告估算，LTA目前覆盖DRAM超过50%、NAND超过40%的位元出货量。相较于完全依赖现货市场的销售模式，长期合同有助于提高厂商收入的可见性，缓冲价格下行带来的冲击。&lt;/p&gt;
-&lt;p&gt;即使市场价格回落，客户也未必会轻易放弃合同。&lt;strong&gt;报告指出，预付款及违约成本可能高于客户转向现货市场采购所能获得的价差，因此直接取消合同的动力有限。摩根大通预计，2028年LTA NAND价格跌幅约为14%，明显小于非LTA产品约31%的跌幅。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;不过，LTA能否真正发挥稳定作用，仍有待市场检验。摩根大通认为，2027年下半年至2028年将是长期供应协议首次经受完整下行周期考验的阶段，客户履约情况及合同执行效果，可能成为影响存储厂商估值的重要因素。&lt;/p&gt;
-&lt;p&gt;HBM则是另一项关键支撑。报告预计，未来两年HBM供需仍将保持紧张，2027年和2028年平均售价分别上涨约96%和15%。由于HBM利润率显著高于传统存储产品，厂商会将更多晶圆资源分配给HBM，进而收紧传统DRAM供应。摩根大通预计，三星和SK海力士2027年HBM业务平均营业利润率将超过70%。&lt;/p&gt;
-现金流与股东回报：市场仍按周期股给存储企业定价
-&lt;p&gt;除了产品结构变化，存储厂商的现金流和股东回报能力也受到摩根大通关注。报告预计，三星、SK海力士、美光、铠侠和闪迪五家公司在2027至2028年累计自由现金流将达到约1.5万亿美元，其中约9000亿美元将通过分红和股票回购返还股东。&lt;/p&gt;
-&lt;p&gt;这意味着五大厂商未来两年的现金派发比例预计将升至约60%，高于2024至2026年的约40%。&lt;strong&gt;摩根大通据此测算，五家公司2027至2028年的累计股东总回报率（TSR）收益率将超过40%，股东回报有望成为支撑估值的重要因素。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;但市场对存储企业的定价仍然相对谨慎。报告指出，尽管未来现金流预期大幅改善，相关公司的估值仍处于较低水平，部分厂商2027年预期市盈率不足3倍。投资者对存储行业周期性的担忧，仍在压制市场对其盈利持续性的判断。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;因此，摩根大通认为，存储企业的估值逻辑可能逐步从单纯关注市盈率，转向更多考察净资产价值及长期盈利能力。分红和回购能够提供一定支撑，但真正决定估值能否重估的，仍是LTA能否在价格下行时稳定收入，以及HBM和服务器需求能否持续改善产品结构。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;存储价格见顶，并不意味着行业利润率也将同步见顶。摩根大通的核心判断是，LTA提高收入可见性、HBM改善产品组合、服务器需求抬高传统存储的需求底盘，这些变化有望减轻行业下行周期的盈利压力，使本轮存储厂商的利润率表现有别于过去几轮周期。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 消费板块将开始为期10年以上的慢牛长牛</title><link>http://www.xueqiu.com/1553799558/420799967</link><guid>f3c3e55f2e098860f377356a951089b0e7a471de4479e38ca5c754ee5d75af37</guid><pubDate>Sat, 12 Dec 2026 13:07:44 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;行中衡&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;2026年9月底，我认为新行情开始，消费板块将开始为期10年以上的慢牛长牛。&lt;/p&gt;</description></item><item><title>[今日雪球] 2026年总结及2027年展望</title><link>http://www.xueqiu.com/6022325451/420809622</link><guid>ce5bf4d200462e20a74247b985090dd3a399d684588c91f2392cda1a6e2b6a8d</guid><pubDate>Sat, 12 Dec 2026 13:07:30 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;云络打新股&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;又到年底了，提前两周说说今年总结和明年预测吧。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍</title><link>https://wallstreetcn.com/articles/3787957</link><guid>1a310328834d0b2ce58d56e8917c0f3b92bbe7a11daf3cf5b5df9b05300f7f5f</guid><pubDate>Sat, 12 Dec 2026 10:27:50 GMT</pubDate><description>&lt;p&gt;AI正在制造新的安全威胁，也为网络安全行业带来一轮投资热潮。&lt;/p&gt;
+&lt;p&gt;这是OpenAI首次涉足硬件领域。尽管公司的硬件部门运作方式近似独立公司，Jony Ive在苹果积累的设计经验及其带来的团队也提供了相当的专业背书，但外界期待值居高不下，每一次时间线的变动都将持续受到市场审视。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 消费板块将开始为期10年以上的慢牛长牛</title><link>http://www.xueqiu.com/1553799558/420799967</link><guid>f3c3e55f2e098860f377356a951089b0e7a471de4479e38ca5c754ee5d75af37</guid><pubDate>Sat, 12 Dec 2026 13:07:44 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;行中衡&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;2026年9月底，我认为新行情开始，消费板块将开始为期10年以上的慢牛长牛。&lt;/p&gt;</description></item><item><title>[今日雪球] 2026年总结及2027年展望</title><link>http://www.xueqiu.com/6022325451/420809622</link><guid>ce5bf4d200462e20a74247b985090dd3a399d684588c91f2392cda1a6e2b6a8d</guid><pubDate>Sat, 12 Dec 2026 13:07:30 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;云络打新股&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;又到年底了，提前两周说说今年总结和明年预测吧。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍</title><link>https://wallstreetcn.com/articles/3787957</link><guid>1a310328834d0b2ce58d56e8917c0f3b92bbe7a11daf3cf5b5df9b05300f7f5f</guid><pubDate>Sat, 12 Dec 2026 10:27:50 GMT</pubDate><description>&lt;p&gt;AI正在制造新的安全威胁，也为网络安全行业带来一轮投资热潮。&lt;/p&gt;
 &lt;p&gt;12月12日，据英国《金融时报》报道，AI工具的普及正在扩大钓鱼攻击规模，由AI驱动的自主攻击也愈发频繁。美国国家安全局本月还警告称，AI公司已取得突破性进展，对现有加密体系构成实质威胁。企业应对新型攻击、迁移至下一代加密标准的需求，正推动网络安全支出持续增长。&lt;/p&gt;
 &lt;p&gt;这一趋势已反映在股价表现上。&lt;strong&gt;以网络安全软件为主营业务的Palo Alto Networks、CrowdStrike和Fortinet，今年股价均已翻倍，跻身标普500指数涨幅前十。追踪该板块的纳斯达克网络安全指数年内累计上涨50%，追平2020年创下的历史最高涨幅。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;与之形成对比的是，科技股占比较高的纳斯达克综合指数较10月高点已下跌16%。据晨星数据，今年前11个月，追踪纳斯达克网络安全指数的热门ETF累计获得逾30亿美元净流入。AI投资热潮之下，资金正进一步流向抵御AI风险的企业。&lt;/p&gt;
