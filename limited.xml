@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 13 Dec 2026 10:59:18 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报</title><link>https://wallstreetcn.com/articles/3787880</link><guid>ed28df0c55a77fdbda655e475999376a40195b773ec62c1154e6e592d1a3fdca</guid><pubDate>Sun, 13 Dec 2026 02:38:11 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 13 Dec 2026 11:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报</title><link>https://wallstreetcn.com/articles/3787880</link><guid>ed28df0c55a77fdbda655e475999376a40195b773ec62c1154e6e592d1a3fdca</guid><pubDate>Sun, 13 Dec 2026 02:38:11 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;见闻财经日历提醒下周重点关注：&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;G20峰会开幕。&lt;/strong&gt;14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。&lt;/p&gt;
@@ -152,7 +152,28 @@
 &lt;strong&gt;估值逼近成长股，现在庆祝为时过早&lt;/strong&gt;
 &lt;p&gt;价值股的上涨也夹杂着结构变化。随着“价值”标签外延扩大，大型科技股如今与传统工业股并列，今年早些时候，芯片股便曾推高罗素1000价值指数。&lt;/p&gt;
 &lt;p&gt;大盘普跌下，价值股难独善其身。道琼斯市场数据显示，周四标普500指数仅29只成分股收涨、474只下跌，上涨家数创近一年新低。&lt;/p&gt;
-&lt;p&gt;更现实的约束在于估值不再便宜。LSEG Datastream数据显示，罗素1000价值指数未来12个月预期市盈率已达17.2倍，与成长指数的17.9倍极为接近。Robotti &amp;amp; Co.首席投资官Robert Robotti直言：“现在急着自我祝贺还为时过早。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司</title><link>https://wallstreetcn.com/articles/3787977</link><guid>f76c19602aa47c048431d5fe2d50950fe4776d896b9f3726a3d273fb7bff2d92</guid><pubDate>Sun, 13 Dec 2026 06:45:27 GMT</pubDate><description>&lt;p&gt;围绕人工智能监管主导权的博弈正演变为一场激烈的华盛顿游说战。前白宫人工智能与加密货币专员David Sacks日前公开指责AI巨头Anthropic正通过巨额资金进行“监管俘获”，试图利用严苛的合规门槛打压竞争对手与开源生态。&lt;/p&gt;
+&lt;p&gt;更现实的约束在于估值不再便宜。LSEG Datastream数据显示，罗素1000价值指数未来12个月预期市盈率已达17.2倍，与成长指数的17.9倍极为接近。Robotti &amp;amp; Co.首席投资官Robert Robotti直言：“现在急着自我祝贺还为时过早。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 英伟达“只租不卖”转型的启示</title><link>https://wallstreetcn.com/articles/3787988</link><guid>0f5ed8403fe65fa22058897e766027a660381318beca1a7c7c90de25c6b7e462</guid><pubDate>Sun, 13 Dec 2026 11:09:53 GMT</pubDate><description>&lt;p&gt;英伟达不再向海外区域性云服务商直接出售芯片——取而代之的，是一套由公司终身保留硬件所有权的“只租不卖”新模式。&lt;/p&gt;
+&lt;p&gt;当地时间2026年12月10日，英伟达CEO黄仁勋在提交给美国众议院情报委员会闭门听证会的书面陈述中披露了这一“端到端合规商业模式”，拟自最新一代Vera Rubin架构AI处理器起立即实施。&lt;/p&gt;
+&lt;p&gt;国盛证券分析师宋嘉吉在12月13日的最新研究中判断，此番转型通过“散单变整单”进一步强化了英伟达的产业链主导权，不仅将触发供应链利益再分配、重塑公司自身的营收节奏与利润结构，也将倒逼海外客户多元化布局，并推动国内算力国产替代提速。&lt;/p&gt;
+&lt;p&gt;市场影响正沿算力链条迅速传导。中游服务器代工厂的渠道自主权与定价空间直接受压，海外区域云厂商首当其冲；而已经切入英伟达核心体系的上游配套龙头、博通与AMD等海外替代方案，以及国内自主可控算力底座，则面临不同的份额重塑逻辑。&lt;/p&gt;
+&lt;strong&gt;四道防线锁死产权，出口合规穿透至全生命周期&lt;/strong&gt;
+&lt;p&gt;在这份提交给美国国会的书面陈述中，黄仁勋为海外区域性云服务商划定了新的交易边界：英伟达不再直接出售芯片或服务器，而是交付完整集成计算系统，并在整个使用周期内终身保留硬件所有权。&lt;/p&gt;
+&lt;p&gt;这套机制指向出口合规管理，旨在限制未经授权的芯片流转与算力接入。云服务商只能以租赁方式运营整机系统，拿不到硬件产权，受限芯片经由中间商被转售的路径由此被切断。&lt;/p&gt;
+&lt;p&gt;为防止硬件在部署后失控，英伟达叠加了物理与数字双重追踪——除了定期现场检查，客户还被强制要求部署“机队智能”（Fleet Intelligence）验证软件，持续核验GPU的身份信息与物理位置。&lt;/p&gt;
+&lt;p&gt;管控同时延伸到算力使用的最末端。云服务商必须披露终端用户身份，并在开放算力接入前确认对方已取得必要的美国出口许可；英伟达新组建的情报团队还将与美国政府共享相关追踪与合规信息，协助识别未经授权的算力接入行为。&lt;/p&gt;
+&lt;strong&gt;“散单变整单”洗牌供应链，中游让利、核心上游壁垒抬高&lt;/strong&gt;
+&lt;p&gt;从“卖芯片”切换为“租整机系统”，直接推动AI算力集群迈向标准化与规模化，供应链原有的利益格局随之打破。&lt;/p&gt;
+&lt;p&gt;中游服务器厂商的处境最为被动。由于英伟达直接交付完整集成计算系统，进一步掌握了系统设计、供应商选择与采购主导权，服务器代工与分销环节的二次转售及自主定价空间遭受挤压。渠道优势削弱后，服务器厂商的利润空间被压缩在组装代工层级，并面临库存积压压力。海外区域云厂商同样受到直接冲击。&lt;/p&gt;
+&lt;p&gt;已经进入英伟达体系的上游核心配套商则站到了红利一侧。随着英伟达在产业链中的主导权加强，上游核心配套的准入门槛与绑定壁垒持续抬高，高速光模块、高端PCB以及电源/液冷龙头将享受更确定的份额集中，外围供应商的切入机会则被显著压缩。&lt;/p&gt;
+&lt;p&gt;借助永久所有权、实地核查与“机队智能”软件追踪，英伟达对产业链的话语权已不再局限于芯片架构与CUDA软件护城河，而是向下游延伸至终端部署、客户准入与全生命周期运营管理。&lt;/p&gt;
+&lt;strong&gt;告别纯轻资产，短期增速与残值风险由英伟达自担&lt;/strong&gt;
+&lt;p&gt;一次性硬件卖断变为全生命周期租赁，意味着英伟达区域云业务正从“轻资产”芯片销售，转向“重资产长周期”的算力运营。利润表与资产负债表都将随之改写。&lt;/p&gt;
+&lt;p&gt;直接销售能够实现即时现金回笼与收入确认，但租赁模式把芯片货值拆解为分摊在多年内的订阅式现金流。一次性收入转为经常性收入后，营收确认从“前置集中释放”变为“分期平滑”，阶段性压制表观营收弹性与现金回笼速度，短期表观增速由此承压。&lt;/p&gt;
+&lt;p&gt;风险敞口也在同步转移。终身保留产权，意味着设备折旧、维护成本以及技术迭代带来的资产残值风险，均需由英伟达持续承担。过去依托Fabless轻资产模式运转的英伟达，今后要在全球范围内自持并管理已部署硬件，资本密集度随之上升，资本开支与合规成本将被大幅推高。&lt;/p&gt;
+&lt;strong&gt;“主权AI”摩擦升温，博通、AMD与国产算力迎来窗口期&lt;/strong&gt;
+&lt;p&gt;新规落地后，关键算力硬件将始终处于美国企业与政府的监督之下。海外区域云及跨国政企客户在数据安全、商业隐私、主权归属与供应链自主可控上的关切，正成为打破单一依赖的现实推力。&lt;/p&gt;
+&lt;p&gt;潜在的“主权AI”摩擦升级，将促使部分海外客户加速转向AMD、博通定制ASIC等非英伟达方案。博通依托定制ASIC与高端网络交换芯片（Tomahawk）的领先地位，直接受益于客户自研芯片的需求；AMD凭借通用GPU方案，承接英伟达的替代需求。不过，这种替代并非没有约束——其他美国芯片商同样面临潜在的出口合规压力。&lt;/p&gt;
+&lt;p&gt;海外算力管控从出口清单深化至全生命周期所有权与政府情报共享，也让国内算力自主可控的紧迫性再上台阶。国内智算中心与互联网大厂加速构建完全自主可控算力底座的战略确定性进一步强化，国产AI芯片、国产算力服务器及配套高速光通信、液冷基础设施，有望迎来更强劲的替代窗口期。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] “买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司</title><link>https://wallstreetcn.com/articles/3787977</link><guid>f76c19602aa47c048431d5fe2d50950fe4776d896b9f3726a3d273fb7bff2d92</guid><pubDate>Sun, 13 Dec 2026 06:45:27 GMT</pubDate><description>&lt;p&gt;围绕人工智能监管主导权的博弈正演变为一场激烈的华盛顿游说战。前白宫人工智能与加密货币专员David Sacks日前公开指责AI巨头Anthropic正通过巨额资金进行“监管俘获”，试图利用严苛的合规门槛打压竞争对手与开源生态。&lt;/p&gt;
 &lt;p&gt;在最新一期All-In播客中，现任总统科学技术顾问委员会联合主席的David Sacks表示，Anthropic首席执行官Dario Amodei已在华盛顿建立起前所未有的跨党派影响力网络。这一表态紧随Amodei本周的公开声明——Amodei在文中承认推动了六个州的AI立法，Sacks并指出，Amodei也在文中坦承2025至2026年间曾在幕后阻击特朗普政府所希望推行的政策主张。&lt;/p&gt;
 &lt;p&gt;这一事态发展预示着美国AI监管政策将在未来几个月迎来关键决战，并对市场产生深远影响。随着微软等科技巨头呼吁国会在2027年上半年通过全面立法，播客主持人预计相关法案可能在夏季前提交至总统办公桌。最终的监管框架将直接决定AI初创公司、开源开发者及企业级用户的合规成本，进而重塑整个科技行业的竞争格局与投资逻辑。&lt;/p&gt;
 &lt;p&gt;目前，Anthropic的激进策略已引发AI安全领域的内部分裂。此前在11月，包括未来生命研究所的Max Tegmark、机器智能研究所（MIRI）总裁Nate Soares在内的多位核心人物联署发布声明，直言Anthropic“并非一家安全的AI公司”。Sacks在节目中援引这份声明称，AI安全领域的关键人物正公开与该公司决裂，并意识到Anthropic正在追求监管俘获。&lt;/p&gt;
