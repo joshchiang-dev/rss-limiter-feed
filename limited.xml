@@ -1,90 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 13 Dec 2026 23:59:11 GMT</lastBuildDate><item><title>[华尔街见闻] 下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报</title><link>https://wallstreetcn.com/articles/3787880</link><guid>ed28df0c55a77fdbda655e475999376a40195b773ec62c1154e6e592d1a3fdca</guid><pubDate>Sun, 13 Dec 2026 12:09:34 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt; 12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 14 Dec 2026 00:29:12 GMT</lastBuildDate><item><title>[华尔街见闻] 币圈折戟，特朗普家族企业转向“核聚变”</title><link>https://wallstreetcn.com/articles/3787993</link><guid>81d0a84766dd72d95289d2d98febe60828baa7173df31e53afbf4146608f4b98</guid><pubDate>Mon, 14 Dec 2026 00:15:43 GMT</pubDate><description>&lt;p&gt;特朗普媒体公司正面临加密货币暴跌与政治审查加剧的双重挤压，这家深陷财务与监管泥潭的企业正试图通过并购一家&lt;strong&gt;核聚变初创公司&lt;/strong&gt;，在充满投机性的新能源市场寻找出路。&lt;/p&gt;
+&lt;p&gt;据华尔街日报12月13日报道，本周一（12月14日），特朗普媒体公司（Trump Media）的股东将投票决定是否批准与核聚变企业TAE Technologies的合并交易。&lt;strong&gt;这笔交易最初估值达60亿美元，若获批通过，特朗普将通过其信托基金获得这家核能公司22%的股权。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，受核心业务受挫影响，&lt;strong&gt;特朗普媒体公司的股价今年已暴跌76%，目前徘徊在3美元附近，创下历史新低。&lt;/strong&gt;这一抛售不仅重创了散户投资者，据 FactSet 数据显示，&lt;strong&gt;特朗普持有的该公司股份价值已从2024年逾60亿美元的峰值缩水至不足4亿美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在估值崩塌的背后，是该公司资产负债表因重仓比特币而面临的严峻流动性危机。随着比特币价格腰斩至4.1万美元附近，&lt;strong&gt;特朗普媒体公司被迫向加密货币机构借入4.5亿美元新债以偿还早期投资者，并已触发追加保证金要求，其抵押资产正面临清算风险。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;此外，随着民主党在中期选举后即将控制国会，&lt;strong&gt;特朗普媒体公司已被明确列为明年的重点审查目标。&lt;/strong&gt;立法者正准备对该公司的商业交易、数据产品以及拟议中的核聚变并购案发起广泛的调查与传唤，这使得该公司的转型之路面临巨大的监管阻力。&lt;/p&gt;
+押注比特币遭反噬，面临追加保证金压力
+&lt;p&gt;特朗普媒体公司目前的财务困境，直接源于其对比特币的高位押注。去年，&lt;strong&gt;该公司通过发行股票和可转换债券筹集了约25亿美元，并在比特币价格突破10万美元时大举买入。&lt;/strong&gt;然而，由于市场担忧人工智能的快速突破可能破解加密货币的核心安全技术，比特币遭遇猛烈抛售，价格最低跌至4.1万美元。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;见闻财经日历提醒下周重点关注：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;G20峰会开幕。&lt;/strong&gt;14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;日本央行预计加息。&lt;/strong&gt;市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;国内数据落地。&lt;/strong&gt;11月工业增加值、社零与固定资产投资等经济数据出炉，10月三项为4.8%、0.4%、-21.6%，中金与华创预计工业回升至4.9%；国新办随后举行发布会。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;海光国产高端GPU有望亮相。&lt;/strong&gt;光合组织2026人工智能创新大会设置“&lt;strong&gt;海光DCU-4G软硬件协同技术分论坛”，该分论坛由海光信息总经理潘于致辞并介绍海光新一代国产高端GPU深算四号DCU-4G技术特性及产品化发展情况。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;芯片法案与其他。&lt;/strong&gt;12月18日美国参议院休会、MATCH法案表决窗口关闭。火山引擎大会或发布豆包新能力。财报侧，&lt;strong&gt;甲骨文、美光&lt;/strong&gt;分别于15日、18日披露，耐克同日公布大中华区数据。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000400"&gt;2027见闻历，把全年重要财经日程，提前铺在你面前&lt;/a&gt;&lt;br&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000400"&gt;长按图片扫码选购&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000400"&gt;&lt;/a&gt;&lt;/p&gt;
-二十国集团领导人峰会
-&lt;p&gt;12月14日至15日，G20领导人峰会在迈阿密特朗普国家多拉尔度假村举行，美国担任2026年轮值主席国，特朗普主持，议题涵盖全球经济、贸易与安全挑战。按公开记录，这是美国第三次主办G20领导人峰会。据新华社，中方确认将赴美国出席二十国集团领导人峰会。&lt;/p&gt;
-&lt;p&gt;据新华社，12月4日报道，塔斯社援引俄总统新闻秘书佩斯科夫的话称，受普京委托，俄外长拉夫罗夫将率代表团出席；特朗普12月2日表示俄方将派代表，但普京本人是否出席仍不确定。&lt;/p&gt;
-&lt;p&gt;场边另有美墨贸易谈判，是否签署取决于最后几天。&lt;/p&gt;
-日本央行利率或创1995年以来最高，欧央行拉加德最后一舞
-&lt;p&gt;日本央行18日公布利率决议，行长植田和男14时30分召开新闻发布会。据路透12月7日援引四位知情人士，央行拟将政策利率从1.25%上调25个基点至1.5%，为1995年以来最高，也是年内第三次加息；政府不阻挠，但希望此后步伐放缓。加息本身已不构成意外，看点是记者会对2027年路径的表述。&lt;/p&gt;
-&lt;p&gt;欧英同日议息。17日20时英国央行先公布，56位经济学家中30位主张维持、26位主张加息，市场定价约八成加息；21时15分欧洲央行公布年内最后一次决议，市场预期存款便利利率由2.50%升至2.75%，&lt;strong&gt;这是拉加德任内最后一次会议，德科斯将于2027年2月接任。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;下周，俄罗斯、挪威、瑞典、印尼央行也将公布利率决议。&lt;/p&gt;
-美国参议院12月18日休会，芯片法案表决窗口关闭
-&lt;p&gt;据Jefferies 12月9日报告，美国参议院12月18日开始休会，夹带MATCH芯片条款的2027财年国防授权法案（H.R. 11244）须在此前完成两院全院表决；逾期未过，将由2027年1月3日就职的第120届国会重新提出，立法从头再来。&lt;/p&gt;
-关注海光国产高端GPU深算四号是否亮相
-&lt;p&gt;据21财经，光合组织官网显示，光合组织2026人工智能创新大会将于12月15日在北京国家会议中心举办。&lt;strong&gt;大会专门设置了“‘芯’火燎原·硬核致远——海光DCU-4G软硬件协同技术分论坛”，该分论坛由海光信息总经理潘于致辞并介绍海光DCU-4G技术特性及产品化发展情况。&lt;/strong&gt;同期举行整机生态发布仪式，浪潮、联想、新华三、中兴、超云、长城、安擎、磐数参与。&lt;/p&gt;
-&lt;p&gt;此前，有市场消息称，海光信息将于本月发布新一代国产高端GPU深算四号（DCU-4G），基于该款GPU打造的新一代超节点，综合性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。对此，21财经记者以投资者身份致电海光信息，公司接线工作人员表示，&lt;strong&gt;对于产品性能等相关信息，建议投资者关注12月15日的光合组织2026人工智能创新大会动态，会前相关内容不便回应。&lt;/strong&gt;&lt;/p&gt;
-中国：11月经济数据密集发布
-&lt;p&gt;据国家统计局日程，12月15日10时公布&lt;strong&gt;1至11月全国房地产开发投资&lt;/strong&gt;。1至10月累计同比下降21.6%。&lt;/p&gt;
-&lt;p&gt;公布&lt;strong&gt;11月规模以上工业增加值&lt;/strong&gt;。10月同比增4.8%；中金预计回升至4.9%，华创预计4.9%。&lt;/p&gt;
-&lt;p&gt;公布&lt;strong&gt;11月社会消费品零售总额&lt;/strong&gt;。10月同比增0.4%；中金预计回升至0.8%，华创预计1.0%，华创张瑜预计0.5%左右。拉动主要来自部分地区新增秋假与双十一促销，汽车仍是拖累，乘联会数据显示11月乘用车零售同比下降约27%。&lt;/p&gt;
-&lt;p&gt;12月15日9时30分公布&lt;strong&gt;11月70个大中城市商品住宅销售价格&lt;/strong&gt;。10月一线新房环比由涨0.1%转为持平、二手房环比涨0.2%。中金认为需求端自然见底、供给端出清，预计中期30至40城陆续止跌回稳。&lt;/p&gt;
-美光、甲骨文财报
-&lt;p&gt;据美光投资者关系网站11月19日新闻稿，公司12月17日美股盘后（美东16时，北京18日5时）发布2027财年第一财季业绩，电话会山地时间14时30分（北京18日5时30分）。指引收入615亿美元、非GAAP每股收益38.15美元，市场预期约618亿美元、38.3美元。关键在下一季指引与高带宽内存出货：存储价格已连续多季上涨，继续上调指引意味着AI服务器对DRAM的挤压仍在，反之则说明涨价周期接近尾声。&lt;/p&gt;
-&lt;p&gt;据甲骨文投资者关系网站12月7日公告，公司12月14日美股盘后（美东16时，北京15日5时）发布2027财年第二财季业绩，电话会中部时间16时（北京15日6时）。指引为总收入增30%至34%、云收入增65%至71%，市场共识约213亿美元收入、每股收益1.89美元。真正的看点是剩余履约义务：8月底为6640亿美元，只有继续增加才说明大额AI云合同仍在落地；若出现环比下降，市场对AI资本开支可持续性的定价会重新调整。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-财经事件
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;卢特尼克12月17日或赴参议院银行委员会就英伟达芯片出口作证&lt;/strong&gt; &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据CNBC 12月2日报道，美国商务部长卢特尼克将于12月17日赴参议院银行委员会，就英伟达芯片出口与是否转运中国接受问询。委员会最初安排闭门宣誓问询，卢特尼克当日表示愿公开作证，最终形式仍在协调，问询笔录将对外公开。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; &lt;strong&gt;白宫就罢免美联储理事库克举行听证会&lt;/strong&gt; &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据白宫调查委员会信函与央视新闻12月9日报道，12月14日8时（北京时间21时）在白宫西翼罗斯福厅就罢免美联储理事库克的抵押贷款指控举行证据听证。库克一方表示除非程序调整否则不出席，白宫国家经济委员会主任哈塞特12月10日称听证将如期举行、程序公正，已要求司法部提交全部材料。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;欧盟峰会正式任命德科斯为欧央行行长&lt;/strong&gt; &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据Politico 12月7日报道，欧盟领导人将在12月17日峰会上正式任命德科斯为欧洲央行行长，&lt;strong&gt;接替将于2027年2月7日卸任的拉加德&lt;/strong&gt;。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;2026火山引擎FORCE原动力大会&lt;/strong&gt; &lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据火山引擎官网，2026 FORCE原动力大会于12月16日至18日在上海世博中心举行，首次升级为三天。&lt;strong&gt;12月16日10时主论坛发布豆包大模型的「全新能力、重磅模型与产品矩阵」&lt;/strong&gt;，另设AI+芯片半导体、AI+汽车、AI+金融等14场分论坛。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt; &lt;strong&gt;2026兆易创新GD32 MCU生态开发者大会&lt;/strong&gt; &lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据兆易创新官网，大会于12月17日在深圳举行，主题为「让创芯相逢」。上午主论坛由高级副总裁、MCU事业部总经理李宝魁致辞，下午设触控、无线、信息安全三大技术分论坛，议程覆盖GD32 Touch MCU、GD32VW无线平台与MCU信息安全体系。这是观察国产MCU在端侧AI与工业控制领域渗透情况的窗口。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; &lt;strong&gt;日本银行公布12月企业短期经济观测调查&lt;/strong&gt; &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据日本银行日程，12月14日8时50分（北京7时50分）公布12月企业短期经济观测调查。9月调查中大型制造业景气判断为24，企业当时预计12月降至21，全行业设备投资计划同比增11.3%。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt; &lt;strong&gt;纽约联储主席威廉姆斯发表主旨演讲&lt;/strong&gt; &lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;据纽约联储官网日程，主席威廉姆斯12月15日13时15分（北京时间12月16日2时15分）在GIC央行家研讨会发表讲话。美联储上周完成年内最后一次议息，威廉姆斯11月以来多次表示通胀仍偏高、需要进一步收紧，这是他会后首次公开表态。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;openGauss开源数据库峰会、2026数据中心算电协同大会&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;openGauss开源数据库峰会于12月16日举行，主题为「汇聚产业创新力量，共筑AI时代数据库新范式」。&lt;/p&gt;
-&lt;p&gt;2026数据中心算电协同大会暨第三届中国电力行业数据中心高峰论坛于12月16日至17日在广州举行。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; &lt;strong&gt;第十届中国汽车产业数智峰会在北京举行&lt;/strong&gt; &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;第十届中国汽车产业数智峰会于12月19日在北京举行，议题集中在智能驾驶、智能座舱与整车电子电气架构。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; &lt;strong&gt;第九届全球人工智能与机器人大会、全球人工智能开发与应用大会&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;第九届全球人工智能与机器人大会（GAIR）将于12月18日至19日在深圳举行。&lt;/p&gt;
-&lt;p&gt;全球人工智能开发与应用大会（AICon）北京站将于12月18日至19日在北京新云南皇冠假日酒店举行。InfoQ主办，阿里、腾讯、蚂蚁、快手、微软、华为等一线团队分享，聚焦Agent进入生产后的验收与治理。&lt;/p&gt;
-下下周提前预警
-
-&lt;p&gt;12月21日　Anthropic纳入纳斯达克100指数，开盘前生效。&lt;/p&gt;
-&lt;p&gt;12月22日　MATCH芯片法案送交总统的实操期限，逾期将因国会休会而自动失效。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 不想持有十年，就不要持有十分钟：时间是价值投资的隐藏变量</title><link>http://www.xueqiu.com/2386334596/420838587</link><guid>c022d6d9084460817772af147771c49f9f72fa0ad087f2e11e79898f3ceadc8a</guid><pubDate>Sun, 13 Dec 2026 14:13:03 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;大地任我行&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;巴菲特的投资格言，“你不想持有十年，就不要持有十分钟”，常被简化为“拿得住”的口号，但它真正的内核，不是教人死拿不动，而是把选股的起点，拉到长期的视角。从这一刻起，我们筛选的就是另一类企业：生意模式看得懂、盈利有稳定性、有可持续的竞争优势、生命周期足够长、能够持续创造现金流。它天然剔除了大量强周期、依赖风口、透支故事、商业模式脆弱的公司——这些企业的未来太过模糊，根本经不起多年时间的丈量。&lt;/p&gt;</description></item><item><title>[今日雪球] 寻找红利价值类指数投资的确定性</title><link>http://www.xueqiu.com/7828222960/420849651</link><guid>1c12d07537bc8e01eb48b0d717677b70fb7f2c5d9606d1498b68178264e264a2</guid><pubDate>Sun, 13 Dec 2026 14:12:34 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;蓝星躺平客&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;这个周末关于国证价值100的讨论让我很有感触。起因是价值ETF易方达12月这次调仓表现不佳，叠加国证价值100今年下半年的走弱，引发了市场对其编制规则是否合理的讨论，也有观点认为是易方达的管理问题。&lt;/p&gt;</description></item><item><title>[今日雪球] 宁王崩溃：200元的宁德时代，到底有没有投资价值？</title><link>http://www.xueqiu.com/9363345092/420860417</link><guid>03c1429beef0163d39f74ed13ef085388bfdfbaebeed9bb555efe2b6c8c86477</guid><pubDate>Sun, 13 Dec 2026 14:11:17 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;ericwarn丁宁&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;曾经被称为“宁王”的宁德时代，如今股价高点腰斩有余，甚至连200元整数关口都屡次破守。对于投资者来说，200元的宁德时代有没有投资价值？这是个问题。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街见闻早餐FM-Radio | 2026年12月14日</title><link>https://wallstreetcn.com/articles/3787950</link><guid>f752582623a4cabf41c68791d6c2364d257291f25021b603c0ba91f71fd57845</guid><pubDate>Sun, 13 Dec 2026 23:07:30 GMT</pubDate><description>华见早安之声
+&lt;p&gt;随着部分可转换债券在近几周到期，&lt;strong&gt;特朗普媒体公司以比特币为抵押，向加密货币公司Coinbase Global 和Blockchain.com借入了总计4.5亿美元的新债务。&lt;/strong&gt;监管文件显示，Blockchain.com 提供的2亿美元贷款初始贷款价值比（LTV）为74%，这意味着特朗普媒体公司质押了价值约2.7亿美元的比特币&lt;strong&gt;如果质押的比特币价值下跌约15%至2.3亿美元以下（即LTV达到87%的清算线），贷款方将有权出售抵押品。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;据路透社和区块链数据显示，&lt;strong&gt;特朗普媒体公司已经收到了来自Blockchain.com的追加保证金通知，并已转移2500万美元用于补足缺口。&lt;/strong&gt;相比之下，Coinbase 提供的2.5亿美元贷款包含衍生品结构，对冲了比特币价格的大幅波动，从而在市场下行时保护借款人免受强制清算。针对债务压力，特朗普媒体公司发言人回应称，尽管比特币存在波动，但公司的资产负债表依然稳健，足以支持未来的运营及并购交易。&lt;/p&gt;
+转向核聚变市场，商业前景面临考验
+&lt;p&gt;在加密资产大幅缩水之际，特朗普媒体公司将目光投向了尚未实现商业化的核聚变领域。然而，&lt;strong&gt;TAE Technologies在此前的证券文件中曾被描述为“对其继续作为持续经营企业的能力存在重大疑虑”。&lt;/strong&gt;尽管如此，作为交易的一部分，Truth Social的母公司已经向该核聚变项目注入了3亿美元的资金支持。&lt;/p&gt;
+&lt;p&gt;TAE 在一份声明中表示，此次合并将为公司提供进入公开资本市场的有利途径，有助于加速其技术的商业化进程。&lt;/p&gt;
+&lt;p&gt;然而，市场对这一跨界并购的合理性存在广泛质疑。Cumberland Advisors 联合创始人 David Kotok 指出，核能行业的各个参与者目前都面临着行业逆风。他表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“&lt;strong&gt;考虑到这家公司管理层此前的表现，没有任何理由让人相信特朗普媒体公司在涉足核能后不会遭遇更糟糕的困境。&lt;/strong&gt;”&lt;/p&gt;
+&lt;/blockquote&gt;
+政治与监管阻力加剧，核心业务承压
+&lt;p&gt;据报道，除了财务与业务转型的挑战，华盛顿政治格局的变动正在对特朗普媒体公司形成直接的合规压力。即将上任的众议院司法委员会主席、马里兰州民主党众议员 Jamie Raskin 已于12月8日致信特朗普媒体公司和 TAE Technologies，&lt;strong&gt;要求提供与拟议合并相关的通信记录，以及该合并是否旨在帮助企业获取联邦合同的相关文件。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;参议院司法委员会成员、康涅狄格州民主党参议员Richard Blumenthal进一步警告称，&lt;strong&gt;任何结合两大经济实力的并购案，不仅需要接受市场份额和垄断地位的审查，还可能涉及其他存在法律问题的领域。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，特朗普媒体公司的数据产品Truth API也卷入了诉讼风波。该产品主要为华尔街机构等客户提供访问Truth Social的快速通道。特朗普媒体公司发言人指责民主党的审查是出于政治动机，并透露&lt;strong&gt;部分参议院民主党办公室联系了其现有和潜在客户，试图阻止他们订阅 Truth API。&lt;/strong&gt;该发言人表示，这种干预直接导致公司被迫修改了客户合同，并称政府官员试图恐吓上市公司及其客户的合法商业决策是“令人警醒的”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[今日雪球] 不想持有十年，就不要持有十分钟：时间是价值投资的隐藏变量</title><link>http://www.xueqiu.com/2386334596/420838587</link><guid>c022d6d9084460817772af147771c49f9f72fa0ad087f2e11e79898f3ceadc8a</guid><pubDate>Sun, 13 Dec 2026 14:13:03 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;大地任我行&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;巴菲特的投资格言，“你不想持有十年，就不要持有十分钟”，常被简化为“拿得住”的口号，但它真正的内核，不是教人死拿不动，而是把选股的起点，拉到长期的视角。从这一刻起，我们筛选的就是另一类企业：生意模式看得懂、盈利有稳定性、有可持续的竞争优势、生命周期足够长、能够持续创造现金流。它天然剔除了大量强周期、依赖风口、透支故事、商业模式脆弱的公司——这些企业的未来太过模糊，根本经不起多年时间的丈量。&lt;/p&gt;</description></item><item><title>[今日雪球] 寻找红利价值类指数投资的确定性</title><link>http://www.xueqiu.com/7828222960/420849651</link><guid>1c12d07537bc8e01eb48b0d717677b70fb7f2c5d9606d1498b68178264e264a2</guid><pubDate>Sun, 13 Dec 2026 14:12:34 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;蓝星躺平客&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;这个周末关于国证价值100的讨论让我很有感触。起因是价值ETF易方达12月这次调仓表现不佳，叠加国证价值100今年下半年的走弱，引发了市场对其编制规则是否合理的讨论，也有观点认为是易方达的管理问题。&lt;/p&gt;</description></item><item><title>[今日雪球] 宁王崩溃：200元的宁德时代，到底有没有投资价值？</title><link>http://www.xueqiu.com/9363345092/420860417</link><guid>03c1429beef0163d39f74ed13ef085388bfdfbaebeed9bb555efe2b6c8c86477</guid><pubDate>Sun, 13 Dec 2026 14:11:17 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;ericwarn丁宁&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;曾经被称为“宁王”的宁德时代，如今股价高点腰斩有余，甚至连200元整数关口都屡次破守。对于投资者来说，200元的宁德时代有没有投资价值？这是个问题。&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街见闻早餐FM-Radio | 2026年12月14日</title><link>https://wallstreetcn.com/articles/3787950</link><guid>f752582623a4cabf41c68791d6c2364d257291f25021b603c0ba91f71fd57845</guid><pubDate>Sun, 13 Dec 2026 23:07:30 GMT</pubDate><description>华见早安之声
 
 &lt;p&gt;&lt;/p&gt;
 要闻精选
