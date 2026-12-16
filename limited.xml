@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 05:29:23 GMT</lastBuildDate><item><title>[华尔街见闻] OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片</title><link>https://wallstreetcn.com/articles/3788219</link><guid>d6b7789104ba40e67523ad36976e7b042cbcc351179bde6b0666df22bd0eafa7</guid><pubDate>Wed, 16 Dec 2026 03:50:13 GMT</pubDate><description>&lt;p&gt;OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。&lt;strong&gt;在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。&lt;/strong&gt;在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 05:59:23 GMT</lastBuildDate><item><title>[华尔街见闻] OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片</title><link>https://wallstreetcn.com/articles/3788219</link><guid>d6b7789104ba40e67523ad36976e7b042cbcc351179bde6b0666df22bd0eafa7</guid><pubDate>Wed, 16 Dec 2026 03:50:13 GMT</pubDate><description>&lt;p&gt;OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。&lt;strong&gt;在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。&lt;/strong&gt;在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。&lt;/p&gt;
 &lt;p&gt;北京时间12月16日凌晨，半导体分析机构SemiAnalysis在旗下开源测试平台InferenceX披露了这一结果，测试曲线更新于12月14日。这组数据来自OpenAI提交的官方预览测试，也是Jalapeño首次参加专门模拟AI智能体（Agent）工作流的AgentX基准测试。由于开源“考场”需要所有芯片跑同一套公开权重以便同台对比，Jalapeño此次运行的是Meta开源的8160亿参数模型Muse Spark 1.3（Open 816B）。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;三个多月前，&lt;strong&gt;英伟达刚在同一个AgentX测试里预览过Vera Rubin NVL72，跑出比上一代GB300最高高出30倍的每瓦吞吐量。如今，作为英伟达的重要客户，OpenAI带着自己造的芯片走进同一个“考场”&lt;/strong&gt;，把AI竞争从模型参数一路拉进了机房电表账本里。&lt;/p&gt;
@@ -294,7 +294,48 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;苹果先进制造中心于今年8月在休斯敦同一基地开放，主要面向中小企业和全国各地的创新人才，分享苹果产品制造过程中使用的先进技术和工艺。&lt;/p&gt;
 &lt;p&gt;培训由苹果工程师负责，免费向参与者开放，结合课堂教学和实际操作，内容涵盖先进自动化技术，以及利用机器学习进行质量控制等领域。参与者可以使用中心实验室的先进设备，了解智能制造技术如何应用于实际生产。&lt;/p&gt;
 &lt;p&gt;当地高校也已参与其中。Rice University和University of Houston的学生已经与苹果工程师合作，解决真实的制造问题。该中心同时延续了苹果在底特律设立制造学院的经验。苹果称，底特律制造学院已帮助近1000名工人、学生和创业者学习智能制造技术，并了解AI如何融入日常运营。&lt;/p&gt;
-&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
+&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 该抄底美股吗？华尔街两大顶尖分析师分歧巨大，大摩Wilson：买，美银Hartnett：等</title><link>https://wallstreetcn.com/articles/3788227</link><guid>5ffdf56d71af65608a7ab12570d88eeacc2f9408797c7ad2b99b5e7a5484e0dc</guid><pubDate>Wed, 16 Dec 2026 05:56:15 GMT</pubDate><description>&lt;p&gt;面对同一轮美股下跌、同一个美联储，华尔街两位最受关注的股票策略师得出了截然相反的结论。&lt;/p&gt;
+&lt;p&gt;摩根士丹利首席股票策略师Mike Wilson在周一发布的最新周报中再度喊买，将当前市场定性为“&lt;strong&gt;第二个绝佳买入机会&lt;/strong&gt;”，核心逻辑是：&lt;strong&gt;12月FOMC会议标志着美联储鹰派立场见顶，债券市场已率先定价这一转变，股市将随后跟进&lt;/strong&gt;。然而，就在他的报告发出后，标普500指数当天收跌1.2%，报6985点，重新陷入技术性调整区间，创11月20日以来新低。美银美林策略师Michael Hartnett则持截然不同的立场——他&lt;strong&gt;已连续九周维持风险规避建议&lt;/strong&gt;，并警告称，&lt;strong&gt;当前投资者扎堆抱团的股票，可能是市场上最好的做空标的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;两人的分歧，折射出当前市场最核心的争议：&lt;strong&gt;美联储是否真的已经转向？投资者的恐慌情绪是否已经足够充分？&lt;/strong&gt;这些问题的答案，将直接决定这轮反弹能否成立。&lt;/p&gt;
+Wilson：鹰派顶点已过，现在是买入时机
+&lt;p&gt;Wilson在题为《鹰派顶点确认；买入回测》的周报中，将本次买入机会定性为&lt;strong&gt;三周内第二个“fat pitch”（绝佳击球机会）&lt;/strong&gt;，第一个出现在11月23日。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;他的核心论据从&lt;strong&gt;美联储出发。&lt;/strong&gt;Wilson认为，市场已经完成了紧缩工作，而衡量金融条件的指标已开始回升。&lt;strong&gt;关键证据是2年期美债收益率&lt;/strong&gt;——在美联储加息25个基点、且点阵图显示八位官员预计还将再加息三次之后，2年期收益率反而下行。他将此解读为债券市场正在“看穿”点阵图，认为通胀压力正在消退。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Wilson还援引了一系列数据支撑这一判断：盈亏平衡通胀率接近2%，布伦特原油从10月的近118美元跌至约85美元，汽油价格自9月底以来累计下跌逾20%，关税冲击也在消退。他还提出，&lt;strong&gt;AI资本开支增速放缓本身就具有通缩效应&lt;/strong&gt;，这是一个被市场忽视的因素。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;在估值层面，Wilson的论据最为直接。他指出，经过上周的下跌，&lt;strong&gt;市场当前的定价隐含了2027年每股盈利收缩7%的预期，而摩根士丹利自身的预测是增长14%，市场自下而上的一致预期则为增长17%&lt;/strong&gt;。这意味着两者之间存在21个百分点的差距。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;标普500当前对应远期市盈率为16.7倍，而该行模型给出的合理估值区间为19.4至20.2倍。纳斯达克100的估值倍数已回落至2016年和2018年的底部水平。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;在技术面上，Wilson认为过去两到三周的价格走势构成&lt;strong&gt;经典的“资本投降”后的回测形态&lt;/strong&gt;：下跌动能减弱，200日均线上方的个股数量增加，等权重标普500跑赢市值加权指数。对冲基金净杠杆率降至40%，处于2010年以来的第3百分位，仓位极轻。&lt;/p&gt;
+Hartnett：恐慌远未到位，抱团股是最佳做空标的
+&lt;p&gt;Hartnett的逻辑与Wilson形成鲜明对比。他已&lt;strong&gt;连续九周维持风险规避立场&lt;/strong&gt;，并在最新报告中直接点名，当前投资者集中持有的股票，可能是市场上最好的做空机会。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;他的判断依据来自美银美林12月基金经理调查：&lt;strong&gt;现金占比仅3.5%，仅4%的受访者预期经济硬着陆，全球股票超配比例从41%跳升至51%&lt;/strong&gt;。Hartnett此前明确设定了他认为足以触发买入信号的三个条件：现金占比超过4%、股票超配比例低于25%、硬着陆预期达到20%。目前三项全部未达标，其中两项甚至朝反方向移动。&lt;/p&gt;
+&lt;p&gt;在Hartnett看来，&lt;strong&gt;只有当某些东西真正“出问题”之后，美联储才会转向&lt;/strong&gt;，届时才是真正的买入时机。他的框架与Wilson的“鹰派顶点”叙事存在根本分歧——前者需要看到真实的恐慌，后者认为恐慌已经足够。&lt;/p&gt;
+关键节点：本周将是重要检验
+&lt;p&gt;未来几天将提供重要参照。&lt;strong&gt;欧洲央行、英国央行和日本央行预计将在周四和周五相继加息&lt;/strong&gt;，这将是有史以来四大央行首次在同一个月内同步加息。美光科技将于周四公布财报，周五还将迎来潜在创纪录规模的期权到期日，届时标普500距6910点仅一步之遥。&lt;/p&gt;
+&lt;p&gt;Wilson在报告中也为自己留了退路：&lt;strong&gt;如果指数跌破11月20日低点，他认为这只是回测过程的一部分，不会改变他3至6个月的看涨判断&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;BTIG策略师Jonathan Krinsky则持更为明确的看空立场，他追踪的“VIX圣诞幽灵”形态已于上周五触发——自1990年以来，纳斯达克出现类似反弹形态共11次，此后十天内全部走低，他的目标位是6600点。&lt;/p&gt;
+&lt;p&gt;分析人士指出，&lt;strong&gt;如果6910点这一关键支撑本周守住，Wilson的底部判断将得到验证；如果失守，下周一的周报大概率又将是一份新的买入建议。&lt;/strong&gt;&lt;/p&gt;
+内部分歧：摩根士丹利经济学家与Wilson唱反调
+&lt;p&gt;&lt;strong&gt;Wilson面临的挑战不仅来自外部。&lt;/strong&gt;摩根士丹利首席美国经济学家Michael Gapen预计美联储将在1月、3月和4月再加息三次，共计75个基点，终端利率达到4.75%至5.00%，&lt;strong&gt;高于美联储自身点阵图的中位数预测&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;Wilson对此的回应是：他所说的“顶点”是指加息速率的变化，而非加息本身的终止。从技术层面看，两人的判断并不矛盾，但对于需要经历三次加息的投资者而言，这一区分的实际意义相当有限。&lt;/p&gt;
+&lt;p&gt;此外，摩根士丹利内部行业分析师的调研结果，与Wilson关于通胀消退、盈利韧性的整体叙事存在明显落差：硬线零售和食品零售商表示2027年初仍需进一步提价；软线零售商称假日季开局疲软，运费、原材料和关税构成逆风；运输行业预计货运成本将在2027年二季度成为更大的成本压力。&lt;/p&gt;
+&lt;p&gt;在具体配置上，&lt;strong&gt;Wilson最青睐半导体板块&lt;/strong&gt;。他指出，该板块的盈利修正广度已回升至约40%，Token价格也在经历夏秋两季的同步下跌后出现反弹。他认为，AI基础设施相关股票和半导体股在美联储鹰派顶点确认、资本成本下降的背景下，具备明显的上行空间。他测算，在低点时，半导体板块的定价隐含了近乎零增长的远期每股盈利预期，而&lt;strong&gt;价格隐含增速与自下而上预测之间的差距约为63个百分点。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;值得注意的是，摩根士丹利超配的金融板块表现不佳——标普银行指数上周五进入熊市区间，周一再跌2.3%。而Wilson在10月曾明确表示，金融板块的企稳是他发出全面看多信号的前提条件之一，但本周的报告对此只字未提。&lt;/p&gt;
+&lt;p&gt;值得注意的是，&lt;strong&gt;Wilson此次并非第一次在近期喊买。&lt;/strong&gt;梳理其过去几周的操作建议：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;11月9日&lt;/strong&gt;，他预期指数在7100至7300点完成最后一跌后将迎来年末反弹，但指数随后跌破整个区间；&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;11月23日&lt;/strong&gt;，发出第一个&amp;quot;fat pitch&amp;quot;买入信号；&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;11月30日&lt;/strong&gt;，发布《不要犹豫，现在就是时机》，宣称回测已完成，新一轮牛市启动；&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;12月7日&lt;/strong&gt;，将FOMC会议定性为年内最后一个&amp;quot;清场事件&amp;quot;；&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;本周&lt;/strong&gt;，再度发出买入信号。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;从每份报告发出当日收盘价计算，&lt;strong&gt;此前三次买入建议目前均处于3%至5%的亏损区间&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
 &lt;p&gt;12月15日周一，美股三大指数全线收跌，道琼斯工业平均指数下跌494点，纳斯达克综合指数跌1.18%，标普500指数跌1.15%。更值得关注的是，道指与纳指年内涨幅双双转负，纳指同时触发“死亡交叉”技术信号。此次下跌由金融股与科技股共同拖累，延续了上周的跌势——道指上周已累跌3.5%，标普500跌3.2%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;银行股的跌势尤为突出。KBW银行指数较高点已累跌约25%，区域银行股更创下连续12个交易日下跌的纪录。&lt;/strong&gt;压力来源涵盖网络安全事件频发、信用市场利差扩大、收益率曲线趋平及AI投资放缓带来的费用收入下滑。&lt;/p&gt;
@@ -1234,29 +1275,4 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;Todd，我们都很幸运，能够从事自己现在的工作。&lt;/p&gt;
 &lt;p&gt;你在一些最有意思的地方，都取得了非常出色的成绩。非常感谢你今天抽出时间接受采访。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息</title><link>https://wallstreetcn.com/articles/3788185</link><guid>3e153c0435c1ca184be3e89c9aa68d032108da126c3374457f49eacd1bef66d3</guid><pubDate>Wed, 16 Dec 2026 02:38:50 GMT</pubDate><description>&lt;p&gt;美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强，明年进一步适度收紧货币政策&amp;quot;可能是合适的&amp;quot;。&lt;/p&gt;
-&lt;p&gt;周二，Williams在Global Interdependence Center央行行长学院研讨会上发表讲话，直言&amp;quot;通胀远高于目标水平&amp;quot;，并将人工智能热潮列为当前推动通胀的持续性新变量。他预计，&lt;strong&gt;通胀将在2027年底降至2.5%左右，2029年才能回归美联储2%的目标——相较此前预测的2028年达标，时间线明显后移。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;作为美联储联邦公开市场委员会（FOMC）副主席及常任票委，&lt;strong&gt;Williams此次表态标志着这位长期偏鸽派官员完成了一次显著的政策立场转向。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这一表态令市场对近期加息路径的预期进一步强化。据CME FedWatch数据，投资者目前认为美联储1月下旬会议上加息25个基点的概率超过80%，3月再次加息的可能性也已超过50%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-
-AI成为通胀持续性新驱动力
-
-&lt;p&gt;周二早些时候公布的一项衡量潜在生产者价格的指标显示，与人工智能相关品类的通胀正在加剧，能源冲击的余波亦尚未完全消退。这一数据为Williams当日讲话提供了直接背景。&lt;/p&gt;
-&lt;p&gt;Williams表示：&amp;quot;我预计关税和能源价格对通胀的影响最终会消退。&lt;strong&gt;然而，人工智能热潮带来的价格压力现已明显成为推动通胀的持续性因素。&amp;quot;他补充称，AI供应链的供需恢复平衡&amp;quot;可能需要相当长的时间&amp;quot;。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Williams还指出，当前美国正呈现&amp;quot;双轨经济&amp;quot;格局——AI驱动一侧的支出强劲，而住宅投资及非AI相关结构性投资则相对疲弱。他认为，AI对通胀的影响已不再是此前判断的&amp;quot;双向且大致平衡&amp;quot;，而是已明确转为单向的持续上行压力。&lt;/p&gt;
-
-上修通胀预期、失业率或进一步下降
-
-&lt;p&gt;此次讲话中，Williams几乎对所有关键经济预判进行了重新校准。&lt;/p&gt;
-&lt;p&gt;在通胀路径上，他预计2027年底通胀约在2.5%，2028年底降至2.25%，&lt;strong&gt;2029年最终实现2%目标。&lt;/strong&gt;这一预测较其10月及11月的表态明显偏悲观——彼时他认为2028年即可完成目标，2027年底通胀仅&amp;quot;略高于2%&amp;quot;。&lt;/p&gt;
-&lt;p&gt;与此同时，Williams对关税压力的判断也有所修正。他此前认为关税的涨价效应已基本传导完毕，而此次则明确表示关税可能在明年继续推动商品价格上涨。&lt;/p&gt;
-&lt;p&gt;在就业方面，Williams的判断则转向更为乐观。&lt;strong&gt;他预计当前4%的失业率将在未来两年内进一步下探至3.75%，&lt;/strong&gt;并对记者表示，当前劳动力市场并不过热，&amp;quot;失业率还可以再小幅下降，而不会从劳动力市场一侧产生通胀压力&amp;quot;。&lt;/p&gt;
-&lt;p&gt;在经济增长方面，Williams预计2026年全年GDP增速在2.75%至3%之间，2027年放缓至约2.5%，整体仍保持强劲。&lt;/p&gt;
-
-鸽派代表转向，政策收紧阻力降低
-
-&lt;p&gt;Williams此次立场转变的意义，不仅在于内容本身，更在于其在FOMC中的特殊地位。作为FOMC副主席及常任票委，他的政策倾向历来与美联储主席高度同调，其表态的权重天然高于多数地区联储行长。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;值得关注的是，Williams此前是美联储内部为数不多的偏鸽派代表之一。他曾在10月明确表示2027年无需进一步收紧，并对通胀前景持相对乐观态度。此次转向意味着，美联储内部支持持续加息的共识正在扩大，政策进一步收紧的阻力相应降低。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从背景来看，Williams本人将2026年定性为&amp;quot;意外之年&amp;quot;（A Year of Surprises）——在关税冲击及地缘政治等不利因素影响下，美国经济表现意外强劲，但通胀也意外持续高企。这促使他在年终对自身的政策坐标系进行系统性校正。&lt;/p&gt;
-&lt;p&gt;美联储已于上周将基准利率上调25个基点至4%至4.25%区间，这是年内第二次加息。与会官员同时暗示，2027年还将累计再加息至少50个基点。圣路易斯联储行长Alberto Musalem周一亦在接受媒体采访时表示，需要&amp;quot;在今年春季之前再加息数次&amp;quot;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
