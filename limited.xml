@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 03:59:22 GMT</lastBuildDate><item><title>[华尔街见闻] OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片</title><link>https://wallstreetcn.com/articles/3788219</link><guid>d6b7789104ba40e67523ad36976e7b042cbcc351179bde6b0666df22bd0eafa7</guid><pubDate>Wed, 16 Dec 2026 03:50:13 GMT</pubDate><description>&lt;p&gt;OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。&lt;strong&gt;在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。&lt;/strong&gt;在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 04:59:20 GMT</lastBuildDate><item><title>[华尔街见闻] OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片</title><link>https://wallstreetcn.com/articles/3788219</link><guid>d6b7789104ba40e67523ad36976e7b042cbcc351179bde6b0666df22bd0eafa7</guid><pubDate>Wed, 16 Dec 2026 03:50:13 GMT</pubDate><description>&lt;p&gt;OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。&lt;strong&gt;在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。&lt;/strong&gt;在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。&lt;/p&gt;
 &lt;p&gt;北京时间12月16日凌晨，半导体分析机构SemiAnalysis在旗下开源测试平台InferenceX披露了这一结果，测试曲线更新于12月14日。这组数据来自OpenAI提交的官方预览测试，也是Jalapeño首次参加专门模拟AI智能体（Agent）工作流的AgentX基准测试。由于开源“考场”需要所有芯片跑同一套公开权重以便同台对比，Jalapeño此次运行的是Meta开源的8160亿参数模型Muse Spark 1.3（Open 816B）。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;三个多月前，&lt;strong&gt;英伟达刚在同一个AgentX测试里预览过Vera Rubin NVL72，跑出比上一代GB300最高高出30倍的每瓦吞吐量。如今，作为英伟达的重要客户，OpenAI带着自己造的芯片走进同一个“考场”&lt;/strong&gt;，把AI竞争从模型参数一路拉进了机房电表账本里。&lt;/p&gt;
@@ -294,20 +294,38 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;苹果先进制造中心于今年8月在休斯敦同一基地开放，主要面向中小企业和全国各地的创新人才，分享苹果产品制造过程中使用的先进技术和工艺。&lt;/p&gt;
 &lt;p&gt;培训由苹果工程师负责，免费向参与者开放，结合课堂教学和实际操作，内容涵盖先进自动化技术，以及利用机器学习进行质量控制等领域。参与者可以使用中心实验室的先进设备，了解智能制造技术如何应用于实际生产。&lt;/p&gt;
 &lt;p&gt;当地高校也已参与其中。Rice University和University of Houston的学生已经与苹果工程师合作，解决真实的制造问题。该中心同时延续了苹果在底特律设立制造学院的经验。苹果称，底特律制造学院已帮助近1000名工人、学生和创业者学习智能制造技术，并了解AI如何融入日常运营。&lt;/p&gt;
-&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指盘中翻红，创业板涨超1%，算力硬件拉升、“易中天”领涨，国债期货再拉升，恒科指跌超1%，权重科网股集体下挫</title><link>https://wallstreetcn.com/articles/3788214</link><guid>a87cf6b3dc964a2125a5b8bed900527b7db18c345a6a14c91cac8a9d49157c22</guid><pubDate>Wed, 16 Dec 2026 03:47:48 GMT</pubDate><description>&lt;p&gt;12月16日，A股早盘低开低走，三大股指盘初集体下跌，创业板一度跌1%，盘中股指震荡拉升，先后翻红，创业板涨超1%，物理AI、锂矿、AI安全、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件盘中拉升，光模块龙头“易中天”领涨。&lt;/p&gt;
-&lt;p&gt;港股亦低开低走，恒指、恒科指早盘双双下跌，恒科指一度跌超2%，蔚来、比亚迪股份、理想汽车、零跑汽车、小鹏集团集体跳水，拖累恒生科技指数。此外，互联网巨头同样承压，百度集团、阿里巴巴、美团领跌。&lt;/p&gt;
+&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股双创指数盘中持续拉升，均涨超1%，算力硬件反弹，国债期货再走强，恒科指跌1%，权重科网股多数下跌</title><link>https://wallstreetcn.com/articles/3788214</link><guid>a87cf6b3dc964a2125a5b8bed900527b7db18c345a6a14c91cac8a9d49157c22</guid><pubDate>Wed, 16 Dec 2026 04:02:43 GMT</pubDate><description>&lt;p&gt;12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，盘初权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大升幅。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件盘中拉升，源杰科技、联讯仪器、东山精密、中科飞测等表现突出。半导体产业链亦走强。&lt;/p&gt;
+&lt;p&gt;港股亦低开低走，恒指、恒科指早盘双双下跌，恒科指一度跌超2%，盘中跌幅有所收窄，光模块、光纤等算力硬件反弹，中际旭创涨超7%。蔚来、比亚迪股份、理想汽车、零跑汽车、小鹏集团仍承压，抑制恒生科技指数。此外，互联网巨头同样承压，阿里巴巴、美团领跌。&lt;/p&gt;
 &lt;p&gt;债市方面，国债期货延续上涨势头，国债收益率继续回落。&lt;a href="https://wallstreetcn.com/articles/3788162?keyword=%E5%9B%BD%E5%80%BA#from=android"&gt;华尔街见闻文章&lt;/a&gt;此前写道，申万宏源指出，当前做多利率债和高等级信用债已成为市场一致预期，且这一共识仍在强化。经济内需偏弱、短期新增政策出台概率不高，叠加债基赎回压力缓和、信用风险担忧持续，机构资金加速向安全资产集中，债市做多惯性有望延续。&lt;/p&gt;
 &lt;p&gt;商品方面，国内商品期货多数上涨。核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.31%，深成指跌0.41%，创业板指跌0.24%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指涨0.13%，深成指涨0.79%，创业板指涨1.83%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌1.69%，恒科指跌2.67%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌0.83%，恒科指跌1.05%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货继续全线上涨，截至发稿，30年期主力合约涨0.16%，10年期主力合约涨0.10%，5年期主力合约涨0.06%，2年期主力合约涨0.01%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货继续全线上涨，截至发稿，30年期主力合约跌0.08%，10年期主力合约涨0.05%，5年期主力合约涨0.02%，2年期主力合约持平。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数上涨，截至发稿，碳酸锂、多晶硅涨超3%，焦煤涨2%，工业硅、沪锡、菜籽、烧碱涨1%，集运指数、焦炭、热轧卷板、铁矿石、玻璃、沥青、锰硅、螺纹钢、鸡蛋、铂金、沪铜、橡胶、沪银、沪金等多数品种走高，氧化铝、沪镍、纸浆、沪铝、豆粕等下跌，钯金、&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数上涨，截至发稿，新能源材料涨幅居前，多晶硅涨7.28%；基本金属全部上涨，锡涨3.68%；黑色系全部上涨，焦煤涨3.47%；化工品多数上涨，聚乙烯涨3.00%；航运期货全部上涨，集运指数(欧线)涨1.59%；贵金属多数上涨，白银涨1.10%；非金属建材全部上涨，玻璃涨0.80%；农副产品多数上涨，鸡蛋涨0.43%；能源品跌幅居前，燃油跌2.00%；油脂油料多数下跌，豆油跌1.36%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;11:52&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;盘面上，个股跌多涨少，沪深京三市超3100股飘绿，上午半天成交9093亿。沪深两市半日成交额9032亿，较上个交易日放量超600亿。板块方面，“易中天”带动AI硬件侧上攻，物理AI持续活跃。餐饮旅游、白酒、汽车板块调整。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;具体来看，算力硬件股反弹，青山纸业、澳弘电子、超声电子等涨停。芯片股集体走强，电科芯片2连板，矽电股份、大为股份、汇顶科技、至纯科技涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;国产算力集群的产业化进展构成主要催化：摩尔线程全功能GPU在单体智算集群层面实现2万卡交付，搭建的集群已全部上架并点亮；中电信发布基于昇腾超节点训练的千亿参数大模型，标志着昇腾超节点万卡级集群全链路跑通，国模国芯进入规模化落地阶段。&lt;/p&gt;
+&lt;p&gt;半导体产业链震荡拉升，中旗新材6天4板，至纯科技涨停，矽电股份20%涨停，电科芯片2连板，汇顶科技、大为股份、京运通涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;产业端，12月12日华为轮值董事长徐直军在&amp;quot;2026全球核心供应伙伴大会&amp;quot;上表示，昇腾芯片2026年发货量已突破百万，放量超出年初预期，未来五年昇腾业务有望实现十倍增长，持续夯实国产AI算力底座。&lt;/p&gt;
+&lt;p&gt;国金证券《电子行业周报：国产算力芯片持续突破，继续看好自主可控产业链》（12月13日，分析师樊志远）指出，&amp;quot;我们认为，在存储与逻辑加速扩产、国产替代深化、设备出海多重驱动下，半导体设备2027-2028年有望迎来订单爆发，存储架构向3D DRAM及NAND500层以上演进，高深宽比刻蚀与先进薄膜沉积要求指数级提升。&amp;quot;&lt;/p&gt;
+&lt;p&gt;机器人概念反复活跃，鸣志电器、兆威机电、睿能科技等涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;锂矿概念股活跃，金圆股份、永杉锂业涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;下跌方面，旅游、零售等消费股下挫，西安饮食、峨眉山A、国芳集团等跌停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;11:04&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI硬件侧核心标的复苏，带动各指数纷纷翻红。“易中天”、源杰科技、联讯仪器、东山精密等领涨。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -334,7 +352,7 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;恒指低开1.44%，报21807.98点；恒生科技指数跌1.45%。比亚迪电子、万国数据跌超3%，小鹏集团、蔚来、百度等跌超2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 字节跳动大模型业务ARR超过500亿元，豆包日均Tokens调用量突破400万亿</title><link>https://wallstreetcn.com/articles/3788218</link><guid>ff31931cb99f83e5c74bedcff7c503423a3207f5ac9430412594a7d78b3ab3f2</guid><pubDate>Wed, 16 Dec 2026 03:50:17 GMT</pubDate><description>&lt;p&gt;字节跳动大模型商业化与调用规模迈上新台阶。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 字节跳动大模型业务ARR超过500亿元，豆包日均Tokens调用量突破400万亿</title><link>https://wallstreetcn.com/articles/3788218</link><guid>ff31931cb99f83e5c74bedcff7c503423a3207f5ac9430412594a7d78b3ab3f2</guid><pubDate>Wed, 16 Dec 2026 04:27:01 GMT</pubDate><description>&lt;p&gt;字节跳动大模型商业化与调用规模迈上新台阶。&lt;/p&gt;
 &lt;p&gt;12月16日，在上海举行的2026火山引擎FORCE原动力大会·冬主论坛上，字节跳动火山引擎总裁谭待披露，&lt;strong&gt;截至2026年11月底，字节跳动大模型业务年度经常性收入（ARR）已超过500亿元人民币，豆包大模型日均Tokens调用量突破400万亿。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;2026年12月，豆包大模型日均Tokens调用量较去年同期增长6倍，半年内规模翻倍以上；同期&lt;strong&gt;火山引擎以45.1%的营收占有率位居中国模型即服务（MaaS）市场营收份额第一。&lt;/strong&gt;&lt;/p&gt;
@@ -342,6 +360,8 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;谭待透露，&lt;strong&gt;火山引擎“万亿Tokens俱乐部”成员已超过500家，豆包工作和飞书的万亿Tokens俱乐部成员也超过100家。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;梁汝波透露，&lt;strong&gt;视频生成仅占字节跳动推理Tokens总量的1.4%，公司通过复用旧芯片将视频推理单芯片成本压降至30美元&lt;/strong&gt;，并将高性能算力集中用于大语言模型扩展，同时宣布将企业端业务整合为“创造力服务平台”。&lt;/p&gt;
 &lt;p&gt;上述进展对云计算、算力供应链及企业软件市场形成直接参照。头部厂商在规模扩张与成本控制上的同步突破，正推动行业竞争从单纯的参数与调用量比拼，转向算力利用率、企业工作流渗透及商业化闭环能力的较量。&lt;/p&gt;
+&lt;p&gt;值得注意的是，&lt;strong&gt;视频生成模型Seedance 2.6在本次大会上正式发布&lt;/strong&gt;，在高动态画面表现、长镜头一致性、多模态编辑能力上大幅提升；本周将上线旗舰版与Flash版两个版本。备受关注的Seedance 3.0则计划于明年初发布。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
 大模型ARR破500亿元，半年内实现规模跃升
 &lt;p&gt;字节跳动大模型业务的营收规模在下半年显著扩大。&lt;/p&gt;
 &lt;p&gt;据硬AI，谭待在12月16日的大会现场披露，截至2026年11月底，&lt;strong&gt;字节跳动大模型业务ARR已超过500亿元人民币。&lt;/strong&gt;&lt;/p&gt;
@@ -370,7 +390,62 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;本届火山引擎FORCE原动力大会于12月16日至18日在上海世博中心举行，首次由往年的两天扩充为三天，凸显企业级AI生态的丰富度提升。&lt;/p&gt;
 &lt;p&gt;大会重点围绕企业级智能体规模化商用（如ArkClaw、AgentKit）、AI云原生及影视/短剧工业化管线展开。&lt;/p&gt;
 &lt;p&gt;在视频模型产品线方面，火山引擎此前预告Seedance全新版本将在本届大会亮相。&lt;/p&gt;
-&lt;p&gt;该版本预计为Seedance 2.6，重点强化长视频单次生成时长与画面稳定性，直接对标阿里巴巴上周发布的45秒直出模型HappyWan。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 巴菲特、芒格如何做交易？共事15年的伯克希尔老兵回忆：当年马斯克建议卖出比亚迪，芒格决定“加倍”</title><link>https://wallstreetcn.com/articles/3788213</link><guid>9a0d955f7d2b47b706c9a9c9f1b11af506334da218d3f4a0b91b2ad0ea69d479</guid><pubDate>Wed, 16 Dec 2026 03:57:38 GMT</pubDate><description>&lt;p&gt;在与沃伦·巴菲特和查理·芒格共事15年后，现任摩根大通战略投资组负责人托德·库姆斯（Todd Combs）在最新访谈中复盘了两位投资大师的决策内核。&lt;/p&gt;
+&lt;p&gt;该版本预计为Seedance 2.6，重点强化长视频单次生成时长与画面稳定性，直接对标阿里巴巴上周发布的45秒直出模型HappyWan。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
+&lt;p&gt;12月15日周一，美股三大指数全线收跌，道琼斯工业平均指数下跌494点，纳斯达克综合指数跌1.18%，标普500指数跌1.15%。更值得关注的是，道指与纳指年内涨幅双双转负，纳指同时触发“死亡交叉”技术信号。此次下跌由金融股与科技股共同拖累，延续了上周的跌势——道指上周已累跌3.5%，标普500跌3.2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;银行股的跌势尤为突出。KBW银行指数较高点已累跌约25%，区域银行股更创下连续12个交易日下跌的纪录。&lt;/strong&gt;压力来源涵盖网络安全事件频发、信用市场利差扩大、收益率曲线趋平及AI投资放缓带来的费用收入下滑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Oppenheimer在上周末报告中写道，&lt;strong&gt;“市场调整尚未完成，因为市场广度尚未达到历史上与长期机会相关的超卖水平。”&lt;/strong&gt;&lt;/p&gt;
+银行股跌入“熊市区间”，网络安全只是导火索
+&lt;p&gt;银行股是本轮下跌的核心压力来源，但拖累它的远不止网络攻击这一条线。&lt;/p&gt;
+&lt;p&gt;KBW银行指数——涵盖24只银行股的一篮子指数——较8月高点已下跌23.4%，&lt;strong&gt;正式进入熊市区间。&lt;/strong&gt;仅上周一周，该指数就跌去6%，为年内最大单周跌幅，同期标普500跌4.85%。据S&amp;amp;P Global Market Intelligence分析，上周282家银行中有270家录得负回报。&lt;/p&gt;
+&lt;p&gt;个股层面，摩根大通周一单日跌近3%，美国银行和富国银行各跌约2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;网络安全事件接连曝光，加剧了市场对银行体系的担忧。&lt;/strong&gt;据Axios报道，Apollo旗下保险子公司Athene披露遭遇网络攻击，Principal Financial Group数百万客户账户访问受阻逾一周，Huntington Bancshares也在调查一起“社会工程学”网络安全事件。Athene首席执行官Grant Kvalheim在监管文件中表示，“代理人工智能正在改变每一家金融机构的网络安全格局。”尽管目前尚不清楚此次事件是否直接涉及AI。&lt;/p&gt;
+&lt;p&gt;Evercore ISI分析师估算，若网络安全投入使银行明年费用增速提高2个百分点，每股收益可能因此下滑3%。分析师在报告中将更深层的风险定性为“潜在的储户不安情绪”——一旦客户开始担忧资金安全，尤其是中小银行的客户，后果将难以控制。&lt;/p&gt;
+&lt;p&gt;高盛交易台分析显示，&lt;strong&gt;从技术面看，KBW银行指数的RSI已跌至2023年3月以来最超卖水平，对冲基金正以近年来最激进的速度抛售金融股。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;网络安全之外，银行股还面临多重基本面压力。更大的宏观压力同样不可忽视&lt;/strong&gt;：短端利率高企、收益率曲线趋平，以及信贷质量恶化的隐忧，共同构成了银行股承压的结构性背景，而非单纯的情绪性抛售。目前银行方面尚未报告储户出现大规模异动，但监管层的关注度料将随之上升。&lt;/p&gt;
+“数据中心CDS简直是一场屠杀！”信用市场波动令银行股估值承压
+&lt;p&gt;&lt;strong&gt;信用市场的压力同样在加剧。&lt;/strong&gt;高收益债（HY）表现最差，投资级（IG）利差扩大至2025年5月以来最宽水平，Ba级利差跟随CCC级突破本轮周期新高。&lt;strong&gt;超大规模云计算企业（Hyperscaler）的信用违约互换（CDS）创历史新高。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;数据中心相关CDS同样大幅走阔。Zerohedge写道：“数据中心 CDS 简直就是一场血腥屠杀！”&lt;strong&gt;这种信用市场的压力通过银行的贷款敞口和融资成本传导，直接影响银行股估值。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;彭博宏观策略师Frank Monkam在报告中指出，&lt;strong&gt;“逢跌买入”（BTFD）策略的有效性正在减弱，“逢涨卖出”（SER）的逻辑正在积累支撑。他写道，上行催化剂越来越短暂，而下行风险则具有结构性、持续性，且可能自我强化。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;数据显示，标普500在跌幅超过1%后的5日远期回报两周移动均值，已降至年内最低水平，接近-4%。期权市场的风险逆转期限结构趋于平坦，意味着市场对下行风险的定价已延伸至更长时间维度，而非仅仅是短期波动。&lt;/p&gt;
+&lt;p&gt;Axios指出，&lt;strong&gt;银行股走弱通常被视为整体经济的预警信号，AI投资潜在放缓带来的相关费用收入压力，与上述多重因素叠加，构成当前银行股承压的逻辑。&lt;/strong&gt;&lt;/p&gt;
+纳指死亡交叉，科技股抛售压力仍在
+&lt;p&gt;纳指周二触发“死亡交叉”——即50日均线下穿200日均线，这是该指数自“4月对等关税日”以来首次出现这一技术信号。费城半导体指数（SOX）本月早些时候已率先触发死亡交叉，纳指此番跟进。&lt;strong&gt;道琼斯指数和纳斯达克指数年初至今均转跌。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;据高盛交易台数据，对冲基金科技股持仓已降至历史第2百分位，专业投资者减仓科技股速度之快令人瞩目。&lt;/strong&gt;The Market Ear评论称，边际卖家正变得越来越稀少——“你不需要基本面大幅改善才能从这种仓位水平触发反弹，你只需要卖盘放缓。”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;英伟达（Nvidia）周二进一步承压，宣布进一步收紧对海外出售芯片的政策。英伟达股价已较历史高点下跌逾50%，市值蒸发约2.9万亿美元，市值再度低于微软、谷歌和苹果。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;当日科技板块整体勉强收涨，主要得益于Anthropic（ANT）上涨5%——其IPO后锁定期于周二到期，叠加指数纳入预期，带动期权成交量大幅放大。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;甲骨文（ORCL）在发布强劲财报后也录得上涨。但“Mag7”中的Meta、英伟达、苹果均收跌，英特尔、高通同样走低。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+避险资金流向黄金，美元暂歇
+&lt;p&gt;在股市与信用市场双双承压之际，资金流向出现分化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;黄金重新站上3700美元/盎司上方，成为当日主要避险资产。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;美元指数基本持平，暂停了此前的强势走势。比特币一度跌至43000美元附近，随后有所反弹，但仍收跌。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;债券市场方面，尽管当日公布的核心PPI数据偏热，美联储官员Williams也发表鹰派表态——称2027年“仍需进一步收紧”，预计通胀要到2029年才能回落至2%目标——但市场对加息的预期反而有所下降，短端收益率走低，2年期国债收益率下行3个基点，30年期上行1个基点。&lt;/p&gt;
+&lt;p&gt;油价同步走弱，WTI原油跌至75美元附近，为8月以来最低，增长担忧压过了地缘政治溢价。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;比特币价格一度暴跌至4.3万美元左右，随后反弹（但最终仍以下跌收盘）……&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.zerohedge.com/sites/default/files/inline-images/image_1797365685934.png"&gt;&lt;/a&gt;&lt;/p&gt;
+后市：调整是否已近尾声？
+&lt;p&gt;市场对后市的判断存在分歧。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Oppenheimer维持谨慎立场，认为市场广度尚未达到历史超卖水平，半导体板块“仍需3至6个月时间筑底”。&lt;/strong&gt;三大指数均较52周高点下跌至少10%，VanEck半导体ETF（SMH）较近期高点跌幅已超37%。&lt;/p&gt;
+&lt;p&gt;Evercore ISI则相对乐观。该机构首席股票、&lt;strong&gt;衍生品及量化策略师Julian Emanuel预计，标普500将在2027年底升至7900点，AI驱动的牛市将延续至第五年，双位数盈利增长是核心支撑。&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;EVR ISI策略预计&amp;#x27;AI革命&amp;#x27;牛市将延续，明年将创历史新高，2027年的涨幅将受到&amp;#x27;创伤后应激&amp;#x27;的压制，但不会就此终结。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Evertern Wealth创始人Jason Stephens对CNBC表示，&lt;strong&gt;“圣诞行情”仍有可能出现。&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我认为波动性只会持续这一周，之后随着年末临近，市场更多是在为2027年的交易做仓位布局。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 巴菲特、芒格如何做交易？共事15年的伯克希尔老兵回忆：当年马斯克建议卖出比亚迪，芒格决定“加倍”</title><link>https://wallstreetcn.com/articles/3788213</link><guid>9a0d955f7d2b47b706c9a9c9f1b11af506334da218d3f4a0b91b2ad0ea69d479</guid><pubDate>Wed, 16 Dec 2026 03:57:38 GMT</pubDate><description>&lt;p&gt;在与沃伦·巴菲特和查理·芒格共事15年后，现任摩根大通战略投资组负责人托德·库姆斯（Todd Combs）在最新访谈中复盘了两位投资大师的决策内核。&lt;/p&gt;
 &lt;p&gt;12月15日的《Invest Like the Best》播客节目中，前伯克希尔·哈撒韦投资经理、现任摩根大通战略投资组负责人托德·库姆斯（Todd Combs）与主持人帕特里克（Patrick）展开深度对谈。&lt;/p&gt;
 &lt;p&gt;（左：主持人Patrick；右：Todd Combs）&lt;/p&gt;
 &lt;p&gt;由于该期访谈提前一年便已预约，录制时恰逢巴菲特离世后不久。作为当年由芒格引荐、并接手管理伯克希尔数百亿美元投资组合的核心人物，&lt;strong&gt;托德在访谈中披露了巴菲特与芒格评估企业、敲定并购、看待科技股并阐述了这些第一性原理如何延续至目前投资中。&lt;/strong&gt;&lt;/p&gt;
@@ -1159,79 +1234,29 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;Todd，我们都很幸运，能够从事自己现在的工作。&lt;/p&gt;
 &lt;p&gt;你在一些最有意思的地方，都取得了非常出色的成绩。非常感谢你今天抽出时间接受采访。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
-&lt;p&gt;12月15日周一，美股三大指数全线收跌，道琼斯工业平均指数下跌494点，纳斯达克综合指数跌1.18%，标普500指数跌1.15%。更值得关注的是，道指与纳指年内涨幅双双转负，纳指同时触发“死亡交叉”技术信号。此次下跌由金融股与科技股共同拖累，延续了上周的跌势——道指上周已累跌3.5%，标普500跌3.2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息</title><link>https://wallstreetcn.com/articles/3788185</link><guid>3e153c0435c1ca184be3e89c9aa68d032108da126c3374457f49eacd1bef66d3</guid><pubDate>Wed, 16 Dec 2026 02:38:50 GMT</pubDate><description>&lt;p&gt;美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强，明年进一步适度收紧货币政策&amp;quot;可能是合适的&amp;quot;。&lt;/p&gt;
+&lt;p&gt;周二，Williams在Global Interdependence Center央行行长学院研讨会上发表讲话，直言&amp;quot;通胀远高于目标水平&amp;quot;，并将人工智能热潮列为当前推动通胀的持续性新变量。他预计，&lt;strong&gt;通胀将在2027年底降至2.5%左右，2029年才能回归美联储2%的目标——相较此前预测的2028年达标，时间线明显后移。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;作为美联储联邦公开市场委员会（FOMC）副主席及常任票委，&lt;strong&gt;Williams此次表态标志着这位长期偏鸽派官员完成了一次显著的政策立场转向。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一表态令市场对近期加息路径的预期进一步强化。据CME FedWatch数据，投资者目前认为美联储1月下旬会议上加息25个基点的概率超过80%，3月再次加息的可能性也已超过50%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;银行股的跌势尤为突出。KBW银行指数较高点已累跌约25%，区域银行股更创下连续12个交易日下跌的纪录。&lt;/strong&gt;压力来源涵盖网络安全事件频发、信用市场利差扩大、收益率曲线趋平及AI投资放缓带来的费用收入下滑。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Oppenheimer在上周末报告中写道，&lt;strong&gt;“市场调整尚未完成，因为市场广度尚未达到历史上与长期机会相关的超卖水平。”&lt;/strong&gt;&lt;/p&gt;
-银行股跌入“熊市区间”，网络安全只是导火索
-&lt;p&gt;银行股是本轮下跌的核心压力来源，但拖累它的远不止网络攻击这一条线。&lt;/p&gt;
-&lt;p&gt;KBW银行指数——涵盖24只银行股的一篮子指数——较8月高点已下跌23.4%，&lt;strong&gt;正式进入熊市区间。&lt;/strong&gt;仅上周一周，该指数就跌去6%，为年内最大单周跌幅，同期标普500跌4.85%。据S&amp;amp;P Global Market Intelligence分析，上周282家银行中有270家录得负回报。&lt;/p&gt;
-&lt;p&gt;个股层面，摩根大通周一单日跌近3%，美国银行和富国银行各跌约2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;网络安全事件接连曝光，加剧了市场对银行体系的担忧。&lt;/strong&gt;据Axios报道，Apollo旗下保险子公司Athene披露遭遇网络攻击，Principal Financial Group数百万客户账户访问受阻逾一周，Huntington Bancshares也在调查一起“社会工程学”网络安全事件。Athene首席执行官Grant Kvalheim在监管文件中表示，“代理人工智能正在改变每一家金融机构的网络安全格局。”尽管目前尚不清楚此次事件是否直接涉及AI。&lt;/p&gt;
-&lt;p&gt;Evercore ISI分析师估算，若网络安全投入使银行明年费用增速提高2个百分点，每股收益可能因此下滑3%。分析师在报告中将更深层的风险定性为“潜在的储户不安情绪”——一旦客户开始担忧资金安全，尤其是中小银行的客户，后果将难以控制。&lt;/p&gt;
-&lt;p&gt;高盛交易台分析显示，&lt;strong&gt;从技术面看，KBW银行指数的RSI已跌至2023年3月以来最超卖水平，对冲基金正以近年来最激进的速度抛售金融股。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;网络安全之外，银行股还面临多重基本面压力。更大的宏观压力同样不可忽视&lt;/strong&gt;：短端利率高企、收益率曲线趋平，以及信贷质量恶化的隐忧，共同构成了银行股承压的结构性背景，而非单纯的情绪性抛售。目前银行方面尚未报告储户出现大规模异动，但监管层的关注度料将随之上升。&lt;/p&gt;
-“数据中心CDS简直是一场屠杀！”信用市场波动令银行股估值承压
-&lt;p&gt;&lt;strong&gt;信用市场的压力同样在加剧。&lt;/strong&gt;高收益债（HY）表现最差，投资级（IG）利差扩大至2025年5月以来最宽水平，Ba级利差跟随CCC级突破本轮周期新高。&lt;strong&gt;超大规模云计算企业（Hyperscaler）的信用违约互换（CDS）创历史新高。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;数据中心相关CDS同样大幅走阔。Zerohedge写道：“数据中心 CDS 简直就是一场血腥屠杀！”&lt;strong&gt;这种信用市场的压力通过银行的贷款敞口和融资成本传导，直接影响银行股估值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;彭博宏观策略师Frank Monkam在报告中指出，&lt;strong&gt;“逢跌买入”（BTFD）策略的有效性正在减弱，“逢涨卖出”（SER）的逻辑正在积累支撑。他写道，上行催化剂越来越短暂，而下行风险则具有结构性、持续性，且可能自我强化。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;数据显示，标普500在跌幅超过1%后的5日远期回报两周移动均值，已降至年内最低水平，接近-4%。期权市场的风险逆转期限结构趋于平坦，意味着市场对下行风险的定价已延伸至更长时间维度，而非仅仅是短期波动。&lt;/p&gt;
-&lt;p&gt;Axios指出，&lt;strong&gt;银行股走弱通常被视为整体经济的预警信号，AI投资潜在放缓带来的相关费用收入压力，与上述多重因素叠加，构成当前银行股承压的逻辑。&lt;/strong&gt;&lt;/p&gt;
-纳指死亡交叉，科技股抛售压力仍在
-&lt;p&gt;纳指周二触发“死亡交叉”——即50日均线下穿200日均线，这是该指数自“4月对等关税日”以来首次出现这一技术信号。费城半导体指数（SOX）本月早些时候已率先触发死亡交叉，纳指此番跟进。&lt;strong&gt;道琼斯指数和纳斯达克指数年初至今均转跌。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据高盛交易台数据，对冲基金科技股持仓已降至历史第2百分位，专业投资者减仓科技股速度之快令人瞩目。&lt;/strong&gt;The Market Ear评论称，边际卖家正变得越来越稀少——“你不需要基本面大幅改善才能从这种仓位水平触发反弹，你只需要卖盘放缓。”&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;英伟达（Nvidia）周二进一步承压，宣布进一步收紧对海外出售芯片的政策。英伟达股价已较历史高点下跌逾50%，市值蒸发约2.9万亿美元，市值再度低于微软、谷歌和苹果。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;当日科技板块整体勉强收涨，主要得益于Anthropic（ANT）上涨5%——其IPO后锁定期于周二到期，叠加指数纳入预期，带动期权成交量大幅放大。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;甲骨文（ORCL）在发布强劲财报后也录得上涨。但“Mag7”中的Meta、英伟达、苹果均收跌，英特尔、高通同样走低。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-避险资金流向黄金，美元暂歇
-&lt;p&gt;在股市与信用市场双双承压之际，资金流向出现分化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;黄金重新站上3700美元/盎司上方，成为当日主要避险资产。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;美元指数基本持平，暂停了此前的强势走势。比特币一度跌至43000美元附近，随后有所反弹，但仍收跌。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;债券市场方面，尽管当日公布的核心PPI数据偏热，美联储官员Williams也发表鹰派表态——称2027年“仍需进一步收紧”，预计通胀要到2029年才能回落至2%目标——但市场对加息的预期反而有所下降，短端收益率走低，2年期国债收益率下行3个基点，30年期上行1个基点。&lt;/p&gt;
-&lt;p&gt;油价同步走弱，WTI原油跌至75美元附近，为8月以来最低，增长担忧压过了地缘政治溢价。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;比特币价格一度暴跌至4.3万美元左右，随后反弹（但最终仍以下跌收盘）……&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.zerohedge.com/sites/default/files/inline-images/image_1797365685934.png"&gt;&lt;/a&gt;&lt;/p&gt;
-后市：调整是否已近尾声？
-&lt;p&gt;市场对后市的判断存在分歧。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Oppenheimer维持谨慎立场，认为市场广度尚未达到历史超卖水平，半导体板块“仍需3至6个月时间筑底”。&lt;/strong&gt;三大指数均较52周高点下跌至少10%，VanEck半导体ETF（SMH）较近期高点跌幅已超37%。&lt;/p&gt;
-&lt;p&gt;Evercore ISI则相对乐观。该机构首席股票、&lt;strong&gt;衍生品及量化策略师Julian Emanuel预计，标普500将在2027年底升至7900点，AI驱动的牛市将延续至第五年，双位数盈利增长是核心支撑。&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;EVR ISI策略预计&amp;#x27;AI革命&amp;#x27;牛市将延续，明年将创历史新高，2027年的涨幅将受到&amp;#x27;创伤后应激&amp;#x27;的压制，但不会就此终结。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Evertern Wealth创始人Jason Stephens对CNBC表示，&lt;strong&gt;“圣诞行情”仍有可能出现。&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;我认为波动性只会持续这一周，之后随着年末临近，市场更多是在为2027年的交易做仓位布局。&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋承认与更多外国女性发生关系，国会审查升级</title><link>https://wallstreetcn.com/articles/3788217</link><guid>eb3b9b41e353c7fdb0499f708dcc5192b3996745d90a12ed052a1abe2888c475</guid><pubDate>Wed, 16 Dec 2026 03:37:05 GMT</pubDate><description>&lt;p&gt;英伟达首席执行官黄仁勋在上周的国会听证中承认与更多外国女性发生过性关系，此前披露的涉外情事已引发严重国家安全质疑，新的证词令局势进一步复杂化。&lt;/p&gt;
-&lt;p&gt;据《纽约时报》12月15日报道，知情人士透露，&lt;strong&gt;黄仁勋上周在众议院情报委员会的闭门涉密听证会上承认，与其此前公开承认的人数相比，他与外国女性发生性关系的情况更多，其中至少包括一名在中国台湾的女性&lt;/strong&gt;。这一披露直接触发国会议员对其证词一致性的审查，并引发外界对他是否可能遭受外国情报机构勒索的担忧。&lt;/p&gt;
-&lt;p&gt;国会议员目前正就黄仁勋在不同场合的证词是否存在矛盾展开调查，&lt;strong&gt;相关质疑可能导致其面临向国会作伪证的指控。&lt;/strong&gt;黄仁勋的发言人John Fisher坚称，&lt;strong&gt;其当事人的所有证词前后一致，并表示黄仁勋在众议院外交委员会听证中关于2023年后未与其他外国女性发生婚外情的陈述“准确无误”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;英伟达股价已跌至逾一年低点。黄仁勋此前因承认与公司直属下属及另一名女性发生婚外情而辞去首席执行官职务，随后在白宫官员介入后不到两周内被董事会恢复职务，此后已三度出席国会听证。&lt;/p&gt;
-机密听证披露新情事，证词矛盾疑云浮现
-&lt;p&gt;据报道，知情人士介绍，黄仁勋在众议院情报委员会的闭门涉密听证中承认，曾与一名在中国台湾的女性及至少另一名外国女性发生性关系。知情人士表示，黄仁勋给人留下的印象是这些关系均非长期，但他提供的细节极为有限，也未透露相关女性的身份。&lt;/p&gt;
-&lt;p&gt;这与他此前在众议院外交委员会听证中的陈述形成潜在矛盾。在那次听证中，外交委员会主席、佛罗里达州共和党众议员Brian Mast明确询问黄仁勋：&lt;strong&gt;“2023年1月1日至今，你是否与除Alice Huang以外的任何外国女性有过婚外情？”&lt;/strong&gt; 黄仁勋回答：“我不这么认为。&lt;strong&gt;”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;目前尚不清楚黄仁勋在机密听证中承认的性关系究竟发生于何时。&lt;strong&gt;若相关关系发生在2023年之前，则其证词在技术层面未必直接与Brian Mast的提问相悖。&lt;/strong&gt; 黄仁勋的发言人John Fisher亦以此为由，坚持认为各项证词并无矛盾。&lt;/p&gt;
-国家安全风险叠加，勒索隐患引发关注
-&lt;p&gt;据报道，美国官员目前尚未掌握这些外国女性的身份信息，也无法确认她们是否与外国情报机构存在关联。美国官员在情报评估中倾向于认为，黄仁勋与其他女性的关系并不涉及中国情报或其他国家间谍机构，但由于相关人员身份不明，官方无法排除风险。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;即便不存在情报关联，此类关系本身也构成安全隐患。&lt;/strong&gt;国会议员指出，与身份不明的外国女性发生性关系，可能使企业高管暴露于勒索或外部施压的风险之下。&lt;/p&gt;
-&lt;p&gt;众议院情报委员会首席民主党议员、康涅狄格州众议员Jim Himes在听证结束后表示，“从头到尾，这是一场反情报灾难。”&lt;/p&gt;
-安全许可申报义务遭质疑
-&lt;p&gt;在闭门涉密听证会中，黄仁勋还向委员会披露，他持有多个政府部门授予的安全许可，包括最高机密级别许可，以及能源部授予的Q级许可——后者系因英伟达与洛斯阿拉莫斯国家实验室的合作项目于2019年获批，并在他11月中旬辞职后被撤销。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;联邦规定要求安全许可持有人申报可疑的涉外接触。&lt;/strong&gt;前政府官员、信息安全监督办公室前负责人Bill Leonard表示：“如果在境外旅行期间与外国人发生亲密关系，毫无疑问属于须申报事项。”&lt;/p&gt;
-&lt;p&gt;然而，黄仁勋在闭门涉密听证中表示，他对所填写的安全许可申报表格几乎没有印象。他此前在参议院银行委员会听证中称，在《纽约时报》报道相关情况后，其律师告知他无需主动披露。参议员Catherine Cortez Masto对此提出异议。黄仁勋还表示，公司员工曾告知他无需申报某些涉外接触。&lt;/p&gt;
-&lt;p&gt;北卡罗来纳大学法学院宪法学教授Michael J. Gerhardt表示，若认定黄仁勋蓄意误导国会，可构成伪证罪或作虚假陈述罪，并可能面临藐视国会指控，最终将取决于司法部是否采取行动，包括追究罚款或监禁责任。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;“他有些话没说，有些话说了但前后不一，两者都有问题，&lt;/strong&gt;“Gerhardt说。&lt;/p&gt;
-&lt;p&gt;在众议院情报委员会的准备发言中，黄仁勋承认自己此前的婚外情是一个“严重的个人错误”，反映了自身在安全事务上的判断力存在缺陷。&lt;/p&gt;
-&lt;p&gt;与此同时，&lt;strong&gt;英伟达正因涉嫌违反美国贸易法而遭到外界抨击。&lt;/strong&gt;有指控称，与该公司存在商业联系的实体涉嫌违规转移人工智能芯片，这进一步加深了监管机构对英伟达在商业合规与安全漏洞方面的担忧。&lt;/p&gt;
-&lt;p&gt;由于众议院情报委员会的闭门涉密听证属于机密级别，官方不打算公开相关信息。此次新披露能否进一步影响黄仁勋的职位稳定性及英伟达的市场表现，仍有待观察。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+
+AI成为通胀持续性新驱动力
+
+&lt;p&gt;周二早些时候公布的一项衡量潜在生产者价格的指标显示，与人工智能相关品类的通胀正在加剧，能源冲击的余波亦尚未完全消退。这一数据为Williams当日讲话提供了直接背景。&lt;/p&gt;
+&lt;p&gt;Williams表示：&amp;quot;我预计关税和能源价格对通胀的影响最终会消退。&lt;strong&gt;然而，人工智能热潮带来的价格压力现已明显成为推动通胀的持续性因素。&amp;quot;他补充称，AI供应链的供需恢复平衡&amp;quot;可能需要相当长的时间&amp;quot;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Williams还指出，当前美国正呈现&amp;quot;双轨经济&amp;quot;格局——AI驱动一侧的支出强劲，而住宅投资及非AI相关结构性投资则相对疲弱。他认为，AI对通胀的影响已不再是此前判断的&amp;quot;双向且大致平衡&amp;quot;，而是已明确转为单向的持续上行压力。&lt;/p&gt;
+
+上修通胀预期、失业率或进一步下降
+
+&lt;p&gt;此次讲话中，Williams几乎对所有关键经济预判进行了重新校准。&lt;/p&gt;
+&lt;p&gt;在通胀路径上，他预计2027年底通胀约在2.5%，2028年底降至2.25%，&lt;strong&gt;2029年最终实现2%目标。&lt;/strong&gt;这一预测较其10月及11月的表态明显偏悲观——彼时他认为2028年即可完成目标，2027年底通胀仅&amp;quot;略高于2%&amp;quot;。&lt;/p&gt;
+&lt;p&gt;与此同时，Williams对关税压力的判断也有所修正。他此前认为关税的涨价效应已基本传导完毕，而此次则明确表示关税可能在明年继续推动商品价格上涨。&lt;/p&gt;
+&lt;p&gt;在就业方面，Williams的判断则转向更为乐观。&lt;strong&gt;他预计当前4%的失业率将在未来两年内进一步下探至3.75%，&lt;/strong&gt;并对记者表示，当前劳动力市场并不过热，&amp;quot;失业率还可以再小幅下降，而不会从劳动力市场一侧产生通胀压力&amp;quot;。&lt;/p&gt;
+&lt;p&gt;在经济增长方面，Williams预计2026年全年GDP增速在2.75%至3%之间，2027年放缓至约2.5%，整体仍保持强劲。&lt;/p&gt;
+
+鸽派代表转向，政策收紧阻力降低
+
+&lt;p&gt;Williams此次立场转变的意义，不仅在于内容本身，更在于其在FOMC中的特殊地位。作为FOMC副主席及常任票委，他的政策倾向历来与美联储主席高度同调，其表态的权重天然高于多数地区联储行长。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;值得关注的是，Williams此前是美联储内部为数不多的偏鸽派代表之一。他曾在10月明确表示2027年无需进一步收紧，并对通胀前景持相对乐观态度。此次转向意味着，美联储内部支持持续加息的共识正在扩大，政策进一步收紧的阻力相应降低。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从背景来看，Williams本人将2026年定性为&amp;quot;意外之年&amp;quot;（A Year of Surprises）——在关税冲击及地缘政治等不利因素影响下，美国经济表现意外强劲，但通胀也意外持续高企。这促使他在年终对自身的政策坐标系进行系统性校正。&lt;/p&gt;
+&lt;p&gt;美联储已于上周将基准利率上调25个基点至4%至4.25%区间，这是年内第二次加息。与会官员同时暗示，2027年还将累计再加息至少50个基点。圣路易斯联储行长Alberto Musalem周一亦在接受媒体采访时表示，需要&amp;quot;在今年春季之前再加息数次&amp;quot;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
