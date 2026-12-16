@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 02:29:28 GMT</lastBuildDate><item><title>[华尔街见闻] 谷歌发布新一代AI决策模型Gemini Decision 2：性能跃升，速度更快，价格不变</title><link>https://wallstreetcn.com/articles/3788197</link><guid>bcd9f4e9eeda45ef76d0828b72036bebd20bfd274777fb461bf3e0d8da8bae38</guid><pubDate>Tue, 15 Dec 2026 22:51:21 GMT</pubDate><description>&lt;p&gt;谷歌进一步升级面向高频AI决策任务的专用模型，在提升准确率和运行速度的同时，维持低价策略。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 02:59:21 GMT</lastBuildDate><item><title>[华尔街见闻] 谷歌发布新一代AI决策模型Gemini Decision 2：性能跃升，速度更快，价格不变</title><link>https://wallstreetcn.com/articles/3788197</link><guid>bcd9f4e9eeda45ef76d0828b72036bebd20bfd274777fb461bf3e0d8da8bae38</guid><pubDate>Tue, 15 Dec 2026 22:51:21 GMT</pubDate><description>&lt;p&gt;谷歌进一步升级面向高频AI决策任务的专用模型，在提升准确率和运行速度的同时，维持低价策略。&lt;/p&gt;
 &lt;p&gt;当地时间12月15日，谷歌宣布推出新一代AI决策模型Gemini Decision 2。&lt;strong&gt;该模型在Artificial Analysis决策指数上的得分较上一代提高13分，至79分，位列榜首，端到端API延迟进一步降至120至170毫秒。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;新模型定价维持不变，每百万输入Token收费0.10美元，输出Token免费。&lt;/strong&gt;模型原生支持文本、图像、音频、视频和PDF处理，开发者可以在单次请求中完成数百项决策任务，共享输入内容仅计费一次。&lt;/p&gt;
@@ -220,7 +220,39 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;苹果先进制造中心于今年8月在休斯敦同一基地开放，主要面向中小企业和全国各地的创新人才，分享苹果产品制造过程中使用的先进技术和工艺。&lt;/p&gt;
 &lt;p&gt;培训由苹果工程师负责，免费向参与者开放，结合课堂教学和实际操作，内容涵盖先进自动化技术，以及利用机器学习进行质量控制等领域。参与者可以使用中心实验室的先进设备，了解智能制造技术如何应用于实际生产。&lt;/p&gt;
 &lt;p&gt;当地高校也已参与其中。Rice University和University of Houston的学生已经与苹果工程师合作，解决真实的制造问题。该中心同时延续了苹果在底特律设立制造学院的经验。苹果称，底特律制造学院已帮助近1000名工人、学生和创业者学习智能制造技术，并了解AI如何融入日常运营。&lt;/p&gt;
-&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
+&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指早盘下跌，物理AI再度活跃，算力硬件承压，国债期货再度拉升，恒科指跌超2%，权重科网股集体下挫</title><link>https://wallstreetcn.com/articles/3788214</link><guid>a87cf6b3dc964a2125a5b8bed900527b7db18c345a6a14c91cac8a9d49157c22</guid><pubDate>Wed, 16 Dec 2026 02:30:09 GMT</pubDate><description>&lt;p&gt;12月16日，A股早盘低开低走，三大股指盘初集体下跌，创业板一度跌1%，物理AI、锂矿、AI安全、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件仍然承压。&lt;/p&gt;
+&lt;p&gt;港股亦低开低走，恒指、恒科指早盘双双下跌，恒科指跌超2%，蔚来、比亚迪股份、理想汽车、零跑汽车、小鹏集团集体跳水，拖累恒生科技指数。此外，互联网巨头同样承压，百度集团、阿里巴巴、美团领跌。&lt;/p&gt;
+&lt;p&gt;债市方面，国债期货延续上涨势头，国债收益率继续回落。华尔街见闻文章此前写道，申万宏源指出，当前做多利率债和高等级信用债已成为市场一致预期，且这一共识仍在强化。经济内需偏弱、短期新增政策出台概率不高，叠加债基赎回压力缓和、信用风险担忧持续，机构资金加速向安全资产集中，债市做多惯性有望延续。&lt;/p&gt;
+&lt;p&gt;商品方面，国内商品期货多数上涨。核心市场走势：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.31%，深成指跌0.41%，创业板指跌0.24%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指跌1.69%，恒科指跌2.67%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货继续全线上涨，截至发稿，30年期主力合约涨0.16%，10年期主力合约涨0.10%，5年期主力合约涨0.06%，2年期主力合约涨0.01%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数上涨，截至发稿，碳酸锂、多晶硅涨超3%，焦煤涨2%，工业硅、沪锡、菜籽、烧碱涨1%，集运指数、焦炭、热轧卷板、铁矿石、玻璃、沥青、锰硅、螺纹钢、鸡蛋、铂金、沪铜、橡胶、沪银、沪金等多数品种走高，氧化铝、沪镍、纸浆、沪铝、豆粕等下跌，钯金、&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;10:29&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;权重股护盘，力保A股各指数平稳运行。六大行、长鑫科技、中国神华、中芯国际、中际旭创、长江电力、北方华创、药明康德集体飘红。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:41&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;市场资金再度力捧物理AI板块，鸣志电器、兆威机电、杰克科技等率先涨停，宇树科技、上纬新材携手上行。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:38&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;创业板指一度跌超1%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:36&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;恒生科技指数日内跌幅扩大至2%，蔚来跌7%，百度、比亚迪股份跌4%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:29&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;华东重机、冰山冷热、东信和平、长虹美菱、常山北明、华新精科、一鸣食品、吉大正元、荣联科技、望变电气、梦网科技、浙大网新等前期热门股开盘集体跌停。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:26&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;上证指数低开0.53%，创业板指跌0.86%。培育钻石、稳定币、覆铜板、光通信板块领跌。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;恒指低开1.44%，报21807.98点；恒生科技指数跌1.45%。比亚迪电子、万国数据跌超3%，小鹏集团、蔚来、百度等跌超2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
 &lt;p&gt;12月15日周一，美股三大指数全线收跌，道琼斯工业平均指数下跌494点，纳斯达克综合指数跌1.18%，标普500指数跌1.15%。更值得关注的是，道指与纳指年内涨幅双双转负，纳指同时触发“死亡交叉”技术信号。此次下跌由金融股与科技股共同拖累，延续了上周的跌势——道指上周已累跌3.5%，标普500跌3.2%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;银行股的跌势尤为突出。KBW银行指数较高点已累跌约25%，区域银行股更创下连续12个交易日下跌的纪录。&lt;/strong&gt;压力来源涵盖网络安全事件频发、信用市场利差扩大、收益率曲线趋平及AI投资放缓带来的费用收入下滑。&lt;/p&gt;
@@ -275,7 +307,32 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;Evertern Wealth创始人Jason Stephens对CNBC表示，&lt;strong&gt;“圣诞行情”仍有可能出现。&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;我认为波动性只会持续这一周，之后随着年末临近，市场更多是在为2027年的交易做仓位布局。&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Astra 6.3和Skydive突破之后，网络热议：OpenAI将在6个月内解决机器人技术难题？</title><link>https://wallstreetcn.com/articles/3788208</link><guid>a4029c15cbea719460121084ab52c2cd05672e16185b583ff99a4a6be28dcfd6</guid><pubDate>Wed, 16 Dec 2026 01:29:34 GMT</pubDate><description>&lt;p&gt;一段65秒的视频，正在重新定义外界对AI控制机器人的想象边界。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息</title><link>https://wallstreetcn.com/articles/3788185</link><guid>3e153c0435c1ca184be3e89c9aa68d032108da126c3374457f49eacd1bef66d3</guid><pubDate>Wed, 16 Dec 2026 02:38:50 GMT</pubDate><description>&lt;p&gt;美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强，明年进一步适度收紧货币政策&amp;quot;可能是合适的&amp;quot;。&lt;/p&gt;
+&lt;p&gt;周二，Williams在Global Interdependence Center央行行长学院研讨会上发表讲话，直言&amp;quot;通胀远高于目标水平&amp;quot;，并将人工智能热潮列为当前推动通胀的持续性新变量。他预计，&lt;strong&gt;通胀将在2027年底降至2.5%左右，2029年才能回归美联储2%的目标——相较此前预测的2028年达标，时间线明显后移。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;作为美联储联邦公开市场委员会（FOMC）副主席及常任票委，&lt;strong&gt;Williams此次表态标志着这位长期偏鸽派官员完成了一次显著的政策立场转向。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一表态令市场对近期加息路径的预期进一步强化。据CME FedWatch数据，投资者目前认为美联储1月下旬会议上加息25个基点的概率超过80%，3月再次加息的可能性也已超过50%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+AI成为通胀持续性新驱动力
+
+&lt;p&gt;周二早些时候公布的一项衡量潜在生产者价格的指标显示，与人工智能相关品类的通胀正在加剧，能源冲击的余波亦尚未完全消退。这一数据为Williams当日讲话提供了直接背景。&lt;/p&gt;
+&lt;p&gt;Williams表示：&amp;quot;我预计关税和能源价格对通胀的影响最终会消退。&lt;strong&gt;然而，人工智能热潮带来的价格压力现已明显成为推动通胀的持续性因素。&amp;quot;他补充称，AI供应链的供需恢复平衡&amp;quot;可能需要相当长的时间&amp;quot;。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Williams还指出，当前美国正呈现&amp;quot;双轨经济&amp;quot;格局——AI驱动一侧的支出强劲，而住宅投资及非AI相关结构性投资则相对疲弱。他认为，AI对通胀的影响已不再是此前判断的&amp;quot;双向且大致平衡&amp;quot;，而是已明确转为单向的持续上行压力。&lt;/p&gt;
+
+上修通胀预期、失业率或进一步下降
+
+&lt;p&gt;此次讲话中，Williams几乎对所有关键经济预判进行了重新校准。&lt;/p&gt;
+&lt;p&gt;在通胀路径上，他预计2027年底通胀约在2.5%，2028年底降至2.25%，&lt;strong&gt;2029年最终实现2%目标。&lt;/strong&gt;这一预测较其10月及11月的表态明显偏悲观——彼时他认为2028年即可完成目标，2027年底通胀仅&amp;quot;略高于2%&amp;quot;。&lt;/p&gt;
+&lt;p&gt;与此同时，Williams对关税压力的判断也有所修正。他此前认为关税的涨价效应已基本传导完毕，而此次则明确表示关税可能在明年继续推动商品价格上涨。&lt;/p&gt;
+&lt;p&gt;在就业方面，Williams的判断则转向更为乐观。&lt;strong&gt;他预计当前4%的失业率将在未来两年内进一步下探至3.75%，&lt;/strong&gt;并对记者表示，当前劳动力市场并不过热，&amp;quot;失业率还可以再小幅下降，而不会从劳动力市场一侧产生通胀压力&amp;quot;。&lt;/p&gt;
+&lt;p&gt;在经济增长方面，Williams预计2026年全年GDP增速在2.75%至3%之间，2027年放缓至约2.5%，整体仍保持强劲。&lt;/p&gt;
+
+鸽派代表转向，政策收紧阻力降低
+
+&lt;p&gt;Williams此次立场转变的意义，不仅在于内容本身，更在于其在FOMC中的特殊地位。作为FOMC副主席及常任票委，他的政策倾向历来与美联储主席高度同调，其表态的权重天然高于多数地区联储行长。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;值得关注的是，Williams此前是美联储内部为数不多的偏鸽派代表之一。他曾在10月明确表示2027年无需进一步收紧，并对通胀前景持相对乐观态度。此次转向意味着，美联储内部支持持续加息的共识正在扩大，政策进一步收紧的阻力相应降低。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从背景来看，Williams本人将2026年定性为&amp;quot;意外之年&amp;quot;（A Year of Surprises）——在关税冲击及地缘政治等不利因素影响下，美国经济表现意外强劲，但通胀也意外持续高企。这促使他在年终对自身的政策坐标系进行系统性校正。&lt;/p&gt;
+&lt;p&gt;美联储已于上周将基准利率上调25个基点至4%至4.25%区间，这是年内第二次加息。与会官员同时暗示，2027年还将累计再加息至少50个基点。圣路易斯联储行长Alberto Musalem周一亦在接受媒体采访时表示，需要&amp;quot;在今年春季之前再加息数次&amp;quot;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Astra 6.3和Skydive突破之后，网络热议：OpenAI将在6个月内解决机器人技术难题？</title><link>https://wallstreetcn.com/articles/3788208</link><guid>a4029c15cbea719460121084ab52c2cd05672e16185b583ff99a4a6be28dcfd6</guid><pubDate>Wed, 16 Dec 2026 01:29:34 GMT</pubDate><description>&lt;p&gt;一段65秒的视频，正在重新定义外界对AI控制机器人的想象边界。&lt;/p&gt;
 &lt;p&gt;OpenAI最新发布的Skydive模型近日在一场机器人演示中完成了一次引人注目的操作：在没有任何专用机器人控制算法的情况下，仅凭一条语音指令，通过网页界面的实时摄像头画面和鼠标点击，独立操控一台双臂机器人，首次尝试便成功将一块积木放入纸箱，全程耗时约66秒。这一演示迅速在X平台引发广泛讨论，部分观察人士据此提出一个大胆判断：&lt;strong&gt;OpenAI将在6个月内解决机器人技术的核心难题。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;此次演示由机器人公司Tutor Intelligence联合创始人兼CEO Josh Gruenstein主导。他将Skydive定位为&amp;quot;机器人基础模型&amp;quot;，并指出，一个以每秒约5个视频观察与界面操作循环运行的模型，已足以实现对机器人的有效控制。&lt;/p&gt;
@@ -338,100 +395,7 @@ TIC数据存在托管统计局限，下一期报告将于1月19日发布
 &lt;p&gt;美国财政部指出，长期证券持仓月度数据以及《主要外国持有美国国债表》主要依据托管数据编制，能够反映海外持有美国证券的大致情况，但无法完全准确地识别证券的实际所有者。&lt;/p&gt;
 &lt;p&gt;例如，如果外国居民购买的美国国债存放在第三国托管账户中，相关持仓可能被归入托管地所在国家，而非最终投资者所属国家。由外国私人投资组合经理代其他国家居民管理的美国国债，也可能无法在数据中得到准确归属。&lt;/p&gt;
 &lt;p&gt;此外，部分外国国家持有的美元及其他美国资产并未纳入TIC统计。因此，单凭某个国家月度持仓的变化，难以准确判断其实际买卖规模和资金流向。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;按照美国财政部发布安排，下一期TIC报告将于2027年1月19日公布，涵盖2026年11月的国际资本流动数据。届时，市场将继续观察主要海外持有国的美债配置变化，以及美国跨境资本流入能否恢复。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫</title><link>https://wallstreetcn.com/articles/3788130</link><guid>dc9794bdced9701a8c776606e45026a2806684e0f6e6554bd4efbc5a5eb25438</guid><pubDate>Tue, 15 Dec 2026 23:44:51 GMT</pubDate><description>&lt;p&gt;通胀压力重新升温与AI投资回报的不确定性共同打击市场风险偏好。尽管甲骨文强劲的业绩和云业务增长一度提振科技股，但市场对高利率、融资成本和AI资本开支的担忧仍占据上风，美股指全线收跌。&lt;/p&gt;
-&lt;p&gt;周二美股三大指数集体走低。道指下跌1.62%，连续第五个交易日收跌，&lt;strong&gt;并自2026年以来首次转为年度累计下跌&lt;/strong&gt;；纳斯达克综合指数下跌0.87%，连续第二个交易日走低，&lt;strong&gt;11月20日以来一度重新收复年内跌幅，但如今再度转负。&lt;/strong&gt;标普500指数下跌1.30%，本月累计跌幅扩大至6.1%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;周二抛售从信用市场开始：债券投资者在多个角落同时要求更高的风险补偿，抛压在尾盘最后30分钟扩散到整个大盘。KBW银行指数较8月高点已回撤25%，&lt;strong&gt;区域银行连续第12个交易日下跌，创下有记录以来的最长连跌。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;美国最新PPI数据进一步强化了通胀黏性的担忧，打压风险偏好情绪。美国11月PPI同比上涨5.7%，虽然低于10月的6.3%，但服务成本上升显示通胀压力仍未完全消退。&lt;strong&gt;纽约联储主席John Williams随后表示，明年可能仍需要进一步收紧货币政策。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;WTI原油下跌2.2%，跌至四个月低位，能源股成为标普500表现最差的板块。黄金则逆势上涨1.1%，重新站上3700美元。美国10年期国债收益率小幅回落，美元基本持平，比特币一度跌破44000美元，随后收复部分失地。&lt;/p&gt;
-道指年内首次转跌，市场下跌广度扩大
-&lt;p&gt;&lt;strong&gt;周二收盘，美国三大股指全线下挫。&lt;/strong&gt;道指下跌1.62%，报47713.51点。标普500指数跌幅1.30%，报6893.46点。纳指下跌0.87%，报23106.43点。&lt;/p&gt;
-&lt;p&gt;道指连续第五个交易日下跌，年内表现首次转负。&lt;strong&gt;标普500指数本月累计下跌6.1%，若最终连续第四个月收跌，将成为1941年以来首次在年末连续四个月下跌。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;三大指数在最后30分钟集体加速下跌，把早盘的涨幅尽数抹去。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;纳斯达克100指数的50日均线正式下穿200日均线，形成死亡交叉，这是4月以来首次。技术分析派把这个形态视作中期趋势转弱的信号。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标普500指数11个主要板块全部收跌。&lt;/strong&gt;能源板块下跌2.4%，成为表现最差的板块。当天原油价格结算价下跌近2%，跌至四个月低位，油价走弱直接拖累能源股。金融板块下跌1.6%，消费品等板块同样承压。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;市场下跌广度也进一步恶化。&lt;/strong&gt;纽约证券交易所下跌股票数量与上涨股票数量之比达到3.2比1，纳斯达克市场这一比例为1.83比1。&lt;/p&gt;
-&lt;p&gt;标普500指数仅录得2只52周新高股票，却有29只股票创下52周新低。纳斯达克市场则有70只股票创下52周新高，391只股票跌至52周新低。&lt;/p&gt;
-&lt;p&gt;Franklin Templeton Institute首席市场策略师Chris Galipeau表示，投资者需要接受未来仍有许多不确定因素。他认为，相关企业的基本面并未彻底恶化，但投资者正在变得更加挑剔。&lt;/p&gt;
-&lt;p&gt;彭博宏观策略师Frank Monkam认为，做空每一次反弹正在取代逢低买入。他统计，&lt;strong&gt;在标普500跌幅超过1%之后的五日远期回报，两周移动均值已降至年内最负水平附近，约为负4%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;他还指出，期权的风险反转期限结构正在走平，说明投资者把下跌风险定价到了更远的期限。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;甲骨文上涨近10%，AI交易却未能获得广泛提振&lt;/strong&gt;
-&lt;p&gt;甲骨文成为周二标普500指数表现最好的成分股之一，股价上涨9.9%，创下11月23日以来最大单日涨幅。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;此前，甲骨文公布的营收表现超过市场预期，并宣布与谷歌及Meta达成总额420亿美元的新合同。强劲的云业务需求为AI基础设施投资前景提供了积极信号，也一度带动半导体等相关股票上涨。&lt;/p&gt;
-&lt;p&gt;不过，这轮上涨并未扩散至整个科技板块。费城半导体指数盘中一度上涨2.7%，随后回吐涨幅，最终收跌0.5%。Meta早盘上涨后同样转跌，收盘下跌0.2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;彭博援引Crossbridge Capital首席投资官Manish Singh的观点称，算力需求本身并不是主要疑问，真正的问题在于，未来三至四年，谁能够为持续交付这些算力所需的庞大资本需求提供资金支持。&lt;/p&gt;
-&lt;p&gt;科技股方面，Tesla上涨1%，此前欧盟成员国支持相关方案，为其辅助驾驶系统在欧盟27国推广扫清障碍。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Anthropic上涨4.88%，收于129.22美元，盘中触及131.84美元的历史新高。&lt;/strong&gt;锁定期解禁带来大量期权交易，对冲盘平仓叠加指数纳入预期，推动了这波上涨。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;英伟达则下跌3.63%，收于119.13美元，跌破5月以来的低位。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;英伟达较历史高点已下跌逾五成，市值蒸发2.9万亿美元，&lt;strong&gt;重新被微软、谷歌和苹果反超。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-信贷压力蔓延，银行股与科技股同步承压
-&lt;p&gt;除AI投资回报问题外，信贷市场的压力也成为拖累美股的重要因素。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;高盛超大规模云厂商30年期CDS篮子升破180个基点，创下纪录高位。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;整体投资级CDS篮子报116.6个基点，同样处于高位。&lt;/strong&gt;CDS是债权人买入的违约保险，报价越高，意味着市场认为借钱方违约的风险越大。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;数据中心CDS更是处于上涨趋势中。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;信贷市场的紧张情绪正在向银行股传导。金融板块周二下跌1.6%，录得连续第五个交易日下跌。&lt;/p&gt;
-&lt;p&gt;银行股是当天跌幅最集中的板块。区域银行ETF跌2.13%，嘉信理财跌2.11%，花旗跌1.89%，摩根大通跌1.25%，富国银行、美国银行同步走低。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;KBW银行指数收于147.15点，较8月高点回撤约25%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;保险企业面临的网络安全风险也受到关注。大都会人寿MetLife下挫3.11%，Piper Sandler认为，保险公司掌握大量敏感个人信息，其内部数据库可能使其成为网络攻击的重点目标。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;与此同时，金融条件收紧也促使华尔街机构下调美股前景。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;摩根大通策略团队将标普500指数2027年底目标位从8200点下调至7700点，成为主要华尔街机构中较低的预测之一。该团队认为，金融条件收紧以及AI投资周期面临的风险，可能对美股形成压力。&lt;/p&gt;
-&lt;p&gt;分析认为，美联储加息放慢贷款增长、AI带来的网络安全支出，以及今年已有七家银行倒闭。谷歌正用AI代理帮助客户比较存款利率，这会抽走银行赖以生存的低成本存款。&lt;/p&gt;
-债汇：美债收益率小幅回落，美元暂时企稳
-&lt;p&gt;尽管通胀数据仍然偏高，股市下跌带来的避险需求为美债提供了支撑。市场正在同时权衡两个方向，一方面是美联储可能进一步加息，另一方面是金融条件收紧对经济增长和企业盈利的潜在冲击。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wallstreetcn.com/articles/3788170"&gt;据华尔街见闻&lt;/a&gt;，美国11月生产者价格指数同比上涨5.7%，虽然较10月的6.3%有所放缓，但服务价格上涨仍然令人担忧。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;John Williams周二表示，近期数据表明，通胀的潜在趋势尚未朝着预期方向发展，与此同时，美国经济表现甚至有所增强。他认为，为了让通胀回到目标水平，明年可能需要进一步提高借贷成本。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;根据CME FedWatch数据，市场对美联储1月加息至少25个基点的预期升至82.7%，高于一周前约67%的水平。&lt;/p&gt;
-&lt;p&gt;Newedge Wealth投资组合策略主管Brian Nick指出，最新生产者价格数据加剧了市场对利率上升和收益率曲线倒挂的担忧，也与当前股市抛售走势相吻合。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;债券市场周二出现一定程度的避险需求&lt;/strong&gt;。10年期美债收益率收于4.838%，跌2.1个基点，盘中一度低见4.824%。短端表现更强，两年期收益率下行约3个基点，30年期则微升约1个基点。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;外汇市场方面，美元指数基本持平。欧元上涨0.2%，报1.0767美元；英镑基本持平，报1.2845美元；日元同样变化不大，美元兑日元报161.82。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-大宗商品：油价跌至四个月低位，黄金重新站上3700美元
-&lt;p&gt;大宗商品市场呈现明显分化。原油继续下跌，黄金走强。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;WTI原油下跌2.2%，收于每桶75.85美元；布伦特原油同样走低，跌至四个月低位。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;分析认为当前原油市场的增长担忧，正在压过地缘政治风险带来的溢价支撑。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;黄金则上涨1.1%，报每盎司3705.56美元，重新站上3700美元关口。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;加密货币方面，&lt;strong&gt;比特币盘中一度下跌5.8%，短暂跌破44000美元，随后收复部分跌幅，最终仍下跌超2%。&lt;/strong&gt;以太坊下跌1.4%，报1403.25美元。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 从卖芯到租芯！英伟达商业模式转型的代价：营收降低，折旧攀升</title><link>https://wallstreetcn.com/articles/3788211</link><guid>40bd8fd43b1298169eb27db16fd2a348390e6ea2e4b20d0a35034578011ec379</guid><pubDate>Wed, 16 Dec 2026 01:39:50 GMT</pubDate><description>&lt;p&gt;英伟达正在将部分AI芯片的销售模式转向租赁，这一转变在财务层面的代价已逐渐浮现——&lt;strong&gt;近期现金流收窄、营收确认周期拉长、折旧成本上升&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;据科技媒体The Information 12月15日报道，会计专家指出，&lt;strong&gt;现金流减少是此次模式转型最直接、最显著的财务冲击&lt;/strong&gt;。在营收层面，影响幅度取决于英伟达最终采用何种租赁会计处理方式，但在最不利的情景下，若该租赁模式在去年10月季度已全面实施，英伟达当季营收增速将从实际录得的&lt;strong&gt;103%大幅收窄至约65%&lt;/strong&gt;。摩根士丹利分析师对此总结称：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;“这一局面需要耐心，相关问题不会马上得到厘清。”&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;受上述不确定性拖累，英伟达股价近日持续承压，&lt;strong&gt;周二收盘报119.22美元&lt;/strong&gt;，创下阶段性收盘低点，较黄仁勋此前辞任CEO风波期间的最低点还低出数美元。目前，市场最大的悬念在于：究竟有多少客户将被纳入这一新模式，以及英伟达将采用经营性租赁还是销售型租赁进行会计处理——&lt;strong&gt;两种方式对财报的影响截然不同&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-营收冲击：最坏情景下单季少计220亿美元
-&lt;p&gt;报道称，潜在受影响的营收规模不容小觑。英伟达财报显示，&lt;strong&gt;截至去年10月的第三财季，约470亿美元（占总营收约41%）来自&amp;quot;多元化AI专用数据中心及各行业、各国AI工厂&amp;quot;&lt;/strong&gt;，这一类别涵盖了向客户转租芯片的neocloud及特斯拉等企业。亚马逊、微软、谷歌等大型云服务商贡献了英伟达逾半数营收，不在此次调整范围之内。&lt;/p&gt;
-&lt;p&gt;The Information此前报道，&lt;strong&gt;仅东南亚地区的数据中心就贡献了英伟达芯片营收的10%至15%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;以约20%的营收（即当季约230亿美元）受到影响为假设前提：若英伟达采用经营性租赁，且租期为五年，则这230亿美元的营收将被分摊至未来20个季度逐步确认，&lt;strong&gt;当季仅能确认约10亿美元&lt;/strong&gt;，其余部分递延至后续19个季度。&lt;/p&gt;
-&lt;p&gt;按此计算，&lt;strong&gt;英伟达去年10月季度营收将从实际报告的约116亿美元减少约220亿美元，降至约94亿美元&lt;/strong&gt;。然而，若相较于上年同期的57亿美元，仍是大幅增长。&lt;/p&gt;
-折旧压力：资产上表，成本重构
-&lt;p&gt;&lt;strong&gt;会计层面的变化同样值得关注。&lt;/strong&gt;会计分析师及研究员Olga Usvyatsky指出，若采用经营性租赁，&lt;strong&gt;英伟达需将出租的芯片及相关系统列为资产负债表上的固定资产&lt;/strong&gt;，并通过折旧费用逐期摊销硬件成本，该折旧通常计入租赁收入的成本项下，取代原有销售模式下一次性确认的销售成本。&lt;/p&gt;
-&lt;p&gt;毛利率最终是升是降，将取决于租赁定价与相关成本的对比关系。此外，折旧费用在特定税务架构下还可能降低英伟达的应税所得，使整体利润影响更难以简单量化。&lt;/p&gt;
-&lt;p&gt;黄仁勋上周在向国会委员会发表开场陈述时宣布了这一变化，表示&lt;strong&gt;新模式将适用于“区域云服务商”，但未对该群体作出明确界定&lt;/strong&gt;。据知情人士透露，&lt;strong&gt;该计划主要针对海外客户&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;然而，边界并不清晰。部分总部位于美国的新兴云服务商（neocloud）在海外设有运营机构，而部分外资云服务商则在美国境内设有数据中心。此外，英伟达可能允许美国本土的neocloud同样参与新的租赁方案，这进一步增加了评估营收影响的难度。&lt;/p&gt;
-另一种可能：销售型租赁或令财报&amp;quot;毫发无损&amp;quot;
-&lt;p&gt;上述最坏情景存在一个重要的前提假设——英伟达采用经营性租赁。据报道，但哥伦比亚大学会计学教授Shivaram Rajgopal在上周五的一篇博文中提出了不同判断。他认为，黄仁勋表示英伟达将在AI系统“整个使用寿命内”保留所有权并租赁给单一服务商，这一表述更倾向于&lt;strong&gt;销售型租赁&lt;/strong&gt;的特征。&lt;/p&gt;
-&lt;p&gt;若采用销售型租赁，英伟达将在租赁开始时一次性确认绝大部分收入，后续仅按期确认利息收入，芯片也无需列入资产负债表，折旧压力随之消失。Rajgopal教授表示，在销售型租赁下，“利润根本不会下降，反而会因租赁利息而略有上升。”&lt;/p&gt;
-&lt;p&gt;尽管会计处理方式存在诸多不确定性，部分分析师认为，&lt;strong&gt;只要终端需求保持强劲，商业模式的调整对英伟达长期价值的影响有限&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;D.A. Davidson股票分析师Gil Luria表示，英伟达同意为本身尚未盈利的neocloud提供融资支持，“把自己逼进了这个角落，这并不理想”。但他同时指出，“只要需求在，他们就能把这件事做通，现金流的转变也不会那么剧烈。我认为这次商业模式的调整不会改变公司的内在价值。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街齐声造势之下，解禁首日，Anthropic强势创出新高</title><link>https://wallstreetcn.com/articles/3788204</link><guid>bcd0a4e7d96fa1dac7f5a63b5f57f9318c5328d6afba5bea913949dfb89236de</guid><pubDate>Wed, 16 Dec 2026 00:38:12 GMT</pubDate><description>&lt;p&gt;面对Anthropic潜在的新增股票供给，市场并未出现明显抛压，股价反而在华尔街密集看涨报告的推动下继续走高。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;按照美国财政部发布安排，下一期TIC报告将于2027年1月19日公布，涵盖2026年11月的国际资本流动数据。届时，市场将继续观察主要海外持有国的美债配置变化，以及美国跨境资本流入能否恢复。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华尔街齐声造势之下，解禁首日，Anthropic强势创出新高</title><link>https://wallstreetcn.com/articles/3788204</link><guid>bcd0a4e7d96fa1dac7f5a63b5f57f9318c5328d6afba5bea913949dfb89236de</guid><pubDate>Wed, 16 Dec 2026 00:38:12 GMT</pubDate><description>&lt;p&gt;面对Anthropic潜在的新增股票供给，市场并未出现明显抛压，股价反而在华尔街密集看涨报告的推动下继续走高。&lt;/p&gt;
 &lt;p&gt;周二，&lt;strong&gt;Anthropic迎来上市后的首轮限售股解禁，最多3.03亿股股票获得出售资格，涉及市值约380亿美元。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;然而股价盘中一度上涨约7%，最高触及131.82美元，创上市以来历史新高。&lt;/strong&gt;这意味着，至少在解禁首日，投资者对新增股票供给的担忧暂时让位于对公司增长前景的乐观预期。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
