@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 04:59:20 GMT</lastBuildDate><item><title>[华尔街见闻] OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片</title><link>https://wallstreetcn.com/articles/3788219</link><guid>d6b7789104ba40e67523ad36976e7b042cbcc351179bde6b0666df22bd0eafa7</guid><pubDate>Wed, 16 Dec 2026 03:50:13 GMT</pubDate><description>&lt;p&gt;OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。&lt;strong&gt;在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。&lt;/strong&gt;在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 16 Dec 2026 05:29:23 GMT</lastBuildDate><item><title>[华尔街见闻] OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片</title><link>https://wallstreetcn.com/articles/3788219</link><guid>d6b7789104ba40e67523ad36976e7b042cbcc351179bde6b0666df22bd0eafa7</guid><pubDate>Wed, 16 Dec 2026 03:50:13 GMT</pubDate><description>&lt;p&gt;OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。&lt;strong&gt;在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。&lt;/strong&gt;在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。&lt;/p&gt;
 &lt;p&gt;北京时间12月16日凌晨，半导体分析机构SemiAnalysis在旗下开源测试平台InferenceX披露了这一结果，测试曲线更新于12月14日。这组数据来自OpenAI提交的官方预览测试，也是Jalapeño首次参加专门模拟AI智能体（Agent）工作流的AgentX基准测试。由于开源“考场”需要所有芯片跑同一套公开权重以便同台对比，Jalapeño此次运行的是Meta开源的8160亿参数模型Muse Spark 1.3（Open 816B）。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;三个多月前，&lt;strong&gt;英伟达刚在同一个AgentX测试里预览过Vera Rubin NVL72，跑出比上一代GB300最高高出30倍的每瓦吞吐量。如今，作为英伟达的重要客户，OpenAI带着自己造的芯片走进同一个“考场”&lt;/strong&gt;，把AI竞争从模型参数一路拉进了机房电表账本里。&lt;/p&gt;
@@ -294,7 +294,62 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;苹果先进制造中心于今年8月在休斯敦同一基地开放，主要面向中小企业和全国各地的创新人才，分享苹果产品制造过程中使用的先进技术和工艺。&lt;/p&gt;
 &lt;p&gt;培训由苹果工程师负责，免费向参与者开放，结合课堂教学和实际操作，内容涵盖先进自动化技术，以及利用机器学习进行质量控制等领域。参与者可以使用中心实验室的先进设备，了解智能制造技术如何应用于实际生产。&lt;/p&gt;
 &lt;p&gt;当地高校也已参与其中。Rice University和University of Houston的学生已经与苹果工程师合作，解决真实的制造问题。该中心同时延续了苹果在底特律设立制造学院的经验。苹果称，底特律制造学院已帮助近1000名工人、学生和创业者学习智能制造技术，并了解AI如何融入日常运营。&lt;/p&gt;
-&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股双创指数盘中持续拉升，均涨超1%，算力硬件反弹，国债期货再走强，恒科指跌1%，权重科网股多数下跌</title><link>https://wallstreetcn.com/articles/3788214</link><guid>a87cf6b3dc964a2125a5b8bed900527b7db18c345a6a14c91cac8a9d49157c22</guid><pubDate>Wed, 16 Dec 2026 04:02:43 GMT</pubDate><description>&lt;p&gt;12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，盘初权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大升幅。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件盘中拉升，源杰科技、联讯仪器、东山精密、中科飞测等表现突出。半导体产业链亦走强。&lt;/p&gt;
+&lt;p&gt;苹果希望通过生产设施、技术培训和教育合作相结合的方式，扩大美国本土制造能力。这意味着休斯敦基地的作用并不局限于产品组装，还包括制造技术推广和当地人才培养。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
+&lt;p&gt;12月15日周一，美股三大指数全线收跌，道琼斯工业平均指数下跌494点，纳斯达克综合指数跌1.18%，标普500指数跌1.15%。更值得关注的是，道指与纳指年内涨幅双双转负，纳指同时触发“死亡交叉”技术信号。此次下跌由金融股与科技股共同拖累，延续了上周的跌势——道指上周已累跌3.5%，标普500跌3.2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;银行股的跌势尤为突出。KBW银行指数较高点已累跌约25%，区域银行股更创下连续12个交易日下跌的纪录。&lt;/strong&gt;压力来源涵盖网络安全事件频发、信用市场利差扩大、收益率曲线趋平及AI投资放缓带来的费用收入下滑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Oppenheimer在上周末报告中写道，&lt;strong&gt;“市场调整尚未完成，因为市场广度尚未达到历史上与长期机会相关的超卖水平。”&lt;/strong&gt;&lt;/p&gt;
+银行股跌入“熊市区间”，网络安全只是导火索
+&lt;p&gt;银行股是本轮下跌的核心压力来源，但拖累它的远不止网络攻击这一条线。&lt;/p&gt;
+&lt;p&gt;KBW银行指数——涵盖24只银行股的一篮子指数——较8月高点已下跌23.4%，&lt;strong&gt;正式进入熊市区间。&lt;/strong&gt;仅上周一周，该指数就跌去6%，为年内最大单周跌幅，同期标普500跌4.85%。据S&amp;amp;P Global Market Intelligence分析，上周282家银行中有270家录得负回报。&lt;/p&gt;
+&lt;p&gt;个股层面，摩根大通周一单日跌近3%，美国银行和富国银行各跌约2%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;网络安全事件接连曝光，加剧了市场对银行体系的担忧。&lt;/strong&gt;据Axios报道，Apollo旗下保险子公司Athene披露遭遇网络攻击，Principal Financial Group数百万客户账户访问受阻逾一周，Huntington Bancshares也在调查一起“社会工程学”网络安全事件。Athene首席执行官Grant Kvalheim在监管文件中表示，“代理人工智能正在改变每一家金融机构的网络安全格局。”尽管目前尚不清楚此次事件是否直接涉及AI。&lt;/p&gt;
+&lt;p&gt;Evercore ISI分析师估算，若网络安全投入使银行明年费用增速提高2个百分点，每股收益可能因此下滑3%。分析师在报告中将更深层的风险定性为“潜在的储户不安情绪”——一旦客户开始担忧资金安全，尤其是中小银行的客户，后果将难以控制。&lt;/p&gt;
+&lt;p&gt;高盛交易台分析显示，&lt;strong&gt;从技术面看，KBW银行指数的RSI已跌至2023年3月以来最超卖水平，对冲基金正以近年来最激进的速度抛售金融股。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;网络安全之外，银行股还面临多重基本面压力。更大的宏观压力同样不可忽视&lt;/strong&gt;：短端利率高企、收益率曲线趋平，以及信贷质量恶化的隐忧，共同构成了银行股承压的结构性背景，而非单纯的情绪性抛售。目前银行方面尚未报告储户出现大规模异动，但监管层的关注度料将随之上升。&lt;/p&gt;
+“数据中心CDS简直是一场屠杀！”信用市场波动令银行股估值承压
+&lt;p&gt;&lt;strong&gt;信用市场的压力同样在加剧。&lt;/strong&gt;高收益债（HY）表现最差，投资级（IG）利差扩大至2025年5月以来最宽水平，Ba级利差跟随CCC级突破本轮周期新高。&lt;strong&gt;超大规模云计算企业（Hyperscaler）的信用违约互换（CDS）创历史新高。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;数据中心相关CDS同样大幅走阔。Zerohedge写道：“数据中心 CDS 简直就是一场血腥屠杀！”&lt;strong&gt;这种信用市场的压力通过银行的贷款敞口和融资成本传导，直接影响银行股估值。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;彭博宏观策略师Frank Monkam在报告中指出，&lt;strong&gt;“逢跌买入”（BTFD）策略的有效性正在减弱，“逢涨卖出”（SER）的逻辑正在积累支撑。他写道，上行催化剂越来越短暂，而下行风险则具有结构性、持续性，且可能自我强化。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;数据显示，标普500在跌幅超过1%后的5日远期回报两周移动均值，已降至年内最低水平，接近-4%。期权市场的风险逆转期限结构趋于平坦，意味着市场对下行风险的定价已延伸至更长时间维度，而非仅仅是短期波动。&lt;/p&gt;
+&lt;p&gt;Axios指出，&lt;strong&gt;银行股走弱通常被视为整体经济的预警信号，AI投资潜在放缓带来的相关费用收入压力，与上述多重因素叠加，构成当前银行股承压的逻辑。&lt;/strong&gt;&lt;/p&gt;
+纳指死亡交叉，科技股抛售压力仍在
+&lt;p&gt;纳指周二触发“死亡交叉”——即50日均线下穿200日均线，这是该指数自“4月对等关税日”以来首次出现这一技术信号。费城半导体指数（SOX）本月早些时候已率先触发死亡交叉，纳指此番跟进。&lt;strong&gt;道琼斯指数和纳斯达克指数年初至今均转跌。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;据高盛交易台数据，对冲基金科技股持仓已降至历史第2百分位，专业投资者减仓科技股速度之快令人瞩目。&lt;/strong&gt;The Market Ear评论称，边际卖家正变得越来越稀少——“你不需要基本面大幅改善才能从这种仓位水平触发反弹，你只需要卖盘放缓。”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;英伟达（Nvidia）周二进一步承压，宣布进一步收紧对海外出售芯片的政策。英伟达股价已较历史高点下跌逾50%，市值蒸发约2.9万亿美元，市值再度低于微软、谷歌和苹果。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;当日科技板块整体勉强收涨，主要得益于Anthropic（ANT）上涨5%——其IPO后锁定期于周二到期，叠加指数纳入预期，带动期权成交量大幅放大。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;甲骨文（ORCL）在发布强劲财报后也录得上涨。但“Mag7”中的Meta、英伟达、苹果均收跌，英特尔、高通同样走低。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+避险资金流向黄金，美元暂歇
+&lt;p&gt;在股市与信用市场双双承压之际，资金流向出现分化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;黄金重新站上3700美元/盎司上方，成为当日主要避险资产。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;美元指数基本持平，暂停了此前的强势走势。比特币一度跌至43000美元附近，随后有所反弹，但仍收跌。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;债券市场方面，尽管当日公布的核心PPI数据偏热，美联储官员Williams也发表鹰派表态——称2027年“仍需进一步收紧”，预计通胀要到2029年才能回落至2%目标——但市场对加息的预期反而有所下降，短端收益率走低，2年期国债收益率下行3个基点，30年期上行1个基点。&lt;/p&gt;
+&lt;p&gt;油价同步走弱，WTI原油跌至75美元附近，为8月以来最低，增长担忧压过了地缘政治溢价。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;比特币价格一度暴跌至4.3万美元左右，随后反弹（但最终仍以下跌收盘）……&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.zerohedge.com/sites/default/files/inline-images/image_1797365685934.png"&gt;&lt;/a&gt;&lt;/p&gt;
+后市：调整是否已近尾声？
+&lt;p&gt;市场对后市的判断存在分歧。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Oppenheimer维持谨慎立场，认为市场广度尚未达到历史超卖水平，半导体板块“仍需3至6个月时间筑底”。&lt;/strong&gt;三大指数均较52周高点下跌至少10%，VanEck半导体ETF（SMH）较近期高点跌幅已超37%。&lt;/p&gt;
+&lt;p&gt;Evercore ISI则相对乐观。该机构首席股票、&lt;strong&gt;衍生品及量化策略师Julian Emanuel预计，标普500将在2027年底升至7900点，AI驱动的牛市将延续至第五年，双位数盈利增长是核心支撑。&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;EVR ISI策略预计&amp;#x27;AI革命&amp;#x27;牛市将延续，明年将创历史新高，2027年的涨幅将受到&amp;#x27;创伤后应激&amp;#x27;的压制，但不会就此终结。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Evertern Wealth创始人Jason Stephens对CNBC表示，&lt;strong&gt;“圣诞行情”仍有可能出现。&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我认为波动性只会持续这一周，之后随着年末临近，市场更多是在为2027年的交易做仓位布局。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股双创指数盘中持续拉升，均涨超1%，算力硬件反弹，国债期货再走强，恒科指跌1%，权重科网股多数下跌</title><link>https://wallstreetcn.com/articles/3788214</link><guid>a87cf6b3dc964a2125a5b8bed900527b7db18c345a6a14c91cac8a9d49157c22</guid><pubDate>Wed, 16 Dec 2026 04:02:43 GMT</pubDate><description>&lt;p&gt;12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，盘初权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大升幅。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件盘中拉升，源杰科技、联讯仪器、东山精密、中科飞测等表现突出。半导体产业链亦走强。&lt;/p&gt;
 &lt;p&gt;港股亦低开低走，恒指、恒科指早盘双双下跌，恒科指一度跌超2%，盘中跌幅有所收窄，光模块、光纤等算力硬件反弹，中际旭创涨超7%。蔚来、比亚迪股份、理想汽车、零跑汽车、小鹏集团仍承压，抑制恒生科技指数。此外，互联网巨头同样承压，阿里巴巴、美团领跌。&lt;/p&gt;
 &lt;p&gt;债市方面，国债期货延续上涨势头，国债收益率继续回落。&lt;a href="https://wallstreetcn.com/articles/3788162?keyword=%E5%9B%BD%E5%80%BA#from=android"&gt;华尔街见闻文章&lt;/a&gt;此前写道，申万宏源指出，当前做多利率债和高等级信用债已成为市场一致预期，且这一共识仍在强化。经济内需偏弱、短期新增政策出台概率不高，叠加债基赎回压力缓和、信用风险担忧持续，机构资金加速向安全资产集中，债市做多惯性有望延续。&lt;/p&gt;
 &lt;p&gt;商品方面，国内商品期货多数上涨。核心市场走势：&lt;/p&gt;
@@ -390,62 +445,7 @@ DRAM量价齐升，前三季度净赚1320亿元
 &lt;p&gt;本届火山引擎FORCE原动力大会于12月16日至18日在上海世博中心举行，首次由往年的两天扩充为三天，凸显企业级AI生态的丰富度提升。&lt;/p&gt;
 &lt;p&gt;大会重点围绕企业级智能体规模化商用（如ArkClaw、AgentKit）、AI云原生及影视/短剧工业化管线展开。&lt;/p&gt;
 &lt;p&gt;在视频模型产品线方面，火山引擎此前预告Seedance全新版本将在本届大会亮相。&lt;/p&gt;
-&lt;p&gt;该版本预计为Seedance 2.6，重点强化长视频单次生成时长与画面稳定性，直接对标阿里巴巴上周发布的45秒直出模型HappyWan。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负</title><link>https://wallstreetcn.com/articles/3788207</link><guid>ccc188617bcb0fb54f05b407852456df0bbf961da15ab8cb567e46ed8497dcc7</guid><pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate><description>&lt;p&gt;科技股与银行股的双重压力，正在把美股推向更深的泥潭。&lt;/p&gt;
-&lt;p&gt;12月15日周一，美股三大指数全线收跌，道琼斯工业平均指数下跌494点，纳斯达克综合指数跌1.18%，标普500指数跌1.15%。更值得关注的是，道指与纳指年内涨幅双双转负，纳指同时触发“死亡交叉”技术信号。此次下跌由金融股与科技股共同拖累，延续了上周的跌势——道指上周已累跌3.5%，标普500跌3.2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;银行股的跌势尤为突出。KBW银行指数较高点已累跌约25%，区域银行股更创下连续12个交易日下跌的纪录。&lt;/strong&gt;压力来源涵盖网络安全事件频发、信用市场利差扩大、收益率曲线趋平及AI投资放缓带来的费用收入下滑。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Oppenheimer在上周末报告中写道，&lt;strong&gt;“市场调整尚未完成，因为市场广度尚未达到历史上与长期机会相关的超卖水平。”&lt;/strong&gt;&lt;/p&gt;
-银行股跌入“熊市区间”，网络安全只是导火索
-&lt;p&gt;银行股是本轮下跌的核心压力来源，但拖累它的远不止网络攻击这一条线。&lt;/p&gt;
-&lt;p&gt;KBW银行指数——涵盖24只银行股的一篮子指数——较8月高点已下跌23.4%，&lt;strong&gt;正式进入熊市区间。&lt;/strong&gt;仅上周一周，该指数就跌去6%，为年内最大单周跌幅，同期标普500跌4.85%。据S&amp;amp;P Global Market Intelligence分析，上周282家银行中有270家录得负回报。&lt;/p&gt;
-&lt;p&gt;个股层面，摩根大通周一单日跌近3%，美国银行和富国银行各跌约2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;网络安全事件接连曝光，加剧了市场对银行体系的担忧。&lt;/strong&gt;据Axios报道，Apollo旗下保险子公司Athene披露遭遇网络攻击，Principal Financial Group数百万客户账户访问受阻逾一周，Huntington Bancshares也在调查一起“社会工程学”网络安全事件。Athene首席执行官Grant Kvalheim在监管文件中表示，“代理人工智能正在改变每一家金融机构的网络安全格局。”尽管目前尚不清楚此次事件是否直接涉及AI。&lt;/p&gt;
-&lt;p&gt;Evercore ISI分析师估算，若网络安全投入使银行明年费用增速提高2个百分点，每股收益可能因此下滑3%。分析师在报告中将更深层的风险定性为“潜在的储户不安情绪”——一旦客户开始担忧资金安全，尤其是中小银行的客户，后果将难以控制。&lt;/p&gt;
-&lt;p&gt;高盛交易台分析显示，&lt;strong&gt;从技术面看，KBW银行指数的RSI已跌至2023年3月以来最超卖水平，对冲基金正以近年来最激进的速度抛售金融股。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;网络安全之外，银行股还面临多重基本面压力。更大的宏观压力同样不可忽视&lt;/strong&gt;：短端利率高企、收益率曲线趋平，以及信贷质量恶化的隐忧，共同构成了银行股承压的结构性背景，而非单纯的情绪性抛售。目前银行方面尚未报告储户出现大规模异动，但监管层的关注度料将随之上升。&lt;/p&gt;
-“数据中心CDS简直是一场屠杀！”信用市场波动令银行股估值承压
-&lt;p&gt;&lt;strong&gt;信用市场的压力同样在加剧。&lt;/strong&gt;高收益债（HY）表现最差，投资级（IG）利差扩大至2025年5月以来最宽水平，Ba级利差跟随CCC级突破本轮周期新高。&lt;strong&gt;超大规模云计算企业（Hyperscaler）的信用违约互换（CDS）创历史新高。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;数据中心相关CDS同样大幅走阔。Zerohedge写道：“数据中心 CDS 简直就是一场血腥屠杀！”&lt;strong&gt;这种信用市场的压力通过银行的贷款敞口和融资成本传导，直接影响银行股估值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;彭博宏观策略师Frank Monkam在报告中指出，&lt;strong&gt;“逢跌买入”（BTFD）策略的有效性正在减弱，“逢涨卖出”（SER）的逻辑正在积累支撑。他写道，上行催化剂越来越短暂，而下行风险则具有结构性、持续性，且可能自我强化。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;数据显示，标普500在跌幅超过1%后的5日远期回报两周移动均值，已降至年内最低水平，接近-4%。期权市场的风险逆转期限结构趋于平坦，意味着市场对下行风险的定价已延伸至更长时间维度，而非仅仅是短期波动。&lt;/p&gt;
-&lt;p&gt;Axios指出，&lt;strong&gt;银行股走弱通常被视为整体经济的预警信号，AI投资潜在放缓带来的相关费用收入压力，与上述多重因素叠加，构成当前银行股承压的逻辑。&lt;/strong&gt;&lt;/p&gt;
-纳指死亡交叉，科技股抛售压力仍在
-&lt;p&gt;纳指周二触发“死亡交叉”——即50日均线下穿200日均线，这是该指数自“4月对等关税日”以来首次出现这一技术信号。费城半导体指数（SOX）本月早些时候已率先触发死亡交叉，纳指此番跟进。&lt;strong&gt;道琼斯指数和纳斯达克指数年初至今均转跌。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据高盛交易台数据，对冲基金科技股持仓已降至历史第2百分位，专业投资者减仓科技股速度之快令人瞩目。&lt;/strong&gt;The Market Ear评论称，边际卖家正变得越来越稀少——“你不需要基本面大幅改善才能从这种仓位水平触发反弹，你只需要卖盘放缓。”&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;英伟达（Nvidia）周二进一步承压，宣布进一步收紧对海外出售芯片的政策。英伟达股价已较历史高点下跌逾50%，市值蒸发约2.9万亿美元，市值再度低于微软、谷歌和苹果。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;当日科技板块整体勉强收涨，主要得益于Anthropic（ANT）上涨5%——其IPO后锁定期于周二到期，叠加指数纳入预期，带动期权成交量大幅放大。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;甲骨文（ORCL）在发布强劲财报后也录得上涨。但“Mag7”中的Meta、英伟达、苹果均收跌，英特尔、高通同样走低。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-避险资金流向黄金，美元暂歇
-&lt;p&gt;在股市与信用市场双双承压之际，资金流向出现分化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;黄金重新站上3700美元/盎司上方，成为当日主要避险资产。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;美元指数基本持平，暂停了此前的强势走势。比特币一度跌至43000美元附近，随后有所反弹，但仍收跌。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;债券市场方面，尽管当日公布的核心PPI数据偏热，美联储官员Williams也发表鹰派表态——称2027年“仍需进一步收紧”，预计通胀要到2029年才能回落至2%目标——但市场对加息的预期反而有所下降，短端收益率走低，2年期国债收益率下行3个基点，30年期上行1个基点。&lt;/p&gt;
-&lt;p&gt;油价同步走弱，WTI原油跌至75美元附近，为8月以来最低，增长担忧压过了地缘政治溢价。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;比特币价格一度暴跌至4.3万美元左右，随后反弹（但最终仍以下跌收盘）……&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.zerohedge.com/sites/default/files/inline-images/image_1797365685934.png"&gt;&lt;/a&gt;&lt;/p&gt;
-后市：调整是否已近尾声？
-&lt;p&gt;市场对后市的判断存在分歧。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Oppenheimer维持谨慎立场，认为市场广度尚未达到历史超卖水平，半导体板块“仍需3至6个月时间筑底”。&lt;/strong&gt;三大指数均较52周高点下跌至少10%，VanEck半导体ETF（SMH）较近期高点跌幅已超37%。&lt;/p&gt;
-&lt;p&gt;Evercore ISI则相对乐观。该机构首席股票、&lt;strong&gt;衍生品及量化策略师Julian Emanuel预计，标普500将在2027年底升至7900点，AI驱动的牛市将延续至第五年，双位数盈利增长是核心支撑。&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;EVR ISI策略预计&amp;#x27;AI革命&amp;#x27;牛市将延续，明年将创历史新高，2027年的涨幅将受到&amp;#x27;创伤后应激&amp;#x27;的压制，但不会就此终结。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Evertern Wealth创始人Jason Stephens对CNBC表示，&lt;strong&gt;“圣诞行情”仍有可能出现。&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;我认为波动性只会持续这一周，之后随着年末临近，市场更多是在为2027年的交易做仓位布局。&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 巴菲特、芒格如何做交易？共事15年的伯克希尔老兵回忆：当年马斯克建议卖出比亚迪，芒格决定“加倍”</title><link>https://wallstreetcn.com/articles/3788213</link><guid>9a0d955f7d2b47b706c9a9c9f1b11af506334da218d3f4a0b91b2ad0ea69d479</guid><pubDate>Wed, 16 Dec 2026 03:57:38 GMT</pubDate><description>&lt;p&gt;在与沃伦·巴菲特和查理·芒格共事15年后，现任摩根大通战略投资组负责人托德·库姆斯（Todd Combs）在最新访谈中复盘了两位投资大师的决策内核。&lt;/p&gt;
+&lt;p&gt;该版本预计为Seedance 2.6，重点强化长视频单次生成时长与画面稳定性，直接对标阿里巴巴上周发布的45秒直出模型HappyWan。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 巴菲特、芒格如何做交易？共事15年的伯克希尔老兵回忆：当年马斯克建议卖出比亚迪，芒格决定“加倍”</title><link>https://wallstreetcn.com/articles/3788213</link><guid>9a0d955f7d2b47b706c9a9c9f1b11af506334da218d3f4a0b91b2ad0ea69d479</guid><pubDate>Wed, 16 Dec 2026 03:57:38 GMT</pubDate><description>&lt;p&gt;在与沃伦·巴菲特和查理·芒格共事15年后，现任摩根大通战略投资组负责人托德·库姆斯（Todd Combs）在最新访谈中复盘了两位投资大师的决策内核。&lt;/p&gt;
 &lt;p&gt;12月15日的《Invest Like the Best》播客节目中，前伯克希尔·哈撒韦投资经理、现任摩根大通战略投资组负责人托德·库姆斯（Todd Combs）与主持人帕特里克（Patrick）展开深度对谈。&lt;/p&gt;
 &lt;p&gt;（左：主持人Patrick；右：Todd Combs）&lt;/p&gt;
 &lt;p&gt;由于该期访谈提前一年便已预约，录制时恰逢巴菲特离世后不久。作为当年由芒格引荐、并接手管理伯克希尔数百亿美元投资组合的核心人物，&lt;strong&gt;托德在访谈中披露了巴菲特与芒格评估企业、敲定并购、看待科技股并阐述了这些第一性原理如何延续至目前投资中。&lt;/strong&gt;&lt;/p&gt;
