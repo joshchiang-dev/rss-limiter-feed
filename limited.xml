@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 03:29:19 GMT</lastBuildDate><item><title>[华尔街见闻] 美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”</title><link>https://wallstreetcn.com/articles/3788304</link><guid>7e79aa530ebff912b94ed77343e534e33452bfec54d4f24ae29a5d439f69b627</guid><pubDate>Thu, 17 Dec 2026 02:37:02 GMT</pubDate><description>&lt;p&gt;美国住宅市场正发出自金融危机以来最强烈的警报信号。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 03:59:25 GMT</lastBuildDate><item><title>[华尔街见闻] 美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”</title><link>https://wallstreetcn.com/articles/3788304</link><guid>7e79aa530ebff912b94ed77343e534e33452bfec54d4f24ae29a5d439f69b627</guid><pubDate>Thu, 17 Dec 2026 02:37:02 GMT</pubDate><description>&lt;p&gt;美国住宅市场正发出自金融危机以来最强烈的警报信号。&lt;/p&gt;
 &lt;p&gt;全美第二大住宅开发商Lennar周四公布的第四季度财报大幅逊于预期，季度净利润较去年同期暴跌97%，公司股价盘后随即重挫8.3%。与此同时，美国全国住宅建筑商协会（NAHB）信心指数跌至15年低点，行业整体陷入停滞。CEO Stuart Miller在财报声明中直言，&lt;strong&gt;&amp;quot;四季度市场持续出现实质性恶化&amp;quot;，并警告2027年前景高度不确定。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一系列数据叠加出现，令市场对美国楼市的担忧骤然升温。高盛经济学家已将衰退概率上调至20%，NAHB首席经济学家Robert Dietz警告，住宅建设历来是宏观经济的领先指标，&lt;strong&gt;当前走势是&amp;quot;明年宏观经济状况的预警信号&amp;quot;。&lt;/strong&gt;&lt;/p&gt;
 Lennar业绩暴雷：97%利润蒸发，指引同样悲观
@@ -199,17 +199,27 @@ Arm的加入打开硬件入口
 产业链受益范围扩展至嵌入式芯片与工业自动化
 &lt;p&gt;从本次公布的合作名单来看，这轮物理AI产业化的潜在受益者，已从市场熟悉的GPU和人形机器人，进一步延伸至嵌入式芯片、工业自动化设备、科学仪器以及云计算服务商。&lt;/p&gt;
 &lt;p&gt;对于主要通过技术授权和芯片版税获得收入的Arm而言，若AI智能体的普及推动更多工业设备升级处理器、增加联网及计算能力，公司将有机会从芯片出货量增长及产品规格升级中受益。英飞凌、恩智浦等传统工业及汽车半导体厂商的参与，也意味着物理AI带来的芯片需求有望向微控制器（MCU）、传感器及边缘计算芯片等领域扩散。&lt;/p&gt;
-&lt;p&gt;对于Anthropic、亚马逊和甲骨文等企业而言，工业设备接入AI智能体意味着一个全新的算力消费市场正在打开。与普通消费者间歇性使用聊天机器人不同，工厂生产线、自动化实验室以及数据中心存在全天候运行的需求，设备监控、异常诊断和生产流程优化都可能转化为持续的模型调用和云计算需求。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 租户帮付利息！TeraWulf为数据中心发债52.5亿美元，Anthropic承担约六分之一利息</title><link>https://wallstreetcn.com/articles/3788310</link><guid>c8c33323e121dcec7cfcfa6d76c5d8452ebc9cbec941aafc5d126afc4caaf1dc</guid><pubDate>Thu, 17 Dec 2026 02:59:05 GMT</pubDate><description>&lt;p&gt;数据中心运营商TeraWulf完成了一笔规模达&lt;strong&gt;52.5亿美元&lt;/strong&gt;的债券融资，用于建设肯塔基州数据中心园区，而这笔交易有一个不寻常之处：园区租户、AI公司Anthropic将直接分担部分利息支出。&lt;/p&gt;
-&lt;p&gt;据科技媒体The Information 12月16日报道，此次发行的五年期债券&lt;strong&gt;票面利率为10.25%&lt;/strong&gt;，TeraWulf自身承担&lt;strong&gt;8.56个百分点&lt;/strong&gt;，Anthropic承担剩余的&lt;strong&gt;1.69个百分点&lt;/strong&gt;。按照Wall St Engine的测算，以10.25%的利率计算，该笔债券每年利息总额接近&lt;strong&gt;5.4亿美元&lt;/strong&gt;，其中TeraWulf每年支付约&lt;strong&gt;4.5亿美元&lt;/strong&gt;，Anthropic每年支付约&lt;strong&gt;8900万美元&lt;/strong&gt;，后者约占总利息的&lt;strong&gt;六分之一&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;对于Anthropic、亚马逊和甲骨文等企业而言，工业设备接入AI智能体意味着一个全新的算力消费市场正在打开。与普通消费者间歇性使用聊天机器人不同，工厂生产线、自动化实验室以及数据中心存在全天候运行的需求，设备监控、异常诊断和生产流程优化都可能转化为持续的模型调用和云计算需求。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 比特币跌倒，黄金吃饱？</title><link>https://wallstreetcn.com/articles/3788307</link><guid>dac5142554b09ef48e53b917ec2ffcdec50e35fc8db9a272f2efefe734da3684</guid><pubDate>Thu, 17 Dec 2026 03:29:07 GMT</pubDate><description>&lt;p&gt;比特币遭遇重挫，黄金却逆势走强——这一幕再度引发市场对两类资产关系的深层追问。&lt;/p&gt;
+&lt;p&gt;据追风交易台，花旗在最新研究报告中指出，黄金在多数加密货币特发性下跌期间均录得正收益，&lt;strong&gt;但其作为加密市场对冲工具的有效性仍存争议，两者市场参与者群体的高度分化是核心制约因素。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美国政府及科技行业相继发出警告，称人工智能驱动的技术突破可能对现有区块链加密体系构成威胁。受此冲击，比特币在短期内急跌约33%，而黄金同期上涨逾5%，两者走势的鲜明背离重新点燃了市场对&amp;quot;黄金能否对冲加密下行风险&amp;quot;这一命题的讨论。花旗将这一事件列为近年来最典型的加密特发性抛售案例之一。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;花旗同时下调了加密货币预测目标，认为量子计算与人工智能相关的安全隐忧将持续压制比特币的&amp;quot;数字黄金&amp;quot;叙事，并可能抑制比特币ETF资金流入，直至市场对量子安全升级方案的落地形成足够信心。&lt;/strong&gt;与此同时，即便相关技术风险最终得到有效管控，围绕人工智能安全的持续舆论发酵仍可能动摇公众对金融资产安全性的信心，进而支撑实物黄金需求。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;此次发债被市场视为一次压力测试&lt;/strong&gt;——在利率走高、投资者对数据中心项目日趋谨慎的背景下，新兴云服务商（neocloud）能否继续依靠单个项目发债融资，答案尚不明朗。&lt;/p&gt;
-利息分担机制：Anthropic直接介入融资结构
-&lt;p&gt;TeraWulf此次融资的核心亮点，在于租户Anthropic主动参与分担融资成本的安排。&lt;/p&gt;
-&lt;p&gt;通常情况下，数据中心开发商独立承担债务融资成本，租户仅通过租约支付使用费用。此次交易中，Anthropic作为该肯塔基州园区的租户，直接承担了债券利息的一部分，相当于将自身的信用背书嵌入了TeraWulf的融资结构之中。&lt;/p&gt;
-&lt;p&gt;据The Information报道，Anthropic愿意参与分担融资成本，是大型科技公司出手支持新兴云服务商数据中心融资的&lt;strong&gt;最新案例&lt;/strong&gt;，折射出AI基础设施建设中科技巨头与开发商之间日趋紧密的资本绑定关系。&lt;/p&gt;
-&lt;p&gt;此次债券发行的时机颇为微妙。&lt;/p&gt;
-&lt;p&gt;The Information指出，随着利率上升，投资者对数据中心项目的态度趋于谨慎，新兴云服务商能否持续通过单个项目发债来筹集资金，正受到市场的密切审视。TeraWulf此次发行规模高达52.5亿美元，票面利率达10.25%，融资成本明显偏高，在一定程度上反映出当前市场环境下此类资产的定价压力。&lt;/p&gt;
-&lt;p&gt;Anthropic的介入，在某种程度上为这笔债券提供了额外的信用支撑，也为其他处于类似处境的新兴云服务商提供了一种可能的融资路径参考——即通过绑定头部AI客户来降低融资难度、改善债券发行条件。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板涨超1%，算力硬件活跃，AI可穿戴设备爆发，恒科指低开高走盘中翻红，AI大模型反弹</title><link>https://wallstreetcn.com/articles/3788306</link><guid>b69ec15be49d12593ebefff06c23918af3f63158d309dea7245429e67bda1999</guid><pubDate>Thu, 17 Dec 2026 02:07:53 GMT</pubDate><description>&lt;p&gt;12月17日，A股早盘集体高开，三大股指盘初上涨，创业板一度涨超1%，AI可穿戴设备、AI安全、量子技术等概念股拉升，光电路交换机、光芯片、电路板等算力硬件普遍活跃，生物科技、消费电子、海运等板块走强，银行、地产、电力等陷入调整。&lt;/p&gt;
+同涨同跌：宏观冲击下的共同命运
+&lt;p&gt;黄金与比特币并非天然的&amp;quot;跷跷板&amp;quot;关系。花旗研究指出，面对共同的宏观冲击，两者价格往往呈现同向波动——货币政策转向、地缘政治冲击以及跨资产流动性危机，均会同时压制黄金与比特币的表现。&lt;/p&gt;
+&lt;p&gt;花旗梳理的历史数据印证了这一规律。2020年3月新冠疫情引发全球流动性恐慌期间，黄金下跌9.5%，比特币重挫44.8%；2022年8月美联储主席鲍威尔在杰克逊霍尔发表鹰派讲话后，黄金跌1.2%，比特币跌6.8%；2025年4月美国关税冲击期间，黄金跌4.2%，比特币跌7.4%。两者对美元走强、鹰派货币政策及跨资产抛售的敏感性高度一致，尽管比特币的价格波动幅度历来更为剧烈。&lt;/p&gt;
+&lt;p&gt;花旗认为，黄金与比特币的相似性在于，两者均无现金流、均被视为对抗法币长期贬值的替代性价值储存手段，且供应量均受到约束。正是这一共同属性，使得两者在宏观叙事层面高度绑定。&lt;/p&gt;
+加密特发性危机：黄金的相对优势窗口
+&lt;p&gt;&lt;strong&gt;然而，当危机源于加密市场内部时，黄金的表现则明显占优。&lt;/strong&gt;花旗统计了过去十年间多起加密特发性抛售事件，发现黄金在其中大多数情形下均录得正收益或ETF资金净流入。&lt;/p&gt;
+&lt;p&gt;典型案例包括：2018年11月比特币现金硬分叉&amp;quot;哈希战争&amp;quot;期间，比特币暴跌49.7%，黄金上涨3.1%，黄金ETF持仓增加1.4%；2021年5月特斯拉ESG政策逆转叠加中国矿业禁令冲击下，比特币跌40.8%，黄金涨2.4%；2022年11月FTX及Alameda破产事件中，比特币跌23.3%，黄金涨5.3%。本次12月初的加密货币/量子安全担忧事件中，比特币在4天内下跌27.7%，黄金则上涨4.8%，黄金ETF持仓小幅增加。&lt;/p&gt;
+&lt;p&gt;花旗指出，随着比特币金融化程度不断提升，上述&amp;quot;加密跌、黄金涨&amp;quot;的规律在近年来愈发明显。作为潜在竞争性价值储存工具，加密市场的失血在理论上可以转化为黄金的资金流入。&lt;/p&gt;
+对冲有效性存疑：两个市场，两类投资者
+&lt;p&gt;尽管历史数据呈现出一定规律，花旗对黄金作为加密对冲工具的有效性仍持审慎态度，核心原因在于两个市场的参与者群体至今仍高度分化。&lt;/p&gt;
+&lt;p&gt;花旗在报告中指出，在本次12月初的加密抛售中，黄金代币（gold tokens）相对现货黄金出现折价交易——这意味着加密市场的强制平仓并未带来黄金代币的买盘，而是引发了进一步的流动性抽离。这一细节揭示出，&lt;strong&gt;加密投资者在遭遇危机时的第一反应并非转向黄金，而是被动去杠杆。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;此外，花旗数据显示，在量子/人工智能安全担忧事件爆发之前，黄金一直是与比特币相关性最高的资产类别；但从长期维度看，加密货币对股票市场的贝塔系数远高于黄金，这意味着比特币的风险属性更接近风险资产，而非避险资产。&lt;/p&gt;
+量子威胁：比特币&amp;quot;数字黄金&amp;quot;叙事的新裂缝
+&lt;p&gt;此次市场动荡的导火索——人工智能驱动的量子计算突破——对比特币的长期价值储存叙事构成了更深层的挑战。花旗认为，量子风险对加密货币而言并非新议题，但人工智能技术的加速演进令这一&amp;quot;安静的挑战&amp;quot;骤然变得响亮。&lt;/p&gt;
+&lt;p&gt;就应对方案而言，花旗指出，向量子安全地址的迁移在不同加密货币之间进展不一。比特币历来升级节奏较慢，相关提案预计于2027年1月底前提出，此后方可启动实质性工作；类似的技术升级在过去通常需要1至2年时间完成，但此次紧迫感明显更强。&lt;/p&gt;
+&lt;p&gt;花旗还特别提示了一个潜在的额外风险：大量休眠比特币可能无法或不会迁移至量子安全地址，这些休眠币的处置方式可能成为市场的持续压制因素，且争议性或更为突出。即便量子解密风险最终被证明可控并通过广泛的加密升级得以规避，相关负面舆论及任何后续网络安全事件仍可能持续冲击公众对金融资产安全性的信心，从而为实物黄金需求提供结构性支撑。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板涨超1%，算力硬件活跃，AI可穿戴设备爆发，恒科指低开高走盘中翻红，AI大模型反弹</title><link>https://wallstreetcn.com/articles/3788306</link><guid>b69ec15be49d12593ebefff06c23918af3f63158d309dea7245429e67bda1999</guid><pubDate>Thu, 17 Dec 2026 02:07:53 GMT</pubDate><description>&lt;p&gt;12月17日，A股早盘集体高开，三大股指盘初上涨，创业板一度涨超1%，AI可穿戴设备、AI安全、量子技术等概念股拉升，光电路交换机、光芯片、电路板等算力硬件普遍活跃，生物科技、消费电子、海运等板块走强，银行、地产、电力等陷入调整。&lt;/p&gt;
 &lt;p&gt;港股低开低走，恒指、恒科指早盘维持跌势，权重科网股普遍下跌，联想集团逆势涨4%。光纤、芯片半导体等科技股反弹，中际旭创涨超4%。AI大模型股拉升，MINIMAX涨7%。债市方面，国债期货再度全线上涨。商品方面，国内商品期货多数上涨，核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指涨0.22%，深成指涨0.57%，创业板指涨0.69%。&lt;/p&gt;
@@ -270,7 +280,17 @@ Arm的加入打开硬件入口
 &lt;p&gt;分析认为，在美国AI芯片技术方面，美国商务部在卢特尼克治下几乎没有出台什么强有力的出口管制措施。&lt;/p&gt;
 &lt;p&gt;2025年9月，美国商务部原本准备出台影响数千家海外企业的新规，但在次月特朗普达成“贸易战停火”协议后，卢特尼克直接告诉团队：不能再出台任何重大的出口管制措施。&lt;/p&gt;
 &lt;p&gt;据报道，在将涉嫌走私芯片的Megaspeed列入贸易黑名单一事上，他也拖延了数月，直到遭到美国财政部长斯科特·贝森特的公开严厉斥责后才采取行动。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;不仅如此，卢特尼克还极力推行由美国政府入股私营企业的罕见战略。&lt;/strong&gt;2025年8月，特朗普政府收购了美国芯片集团英特尔10%的股权，近期又将对芯片制造商格芯（GlobalFoundries）的持股比例增至7%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化</title><link>https://wallstreetcn.com/articles/3788279</link><guid>22fe3a3eb1824a159a9262221b94784a311baf080ae03d55af3271d1eb6597cd</guid><pubDate>Wed, 16 Dec 2026 18:34:22 GMT</pubDate><description>&lt;p&gt;随着AI辅助网络攻击激增，谷歌正将网络安全打造为AI商业化的新战场。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不仅如此，卢特尼克还极力推行由美国政府入股私营企业的罕见战略。&lt;/strong&gt;2025年8月，特朗普政府收购了美国芯片集团英特尔10%的股权，近期又将对芯片制造商格芯（GlobalFoundries）的持股比例增至7%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 租户帮付利息！TeraWulf为数据中心发债52.5亿美元，Anthropic承担约六分之一利息</title><link>https://wallstreetcn.com/articles/3788310</link><guid>c8c33323e121dcec7cfcfa6d76c5d8452ebc9cbec941aafc5d126afc4caaf1dc</guid><pubDate>Thu, 17 Dec 2026 02:59:05 GMT</pubDate><description>&lt;p&gt;数据中心运营商TeraWulf完成了一笔规模达&lt;strong&gt;52.5亿美元&lt;/strong&gt;的债券融资，用于建设肯塔基州数据中心园区，而这笔交易有一个不寻常之处：园区租户、AI公司Anthropic将直接分担部分利息支出。&lt;/p&gt;
+&lt;p&gt;据科技媒体The Information 12月16日报道，此次发行的五年期债券&lt;strong&gt;票面利率为10.25%&lt;/strong&gt;，TeraWulf自身承担&lt;strong&gt;8.56个百分点&lt;/strong&gt;，Anthropic承担剩余的&lt;strong&gt;1.69个百分点&lt;/strong&gt;。按照Wall St Engine的测算，以10.25%的利率计算，该笔债券每年利息总额接近&lt;strong&gt;5.4亿美元&lt;/strong&gt;，其中TeraWulf每年支付约&lt;strong&gt;4.5亿美元&lt;/strong&gt;，Anthropic每年支付约&lt;strong&gt;8900万美元&lt;/strong&gt;，后者约占总利息的&lt;strong&gt;六分之一&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此次发债被市场视为一次压力测试&lt;/strong&gt;——在利率走高、投资者对数据中心项目日趋谨慎的背景下，新兴云服务商（neocloud）能否继续依靠单个项目发债融资，答案尚不明朗。&lt;/p&gt;
+利息分担机制：Anthropic直接介入融资结构
+&lt;p&gt;TeraWulf此次融资的核心亮点，在于租户Anthropic主动参与分担融资成本的安排。&lt;/p&gt;
+&lt;p&gt;通常情况下，数据中心开发商独立承担债务融资成本，租户仅通过租约支付使用费用。此次交易中，Anthropic作为该肯塔基州园区的租户，直接承担了债券利息的一部分，相当于将自身的信用背书嵌入了TeraWulf的融资结构之中。&lt;/p&gt;
+&lt;p&gt;据The Information报道，Anthropic愿意参与分担融资成本，是大型科技公司出手支持新兴云服务商数据中心融资的&lt;strong&gt;最新案例&lt;/strong&gt;，折射出AI基础设施建设中科技巨头与开发商之间日趋紧密的资本绑定关系。&lt;/p&gt;
+&lt;p&gt;此次债券发行的时机颇为微妙。&lt;/p&gt;
+&lt;p&gt;The Information指出，随着利率上升，投资者对数据中心项目的态度趋于谨慎，新兴云服务商能否持续通过单个项目发债来筹集资金，正受到市场的密切审视。TeraWulf此次发行规模高达52.5亿美元，票面利率达10.25%，融资成本明显偏高，在一定程度上反映出当前市场环境下此类资产的定价压力。&lt;/p&gt;
+&lt;p&gt;Anthropic的介入，在某种程度上为这笔债券提供了额外的信用支撑，也为其他处于类似处境的新兴云服务商提供了一种可能的融资路径参考——即通过绑定头部AI客户来降低融资难度、改善债券发行条件。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化</title><link>https://wallstreetcn.com/articles/3788279</link><guid>22fe3a3eb1824a159a9262221b94784a311baf080ae03d55af3271d1eb6597cd</guid><pubDate>Wed, 16 Dec 2026 18:34:22 GMT</pubDate><description>&lt;p&gt;随着AI辅助网络攻击激增，谷歌正将网络安全打造为AI商业化的新战场。&lt;/p&gt;
 &lt;p&gt;12月16日，&lt;strong&gt;谷歌宣布推出旗下迄今最先进的网络安全AI模型Gemini Titanium，具备漏洞发现、验证及修复等七项核心能力。据谷歌披露，在为期48小时的早期测试中，五名网络安全研究人员及研究团队借助该模型发现并报告了超过100个零日漏洞。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;考虑到模型兼具网络攻击与防御能力，&lt;strong&gt;谷歌将通过新设立的Fairwind Beacon层级，向经过严格审核的合作伙伴开放Titanium，暂无计划将其作为主流Gemini模型向公众推出。&lt;/strong&gt;该模型API定价为每百万输入Token 6美元、每百万输出Token 30美元。&lt;/p&gt;
@@ -313,58 +333,4 @@ Arm的加入打开硬件入口
 &lt;p&gt;谷歌发言人表示，公司已向英国AI安全研究所及美国AI标准与创新中心提供部分版本的Gemini 4系列模型，并就前沿网络安全模型的开发与部署同政府专家保持密切协调。&lt;/p&gt;
 &lt;p&gt;近期，苹果、微软、多家大型银行及美国联邦航空管理局相继遭遇技术故障。特朗普政府11月表示，没有证据表明这些故障源于网络攻击。不过，白宫上周五发布备忘录，要求联邦机构评估网络安全风险，并制定淘汰老旧系统的计划。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;据摩根士丹利周一发布的研报，美国国会还为国防部安排了20亿美元的网络安全及AI相关资金。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;此次发布也是Google DeepMind加快模型迭代的一部分。在不到两个月的时间内，该公司已推出四款Gemini 4系列核心模型。Popa认为，率先让防御者获得前沿AI工具，将有助于企业更安全地开发和部署软件。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国制造业数据疲软：12月PMI创十个月新低，11月工厂产出意外下滑</title><link>https://wallstreetcn.com/articles/3788273</link><guid>5397fb953804c3e297b87fcf142dc2fff485ae3ab5fbf74ff18d12178ed43451</guid><pubDate>Wed, 16 Dec 2026 15:43:28 GMT</pubDate><description>&lt;p&gt;美国制造业“软硬数据”同步走弱。11月制造业产出意外下降，12月标普全球制造业PMI初值大幅低于预期，创十个月新低，其中产出分项跌入收缩区间，创21个月新低。&lt;/p&gt;
-&lt;p&gt;12月16日公布的数据显示，&lt;strong&gt;美国11月工业产出环比下降0.1%，连续两个月下滑，制造业产出环比下降0.2%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，&lt;strong&gt;12月标普全球美国制造业PMI初值从53.8降至52.2，低于彭博调查中所有经济学家的预期，服务业及综合PMI也双双走低。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;更值得关注的是，在需求增长放缓的同时，企业投入成本通胀再度加速，而销售价格涨幅收窄，企业利润率面临压力。&lt;/p&gt;
-&lt;p&gt;标普全球首席商业经济学家Chris Williamson表示，最新调查反映出经济增长乏力与通胀持续并存的局面，预计12月美国GDP年化增速仅为1.0%。&lt;/p&gt;
-&lt;p&gt;这一系列数据令美联储的政策前景更趋复杂。纽约联储主席Williams周二表示美国经济正在走强，&lt;a href="https://wallstreetcn.com/articles/3788245?keyword=%E9%AB%98%E7%9B%9B"&gt;高盛随后将其对本轮周期最后一次加息的时间预期从明年3月提前至1月&lt;/a&gt;。然而，最新PMI调查显示，较高的利率已成为客户削减需求的原因之一。&lt;/p&gt;
-&lt;strong&gt;工业产出连续两个月下滑，制造业表现不及预期&lt;/strong&gt;
-&lt;p&gt;美联储公布的数据显示，&lt;strong&gt;美国11月工业产出环比下降0.1%，不及市场预期的增长0.1%，前值为下降0.4%。此前高盛预计该数据将增长0.2%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;同比来看，11月工业产出增长1.84%，为2022年9月以来最快增速。不过，美联储年度数据修订下调了此前公布的部分增速。&lt;/p&gt;
-&lt;p&gt;分行业来看，采矿业产出环比增长2.1%，创2月以来最大增幅，公用事业产出则在10月下降4.0%后进一步下滑2.2%。据粗略测算，若剔除采矿业，11月工业产出环比降幅约为0.4%。&lt;/p&gt;
-&lt;p&gt;11月制造业产出环比下降0.2%，为8月以来最大降幅，市场此前预期增长0.1%，10月增幅则从0.3%上修至0.4%。&lt;/p&gt;
-&lt;p&gt;制造业产出同比增长2.0%，维持2023年12月以来最快增速，部分得益于去年同期的较低基数。&lt;/p&gt;
-&lt;p&gt;汽车及零部件产出环比下降1.6%，汽车组装量折合年率从1088万辆降至1071万辆。即便剔除汽车及零部件，制造业产出仍下降0.1%。&lt;/p&gt;
-&lt;p&gt;耐用品产出环比下降0.6%，创2025年10月以来最大降幅，非耐用品产出则增长0.2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;商业设备产出显著下滑，高科技制造业仍保持强劲增长&lt;/strong&gt;
-&lt;p&gt;细分数据中，商业设备产出的疲软尤为突出。&lt;/p&gt;
-&lt;p&gt;11月商业设备产出环比下降1.1%，创2024年10月以来最大降幅。其中，信息处理设备产出下降2.1%，为2020年9月以来最大降幅。&lt;/p&gt;
-&lt;p&gt;不过，高科技制造业整体仍保持较快增长。11月半导体产出环比增长0.8%，同比增长13.7%。高科技产业产出同比增长14.7%，而其余工业部门产出同比仅增长1.5%，显示高科技产业与其他工业部门的增长表现仍存在明显分化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;与此同时，美国11月工业产能利用率从76.9%降至76.7%，低于市场预期的76.8%，创3月以来最低水平，较长期平均水平低2.7个百分点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;其中，公用事业产能利用率降至67.4%，创1967年有数据记录以来最低水平。过去一年，公用事业产能增长4.4%，实际产出却下降0.2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;制造业PMI创十个月新低，产出分项跌入收缩区间&lt;/strong&gt;
-&lt;p&gt;在工业产出数据公布后，标普全球发布的12月PMI初值进一步显示美国经济增长动能减弱。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;美国12月标普全球制造业PMI初值录得52.2，较11月的53.8显著回落，低于市场预期的54.0，为今年2月以来最低水平。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;尽管制造业PMI仍处于50荣枯线以上，但供应商交货时间延长对整体指数形成了一定支撑。标普全球指出，部分交货延迟源于供应端冲击，而非需求增长。&lt;/p&gt;
-&lt;p&gt;相比之下，&lt;strong&gt;直接衡量制造业生产活动的产出分项指数从53.1骤降至49.2，创21个月新低，显示制造业生产活动自2025年5月以来首次陷入收缩。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;其他分项同样显示制造业增长动能放缓：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;订单方面，&lt;/strong&gt;制造业新订单增幅为今年2月以来最小，出口下降成为制造业和服务业需求的主要拖累因素。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;就业方面，&lt;/strong&gt;制造业就业增长速度降至8月以来最低水平。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;价格方面，&lt;/strong&gt;投入成本通胀四个月来首次加速，而销售价格涨幅降至四个月低点，企业利润率面临进一步挤压。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;企业信心方面，&lt;/strong&gt;制造商对未来产出的信心升至4月以来最高水平，部分源于企业对关税影响逐步减弱的预期。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;服务业表现也有所恶化。12月服务业PMI初值从53.8降至51.7，创六个月新低，综合PMI初值则降至51.3，创九个月新低。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;增长放缓与通胀压力并存，美联储加息前景面临考验&lt;/strong&gt;
-&lt;p&gt;标普全球首席商业经济学家Chris Williamson表示，最新PMI调查结果与美国12月GDP年化增长1.0%、第四季度整体年化增长1.9%的水平相符。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Williamson将当前经济形势概括为经济增长乏力与通胀压力持续并存。这一组合凸显出美国经济面临的滞胀风险，也增加了美联储货币政策决策的难度。&lt;/p&gt;
-&lt;p&gt;就在上周，美联储再次加息。纽约联储主席Williams周二发表偏鹰派讲话，表示美国经济非但没有走弱，反而正在增强。高盛随后将其对美联储本轮周期最后一次加息的时间预期从明年3月提前至1月。&lt;/p&gt;
-&lt;p&gt;然而，不到24小时后公布的PMI调查显示，较高的利率已成为客户减少需求的原因之一。&lt;/p&gt;
-&lt;p&gt;尽管同日公布的11月零售销售数据显示美国消费仍具韧性，但12月PMI反映了更近期的经济活动变化。&lt;/p&gt;
-&lt;p&gt;过去数月，美国制造业调查数据与实际产出数据多次出现背离，如今两类指标同步走弱。对于市场而言，接下来的关键在于制造业疲软是否会进一步向其他经济部门蔓延，以及持续的成本通胀压力是否会限制美联储应对经济放缓的政策空间。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;此次发布也是Google DeepMind加快模型迭代的一部分。在不到两个月的时间内，该公司已推出四款Gemini 4系列核心模型。Popa认为，率先让防御者获得前沿AI工具，将有助于企业更安全地开发和部署软件。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
