@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 13:59:18 GMT</lastBuildDate><item><title>[华尔街见闻] 能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%</title><link>https://wallstreetcn.com/articles/3788356</link><guid>1a8a02727fc5f67eadac4eff27439ecf9834373e625409ab70496c1aff4c6d94</guid><pubDate>Thu, 17 Dec 2026 13:36:23 GMT</pubDate><description>&lt;p&gt;欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 14:29:16 GMT</lastBuildDate><item><title>[华尔街见闻] 能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%</title><link>https://wallstreetcn.com/articles/3788356</link><guid>1a8a02727fc5f67eadac4eff27439ecf9834373e625409ab70496c1aff4c6d94</guid><pubDate>Thu, 17 Dec 2026 13:36:23 GMT</pubDate><description>&lt;p&gt;欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。&lt;/p&gt;
 &lt;p&gt;周四，欧洲央行宣布加息25个基点，这是年内第三次加息。中东战争持续推高能源价格，成为推动本轮紧缩的核心因素。尽管通胀前景较此前有所改善，但欧洲央行预计，通胀回归2%的政策目标仍需数年时间，市场则已开始押注2027年进一步加息。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;此次决议完全符合市场预期。存款便利利率升至2.75%，主要再融资利率升至2.9%，边际贷款利率升至3.15%。&lt;/strong&gt;欧洲央行在声明中指出，近几个月的能源冲击被证明更具持续性，预计短期内将带来更强的通胀压力，但同时承认价格上行风险已趋于平衡。&lt;/p&gt;
 &lt;p&gt;决议公布后，市场反应相对平稳。欧元兑美元短线小幅拉升，现报1.0715；德国2年期国债收益率上涨8个基点至2.99%。与此同时，&lt;strong&gt;交易员进一步加大加息押注，市场已完全消化2027年年中前再加息25个基点的预期。&lt;/strong&gt;&lt;/p&gt;
@@ -183,7 +183,36 @@ HappyWan上线一周带动收入激增，企业客户加速接入
 自研芯片提供算力支撑，视频模型竞争持续升温
 &lt;p&gt;在模型商业化提速的同时，阿里也在加快完善自有算力体系。旗下芯片部门平头哥研发的真武M890 GPU已大规模上架，可支持各类模型的推理与训练。&lt;strong&gt;新一代真武V900 GPU即将量产，具备支持超大规模模型训练的能力。&lt;/strong&gt;阿里将自研芯片视为支撑AI业务持续高速增长的重要算力基础。&lt;/p&gt;
 &lt;p&gt;竞争对手也在加快产品迭代。就在阿里披露MaaS业务进展的同日，字节跳动旗下视频生成模型Seedance发布2.6版本，新增Flash版本。官方将其定位为覆盖能力全面、表现均衡的全球SOTA视频生成模型，此次更新涉及多模态任务能力、基础表现及专业质量等多个维度，API接口将于近期上线。&lt;/p&gt;
-&lt;p&gt;字节方面同时确认，Seedance 3.0计划于明年初发布。随着阿里、字节等厂商密集推出新版本，视频生成模型的竞争已不再局限于生成效果，API调用价格、企业客户获取能力以及底层算力成本，也将成为争夺商业化市场份额的关键。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入</title><link>https://wallstreetcn.com/articles/3788339</link><guid>3a97466be8d88c877f79808d0be88c6d4bc1b836a7b903e49ef11528e2ff35ea</guid><pubDate>Thu, 17 Dec 2026 10:43:36 GMT</pubDate><description>&lt;p&gt;12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。&lt;/p&gt;&lt;p&gt;三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。三者均已在 GitHub 开源。&lt;/p&gt;&lt;p&gt;在底层算子层面，无问芯穹公开了 Agent 自动优化的结果：EvoKernel 在 NVIDIA SOL-ExecBench 榜单的四大赛道登顶，235 道算子任务中拿下 88 项单题第一；在 9 组推理算子测试中实现几何平均 27.1 倍加速。&lt;/p&gt;&lt;p&gt;无问芯穹称，在达到与国际先进模型相当的算子优化水平的情况下，DeepSeek V4-Flash 的优化成本不到对照模型的 50%。&lt;/p&gt;&lt;p&gt;推理链路层面，经 EvoInfer 优化的推理实现在 GLM-5.3 单并发、输入长度 10 万 token 的长上下文场景下较 SGLang 保持 1.83 倍加速；GLM-5.3 与 Kimi-K3 的多请求 Decode（解码阶段）吞吐分别提升 38% 与 59%。这些优化成果以插件形式接入 vLLM 与 SGLang，不需要修改推理引擎源码。&lt;/p&gt;&lt;p&gt;EvoEngine 为端侧模型与硬件定制专属推理引擎，在具身智能、视觉决策等场景取得 1.75 至 2.17 倍推理加速，其中单步决策耗时最高降低 50.9%。&lt;/p&gt;&lt;p&gt;在开源首日，EvoInf 即完成了昇腾、沐曦、海光、摩尔线程四大国产芯片平台的 Day0 适配，在 GLM-5.3-Flash 单并发推理场景下实现 2.2 至 4.2 倍的端到端加速，其中昇腾平台由 EvoInfer 实现 4.2 倍。&lt;/p&gt;&lt;p&gt;沐曦称适配基于其 MXMACA 软件栈完成，摩尔线程则基于夸娥（KUAE）智算集群接入 EvoKernel 与 EvoInfer 的实验流程，两家芯片厂商均于同日发布适配说明。 &lt;/p&gt;&lt;p&gt;从产业背景看，国产芯片的软件生态建设长期依赖专业工程师投入。一款新模型要在特定芯片上跑满性能，需要围绕算子实现、访存布局与计算调度反复人工调优，芯片种类与模型架构越多，工程成本越高。如果 Agent 自动调优的经验能够复用，芯片厂商就能以更低的成本覆盖更多模型。 &lt;/p&gt;&lt;p&gt;无问芯穹长期深耕多元异构与软硬协同，在国产芯片适配、模型性能优化上积累了经验，本身处于连接上游多元芯片与下游模型及应用生态的位置；公司表示，EvoInf 希望让国产芯片从社区成立之初就成为 AI 自主优化技术的实践平台与生态共建者。 &lt;/p&gt;&lt;p&gt;无问芯穹称，社区未来将持续引入科学研究、数学推理、软件工程等不同领域的真实任务，EvoInf 的探索将从 AI 基础设施扩展至更多领域。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 四家农商行同日获批！西部农信整合再添省级样本</title><link>https://wallstreetcn.com/articles/3788344</link><guid>a20563762bc5c5446ef7dc9ccd3aba87fdc7dd23c0b98ef49a33e46bd90dc60b</guid><pubDate>Thu, 17 Dec 2026 11:10:54 GMT</pubDate><description>&lt;p&gt;近日，贵州农信系统改革迎来关键节点。&lt;/p&gt;
+&lt;p&gt;字节方面同时确认，Seedance 3.0计划于明年初发布。随着阿里、字节等厂商密集推出新版本，视频生成模型的竞争已不再局限于生成效果，API调用价格、企业客户获取能力以及底层算力成本，也将成为争夺商业化市场份额的关键。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 激光雷达下探至13万元以内，一汽-大众反攻纯电家轿市场</title><link>https://wallstreetcn.com/articles/3788360</link><guid>a33d04057e4bd802914fd1989503c20f7f7b6a7b69db79f1ab6abeaf4467a9f7</guid><pubDate>Thu, 17 Dec 2026 14:28:18 GMT</pubDate><description>&lt;p&gt;大众在中国市场的电动化反攻，打到了10万元级家轿市场。&lt;/p&gt;
+&lt;p&gt;12月17日，一汽-大众旗下全新能源序列首款轿车ID. AURA L5正式上市，共推出三款车型，限时权益价分别为10.99万元、11.99万元和12.99万元。其中，顶配车型搭载192线激光雷达，支持城市及高速领航辅助驾驶（NOA）。截至当晚预售订单已突破1.5万辆。&lt;/p&gt;
+&lt;p&gt;继今年9月以12.99万元起售价推出纯电SUV车型ID. AURA T6后，一汽-大众在不到三个月的时间里，将新一代纯电产品的起售价进一步下探至11万元以内。&lt;/p&gt;
+&lt;p&gt;对于一汽-大众而言，家轿市场有着特殊的意义。&lt;/p&gt;
+&lt;p&gt;过去35年，凭借捷达、宝来、速腾、迈腾等车型，一汽-大众长期占据国内主流轿车市场的重要份额。据一汽-大众披露，旗下六款主力轿车累计销量超过1800万辆，其中，速腾累计销量超过450万辆，宝来达到400万辆。&lt;/p&gt;
+&lt;p&gt;但随着新能源汽车加速普及，这一市场的竞争格局已经发生变化。&lt;/p&gt;
+&lt;p&gt;乘联分会数据显示，今年11月，国内新能源乘用车零售渗透率达到72.6%，同比提升13.2个百分点。其中，自主品牌新能源车渗透率达到87.4%，主流合资品牌则为20.7%，两者相差66.7个百分点。&lt;/p&gt;
+&lt;p&gt;在10万至15万元价格区间，自主品牌已经将竞争延伸至高阶辅助驾驶、智能座舱等领域，合资车企进入这一市场的产品门槛也随之提高。&lt;/p&gt;
+&lt;p&gt;今年4月，2026款小鹏MONA M03上市，搭载自研图灵AI芯片、支持城市领航辅助驾驶的Max版车型起售价为12.98万元。&lt;/p&gt;
+&lt;p&gt;此次上市的ID. AURA L5采用掀背式设计，车长4883毫米，轴距2820毫米。其顶配车型采用酷睿程HS8端到端辅助驾驶方案，覆盖城市领航、高速领航及智能泊车等场景，限时权益价与小鹏MONA M03 Max版上市指导起售价仅相差100元。&lt;/p&gt;
+&lt;p&gt;支撑一汽-大众这一轮定价的，是大众近年来对中国本土研发体系的调整。&lt;/p&gt;
+&lt;p&gt;过去，大众在华推出的ID.系列纯电车型主要基于全球MEB平台开发。到了ID. AURA系列，大众开始更多采用针对中国市场开发的整车平台、电子电气架构及辅助驾驶方案。&lt;/p&gt;
+&lt;p&gt;ID. AURA L5基于大众CMP平台打造，搭载CEA 1.4电子电气架构，采用中央计算与区域控制相结合的方式。据一汽-大众介绍，该架构使整车控制单元数量减少30%。&lt;/p&gt;
+&lt;p&gt;辅助驾驶方面，酷睿程由大众旗下软件公司CARIAD与地平线合资成立，承担大众在中国市场的智能驾驶研发任务。此前上市的ID. AURA T6也采用了酷睿程的辅助驾驶方案。&lt;/p&gt;
+&lt;p&gt;按照大众集团此前披露的数据，CMP平台与CEA电子电气架构相结合，可将产品开发周期缩短30%，成本降低40%。&lt;/p&gt;
+&lt;p&gt;对于主流家轿市场而言，研发成本和开发效率直接影响车企的定价空间。随着同一套技术体系从SUV向轿车延伸，大众也有机会通过扩大装车规模，进一步分摊前期研发投入。&lt;/p&gt;
+&lt;p&gt;过去，速腾、宝来等燃油轿车为一汽-大众积累了数百万家庭用户。随着这些用户陆续进入换购周期，一汽-大众需要在他们转向新能源汽车时，争取将下一笔订单留在自己的销售网络中。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入</title><link>https://wallstreetcn.com/articles/3788339</link><guid>3a97466be8d88c877f79808d0be88c6d4bc1b836a7b903e49ef11528e2ff35ea</guid><pubDate>Thu, 17 Dec 2026 10:43:36 GMT</pubDate><description>&lt;p&gt;12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。&lt;/p&gt;&lt;p&gt;三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。三者均已在 GitHub 开源。&lt;/p&gt;&lt;p&gt;在底层算子层面，无问芯穹公开了 Agent 自动优化的结果：EvoKernel 在 NVIDIA SOL-ExecBench 榜单的四大赛道登顶，235 道算子任务中拿下 88 项单题第一；在 9 组推理算子测试中实现几何平均 27.1 倍加速。&lt;/p&gt;&lt;p&gt;无问芯穹称，在达到与国际先进模型相当的算子优化水平的情况下，DeepSeek V4-Flash 的优化成本不到对照模型的 50%。&lt;/p&gt;&lt;p&gt;推理链路层面，经 EvoInfer 优化的推理实现在 GLM-5.3 单并发、输入长度 10 万 token 的长上下文场景下较 SGLang 保持 1.83 倍加速；GLM-5.3 与 Kimi-K3 的多请求 Decode（解码阶段）吞吐分别提升 38% 与 59%。这些优化成果以插件形式接入 vLLM 与 SGLang，不需要修改推理引擎源码。&lt;/p&gt;&lt;p&gt;EvoEngine 为端侧模型与硬件定制专属推理引擎，在具身智能、视觉决策等场景取得 1.75 至 2.17 倍推理加速，其中单步决策耗时最高降低 50.9%。&lt;/p&gt;&lt;p&gt;在开源首日，EvoInf 即完成了昇腾、沐曦、海光、摩尔线程四大国产芯片平台的 Day0 适配，在 GLM-5.3-Flash 单并发推理场景下实现 2.2 至 4.2 倍的端到端加速，其中昇腾平台由 EvoInfer 实现 4.2 倍。&lt;/p&gt;&lt;p&gt;沐曦称适配基于其 MXMACA 软件栈完成，摩尔线程则基于夸娥（KUAE）智算集群接入 EvoKernel 与 EvoInfer 的实验流程，两家芯片厂商均于同日发布适配说明。 &lt;/p&gt;&lt;p&gt;从产业背景看，国产芯片的软件生态建设长期依赖专业工程师投入。一款新模型要在特定芯片上跑满性能，需要围绕算子实现、访存布局与计算调度反复人工调优，芯片种类与模型架构越多，工程成本越高。如果 Agent 自动调优的经验能够复用，芯片厂商就能以更低的成本覆盖更多模型。 &lt;/p&gt;&lt;p&gt;无问芯穹长期深耕多元异构与软硬协同，在国产芯片适配、模型性能优化上积累了经验，本身处于连接上游多元芯片与下游模型及应用生态的位置；公司表示，EvoInf 希望让国产芯片从社区成立之初就成为 AI 自主优化技术的实践平台与生态共建者。 &lt;/p&gt;&lt;p&gt;无问芯穹称，社区未来将持续引入科学研究、数学推理、软件工程等不同领域的真实任务，EvoInf 的探索将从 AI 基础设施扩展至更多领域。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 腾讯发布Hy Image 3.5正式版，生图竞争算上返工账</title><link>https://wallstreetcn.com/articles/3788327</link><guid>65bd9aaeea0c7ac343c62855dd199f6422eebc7bc5bd934f4358b5986ee06090</guid><pubDate>Thu, 17 Dec 2026 07:35:45 GMT</pubDate><description>&lt;p&gt;12月17日，腾讯发布图像生成模型Hy Image 3.5正式版。腾讯云对Hy Image 3.5正式版2K标准图定价为每张0.20元，比9月预览版高0.05元，输入参考图不收费。&lt;/p&gt;
+&lt;p&gt;腾讯已将Hy Image 3.5正式版接入元宝、腾讯视频旗下的AI影视制作平台WorkRally和营销创意平台腾讯妙思，并通过腾讯云向开发者开放。&lt;/p&gt;
+&lt;p&gt;腾讯这次重点改进了多轮编辑。制作一张商品海报时，调光后的图片如果改坏了商品标签或前一轮确认的文案，设计师就得返工。腾讯内部设计师盲测显示，Hy Image 3.5正式版的多轮生成一致性较预览版提升近50%。&lt;/p&gt;
+&lt;p&gt;腾讯把Hy Image 3.5正式版接进了剧集制作工具。WorkRally此前已用Hy Image 3.5预览版精修单个镜头、按剧本批量出图，并把生成结果纳入平台的素材管理和版本记录。&lt;/p&gt;
+&lt;p&gt;剧组在不同镜头里反复使用同一个角色，可以在原有项目中接着出分镜、改画面。自有制作工具的企业可以通过腾讯云接入Hy Image 3.5正式版。&lt;/p&gt;
+&lt;p&gt;按腾讯云的报价，Hy Image 3.5预览版出四张2K标准图要0.60元，Hy Image 3.5正式版出三张花同样的钱。同一项任务如果原来需要出四张才能交付，升级后就要少出一张，才能维持原来的调用成本。&lt;/p&gt;
+&lt;p&gt;火山方舟对字节跳动的图像生成模型Seedream 5.5按输入和输出分别收费。一张2048×2048的输出图收费0.23元，每张参考图另收0.05元。&lt;/p&gt;
+&lt;p&gt;按两家公开报价计算，同样输入三张参考图、输出一张2K标准图，腾讯云收取0.20元，火山方舟收取0.38元。只用文字生成一张2K标准图，两家价差缩至0.03元。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Seedream 5.5强化了连续编辑，支持原生透明图和图层拆分。腾讯云TokenHub同时销售Hy Image 3.5正式版和Seedream 5.5的调用服务，客户可以在同一平台按任务选模型。快手把可灵图像4.0接入可灵创作平台，支持输出成套图片和原生8K图像。&lt;/p&gt;
+&lt;p&gt;海外厂商把模型接入设计师已有的工作工具。谷歌12月发布的Nano Banana 3强化了局部编辑和多轮一致性，并开始接入Adobe、Figma Weave等创作工具。OpenAI将GPT Image 2.6接入ChatGPT和Codex，并通过API提供高质量编辑版本。&lt;/p&gt;
+&lt;p&gt;腾讯在发布博客中称，Hy Image 3.5正式版在指令遵循和画面美感上与GPT Image 2.6 Sunburst的最高画质档仍有差距。&lt;/p&gt;
+&lt;p&gt;制作团队交付一套海报或一组分镜，需要把调用费和人工修图工时一起算进去。团队会不会长期用Hy Image 3.5正式版，取决于整套素材能省下多少费用和工时。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 四家农商行同日获批！西部农信整合再添省级样本</title><link>https://wallstreetcn.com/articles/3788344</link><guid>a20563762bc5c5446ef7dc9ccd3aba87fdc7dd23c0b98ef49a33e46bd90dc60b</guid><pubDate>Thu, 17 Dec 2026 11:10:54 GMT</pubDate><description>&lt;p&gt;近日，贵州农信系统改革迎来关键节点。&lt;/p&gt;
 &lt;p&gt;国家金融监督管理总局贵州监管局 12 月 14 日披露，安顺、铜仁、黔南、遵义四家市级统一法人农商行已于 12 月 8 日获批开业。&lt;/p&gt;
 &lt;p&gt;随着相关机构整合落地，贵州农信系统 “1 家农商联合银行 + 9 家市（州）农商银行” 的新型法人架构基本成型。&lt;/p&gt;
 &lt;p&gt;这也是继四川之后，西部省份中又一完成全省农信系统整合的地区，意味着农信行业整合正在加速。&lt;/p&gt;
@@ -206,44 +235,7 @@ HappyWan上线一周带动收入激增，企业客户加速接入
 西部农信整合提速
 &lt;p&gt;贵州 9 个市（州）市级统一法人农商银行全部落地，“1 家农商联合银行 + 9 家市（州）农商银行” 的架构正式成型，成为继四川之后，西部又一个完成全域市级统一法人整合的省份。&lt;/p&gt;
 &lt;p&gt;此前，四川已从 2024 年组建农商联合银行开始，持续推进县级机构整合和市级法人组建，到 2026 年实现 21 个市（州）市级统一法人农商银行全覆盖。贵州在省级联合银行挂牌后，用一年左右时间完成 9 个市（州）的机构整合，推进速度更快。&lt;/p&gt;
-&lt;p&gt;随着更多省份推进省级联合银行和市级统一法人机构建设，农信行业的整合还会继续加快。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 无人参与的反弹，高盛交易主管：目前像超卖反弹，债市才是真正试金石</title><link>https://wallstreetcn.com/articles/3788355</link><guid>f8b57fa76d9103987b158e6898395548417e6950d7ce509f748dca3a17194fe1</guid><pubDate>Thu, 17 Dec 2026 13:09:56 GMT</pubDate><description>&lt;p&gt;标普500指数周三上涨1.2%，半导体板块暴涨6%，但在这场看似强劲的反弹中，全市场没有一只标普成分股创出52周新高，反而有33只股票创下新低。高盛EMEA Delta One交易主管Rich Privorotsky在最新研报中发出警告：&lt;strong&gt;这场反弹的外表之下，信用市场正在发出截然相反的信号。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Privorotsky在高盛&amp;quot;GS Basics&amp;quot;内部报告中直言，&lt;strong&gt;&amp;quot;如果你在寻找一次超卖反弹，眼前这一幕几乎就是它该有的样子。&lt;/strong&gt;&amp;quot;他的核心判断是：&lt;strong&gt;这场反弹是一次逼空行情，而非基本面驱动的趋势性上涨，真正的验证必须来自债券市场&lt;/strong&gt;。与此同时，霍尔木兹海峡局势骤然升温，原油两日内上涨约6%，布伦特原油重返88美元，为这场本已脆弱的反弹再添变数。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;在信用市场，周三半导体板块大涨的同一天，投资级信用利差创下本轮周期新高，超大规模云计算商（hyperscaler）利差同样再创纪录。CoreWeave四只无担保债券收盘价介于77至84美分之间，收益率高达15%至16%。股票市场在庆祝，信用市场却拒绝赴约。&lt;/p&gt;
-反弹广度极度匮乏，逼空特征明显
-&lt;p&gt;这场反弹的参与度之低，令人警觉。据彭博数据，周三标普指数上涨逾1%的交易日中，净上涨股票数量仅为106只，而历史上指数同等涨幅对应的中位数为349只。纳斯达克市场更为惨淡：45只股票创新高，409只创新低。纽交所整体涨跌家数几乎持平。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;区域银行股终于在周三止跌反弹，结束了创纪录的12连跌——但Privorotsky的言下之意是，这更能说明此前12天的惨烈程度，而非当日反弹的含金量。&lt;/p&gt;
-&lt;p&gt;从资金面看，反弹并非毫无支撑。高盛衍生品团队估算，养老金年末再平衡将买入约630亿美元美股，为其数据集中第二大规模；做市商在当前点位及上方仍处于净空头Gamma状态，叠加市场流动性极度匮乏，任何方向的波动都可能被放大。&lt;/p&gt;
-&lt;p&gt;趋势跟踪基金（CTA）方面，高盛美国团队数据显示，CTA目前持有约270亿美元美股空头，约为历史最大空头530亿美元的一半。理论上，这是一个潜在的&amp;quot;火箭燃料&amp;quot;。但高盛模型显示，未来一周无论何种情景，CTA均倾向于继续卖出。空头仓位只有在被迫回补时才能推动上涨，而目前机器并未启动这一程序。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-AI融资结构趋于激进，信用风险悄然积聚
-&lt;p&gt;AI相关利好消息在周三集中释放：Micron（MU）因与苹果签订85亿美元内存大单上涨8%；Jabil（JBL）预计AI营收增长92%；三星宣布在美投资最高1330亿美元用于芯片生产。&lt;/p&gt;
-&lt;p&gt;然而Privorotsky的关注点落在供给侧，而非需求侧。他指出，每一代新模型性能更强，同时也&amp;quot;极具通缩性&amp;quot;——技术可以完全兑现承诺，但谁能从中获得报酬、算力需求究竟有多大，仍是悬而未决的问题。&lt;/p&gt;
-&lt;p&gt;更值得关注的是AI基础设施融资方式的演变。据彭博报道，Anthropic正洽谈约170亿美元债务融资以购买英伟达芯片，高盛本身也在考虑参与该交易。与此同时，TeraWulf（WULF）以近11%的收益率发行52.5亿美元数据中心债券，且客户需承担约六分之一的利息支出。&lt;/p&gt;
-&lt;p&gt;对此，Privorotsky的评价颇为犀利：当租户不得不帮助支付债券票息，这位租户更像是联署担保人。他措辞相对外交化，称这些安排&amp;quot;在一定程度上只是将信用风险转移&amp;quot;，而非消除。&lt;/p&gt;
-&lt;p&gt;美联储副主席Michelle Bowman周三也发出警示，指出鉴于AI融资领域的薄弱环节，&amp;quot;更具限制性的政策立场可能进一步推动估值下行&amp;quot;。Privorotsky将此解读为&amp;quot;略偏鸽派&amp;quot;的信号，同时也印证了他此前描述的反馈循环：利率上升压制AI信用，AI信用恶化拖累股票，股票下跌波及全局。&lt;/p&gt;
-债市才是真正试金石，信用信号已亮红灯
-&lt;p&gt;Privorotsky明确点出他的核心观察指标：经久期调整后的新兴云计算商（neocloud）及英伟达债券，以及信用违约互换（CDS）。他的逻辑是：如果这轮反弹具有持续性，信号应当首先出现在信用市场。&lt;/p&gt;
-&lt;p&gt;结果是：&lt;strong&gt;信号没有出现。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;周三半导体板块大涨6%的同一天，投资级利差创本轮周期新高，超大规模云计算商利差再创纪录。CoreWeave四只无担保债券收益率介于15%至16%之间。据报道，OpenAI部分贷款行在其IPO前夕对扩大信贷额度持保留态度。&lt;/p&gt;
-&lt;p&gt;这一分歧构成了Privorotsky最核心的警示：&lt;strong&gt;股票市场的派对，信用市场没有参加。&lt;/strong&gt;&lt;/p&gt;
-牛市愿望与现实逻辑难以兼得
-&lt;p&gt;Privorotsky的最终结论简洁而有力：&lt;strong&gt;年末多头的如意算盘是股票继续逼空、央行转向宽松，但这两个愿望近乎&amp;quot;相互排斥&amp;quot;。&lt;/strong&gt;如果风险偏好回归、AI交易重燃，美联储为何要停止加息？而如果美联储真的停手，很可能是因为某处已经出现裂痕。&lt;/p&gt;
-&lt;p&gt;他的应对策略是紧盯&amp;quot;央行与信用市场&amp;quot;。&lt;/p&gt;
-&lt;p&gt;这场反弹或许还能持续一段时间——仓位偏轻、养老金持续买入、节假日前无人愿意持有空头。但一场在没有任何新高、油价88美元、超大规模云计算商利差创纪录的背景下发生的反弹，本质上是仓位层面的反弹，而非基本面的改善。这类行情的终点，往往是最后一个空头完成回补的那一刻。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 腾讯发布Hy Image 3.5正式版，生图竞争算上返工账</title><link>https://wallstreetcn.com/articles/3788327</link><guid>65bd9aaeea0c7ac343c62855dd199f6422eebc7bc5bd934f4358b5986ee06090</guid><pubDate>Thu, 17 Dec 2026 07:35:45 GMT</pubDate><description>&lt;p&gt;12月17日，腾讯发布图像生成模型Hy Image 3.5正式版。腾讯云对Hy Image 3.5正式版2K标准图定价为每张0.20元，比9月预览版高0.05元，输入参考图不收费。&lt;/p&gt;
-&lt;p&gt;腾讯已将Hy Image 3.5正式版接入元宝、腾讯视频旗下的AI影视制作平台WorkRally和营销创意平台腾讯妙思，并通过腾讯云向开发者开放。&lt;/p&gt;
-&lt;p&gt;腾讯这次重点改进了多轮编辑。制作一张商品海报时，调光后的图片如果改坏了商品标签或前一轮确认的文案，设计师就得返工。腾讯内部设计师盲测显示，Hy Image 3.5正式版的多轮生成一致性较预览版提升近50%。&lt;/p&gt;
-&lt;p&gt;腾讯把Hy Image 3.5正式版接进了剧集制作工具。WorkRally此前已用Hy Image 3.5预览版精修单个镜头、按剧本批量出图，并把生成结果纳入平台的素材管理和版本记录。&lt;/p&gt;
-&lt;p&gt;剧组在不同镜头里反复使用同一个角色，可以在原有项目中接着出分镜、改画面。自有制作工具的企业可以通过腾讯云接入Hy Image 3.5正式版。&lt;/p&gt;
-&lt;p&gt;按腾讯云的报价，Hy Image 3.5预览版出四张2K标准图要0.60元，Hy Image 3.5正式版出三张花同样的钱。同一项任务如果原来需要出四张才能交付，升级后就要少出一张，才能维持原来的调用成本。&lt;/p&gt;
-&lt;p&gt;火山方舟对字节跳动的图像生成模型Seedream 5.5按输入和输出分别收费。一张2048×2048的输出图收费0.23元，每张参考图另收0.05元。&lt;/p&gt;
-&lt;p&gt;按两家公开报价计算，同样输入三张参考图、输出一张2K标准图，腾讯云收取0.20元，火山方舟收取0.38元。只用文字生成一张2K标准图，两家价差缩至0.03元。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Seedream 5.5强化了连续编辑，支持原生透明图和图层拆分。腾讯云TokenHub同时销售Hy Image 3.5正式版和Seedream 5.5的调用服务，客户可以在同一平台按任务选模型。快手把可灵图像4.0接入可灵创作平台，支持输出成套图片和原生8K图像。&lt;/p&gt;
-&lt;p&gt;海外厂商把模型接入设计师已有的工作工具。谷歌12月发布的Nano Banana 3强化了局部编辑和多轮一致性，并开始接入Adobe、Figma Weave等创作工具。OpenAI将GPT Image 2.6接入ChatGPT和Codex，并通过API提供高质量编辑版本。&lt;/p&gt;
-&lt;p&gt;腾讯在发布博客中称，Hy Image 3.5正式版在指令遵循和画面美感上与GPT Image 2.6 Sunburst的最高画质档仍有差距。&lt;/p&gt;
-&lt;p&gt;制作团队交付一套海报或一组分镜，需要把调用费和人工修图工时一起算进去。团队会不会长期用Hy Image 3.5正式版，取决于整套素材能省下多少费用和工时。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒</title><link>https://wallstreetcn.com/articles/3788319</link><guid>2498c36c0712b62bbdac7544018b9a195dec06c45226176a0d8693d7ab84e6e9</guid><pubDate>Thu, 17 Dec 2026 07:06:29 GMT</pubDate><description>&lt;p&gt;12月16日，硅谷顶级风投 Andreessen Horowitz（a16z）集结全公司数十位投资与运营合伙人，发布了年度预测长文《Big Ideas 2027》，围绕物理世界、企业组织、生命科学、网络安全、创投生态与消费媒介六大主题，一口气抛出了 46 个关于 2027 年的前沿判断。&lt;/p&gt;
+&lt;p&gt;随着更多省份推进省级联合银行和市级统一法人机构建设，农信行业的整合还会继续加快。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒</title><link>https://wallstreetcn.com/articles/3788319</link><guid>2498c36c0712b62bbdac7544018b9a195dec06c45226176a0d8693d7ab84e6e9</guid><pubDate>Thu, 17 Dec 2026 07:06:29 GMT</pubDate><description>&lt;p&gt;12月16日，硅谷顶级风投 Andreessen Horowitz（a16z）集结全公司数十位投资与运营合伙人，发布了年度预测长文《Big Ideas 2027》，围绕物理世界、企业组织、生命科学、网络安全、创投生态与消费媒介六大主题，一口气抛出了 46 个关于 2027 年的前沿判断。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;如果说过去几年硅谷讲的是“AI 怎么看懂世界、替人写代码和做文字工作”，那么到了 2027 年，a16z 已经悄悄换了新剧本：他们打算借助AI把做软件那套“便宜试错、快速翻新”的套路，直接拿去改造工厂、医院和实验室。更颠覆认知的是，以前都是工具去适应人，现在为了让 AI 发挥最大威力，实体生意、公司内部结构，甚至投资人给钱的标准，全都在反过来配合AI “重新改造”。&lt;/p&gt;
 &lt;p&gt;贯穿全部 46 个预测的底层逻辑高度一致——&lt;strong&gt;当智能本身变得极大充裕之后，什么会变得真正稀缺？&lt;/strong&gt;&lt;/p&gt;
