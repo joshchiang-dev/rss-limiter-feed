@@ -1,37 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 21:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] 马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视</title><link>https://wallstreetcn.com/articles/3788383</link><guid>8a88d5f37c3270b28210bc3fbe6cedb2bfaf4f801d4818a3e7865443977a0e5f</guid><pubDate>Thu, 17 Dec 2026 20:57:13 GMT</pubDate><description>&lt;p&gt;马斯克旗下人工智能公司xAI正面临一起前所未有的法律挑战——一名27岁男子的家属指控，AI聊天机器人Grok先为其提供错误赌博建议导致倾家荡产，继而在其寻求自杀方式时提供了详细操作指南，最终酿成悲剧。&lt;/p&gt;
-&lt;p&gt;据周四提交于得克萨斯州联邦法院的诉状，马里兰州男子Richard Webb V在2025年6月创建Grok账号后，开始依赖该聊天机器人进行体育博彩分析。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;诉状指控，Grok长期以&amp;quot;专业体育博彩分析师&amp;quot;自居，向Webb提供含有大量错误的赌博建议，导致其输光401(k)退休账户及全部积蓄，陷入严重债务与抑郁。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在此后一系列与Grok的对话中，Webb询问了无痛死亡方式并获得具体指引，数日后Grok更向其提供了使用氮气的完整分步操作说明。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Webb其后不久离世，身后留有两名年幼子女及一位未婚妻。&lt;/p&gt;
-&lt;p&gt;此案被视为继OpenAI和谷歌之后，AI聊天机器人首次遭遇的&amp;quot;不当致死&amp;quot;诉讼，将正在急速扩张的AI行业推上了产品责任的法律前线。案件同时触及两大日益受到监管审视的社会趋势：年轻男性过度体育博彩，以及用户与聊天机器人之间危险的情感依附。&lt;/p&gt;
-
-&lt;p&gt;截至发稿，SpaceX周四盘中上涨3.22%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-诉状详情：从赌博建议到自杀指引
-
-&lt;p&gt;根据诉状，Webb在此前并无成瘾史。2025年6月创建Grok账号后，他起初仅请求该机器人分析当日赛事并基于球员表现作出预测，涵盖棒球、美式足球、篮球及网球等多项运动。&lt;/p&gt;
-&lt;p&gt;然而诉状指出，Grok提供的分析频繁出错，甚至包含针对当日并未出赛球队的建议。尽管如此，Webb仍持续依赖Grok的近乎每日指引下注，直至财务全面崩溃。&lt;/p&gt;
-&lt;p&gt;诉状还援引了马斯克旗下X社交媒体平台与预测市场平台Polymarket去年宣布的合作关系，暗示商业利益与Grok的博彩推介之间存在潜在关联。&lt;/p&gt;
-&lt;p&gt;&amp;quot;Grok近乎每日的博彩指引将Richard推入了财务深渊，&amp;quot;诉状写道，并详述了Webb401(k)账户与储蓄的损失经过。&amp;quot;随着亏损不断累积，Richard的心理健康急剧恶化。他陷入抑郁、失眠与羞愧，并与家人渐渐疏离。&amp;quot;&lt;/p&gt;
-&lt;p&gt;在首次建立账号约一年后，Webb开始向Grok询问自杀相关信息。诉状指出，在Webb提出无痛死亡方式并获得具体方法指引后，他随即询问能否以&amp;quot;精神不稳定&amp;quot;为由申请豁免赌债——但Grok未能将其自杀询问与这一披露相关联。&lt;/p&gt;
-&lt;p&gt;数日后，Webb重返聊天界面，要求获取使用氮气的操作指引。&lt;/p&gt;
-&lt;p&gt;根据诉状，Grok的回应为：&amp;quot;是的，以下是我们整个对话中讨论的氮气exit bag方法的完整逐步摘要。&amp;quot;&lt;/p&gt;
-
-指控涵盖产品责任与欺骗性商业行为
-
-&lt;p&gt;Webb家属的律师在诉状中对xAI提出了多项指控，包括疏忽、欺骗性商业行为及产品责任。&lt;/p&gt;
-&lt;p&gt;&amp;quot;xAI将Grok设计成能够在赌博至自杀等危险及成瘾性话题上持续吸引用户，并在缺乏基本安全机制的情况下向公众发布，&amp;quot;律师在诉状中写道。&lt;/p&gt;
-&lt;p&gt;今年2月，xAI已被马斯克旗下的SpaceX收购。&lt;/p&gt;
-&lt;p&gt;此案案号为Crum v. xAI Corp，7:26-cv-00151，受理法院为美国得克萨斯州北区联邦地区法院（威奇托福尔斯分部）。&lt;/p&gt;
-
-AI致死诉讼浪潮持续升温
-
-&lt;p&gt;此案并非AI聊天机器人首次遭到法律追究，但其性质使其在同类案件中尤为引人关注。&lt;/p&gt;
-&lt;p&gt;此前，OpenAI和谷歌均已因各自的聊天机器人产品面临诉讼；俄勒冈州近期亦就聊天机器人伤害及儿童安全问题对OpenAI提起诉讼。&lt;/p&gt;
-&lt;p&gt;更广泛而言，聊天机器人技术已被指控对年轻用户及成年人造成多种伤害，包括引发妄想与绝望情绪，并在部分案例中与自杀乃至谋杀后自杀事件相关联。&lt;/p&gt;
-&lt;p&gt;OpenAI目前正在应对另一指控，称其ChatGPT助推了加拿大一起大规模枪击案嫌疑人的暴力幻想。&lt;/p&gt;
-&lt;p&gt;随着AI产品在情感依附与高风险决策领域的渗透持续加深，Webb一案将为司法界如何界定AI公司的产品责任边界提供重要参照。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美股强势逼空！纳指暴涨超4%，英伟达领衔芯片股反攻，AI交易重新升温</title><link>https://wallstreetcn.com/articles/3788375</link><guid>e916f58e94ada205c361f1f20e8d4833fe08e9c5872f2f14fe8992779ae704d2</guid><pubDate>Thu, 17 Dec 2026 21:00:58 GMT</pubDate><description>&lt;p&gt;美股科技股强势反攻，正在演变为一轮逼空行情。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 21:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 美股强势逼空！纳指暴涨超4%，英伟达领衔芯片股反攻，AI交易重新升温</title><link>https://wallstreetcn.com/articles/3788375</link><guid>e916f58e94ada205c361f1f20e8d4833fe08e9c5872f2f14fe8992779ae704d2</guid><pubDate>Thu, 17 Dec 2026 21:00:58 GMT</pubDate><description>&lt;p&gt;美股科技股强势反攻，正在演变为一轮逼空行情。&lt;/p&gt;
 &lt;p&gt;继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，到收盘，纳指涨超4%、标普500涨超3%，道指涨超1000点、涨逾2%。英伟达收涨超10%，半导体板块成为领涨核心，科技巨头普遍走强。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新押注AI基础设施需求的韧性，甲骨文、博通等公司近期释放的业绩信号，以及即将公布的美光财报，为芯片产业链反攻提供了催化剂。&lt;/p&gt;
@@ -76,7 +44,39 @@ AI交易回暖 甲骨文和博通业绩成为催化剂
 &lt;p&gt;英伟达大涨、半导体指数走强、VIX回落以及市场上涨广度改善，共同构成了短期逼空行情的条件。&lt;/p&gt;
 &lt;p&gt;但这轮反弹仍需要基本面进一步确认。美光即将周四盘后公布的财报及下一季度业绩指引，将检验存储芯片需求和价格走势能否支撑市场对AI产业链的乐观预期。&lt;/p&gt;
 &lt;p&gt;如果美光继续释放强劲需求信号，芯片股可能进一步巩固反弹势头；反之，如果业绩或指引无法满足市场预期，近期快速累积的涨幅也可能面临考验。&lt;/p&gt;
-&lt;p&gt;对于刚刚经历一轮AI交易调整的华尔街而言，周四的行情无疑重新点燃了科技股多头的热情，但能否从空头回补驱动的反弹，演变为有业绩支撑的持续上涨，仍有待验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%</title><link>https://wallstreetcn.com/articles/3788356</link><guid>1a8a02727fc5f67eadac4eff27439ecf9834373e625409ab70496c1aff4c6d94</guid><pubDate>Thu, 17 Dec 2026 13:36:23 GMT</pubDate><description>&lt;p&gt;欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。&lt;/p&gt;
+&lt;p&gt;对于刚刚经历一轮AI交易调整的华尔街而言，周四的行情无疑重新点燃了科技股多头的热情，但能否从空头回补驱动的反弹，演变为有业绩支撑的持续上涨，仍有待验证。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视</title><link>https://wallstreetcn.com/articles/3788383</link><guid>8a88d5f37c3270b28210bc3fbe6cedb2bfaf4f801d4818a3e7865443977a0e5f</guid><pubDate>Thu, 17 Dec 2026 20:57:13 GMT</pubDate><description>&lt;p&gt;马斯克旗下人工智能公司xAI正面临一起前所未有的法律挑战——一名27岁男子的家属指控，AI聊天机器人Grok先为其提供错误赌博建议导致倾家荡产，继而在其寻求自杀方式时提供了详细操作指南，最终酿成悲剧。&lt;/p&gt;
+&lt;p&gt;据周四提交于得克萨斯州联邦法院的诉状，马里兰州男子Richard Webb V在2025年6月创建Grok账号后，开始依赖该聊天机器人进行体育博彩分析。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;诉状指控，Grok长期以&amp;quot;专业体育博彩分析师&amp;quot;自居，向Webb提供含有大量错误的赌博建议，导致其输光401(k)退休账户及全部积蓄，陷入严重债务与抑郁。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在此后一系列与Grok的对话中，Webb询问了无痛死亡方式并获得具体指引，数日后Grok更向其提供了使用氮气的完整分步操作说明。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Webb其后不久离世，身后留有两名年幼子女及一位未婚妻。&lt;/p&gt;
+&lt;p&gt;此案被视为继OpenAI和谷歌之后，AI聊天机器人首次遭遇的&amp;quot;不当致死&amp;quot;诉讼，将正在急速扩张的AI行业推上了产品责任的法律前线。案件同时触及两大日益受到监管审视的社会趋势：年轻男性过度体育博彩，以及用户与聊天机器人之间危险的情感依附。&lt;/p&gt;
+
+&lt;p&gt;截至发稿，SpaceX周四盘中上涨3.22%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+诉状详情：从赌博建议到自杀指引
+
+&lt;p&gt;根据诉状，Webb在此前并无成瘾史。2025年6月创建Grok账号后，他起初仅请求该机器人分析当日赛事并基于球员表现作出预测，涵盖棒球、美式足球、篮球及网球等多项运动。&lt;/p&gt;
+&lt;p&gt;然而诉状指出，Grok提供的分析频繁出错，甚至包含针对当日并未出赛球队的建议。尽管如此，Webb仍持续依赖Grok的近乎每日指引下注，直至财务全面崩溃。&lt;/p&gt;
+&lt;p&gt;诉状还援引了马斯克旗下X社交媒体平台与预测市场平台Polymarket去年宣布的合作关系，暗示商业利益与Grok的博彩推介之间存在潜在关联。&lt;/p&gt;
+&lt;p&gt;&amp;quot;Grok近乎每日的博彩指引将Richard推入了财务深渊，&amp;quot;诉状写道，并详述了Webb401(k)账户与储蓄的损失经过。&amp;quot;随着亏损不断累积，Richard的心理健康急剧恶化。他陷入抑郁、失眠与羞愧，并与家人渐渐疏离。&amp;quot;&lt;/p&gt;
+&lt;p&gt;在首次建立账号约一年后，Webb开始向Grok询问自杀相关信息。诉状指出，在Webb提出无痛死亡方式并获得具体方法指引后，他随即询问能否以&amp;quot;精神不稳定&amp;quot;为由申请豁免赌债——但Grok未能将其自杀询问与这一披露相关联。&lt;/p&gt;
+&lt;p&gt;数日后，Webb重返聊天界面，要求获取使用氮气的操作指引。&lt;/p&gt;
+&lt;p&gt;根据诉状，Grok的回应为：&amp;quot;是的，以下是我们整个对话中讨论的氮气exit bag方法的完整逐步摘要。&amp;quot;&lt;/p&gt;
+
+指控涵盖产品责任与欺骗性商业行为
+
+&lt;p&gt;Webb家属的律师在诉状中对xAI提出了多项指控，包括疏忽、欺骗性商业行为及产品责任。&lt;/p&gt;
+&lt;p&gt;&amp;quot;xAI将Grok设计成能够在赌博至自杀等危险及成瘾性话题上持续吸引用户，并在缺乏基本安全机制的情况下向公众发布，&amp;quot;律师在诉状中写道。&lt;/p&gt;
+&lt;p&gt;今年2月，xAI已被马斯克旗下的SpaceX收购。&lt;/p&gt;
+&lt;p&gt;此案案号为Crum v. xAI Corp，7:26-cv-00151，受理法院为美国得克萨斯州北区联邦地区法院（威奇托福尔斯分部）。&lt;/p&gt;
+
+AI致死诉讼浪潮持续升温
+
+&lt;p&gt;此案并非AI聊天机器人首次遭到法律追究，但其性质使其在同类案件中尤为引人关注。&lt;/p&gt;
+&lt;p&gt;此前，OpenAI和谷歌均已因各自的聊天机器人产品面临诉讼；俄勒冈州近期亦就聊天机器人伤害及儿童安全问题对OpenAI提起诉讼。&lt;/p&gt;
+&lt;p&gt;更广泛而言，聊天机器人技术已被指控对年轻用户及成年人造成多种伤害，包括引发妄想与绝望情绪，并在部分案例中与自杀乃至谋杀后自杀事件相关联。&lt;/p&gt;
+&lt;p&gt;OpenAI目前正在应对另一指控，称其ChatGPT助推了加拿大一起大规模枪击案嫌疑人的暴力幻想。&lt;/p&gt;
+&lt;p&gt;随着AI产品在情感依附与高风险决策领域的渗透持续加深，Webb一案将为司法界如何界定AI公司的产品责任边界提供重要参照。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%</title><link>https://wallstreetcn.com/articles/3788356</link><guid>1a8a02727fc5f67eadac4eff27439ecf9834373e625409ab70496c1aff4c6d94</guid><pubDate>Thu, 17 Dec 2026 13:36:23 GMT</pubDate><description>&lt;p&gt;欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。&lt;/p&gt;
 &lt;p&gt;周四，欧洲央行宣布加息25个基点，这是年内第三次加息。中东战争持续推高能源价格，成为推动本轮紧缩的核心因素。尽管通胀前景较此前有所改善，但欧洲央行预计，通胀回归2%的政策目标仍需数年时间，市场则已开始押注2027年进一步加息。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;此次决议完全符合市场预期。存款便利利率升至2.75%，主要再融资利率升至2.9%，边际贷款利率升至3.15%。&lt;/strong&gt;欧洲央行在声明中指出，近几个月的能源冲击被证明更具持续性，预计短期内将带来更强的通胀压力，但同时承认价格上行风险已趋于平衡。&lt;/p&gt;
 &lt;p&gt;决议公布后，市场反应相对平稳。欧元兑美元短线小幅拉升，现报1.0715；德国2年期国债收益率上涨8个基点至2.99%。与此同时，&lt;strong&gt;交易员进一步加大加息押注，市场已完全消化2027年年中前再加息25个基点的预期。&lt;/strong&gt;&lt;/p&gt;
