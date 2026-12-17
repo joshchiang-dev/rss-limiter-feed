@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 06:29:21 GMT</lastBuildDate><item><title>[华尔街见闻] 美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”</title><link>https://wallstreetcn.com/articles/3788304</link><guid>7e79aa530ebff912b94ed77343e534e33452bfec54d4f24ae29a5d439f69b627</guid><pubDate>Thu, 17 Dec 2026 02:37:02 GMT</pubDate><description>&lt;p&gt;美国住宅市场正发出自金融危机以来最强烈的警报信号。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 17 Dec 2026 07:29:19 GMT</lastBuildDate><item><title>[华尔街见闻] 美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”</title><link>https://wallstreetcn.com/articles/3788304</link><guid>7e79aa530ebff912b94ed77343e534e33452bfec54d4f24ae29a5d439f69b627</guid><pubDate>Thu, 17 Dec 2026 02:37:02 GMT</pubDate><description>&lt;p&gt;美国住宅市场正发出自金融危机以来最强烈的警报信号。&lt;/p&gt;
 &lt;p&gt;全美第二大住宅开发商Lennar周四公布的第四季度财报大幅逊于预期，季度净利润较去年同期暴跌97%，公司股价盘后随即重挫8.3%。与此同时，美国全国住宅建筑商协会（NAHB）信心指数跌至15年低点，行业整体陷入停滞。CEO Stuart Miller在财报声明中直言，&lt;strong&gt;&amp;quot;四季度市场持续出现实质性恶化&amp;quot;，并警告2027年前景高度不确定。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一系列数据叠加出现，令市场对美国楼市的担忧骤然升温。高盛经济学家已将衰退概率上调至20%，NAHB首席经济学家Robert Dietz警告，住宅建设历来是宏观经济的领先指标，&lt;strong&gt;当前走势是&amp;quot;明年宏观经济状况的预警信号&amp;quot;。&lt;/strong&gt;&lt;/p&gt;
 Lennar业绩暴雷：97%利润蒸发，指引同样悲观
@@ -239,8 +239,44 @@ Arm的加入打开硬件入口
 产业链受益范围扩展至嵌入式芯片与工业自动化
 &lt;p&gt;从本次公布的合作名单来看，这轮物理AI产业化的潜在受益者，已从市场熟悉的GPU和人形机器人，进一步延伸至嵌入式芯片、工业自动化设备、科学仪器以及云计算服务商。&lt;/p&gt;
 &lt;p&gt;对于主要通过技术授权和芯片版税获得收入的Arm而言，若AI智能体的普及推动更多工业设备升级处理器、增加联网及计算能力，公司将有机会从芯片出货量增长及产品规格升级中受益。英飞凌、恩智浦等传统工业及汽车半导体厂商的参与，也意味着物理AI带来的芯片需求有望向微控制器（MCU）、传感器及边缘计算芯片等领域扩散。&lt;/p&gt;
-&lt;p&gt;对于Anthropic、亚马逊和甲骨文等企业而言，工业设备接入AI智能体意味着一个全新的算力消费市场正在打开。与普通消费者间歇性使用聊天机器人不同，工厂生产线、自动化实验室以及数据中心存在全天候运行的需求，设备监控、异常诊断和生产流程优化都可能转化为持续的模型调用和云计算需求。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] SK海力士发布新一代HBM设计平台STCO，实现器件层面与AI系统的连接</title><link>https://wallstreetcn.com/articles/3788317</link><guid>54758bc3643c49f7bc072a99902dea3f48b7f1cb97a8d579307c869c87268837</guid><pubDate>Thu, 17 Dec 2026 06:10:42 GMT</pubDate><description>&lt;p&gt;SK海力士在全球顶级半导体学术会议上公开了一套新的内存设计平台，能够将芯片最底层的物理参数与AI服务器的实际运行性能直接挂钩，从而为不同类型的AI服务匹配最合适的内存方案。&lt;/p&gt;
-&lt;p&gt;12月15日，SK海力士在美国旧金山举行的IEDM 2026（国际电子器件会议）上发表论文，正式披露这套名为STCO（System-Technology Co-Optimization，系统-技术联合优化）的平台。该平台由SK海力士美洲AI系统研究团队与佐治亚理工学院、加州大学圣地亚哥分校联合研发。&lt;/p&gt;
+&lt;p&gt;对于Anthropic、亚马逊和甲骨文等企业而言，工业设备接入AI智能体意味着一个全新的算力消费市场正在打开。与普通消费者间歇性使用聊天机器人不同，工厂生产线、自动化实验室以及数据中心存在全天候运行的需求，设备监控、异常诊断和生产流程优化都可能转化为持续的模型调用和云计算需求。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 12月加息后表态汇总！美联储高官“鹰气逼人”，鸽派表态只剩副主席鲍曼</title><link>https://wallstreetcn.com/articles/3788320</link><guid>aba70254afe26fb803fdcbb2191d7d1b02b665e65817f27ce69fe91051903a55</guid><pubDate>Thu, 17 Dec 2026 06:30:39 GMT</pubDate><description>&lt;p&gt;12月FOMC会议落幕后，美联储官员的公开表态整体延续鹰派基调，多数人明确支持明年继续加息，与会后新闻发布会上主席沃什释放的信号一脉相承。&lt;strong&gt;市场对1月加息的定价概率已升至80%以上，终端利率预期锚定在明年夏季约4.6%的水平。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;据追风交易台消息，德意志银行研究团队在12月16日研报中称，在此轮表态潮中，&lt;strong&gt;鹰派阵营的核心论点高度集中&lt;/strong&gt;：通胀距2%目标仍远，AI相关需求持续推升价格压力，关税风险构成新的上行威胁，金融条件的收紧程度远不足以称为“限制性”。理事库克、纽约联储主席威廉姆斯、圣路易斯联储主席Musalem以及理事沃勒均明确表示，现有紧缩力度不够，未来需要“再加几次息”。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;报告指出，&lt;strong&gt;唯一的鸽派声音来自理事Bowman（鲍曼）&lt;/strong&gt;。她认为金融条件已显著收紧，不再支持经济增长，并指出失业率可能高估了劳动力市场的健康程度。该行据此将她识别为2027年点阵图中最低点（即最鸽派）的可能来源。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;综合本轮表态，德意志银行维持其基准预测：&lt;strong&gt;美联储将在1月和3月的FOMC会议上各加息25个基点。&lt;/strong&gt;&lt;/p&gt;
+鹰派主导：金融条件收紧“还不够”
+&lt;p&gt;本轮表态中，多位官员对AI资产重新定价引发的金融条件收紧表现出明显的淡然态度，这是鹰派立场的重要注脚。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;理事沃勒&lt;/strong&gt;（12月11日，有投票权）的表态尤为强硬。他指出，核心通胀仍高于美联储目标，11月CPI报告几乎没有显示近期进展，降息的前提是通胀持续下行。他明确支持“再加几次息”，并表示若进展令人失望，可能需要更激进的行动。他解释，12月选择加息25个基点而非更大幅度，是因为点阵图已传递出足够鹰派的信号——他援引市场对1月加息概率升至约75%作为佐证，并指出“12月加25bp、1月再加25bp，效果等同于12月一次性加50bp”。&lt;/p&gt;
+&lt;p&gt;在金融稳定问题上，Waller认为AI相关风险主要集中在受监管银行是否过度暴露于AI融资热潮，而市场回调和随之而来的损失“本就是资本主义的一部分”，并不将AI估值重估视为主要金融稳定隐患。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;理事库克&lt;/strong&gt;（12月11日，有投票权）同样认为当前紧缩力度不足，点阵图显示至少还需要两到三次加息。她对通胀预期脱锚的风险保持警惕，并指出AI相关风险——包括股票估值、市场回调、网络安全及复杂融资结构——值得持续关注。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;圣路易斯联储主席Musalem&lt;/strong&gt;（12月14日）表示，核心通胀接近3.5%，具有广泛性，距2%目标仍远，政策仍处于“略微宽松”状态，需要“再加几次息”。他对金融条件收紧并不感到过度担忧，认为目前的条件尚不具有限制性。&lt;/p&gt;
+威廉姆斯：通胀回目标推迟至2029年，但不认为落后于曲线
+&lt;p&gt;&lt;strong&gt;纽约联储主席威廉姆斯&lt;/strong&gt;（12月15日，有投票权）发表了本轮表态中信息量最为密集的讲话之一，整体立场偏鹰。&lt;/p&gt;
+&lt;p&gt;他预计明年将“进一步适度收紧”，并将通胀回归2%目标的时间线从此前预测推迟了整整一年，&lt;strong&gt;现在预计要到2029年才能实现&lt;/strong&gt;，理由是AI相关需求压力具有持续性，加之新关税风险抬头。他预测通胀路径为：2027年2.5%，2028年2.25%，2029年随关税和能源效应消退后降至2%。&lt;/p&gt;
+&lt;p&gt;在经济展望上，威廉姆斯相对乐观：预计实际GDP增速2027年为2.5%、2028年为2.25%；劳动力市场稳健，NAIRU略低于4%，失业率预计在未来两年内逐步降至3.75%——这一预测处于12月SEP的偏乐观端。他认为AI正在支撑需求和生产率，并将AI估值重新评估定性为“健康的”，不视其为主要银行业稳定风险。&lt;/p&gt;
+&lt;p&gt;值得注意的是，威廉姆斯明确表示&lt;strong&gt;美联储并未落后于曲线&lt;/strong&gt;，并强调最重要的任务是确保供给冲击不演变为更广泛或更持久的通胀。&lt;/p&gt;
+鸽派孤声：鲍曼警示金融条件已过紧
+&lt;p&gt;在整体鹰派的合唱中，&lt;strong&gt;理事鲍曼&lt;/strong&gt;（12月16日，有投票权）的表态明显偏向鸽派，构成委员会内部的少数声音。&lt;/p&gt;
+&lt;p&gt;鲍曼认为，金融条件已显著收紧，&lt;strong&gt;不再支持经济增长&lt;/strong&gt;。她指出，若货币政策过于限制性，可能拖慢AI基础设施建设，进而软化通胀和经济活动。她追踪的11月核心PCE同比通胀率为3.4%，并强调能源价格压力若消散，明年通胀有可能快速回落。&lt;/p&gt;
+&lt;p&gt;在劳动力市场判断上，鲍曼与多数同僚存在明显分歧：她认为&lt;strong&gt;失业率高估了劳动力市场的健康程度&lt;/strong&gt;，调查回复率偏低使失业数据的可靠性下降，劳动力成本并非当前通胀的驱动因素。&lt;/p&gt;
+&lt;p&gt;她还对AI融资的金融稳定风险表示关注，并指出若AI投资出现缺口，可能压低股票估值、推高融资成本、收紧信贷。在沟通框架上，她认为点阵图是一种“干扰”，表示不反对修改甚至取消点阵图。&lt;/p&gt;
+&lt;p&gt;德意志银行研究团队将鲍曼识别为2027年点阵图中&lt;strong&gt;最低点的最可能来源&lt;/strong&gt;，即委员会内部最鸽派的官员。&lt;/p&gt;
+其他官员：警惕落后曲线，成本转嫁仍在持续
+&lt;p&gt;&lt;strong&gt;芝加哥联储主席Goolsbee&lt;/strong&gt;（12月11日，无投票权）发出了较为罕见的警示，提醒美联储存在&lt;strong&gt;落后于曲线的风险&lt;/strong&gt;。他指出通胀“至多是停滞不前”，多项指标正在朝错误方向发展，令人不安的是通胀驱动力已从供给侧转向需求过剩。他特别提到服务业通胀依然高企，数据中心通胀开始向外扩散，消费电子通胀则受到溢出效应驱动。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;里士满联储主席Barkin&lt;/strong&gt;（12月11日，无投票权）则聚焦于企业成本转嫁行为。他指出，企业有意愿将更高成本转嫁给消费者，并寄望于汽油价格下降能压低整体通胀。他观察到，&lt;strong&gt;除AI基础设施建设外，经济其他领域并未出现过热迹象&lt;/strong&gt;，但消费和AI投资热潮仍在支撑整体增长。里士满联储最新发布的CFO调查也印证了这一成本转嫁趋势。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;明尼阿波利斯联储主席Kashkari&lt;/strong&gt;（12月14日，有投票权）表态相对简短，强调通胀长期偏高且仍远超目标，美联储将持续推进抗通胀工作。他对AI持审慎乐观态度，认为AI能带来真实的生产率提升，目前未看到泡沫迹象。&lt;/p&gt;
+市场定价与德银预测
+&lt;p&gt;综合本轮美联储官员的讲话，德意志银行研究团队认为，官员表态与12月SEP点阵图的整体鹰派立场高度吻合。据彭博数据，&lt;strong&gt;市场目前对1月加息的定价概率已超过80%，终端利率预期锚定在明年夏季约4.6%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;德意志银行维持其基准预测：&lt;strong&gt;美联储将在1月和3月FOMC会议上各加息25个基点&lt;/strong&gt;。在2027年投票权分布上，Musalem大概率以候补成员身份参与投票，而亚特兰大联储临时主席Cheryl Venable也可能成为正式投票成员，但历史先例显示Musalem获得候补投票权的可能性更高。&lt;/p&gt;
+&lt;p&gt;从鹰鸽评分来看，德意志银行对2027年投票成员的整体评估显示，委员会鹰派力量占据主导，鲍曼是目前最明确的鸽派声音，而威廉姆斯此次表态则较此前更为偏鹰。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+
+
+
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] SK海力士发布新一代HBM设计平台STCO，实现器件层面与AI系统的连接</title><link>https://wallstreetcn.com/articles/3788317</link><guid>54758bc3643c49f7bc072a99902dea3f48b7f1cb97a8d579307c869c87268837</guid><pubDate>Thu, 17 Dec 2026 06:10:42 GMT</pubDate><description>&lt;p&gt;SK海力士在全球顶级半导体学术会议上公开了一套新的内存设计平台，能够将芯片最底层的物理参数与AI服务器的实际运行性能直接挂钩，从而为不同类型的AI服务匹配最合适的内存方案。&lt;/p&gt;
+&lt;p&gt;12月15日，SK海力士在美国旧金山举行的IEDM 2026（国际电子器件会议）上发表论文，正式披露这套名为STCO（System-Technology Co-Optimization，系统-技术联合优化）的平台。该平台将设备级物理特性与16层（16-Hi）HBM堆叠及大语言模型（LLM）服务系统结合在一起。该平台由SK海力士美洲AI系统研究团队与佐治亚理工学院、加州大学圣地亚哥分校联合研发。&lt;/p&gt;
 &lt;p&gt;研究结果显示，不同类型的AI服务对内存的需求存在明显差异。&lt;strong&gt;在需要快速响应的付费AI服务场景中，基于AOS 3D D-RAM的HBM能效比现有系统最高提升22%；而在同时在线用户众多的免费AI服务场景中，基于AOS 3D FeRAM的HBM能效则是现有HBM的2.3倍。这一结论为SK海力士面向不同客户定制化设计下一代HBM提供了优化路径。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
 AI服务器的瓶颈在内存
@@ -258,50 +294,7 @@ AI服务器的瓶颈在内存
 &lt;p&gt;佐治亚理工学院Shimeng Yu教授表示：“各种下一代内存技术在集成度、速度、数据保持特性和能效上各有优劣，在确定技术方向之前，有必要以真实AI工作负载为标准进行评估。”&lt;/p&gt;
 下一步：向先进封装延伸
 &lt;p&gt;SK海力士表示，STCO平台未来将扩展至先进封装领域，并继续推进与全球研究机构的合作。&lt;/p&gt;
-&lt;p&gt;SK海力士表示，“未来AI内存的竞争力，不仅取决于单个器件的性能，更取决于内存技术与系统架构能否协同演进。我们将把STCO平台扩展为涵盖先进封装的综合评估平台，并持续推进与全球合作伙伴的协作。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化</title><link>https://wallstreetcn.com/articles/3788279</link><guid>22fe3a3eb1824a159a9262221b94784a311baf080ae03d55af3271d1eb6597cd</guid><pubDate>Wed, 16 Dec 2026 18:34:22 GMT</pubDate><description>&lt;p&gt;随着AI辅助网络攻击激增，谷歌正将网络安全打造为AI商业化的新战场。&lt;/p&gt;
-&lt;p&gt;12月16日，&lt;strong&gt;谷歌宣布推出旗下迄今最先进的网络安全AI模型Gemini Titanium，具备漏洞发现、验证及修复等七项核心能力。据谷歌披露，在为期48小时的早期测试中，五名网络安全研究人员及研究团队借助该模型发现并报告了超过100个零日漏洞。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;考虑到模型兼具网络攻击与防御能力，&lt;strong&gt;谷歌将通过新设立的Fairwind Beacon层级，向经过严格审核的合作伙伴开放Titanium，暂无计划将其作为主流Gemini模型向公众推出。&lt;/strong&gt;该模型API定价为每百万输入Token 6美元、每百万输出Token 30美元。&lt;/p&gt;
-&lt;p&gt;据CNBC报道，谷歌将借助斥资320亿美元收购的网络安全公司Wiz，向更广泛的企业客户提供相关技术，为其巨额AI投资开辟新的变现渠道。华尔街正将网络安全视为继编程之后AI领域的下一大商业机遇，富国银行分析师预计，到2031年，网络安全相关AI支出将增至目前的六倍。&lt;/p&gt;
-&lt;p&gt;截至发稿，谷歌周三盘中上涨0.2%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;strong&gt;48小时发现逾百个零日漏洞，多项性能测试领先&lt;/strong&gt;
-&lt;p&gt;谷歌表示，随着攻击者开始利用AI智能体实现网络攻击自动化，传统防御手段已不足以应对日益复杂的安全威胁。Titanium旨在突破通用AI模型能够安全提供的能力上限，覆盖漏洞发现、漏洞利用验证、渗透测试、漏洞修复、恶意软件逆向工程、企业安全运营及AI红队测试七大领域。&lt;/p&gt;
-&lt;p&gt;据谷歌披露，Titanium在SEC-bench Pro漏洞发现基准测试中的单次尝试成功率达到92.2%，在SRE-Bench逆向工程测试中的成功率达到99.2%，渗透测试表现较最新通用模型Gemini 4 Neon提升14.6个百分点。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;谷歌已开始在部分内部团队部署Titanium。&lt;strong&gt;在Chromium代码库测试中，该模型发现的经验证漏洞数量达到同级别竞争模型的五倍，其中包括140个此前未知的漏洞。&lt;/strong&gt;在超过97%的测试案例中，其生成的修复补丁质量优于其他参与测试的领先模型。&lt;/p&gt;
-&lt;p&gt;在企业安全运营方面，Titanium在真实客户警报及模拟事件根因分析测试中的准确率分别达到85.2%和79.9%，运行速度超过此前表现最佳模型的2.3倍。谷歌正计划将其整合至Google Security Operations工作流程。&lt;/p&gt;
-&lt;p&gt;谷歌旗下网络安全咨询机构Mandiant的测试也显示，Titanium能够在不到两小时内完成复杂模拟企业网络中的全部已知权限提升路径测试，达到资深红队人员的表现水平。&lt;/p&gt;
-&lt;p&gt;在外部测试中，&lt;strong&gt;五名安全研究人员及研究团队仅用48小时便发现并报告了超过100个零日漏洞，涉及开源软件、网络框架及其他关键系统，相关漏洞均已进入负责任披露流程。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;参与企业端早期测试的合作伙伴包括CrowdStrike、Fortinet、Palo Alto Networks、SentinelOne、Snowflake、Zscaler等九家公司。&lt;/p&gt;
-&lt;strong&gt;借力320亿美元收购，谷歌拓展AI变现渠道&lt;/strong&gt;
-&lt;p&gt;Wiz成为谷歌此次推进网络安全AI商业化的重要载体。&lt;/p&gt;
-&lt;p&gt;据CNBC报道，Wiz此前使用Gemini 4 Neon对一个关键代码库进行了超过400小时的扫描，直至无法发现新的漏洞，而Titanium仅用10小时便在同一代码库中发现了更多漏洞。&lt;/p&gt;
-&lt;p&gt;谷歌计划将Titanium整合至Wiz旗下AI渗透测试工具Red Agent，该产品目前处于非公开预览阶段。Wiz还将利用Titanium扩展多智能体协同安全测试能力，并通过旗下Scan for Good项目为关键基础设施提供免费的安全保护。&lt;/p&gt;
-&lt;p&gt;未来数周，谷歌还将通过自动化漏洞发现及修复工具CodeMender，向Fairwind Beacon合作伙伴提供Titanium，并寻求通过上述产品逐步扩大模型的企业客户覆盖范围。&lt;/p&gt;
-&lt;p&gt;谷歌于今年3月完成对Wiz的320亿美元收购，为其史上最大规模收购交易。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Wiz为谷歌提供了OpenAI和Anthropic等独立AI公司所不具备的成熟网络安全业务。通过Wiz销售Titanium相关服务，谷歌有望同时推动两项高成本投资实现回报，并向投资者证明其AI支出能够在云基础设施业务之外创造收入。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;富国银行分析师在周一发布的研报中预计，&lt;strong&gt;随着AI技术本身催生新的网络安全威胁，企业防御需求将持续增长，到2031年，网络安全相关AI支出将增至目前的六倍。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;严格限制访问权限，AI巨头面临安全与商业化权衡&lt;/strong&gt;
-&lt;p&gt;&lt;strong&gt;谷歌此次新增的Fairwind Beacon层级主要面向关键基础设施运营商、盟国政府及获授权的安全研究和红队测试机构，申请者须满足更严格的准入标准和安全要求。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;谷歌表示，Titanium保留了Gemini 4系列模型针对严重危害及防止模型蒸馏的核心安全机制，同时允许获批合作伙伴针对授权网络安全测试调整相关限制。&lt;/p&gt;
-&lt;p&gt;在防范间接提示词注入攻击方面，Titanium在Gray Swan最新基准测试中的受攻击成功率仅为0.3%，较Gemini 4 Neon的2.3%显著下降。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMind负责Gemini安全业务的Raluca Ada Popa在媒体简报会上表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;防御者必须覆盖每一个漏洞、每一处弱点，而攻击者只需要找到其中一个。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Popa表示，谷歌有意将部分最先进的网络安全能力排除在面向公众的Gemini模型之外，并集中于Titanium，目前没有将其作为主流Gemini模型推出的计划。&lt;/p&gt;
-&lt;p&gt;与此同时，Anthropic和OpenAI也在限制旗下最先进网络安全模型的访问权限。本月早些时候，两家公司进一步限制顶级模型协助用户研究广泛使用的加密技术，引发学术界争议。&lt;/p&gt;
-&lt;p&gt;包括图灵奖得主Martin Hellman在内的逾300名密码学研究人员已签署公开信，呼吁解除相关限制。他们认为，由于攻击者可以利用其他模型寻找相同漏洞，限制防御者使用先进AI工具反而可能使攻击者获得优势。&lt;/p&gt;
-&lt;strong&gt;美国强化网络安全监管，政府投入同步加码&lt;/strong&gt;
-&lt;p&gt;前沿AI模型的网络安全风险也正受到美国监管部门的密切关注。&lt;/p&gt;
-&lt;p&gt;据CNBC报道，&lt;strong&gt;谷歌迄今主动限制旗下最先进网络安全模型的访问权限，而特朗普政府今年早些时候已要求OpenAI和Anthropic仅向政府批准的客户开放其最新网络安全模型。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美国参议院周一提出一项两党法案，拟授权政府出于国家安全考虑，暂时叫停最先进AI模型的部署。&lt;/p&gt;
-&lt;p&gt;谷歌发言人表示，公司已向英国AI安全研究所及美国AI标准与创新中心提供部分版本的Gemini 4系列模型，并就前沿网络安全模型的开发与部署同政府专家保持密切协调。&lt;/p&gt;
-&lt;p&gt;近期，苹果、微软、多家大型银行及美国联邦航空管理局相继遭遇技术故障。特朗普政府11月表示，没有证据表明这些故障源于网络攻击。不过，白宫上周五发布备忘录，要求联邦机构评估网络安全风险，并制定淘汰老旧系统的计划。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据摩根士丹利周一发布的研报，美国国会还为国防部安排了20亿美元的网络安全及AI相关资金。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;此次发布也是Google DeepMind加快模型迭代的一部分。在不到两个月的时间内，该公司已推出四款Gemini 4系列核心模型。Popa认为，率先让防御者获得前沿AI工具，将有助于企业更安全地开发和部署软件。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 租户帮付利息！TeraWulf为数据中心发债52.5亿美元，Anthropic承担约六分之一利息</title><link>https://wallstreetcn.com/articles/3788310</link><guid>c8c33323e121dcec7cfcfa6d76c5d8452ebc9cbec941aafc5d126afc4caaf1dc</guid><pubDate>Thu, 17 Dec 2026 02:59:05 GMT</pubDate><description>&lt;p&gt;数据中心运营商TeraWulf完成了一笔规模达&lt;strong&gt;52.5亿美元&lt;/strong&gt;的债券融资，用于建设肯塔基州数据中心园区，而这笔交易有一个不寻常之处：园区租户、AI公司Anthropic将直接分担部分利息支出。&lt;/p&gt;
+&lt;p&gt;SK海力士表示，“未来AI内存的竞争力，不仅取决于单个器件的性能，更取决于内存技术与系统架构能否协同演进。我们将把STCO平台扩展为涵盖先进封装的综合评估平台，并持续推进与全球合作伙伴的协作。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 租户帮付利息！TeraWulf为数据中心发债52.5亿美元，Anthropic承担约六分之一利息</title><link>https://wallstreetcn.com/articles/3788310</link><guid>c8c33323e121dcec7cfcfa6d76c5d8452ebc9cbec941aafc5d126afc4caaf1dc</guid><pubDate>Thu, 17 Dec 2026 02:59:05 GMT</pubDate><description>&lt;p&gt;数据中心运营商TeraWulf完成了一笔规模达&lt;strong&gt;52.5亿美元&lt;/strong&gt;的债券融资，用于建设肯塔基州数据中心园区，而这笔交易有一个不寻常之处：园区租户、AI公司Anthropic将直接分担部分利息支出。&lt;/p&gt;
 &lt;p&gt;据科技媒体The Information 12月16日报道，此次发行的五年期债券&lt;strong&gt;票面利率为10.25%&lt;/strong&gt;，TeraWulf自身承担&lt;strong&gt;8.56个百分点&lt;/strong&gt;，Anthropic承担剩余的&lt;strong&gt;1.69个百分点&lt;/strong&gt;。按照Wall St Engine的测算，以10.25%的利率计算，该笔债券每年利息总额接近&lt;strong&gt;5.4亿美元&lt;/strong&gt;，其中TeraWulf每年支付约&lt;strong&gt;4.5亿美元&lt;/strong&gt;，Anthropic每年支付约&lt;strong&gt;8900万美元&lt;/strong&gt;，后者约占总利息的&lt;strong&gt;六分之一&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;此次发债被市场视为一次压力测试&lt;/strong&gt;——在利率走高、投资者对数据中心项目日趋谨慎的背景下，新兴云服务商（neocloud）能否继续依靠单个项目发债融资，答案尚不明朗。&lt;/p&gt;
