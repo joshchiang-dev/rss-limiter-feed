@@ -1,5 +1,53 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 19 Dec 2026 01:29:16 GMT</lastBuildDate><item><title>[华尔街见闻] 美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨</title><link>https://wallstreetcn.com/articles/3788416</link><guid>12eb38b54ed0e736b04dff89bc017233359aaa3213d75c930de68639342f5593</guid><pubDate>Fri, 18 Dec 2026 22:47:03 GMT</pubDate><description>&lt;p&gt;AI投资回报担忧有所缓和，科技股反弹逐渐向其他板块扩散。美国股市周五延续反弹，三大股指连续第三个交易日收高，标普500指数本周上涨3.33%，录得11月下旬以来首次周线上涨。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 19 Dec 2026 01:59:19 GMT</lastBuildDate><item><title>[华尔街见闻] 语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话、能说普通话</title><link>https://wallstreetcn.com/articles/3788467</link><guid>4ccd034bb20d1f4570fff264b8fc26e2b8dcf1b8d3ef7cd7999bd55b8e62cdb1</guid><pubDate>Fri, 18 Dec 2026 16:02:57 GMT</pubDate><description>&lt;p&gt;OpenAI进一步向实时多模态交互迈进。美东时间12月18日周五，OpenAI宣布推出新一代语音模型GPT-Live-1.2，将实时视频能力引入ChatGPT语音对话，使AI能够同时听取用户讲话、观察摄像头画面或手机屏幕，并实时作出语音回应。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;这意味着，用户不再只能通过语音向ChatGPT提问，还可以直接将手机摄像头对准现实世界，与AI进行实时视频交流。例如，组装家具时，ChatGPT可以观察用户的操作并逐步提供指导；在海外旅行时，用户可以将镜头对准路牌，让AI即时识别并翻译文字。&lt;/p&gt;
+&lt;p&gt;OpenAI将这项技术称为全双工视频（Full-duplex video）。全双工原本是通信领域的概念，指通信双方能够同时发送和接收信息，不必像传统半双工通信那样轮流进行。应用于AI语音交互，全双工是指AI不必等用户说完才开始回应，而是能够一边听、一边思考、一边说，允许双方自然地接话、打断和交流。&lt;/p&gt;
+&lt;p&gt;GPT-Live-1.2进一步将这种能力扩展至视频：模型在与用户语音交流的同时，能够持续处理摄像头或共享屏幕传来的画面，结合语音和视觉信息理解用户所处的环境，并根据场景变化实时调整回应。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+从语音交互升级至实时视觉理解
+&lt;p&gt;GPT-Live-1.2最重要的技术升级，是将此前的全双工音频架构扩展至视频。&lt;/p&gt;
+&lt;p&gt;OpenAI此前推出的GPT-Live-1已经能够同时接收用户语音并进行语音回应，减少传统语音助手必须等用户说完才能回答的等待感。GPT-Live-1.2则在此基础上增加实时视频输入，让模型能够持续处理来自手机摄像头或共享屏幕的画面，同时理解用户的语音指令。&lt;/p&gt;
+&lt;p&gt;OpenAI介绍称，模型不仅能够识别画面中的物体和文字，还能结合上下文判断何时应该回应，以及何时需要将更复杂的推理任务交由前沿模型处理。这使得交互从简单的“看图回答问题”，进一步转向连续的实时协助。&lt;/p&gt;
+&lt;p&gt;具体应用包括：用户维修家电时，ChatGPT可以根据摄像头拍摄的画面逐步排查故障；组装家具时，可以在操作过程中提供实时指导；在健身或学习新动作时，AI也可以根据用户的实时表现提供反馈。&lt;/p&gt;
+&lt;p&gt;屏幕共享则将这种能力延伸至手机操作。用户可以在语音对话中共享手机屏幕，让ChatGPT观察当前打开的应用、文件或表格，并指导用户完成操作。&lt;/p&gt;
+&lt;p&gt;除视觉能力外，新模型还强化了语音理解、指令执行和对话自然度。OpenAI称，GPT-Live-1.2能够更准确地理解用户表达的意图，并更好地遵循口头指令，包括按照用户要求控制回答的详细程度，以及判断何时插话、何时保持倾听。&lt;/p&gt;
+&lt;p&gt;OpenAI展示了，利用GPT-Live-1.2，ChatGPT可回答用户视频展示的景色在具体哪里；只根据用户展示眼前的情况，ChatGPT就能分步指导学做一道新菜；在语言不通的地方旅行时，让ChatGPT翻译外语菜单。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+新增15种声音，普通话也在其中
+&lt;p&gt;声音方面，OpenAI此次为ChatGPT新增15种声音，涵盖英国、印度、澳大利亚和爱尔兰英语口音，以及埃及阿拉伯语、普通话、西班牙语和土耳其语。新增后，ChatGPT可提供的声音总数达到41种，覆盖11种语言。&lt;/p&gt;
+&lt;p&gt;这意味着，普通话也进入此次新增语音选项的范围。OpenAI同时表示，新模型在不同语言中的口音表现更加自然、一致，对话也更具表现力。&lt;/p&gt;
+&lt;p&gt;在模型评测方面，OpenAI公布的结果显示，GPT-Live-1.2在五项视频基准测试中，有四项取得了高于或持平于其他参测模型的成绩；在五项语音基准测试中，有四项超过其他参测模型。&lt;/p&gt;
+&lt;p&gt;例如，在ProactiveVideoQA视频评测中，GPT-Live-1.2得分为52.3，高于谷歌Gemini 4 Live的49.8。不过，这些成绩来自厂商公布的特定测试，不能直接等同于所有实际使用场景中的综合表现。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+API开放全双工视频，开发者可构建实时音视频智能体
+&lt;p&gt;相比ChatGPT自身功能的升级，GPT-Live-1.2另一个值得关注的变化，是OpenAI将全双工视频能力开放给开发者。&lt;/p&gt;
+&lt;p&gt;OpenAI表示，开发者现在可以通过OpenAI API调用GPT-Live-1.2，构建能够同时听取语音、理解视频画面并进行实时语音回应的音视频智能体（Audio-visual Agents）。&lt;/p&gt;
+&lt;p&gt;这意味着，相关能力有望从ChatGPT这一消费级产品延伸至更多第三方应用和商业服务。&lt;/p&gt;
+&lt;p&gt;OpenAI举例称，开发者可以构建能够通过摄像头指导用户连接路由器线缆的智能体，也可以开发能够观察用户共享屏幕、一步步指导其创建数据看板的软件助手。&lt;/p&gt;
+&lt;p&gt;语音交互方面，开发者还可以通过调整模型的语音响应积极程度，控制AI何时开始回应用户的停顿，让对话节奏更快或为用户留出更多思考时间。&lt;/p&gt;
+视觉辅助应用Be My Eyes开始测试新模型
+&lt;p&gt;OpenAI此次还特别强调了实时多模态AI在无障碍辅助方面的潜力。&lt;/p&gt;
+&lt;p&gt;事实上，这让人联想到OpenAI在2024年发布GPT-4o时，与视觉辅助应用Be My Eyes合作展示的应用场景。当时，OpenAI展示了ChatGPT如何通过手机摄像头帮助视障人士了解周围环境，包括识别物体、判断周围情况以及提供出行指引。&lt;/p&gt;
+&lt;p&gt;两年多后，GPT-Live-1.2进一步将这种能力推进至实时视频交互。&lt;/p&gt;
+&lt;p&gt;Be My Eyes是一款连接视障人士与志愿者、并提供AI视觉辅助服务的应用。OpenAI在公告中确认，Be My Eyes已经开始测试GPT-Live-1.2，探索利用新模型的实时视频理解能力，为视障人士提供周围环境的实时指导，帮助他们更加独立地完成日常任务。&lt;/p&gt;
+&lt;p&gt;OpenAI公布的一名测试用户体验颇具代表性：一名视障用户通过实时视频，让ChatGPT指导自己完成眼妆。模型不仅提供眼影颜色和涂抹位置建议，还帮助其检查妆容是否对称。&lt;/p&gt;
+&lt;p&gt;这也说明，实时视频AI的意义并不只是让聊天机器人拥有视觉，而是让AI能够在现实生活中提供此前需要他人协助才能完成的服务。&lt;/p&gt;
+付费用户率先体验，免费用户获语音模型升级
+&lt;p&gt;在产品开放范围方面，OpenAI此次采取了分层策略。&lt;/p&gt;
+&lt;p&gt;Plus、Pro、Business和Enterprise用户已经将GPT-Live-1.2作为ChatGPT语音对话的默认模型，并可在iOS和Android应用中使用实时视频和屏幕共享。Codex语音交互以及与Dot的语音通话也由新模型提供支持。&lt;/p&gt;
+&lt;p&gt;Free和Go用户则获得GPT-Live-1.2 Quip版本作为默认语音模型，但该版本仅支持音频，不具备实时视频能力。&lt;/p&gt;
+&lt;p&gt;开发者则可以通过OpenAI API调用GPT-Live-1.2，包括全双工视频能力，开发自己的实时音视频智能体。&lt;/p&gt;
+&lt;p&gt;具体使用方式上，付费用户只需在ChatGPT的iOS或Android应用中开启语音对话，点击右上角的视频图标，即可启动实时视频。OpenAI还表示，对Plus、Pro和Business用户而言，开启实时视频不会加快语音使用额度的消耗。&lt;/p&gt;
+&lt;p&gt;不过，实时视频能力目前仍存在局限。OpenAI承认，模型可能遗漏快速移动的物体、误读较小的文字，或者错误判断用户已经完成了实际上尚未完成的操作。因此，在维修设备、组装家具等需要精确操作的场景中，用户仍需自行核实AI提供的指导。&lt;/p&gt;
+谷歌两天前发布全双工模型，实时交互成为大厂竞争新方向
+&lt;p&gt;GPT-Live-1.2发布之际，谷歌也正在加速布局实时音视频交互。&lt;/p&gt;
+&lt;p&gt;美东时间12月16日，谷歌宣布推出Gemini Live 1和Gemini Live Duplex 1。其中，Gemini Live Duplex 1是谷歌首款全双工模型，同样能够同时看、听、说，不再依赖传统的轮流发言模式。&lt;/p&gt;
+&lt;p&gt;谷歌介绍称，Gemini Live Duplex 1不仅可以在用户说话时持续理解其表达，还能通过“嗯”“对”等简短回应表明自己正在倾听，并在适当时机主动插话、纠正错误或参与讨论。模型也能够在持续观看摄像头或共享屏幕内容的同时进行语音交流。&lt;/p&gt;
+&lt;p&gt;谷歌表示，Gemini Live Duplex 1已开放Google AI Studio体验，并可通过Live Interactions API供开发者使用；另一款面向规模化语音服务的Gemini Live 1则开始向Gemini移动应用用户推出。&lt;/p&gt;
+&lt;p&gt;这意味着，OpenAI与谷歌几乎在同一时间将竞争重点推进至实时、多模态、非轮流式的AI交互。双方不再只是比拼模型能否回答问题、生成文本或识别图片，而是开始争夺AI能否像人类协作者一样，持续理解用户所处的环境，并在交互过程中主动提供帮助。&lt;/p&gt;
+&lt;p&gt;独立开发者海明Dev在社交媒体上评论称，OpenAI此前发布的Skydive让AI能够实时操作电脑，如今GPT-Live-1.2又让AI能够同时听、说、看并实时交流。他认为，结合谷歌近期推出的全双工模型，AI厂商下一阶段押注的方向正在转向人与现实世界的交互方式，明年可能会出现更多颠覆用户体验的产品。&lt;/p&gt;
+&lt;p&gt;从产业发展来看，这一变化意味着实时语音AI的竞争正在从单纯提升语音识别准确率、降低响应延迟，转向融合视觉理解、连续推理和主动反馈。随着相关能力通过API向开发者开放，竞争也可能从模型本身延伸至智能体、消费级应用和企业服务生态。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨</title><link>https://wallstreetcn.com/articles/3788416</link><guid>12eb38b54ed0e736b04dff89bc017233359aaa3213d75c930de68639342f5593</guid><pubDate>Fri, 18 Dec 2026 22:47:03 GMT</pubDate><description>&lt;p&gt;AI投资回报担忧有所缓和，科技股反弹逐渐向其他板块扩散。美国股市周五延续反弹，三大股指连续第三个交易日收高，标普500指数本周上涨3.33%，录得11月下旬以来首次周线上涨。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;周五，标普500指数上涨1.46%，纳斯达克综合指数上涨1.92%，道指上涨1.23%。标普500指数较12月15日的低点反弹约6%，创2025年4月以来最佳三日表现。&lt;strong&gt;11个标普500行业板块全部收涨，405只成分股上涨，仅98只下跌，显示本轮反弹的市场广度有所改善。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;不过，反弹并非完全由基本面改善推动。&lt;strong&gt;周五恰逢史上规模最大的季度期权集中到期，名义规模约7.6万亿至9万亿美元的期权合约集中结算，叠加交易商负Gamma仓位、养老金再平衡和年末仓位调整，放大了股市波动。&lt;/strong&gt;&lt;/p&gt;
@@ -75,55 +123,7 @@ AI交易信心回暖，但美光逆势下跌，芯片股反弹出现分化
 &lt;p&gt;&lt;strong&gt;比特币本周波动更为剧烈，周三一度跌至42000美元附近，随后反弹至46000美元附近，但截至周五仍较上周下跌约3%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;摩根大通的Nikolaos Panigirtzoglou指出，在他追踪的几乎所有指标上，悲观情绪都达到了创纪录的水平，ETF 资金流出、空头头寸、看跌期权购买、期货清算以及趋势跟踪空头头寸。&lt;strong&gt;目前比特币的交易价格约为其挖矿成本的一半。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话、能说普通话</title><link>https://wallstreetcn.com/articles/3788467</link><guid>4ccd034bb20d1f4570fff264b8fc26e2b8dcf1b8d3ef7cd7999bd55b8e62cdb1</guid><pubDate>Fri, 18 Dec 2026 16:02:57 GMT</pubDate><description>&lt;p&gt;OpenAI进一步向实时多模态交互迈进。美东时间12月18日周五，OpenAI宣布推出新一代语音模型GPT-Live-1.2，将实时视频能力引入ChatGPT语音对话，使AI能够同时听取用户讲话、观察摄像头画面或手机屏幕，并实时作出语音回应。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;这意味着，用户不再只能通过语音向ChatGPT提问，还可以直接将手机摄像头对准现实世界，与AI进行实时视频交流。例如，组装家具时，ChatGPT可以观察用户的操作并逐步提供指导；在海外旅行时，用户可以将镜头对准路牌，让AI即时识别并翻译文字。&lt;/p&gt;
-&lt;p&gt;OpenAI将这项技术称为全双工视频（Full-duplex video）。全双工原本是通信领域的概念，指通信双方能够同时发送和接收信息，不必像传统半双工通信那样轮流进行。应用于AI语音交互，全双工是指AI不必等用户说完才开始回应，而是能够一边听、一边思考、一边说，允许双方自然地接话、打断和交流。&lt;/p&gt;
-&lt;p&gt;GPT-Live-1.2进一步将这种能力扩展至视频：模型在与用户语音交流的同时，能够持续处理摄像头或共享屏幕传来的画面，结合语音和视觉信息理解用户所处的环境，并根据场景变化实时调整回应。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-从语音交互升级至实时视觉理解
-&lt;p&gt;GPT-Live-1.2最重要的技术升级，是将此前的全双工音频架构扩展至视频。&lt;/p&gt;
-&lt;p&gt;OpenAI此前推出的GPT-Live-1已经能够同时接收用户语音并进行语音回应，减少传统语音助手必须等用户说完才能回答的等待感。GPT-Live-1.2则在此基础上增加实时视频输入，让模型能够持续处理来自手机摄像头或共享屏幕的画面，同时理解用户的语音指令。&lt;/p&gt;
-&lt;p&gt;OpenAI介绍称，模型不仅能够识别画面中的物体和文字，还能结合上下文判断何时应该回应，以及何时需要将更复杂的推理任务交由前沿模型处理。这使得交互从简单的“看图回答问题”，进一步转向连续的实时协助。&lt;/p&gt;
-&lt;p&gt;具体应用包括：用户维修家电时，ChatGPT可以根据摄像头拍摄的画面逐步排查故障；组装家具时，可以在操作过程中提供实时指导；在健身或学习新动作时，AI也可以根据用户的实时表现提供反馈。&lt;/p&gt;
-&lt;p&gt;屏幕共享则将这种能力延伸至手机操作。用户可以在语音对话中共享手机屏幕，让ChatGPT观察当前打开的应用、文件或表格，并指导用户完成操作。&lt;/p&gt;
-&lt;p&gt;除视觉能力外，新模型还强化了语音理解、指令执行和对话自然度。OpenAI称，GPT-Live-1.2能够更准确地理解用户表达的意图，并更好地遵循口头指令，包括按照用户要求控制回答的详细程度，以及判断何时插话、何时保持倾听。&lt;/p&gt;
-&lt;p&gt;OpenAI展示了，利用GPT-Live-1.2，ChatGPT可回答用户视频展示的景色在具体哪里；只根据用户展示眼前的情况，ChatGPT就能分步指导学做一道新菜；在语言不通的地方旅行时，让ChatGPT翻译外语菜单。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-新增15种声音，普通话也在其中
-&lt;p&gt;声音方面，OpenAI此次为ChatGPT新增15种声音，涵盖英国、印度、澳大利亚和爱尔兰英语口音，以及埃及阿拉伯语、普通话、西班牙语和土耳其语。新增后，ChatGPT可提供的声音总数达到41种，覆盖11种语言。&lt;/p&gt;
-&lt;p&gt;这意味着，普通话也进入此次新增语音选项的范围。OpenAI同时表示，新模型在不同语言中的口音表现更加自然、一致，对话也更具表现力。&lt;/p&gt;
-&lt;p&gt;在模型评测方面，OpenAI公布的结果显示，GPT-Live-1.2在五项视频基准测试中，有四项取得了高于或持平于其他参测模型的成绩；在五项语音基准测试中，有四项超过其他参测模型。&lt;/p&gt;
-&lt;p&gt;例如，在ProactiveVideoQA视频评测中，GPT-Live-1.2得分为52.3，高于谷歌Gemini 4 Live的49.8。不过，这些成绩来自厂商公布的特定测试，不能直接等同于所有实际使用场景中的综合表现。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-API开放全双工视频，开发者可构建实时音视频智能体
-&lt;p&gt;相比ChatGPT自身功能的升级，GPT-Live-1.2另一个值得关注的变化，是OpenAI将全双工视频能力开放给开发者。&lt;/p&gt;
-&lt;p&gt;OpenAI表示，开发者现在可以通过OpenAI API调用GPT-Live-1.2，构建能够同时听取语音、理解视频画面并进行实时语音回应的音视频智能体（Audio-visual Agents）。&lt;/p&gt;
-&lt;p&gt;这意味着，相关能力有望从ChatGPT这一消费级产品延伸至更多第三方应用和商业服务。&lt;/p&gt;
-&lt;p&gt;OpenAI举例称，开发者可以构建能够通过摄像头指导用户连接路由器线缆的智能体，也可以开发能够观察用户共享屏幕、一步步指导其创建数据看板的软件助手。&lt;/p&gt;
-&lt;p&gt;语音交互方面，开发者还可以通过调整模型的语音响应积极程度，控制AI何时开始回应用户的停顿，让对话节奏更快或为用户留出更多思考时间。&lt;/p&gt;
-视觉辅助应用Be My Eyes开始测试新模型
-&lt;p&gt;OpenAI此次还特别强调了实时多模态AI在无障碍辅助方面的潜力。&lt;/p&gt;
-&lt;p&gt;事实上，这让人联想到OpenAI在2024年发布GPT-4o时，与视觉辅助应用Be My Eyes合作展示的应用场景。当时，OpenAI展示了ChatGPT如何通过手机摄像头帮助视障人士了解周围环境，包括识别物体、判断周围情况以及提供出行指引。&lt;/p&gt;
-&lt;p&gt;两年多后，GPT-Live-1.2进一步将这种能力推进至实时视频交互。&lt;/p&gt;
-&lt;p&gt;Be My Eyes是一款连接视障人士与志愿者、并提供AI视觉辅助服务的应用。OpenAI在公告中确认，Be My Eyes已经开始测试GPT-Live-1.2，探索利用新模型的实时视频理解能力，为视障人士提供周围环境的实时指导，帮助他们更加独立地完成日常任务。&lt;/p&gt;
-&lt;p&gt;OpenAI公布的一名测试用户体验颇具代表性：一名视障用户通过实时视频，让ChatGPT指导自己完成眼妆。模型不仅提供眼影颜色和涂抹位置建议，还帮助其检查妆容是否对称。&lt;/p&gt;
-&lt;p&gt;这也说明，实时视频AI的意义并不只是让聊天机器人拥有视觉，而是让AI能够在现实生活中提供此前需要他人协助才能完成的服务。&lt;/p&gt;
-付费用户率先体验，免费用户获语音模型升级
-&lt;p&gt;在产品开放范围方面，OpenAI此次采取了分层策略。&lt;/p&gt;
-&lt;p&gt;Plus、Pro、Business和Enterprise用户已经将GPT-Live-1.2作为ChatGPT语音对话的默认模型，并可在iOS和Android应用中使用实时视频和屏幕共享。Codex语音交互以及与Dot的语音通话也由新模型提供支持。&lt;/p&gt;
-&lt;p&gt;Free和Go用户则获得GPT-Live-1.2 Quip版本作为默认语音模型，但该版本仅支持音频，不具备实时视频能力。&lt;/p&gt;
-&lt;p&gt;开发者则可以通过OpenAI API调用GPT-Live-1.2，包括全双工视频能力，开发自己的实时音视频智能体。&lt;/p&gt;
-&lt;p&gt;具体使用方式上，付费用户只需在ChatGPT的iOS或Android应用中开启语音对话，点击右上角的视频图标，即可启动实时视频。OpenAI还表示，对Plus、Pro和Business用户而言，开启实时视频不会加快语音使用额度的消耗。&lt;/p&gt;
-&lt;p&gt;不过，实时视频能力目前仍存在局限。OpenAI承认，模型可能遗漏快速移动的物体、误读较小的文字，或者错误判断用户已经完成了实际上尚未完成的操作。因此，在维修设备、组装家具等需要精确操作的场景中，用户仍需自行核实AI提供的指导。&lt;/p&gt;
-谷歌两天前发布全双工模型，实时交互成为大厂竞争新方向
-&lt;p&gt;GPT-Live-1.2发布之际，谷歌也正在加速布局实时音视频交互。&lt;/p&gt;
-&lt;p&gt;美东时间12月16日，谷歌宣布推出Gemini Live 1和Gemini Live Duplex 1。其中，Gemini Live Duplex 1是谷歌首款全双工模型，同样能够同时看、听、说，不再依赖传统的轮流发言模式。&lt;/p&gt;
-&lt;p&gt;谷歌介绍称，Gemini Live Duplex 1不仅可以在用户说话时持续理解其表达，还能通过“嗯”“对”等简短回应表明自己正在倾听，并在适当时机主动插话、纠正错误或参与讨论。模型也能够在持续观看摄像头或共享屏幕内容的同时进行语音交流。&lt;/p&gt;
-&lt;p&gt;谷歌表示，Gemini Live Duplex 1已开放Google AI Studio体验，并可通过Live Interactions API供开发者使用；另一款面向规模化语音服务的Gemini Live 1则开始向Gemini移动应用用户推出。&lt;/p&gt;
-&lt;p&gt;这意味着，OpenAI与谷歌几乎在同一时间将竞争重点推进至实时、多模态、非轮流式的AI交互。双方不再只是比拼模型能否回答问题、生成文本或识别图片，而是开始争夺AI能否像人类协作者一样，持续理解用户所处的环境，并在交互过程中主动提供帮助。&lt;/p&gt;
-&lt;p&gt;独立开发者海明Dev在社交媒体上评论称，OpenAI此前发布的Skydive让AI能够实时操作电脑，如今GPT-Live-1.2又让AI能够同时听、说、看并实时交流。他认为，结合谷歌近期推出的全双工模型，AI厂商下一阶段押注的方向正在转向人与现实世界的交互方式，明年可能会出现更多颠覆用户体验的产品。&lt;/p&gt;
-&lt;p&gt;从产业发展来看，这一变化意味着实时语音AI的竞争正在从单纯提升语音识别准确率、降低响应延迟，转向融合视觉理解、连续推理和主动反馈。随着相关能力通过API向开发者开放，竞争也可能从模型本身延伸至智能体、消费级应用和企业服务生态。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验</title><link>https://wallstreetcn.com/articles/3788476</link><guid>116301c9c5d937c4ea0c0a451e54357853ae7b57f54e3da83cc26b1d7cf022eb</guid><pubDate>Fri, 18 Dec 2026 23:03:01 GMT</pubDate><description>&lt;p&gt;美股年末逼空行情愈演愈烈，但随着创纪录规模的期权集中到期，支撑这轮反弹的技术性买盘正逐渐减弱。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验</title><link>https://wallstreetcn.com/articles/3788476</link><guid>116301c9c5d937c4ea0c0a451e54357853ae7b57f54e3da83cc26b1d7cf022eb</guid><pubDate>Fri, 18 Dec 2026 23:03:01 GMT</pubDate><description>&lt;p&gt;美股年末逼空行情愈演愈烈，但随着创纪录规模的期权集中到期，支撑这轮反弹的技术性买盘正逐渐减弱。&lt;/p&gt;
 &lt;p&gt;美东时间12月18日周五，标普500指数开盘仅约一小时便突破7250点这一关键期权行权价，最终收涨1.46%突破7300点。与此同时，美光重挫6%，英伟达涨势放缓。&lt;/p&gt;
 &lt;p&gt;据高盛衍生品专家Brian Garrett的最新报告，&lt;strong&gt;周五约有7.6万亿美元名义价值的期权到期，规模可能创历史纪录。做市商负Gamma敞口、波动率下降以及下行保护性期权到期，共同形成了一个规模惊人的正反馈循环，推动美股上演暴力反弹。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;然而，随着期权到期，部分技术性支撑即将消退，而另一大潜在买家——美国养老金的月末股票买入需求，短短几天内也已从630亿美元降至320亿美元。Garrett提醒：&lt;/p&gt;
