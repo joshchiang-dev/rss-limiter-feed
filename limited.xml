@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 19 Dec 2026 22:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 谁能决定美国AI基建的成败？高盛点名数据中心建设关键州</title><link>https://wallstreetcn.com/articles/3788496</link><guid>5887eaa25b26d6b1e8c310ab4367941450dc667ce6ca26de5440dc7a92a90938</guid><pubDate>Sat, 19 Dec 2026 11:48:35 GMT</pubDate><description>&lt;p&gt;美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 19 Dec 2026 23:29:18 GMT</lastBuildDate><item><title>[华尔街见闻] 谁能决定美国AI基建的成败？高盛点名数据中心建设关键州</title><link>https://wallstreetcn.com/articles/3788496</link><guid>5887eaa25b26d6b1e8c310ab4367941450dc667ce6ca26de5440dc7a92a90938</guid><pubDate>Sat, 19 Dec 2026 11:48:35 GMT</pubDate><description>&lt;p&gt;美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。&lt;/p&gt;
 &lt;p&gt;高盛Carly Davenport团队在最新研报中，按2027年各州会期排出时间表：&lt;strong&gt;全球最大数据中心市场弗吉尼亚会期仅45天，2月27日休会；第二大市场得州两年才开一次会，5月31日前谈不拢，就要等到2029年。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;高盛同时给出一个比市场更平静的判断。得州、佐治亚、俄亥俄虽在11月选出民主党州长，但议会分裂，永久暂停数据中心开发更难通过，更可能落地的是一组针对性细则：&lt;strong&gt;谁为新基础设施付费、用户账单、用水、选址与社区影响，以及大概率终结州级税收优惠。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;市场影响集中在2028和2029年。弗吉尼亚与得州分别占未来两年美国数据中心需求增量的15.1%和11.1%，高盛认为限制主要波及尚未获批或未取得实质进展的项目，对2026、2027年的近期需求预测风险有限。&lt;/p&gt;
@@ -18,25 +18,7 @@
 &lt;p&gt;分歧不小。Apollo的Torsten Slok在104页数据中心报告中，把得州、佐治亚、俄亥俄列入可能面临开发暂停的五个州。高盛经济学家在选后估计，州级暂停可能冻结约45%的计划产能；JPMorgan统计有52.5GW的2028年产能位于州长主张暂停或附加条件的州；Rystad测算民主党州长将掌管美国77%的数据中心管线。&lt;/p&gt;
 &lt;p&gt;高盛的基准情形是，已获批项目照建，限制与临时暂停主要冲击新项目，2026、2027年近期预测风险很小，2028、2029年未获批或未取得实质进展的项目存在风险，长期看2027年会期休会后节奏有望恢复。&lt;/p&gt;
 &lt;p&gt;这也解释了独立发电商的处境。该板块年内平均下跌约21%，NRG跌37%，同期标普上涨。高盛给出三个原因&lt;strong&gt;：数据中心购电协议公告慢于预期、被纳入AI主题篮子、ERCOT与PJM的政策不确定性。&lt;/strong&gt;已签长期合同合计18.7GW，分布在Talen、Vistra、Constellation与NRG；亚马逊、Meta、谷歌与微软占12GW，即64%，全部为核电，合同延续至2040年代。Talen已锁定38%的装机容量，Constellation为22%，Vistra为9%，NRG为1%。剔除电网与企业合同，独立发电商的数据中心协议约14.4GW，仅占高盛预计2025至2030年89GW增量的16%，其余84%要靠受州议会约束的受监管公用事业或表后自供电。&lt;/p&gt;
-&lt;p&gt;高盛同时提示，Southern有92%的费率基数位于数据中心高于平均水平的州，Dominion为81%，WEC Energy为75%，American Electric Power为70%；立法会期期间偏防御性的选择是Duke与Xcel。Bernstein的追踪显示，已有33个州在限制或考虑限制数据中心，71GW产能被延迟、取消或撤回。日历已经给出：佐治亚3月31日，得州5月31日。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万</title><link>https://wallstreetcn.com/articles/3788511</link><guid>36236e1c246b33f841532a47764d1521d988425e6afae28089455050b79cd5ef</guid><pubDate>Sat, 19 Dec 2026 11:09:22 GMT</pubDate><description>&lt;p&gt;美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。&lt;/p&gt;
-&lt;p&gt;美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际移民（迁入人数减迁出人数）数十年来首次转负，为-2.8万人。&lt;strong&gt;人口增长接近停滞的同时，供应仍在快速累积：2027年美国住房存量预计再增约140万套，而人口预计只增18.2万人。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Wolf Street创始人Wolf Richter在最新文章中测算，2025年美国住房存量净增147万套，2026年预计增加151万套。供应的增长与需求的停滞同时出现，正把空置率推向高位，并压低价格。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;在Richter看来，“住房短缺”的说法并不成立，真正短缺的是可负担住房。新增供应持续涌入、需求停滞、空置住房上升，有助于缓解自2020年以来累积的负担能力危机。&lt;/p&gt;
-两年新增近300万套，人口只增162万
-&lt;p&gt;供应端的数据相当明确。2025年，美国住房存量（新建减去拆除）增加147万套；2026年预计增加151万套，两年合计接近300万套。按美国住房平均每套居住2.5人计算，这批新增供应相当于为745万人提供了住房。&lt;/p&gt;
-&lt;p&gt;需求端的情况截然不同。在截至2025年12月1日的12个月里，美国人口增加123万人；在截至2026年12月1日的12个月里，仅增加39.18万人，增幅0.11%。两年合计增加162万人。&lt;/p&gt;
-&lt;p&gt;2027年的走势也不会改变这一趋势。&lt;strong&gt;住房存量预计再增约140万套，足以容纳约350万人，而人口预计只增加18.2万人，增幅0.05%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;人口增长放缓的直接原因是移民趋势逆转。净国际移民在2024年达到273万人的峰值，2025年降至126万，2026年转为负值。Richter将这一变化归因于特朗普政府收紧移民政策，包括打击非法移民和收紧合法移民。同期，自然增长（出生减死亡）在截至7月1日的12个月里回升至53.6万人。&lt;/p&gt;
-&lt;p&gt;Richter还指出，人口增长停滞正在向劳动力市场传导：过去一年半，劳动力供给持续萎缩；即便就业创造按美国标准衡量偏弱，劳动力供给的萎缩仍使供需保持平衡，表现为历史低位的失业率和初请失业金人数。&lt;/p&gt;
-“住房短缺”的宣传与真正的可负担住房短缺
-&lt;p&gt;Richter对房地产行业的说法提出了尖锐批评。他认为，行业长期宣扬美国存在“住房短缺”，目的是推高价格、影响公众判断并制造立即购买的压力；这套说法在一段时间内确实有效。&lt;/p&gt;
-&lt;p&gt;但他强调，真正的缺口在可负担住房，而非总量。2020年中至2022年中，美联储为压低抵押贷款利率至3%以下而采取宽松货币政策，当时通胀正逼近9%，由此引发了空前的购买行为和价格暴涨，租金也随之飙升。此后，负担能力成为真正的瓶颈。&lt;/p&gt;
-空置上升、建筑商让利，市场自行修复
-&lt;p&gt;&lt;strong&gt;调整已经体现在库存上，待售和待租的空置单元数量近年大幅攀升。Richter提醒，这只是公开挂牌的空置住房，不包括已有人居住但正在出售的房屋，也不包括被持有人暂不投放市场的“影子库存”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;新建住房的建筑商则通过大幅让利来维持销量：补贴抵押贷款利率（buydowns）、直接降价、开发更低总价的产品。Lennar聚焦入门级住宅，从其他建筑商手中夺取市场份额；但整个行业的毛利率和利润都已受损，Lennar激进定价的代价更为明显。凭借定价与激励措施，建筑商仍不断将新建及空置住房推向市场并找到买家。&lt;/p&gt;
-&lt;p&gt;与之形成对照的是二手房市场：供应激增，成交却大幅下滑。Richter认为，建筑商作为住房市场中的专业参与者，在这场竞争中明显占了上风。&lt;/p&gt;
-&lt;p&gt;在Richter看来，供应洪流、需求停滞和空置住房激增共同作用，是缓解可负担性危机最有效的途径，应该让市场自行发挥作用。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去</title><link>https://wallstreetcn.com/articles/3788513</link><guid>56c0043e6ef6c68eaeca3ed4765b57da7de52708d18b1d08be7b394c3d6a151e</guid><pubDate>Sat, 19 Dec 2026 11:46:12 GMT</pubDate><description>&lt;p&gt;距禁令生效仅两周，欧盟将在2027年1月1日禁止进口全部俄罗斯液化天然气，长期合同也不例外；此时欧盟储气率仅56.75%，五年均值约76%。禁令与低库存正面相撞，欧洲这个冬天的真正考题是：替代气源能否及时补位，以什么价格补位。&lt;/p&gt;
+&lt;p&gt;高盛同时提示，Southern有92%的费率基数位于数据中心高于平均水平的州，Dominion为81%，WEC Energy为75%，American Electric Power为70%；立法会期期间偏防御性的选择是Duke与Xcel。Bernstein的追踪显示，已有33个州在限制或考虑限制数据中心，71GW产能被延迟、取消或撤回。日历已经给出：佐治亚3月31日，得州5月31日。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去</title><link>https://wallstreetcn.com/articles/3788513</link><guid>56c0043e6ef6c68eaeca3ed4765b57da7de52708d18b1d08be7b394c3d6a151e</guid><pubDate>Sat, 19 Dec 2026 11:46:12 GMT</pubDate><description>&lt;p&gt;距禁令生效仅两周，欧盟将在2027年1月1日禁止进口全部俄罗斯液化天然气，长期合同也不例外；此时欧盟储气率仅56.75%，五年均值约76%。禁令与低库存正面相撞，欧洲这个冬天的真正考题是：替代气源能否及时补位，以什么价格补位。&lt;/p&gt;
 &lt;p&gt;据彭博最新报道，&lt;strong&gt;俄罗斯LNG仍约每两天一船抵达欧洲，覆盖欧盟约7%的用气需求，是其第二大LNG供应来源。禁令连长期合同也不豁免，布鲁塞尔还比原计划提前一年执行。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;市场尚未恐慌。欧洲基准TTF气价在每兆瓦时70欧元附近，较10月底100欧元峰值回落近三分之一，天气转暖与美国LNG创纪录到港构成缓冲。高盛Samantha Dart对一季度给出65欧元预测，但其中21欧元是应对供应出错的风险溢价。&lt;/p&gt;
 &lt;p&gt;风险并未消失，而是后移。法国Engie市场分析主管Laurent Nery称，&lt;strong&gt;最危险的是2月和3月；国际能源署的坏情形是欧盟储气在3月底跌破10%。禁令、库存、船期与天气，将在这两个月集中接受检验。&lt;/strong&gt;&lt;/p&gt;
