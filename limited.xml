@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 20 Dec 2026 06:29:46 GMT</lastBuildDate><item><title>[华尔街见闻] “是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒</title><link>https://wallstreetcn.com/articles/3788522</link><guid>a3ae0d69831bdeda581102f96f5208d2bab2e40edd5747268d32a9b368118af2</guid><pubDate>Sun, 20 Dec 2026 03:27:01 GMT</pubDate><description>&lt;p&gt;Anthropic宣布其下一代Claude Opus模型将拒绝协助外部用户的大型语言模型预训练研究，而公司内部研究模型不受任何限制。这一“对外封禁、对内豁免”的政策被批评者称为“&lt;strong&gt;拉上梯子&lt;/strong&gt;”，在AI开发者、研究者和投资者群体中迅速引发大规模抵制。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 20 Dec 2026 06:59:19 GMT</lastBuildDate><item><title>[华尔街见闻] “是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒</title><link>https://wallstreetcn.com/articles/3788522</link><guid>a3ae0d69831bdeda581102f96f5208d2bab2e40edd5747268d32a9b368118af2</guid><pubDate>Sun, 20 Dec 2026 03:27:01 GMT</pubDate><description>&lt;p&gt;Anthropic宣布其下一代Claude Opus模型将拒绝协助外部用户的大型语言模型预训练研究，而公司内部研究模型不受任何限制。这一“对外封禁、对内豁免”的政策被批评者称为“&lt;strong&gt;拉上梯子&lt;/strong&gt;”，在AI开发者、研究者和投资者群体中迅速引发大规模抵制。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;抗议活动已在社交媒体上汇聚成#DeClaude标签，并迅速蔓延。&lt;/strong&gt;AI研究先驱Yann LeCun（杨立昆）的一句“&lt;strong&gt;T&lt;/strong&gt;&lt;strong&gt;ime to declaude”成为导火索&lt;/strong&gt;，e/acc创始人Guillaume Verdon（@BeffJezos）随即跟进宣布“是时候#declaude了”。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -31,55 +31,7 @@
 &lt;p&gt;此次封禁并非Anthropic首次对模型能力进行人为限制。公司披露，自Claude Fable 5.2以来，已改变了发布模型的训练方式，以减缓其在LLM研究方面的改进速度。Anthropic称这些改变限制的是模型所知的内容，而非其行为方式。&lt;/p&gt;
 &lt;p&gt;McCandlish承认，&lt;strong&gt;Anthropic在今年6月曾“启动了一项安全措施，在不告知用户的情况下削弱了Claude的响应”。&lt;/strong&gt;公司后来将其改为明显回退到早期模型，McCandlish坦言“隐形触发安全措施是错误的选择”。&lt;/p&gt;
 &lt;p&gt;本月早些时候，Anthropic禁止Claude参与密码破解工作，遭到200多名密码学家的反对。&lt;strong&gt;公司还将其下一次预训练运行推迟了至少六周&lt;/strong&gt;，并正在测试一项为期14天的等待期，然后再将新的前沿模型用于能力研究。&lt;/p&gt;
-&lt;p&gt;Anthropic在公告最后敦促所有前沿开发者披露其发布的模型可能如何加速AI研究，以及他们正在采取哪些措施应对风险，并表示支持涵盖所有前沿开发者的法律。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日</title><link>https://wallstreetcn.com/articles/3788527</link><guid>69f614d9b70e25c568ae463c93c0840949a9523d140ec5adcf091e1057a573d4</guid><pubDate>Sun, 20 Dec 2026 05:33:23 GMT</pubDate><description>&lt;p&gt;全球股市大面积跌破关键均线触发罕见技术性买入信号，推动基准股指快速反弹。然而，美银策略师Michael Hartnett对本轮上涨的持续性&lt;strong&gt;持怀疑态度&lt;/strong&gt;，指出市场缺乏真正的投资者投降特征，&lt;strong&gt;后续走势将取决于1月初的四个关键数据与事件节点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美银的全球广度规则于本周二触发逆向买入信号，&lt;strong&gt;全球91%的股指跌破50日和200日移动均线，突破了该指标88%的触发阈值&lt;/strong&gt;。信号发出后，标普500指数在随后的三个交易日内上涨5.9%，于周五收于7301点。创纪录的期权到期与养老金调仓放大了这一波段的涨幅。&lt;/p&gt;
-&lt;p&gt;历史数据显示该信号触发后一个月内股市上涨的概率达75%，Hartnett依然维持&lt;strong&gt;防御性立场&lt;/strong&gt;。他评估标普500指数很难有效突破7377点的200日移动均线，当前的仓位分布、盈利预期和货币政策均不支持市场已经触及坚实底部的判断。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;展望1月初，Hartnett圈出了四个关键观察节点：&lt;/strong&gt;1月4日，马萨诸塞州Sutton小镇将就一个170亿美元、全美第四大数据中心建设项目举行特别市镇会议投票，Hartnett称之为AI行业的“&lt;strong&gt;全民公投&lt;/strong&gt;”；1月8日和13日，12月非农就业与CPI数据相继公布，这是1月27日美联储会议前的最后两块重要拼图；1月14日，大型银行第四季度财报季正式开启。&lt;/p&gt;
-信号本身：75%胜率背后，失手时代价惨烈
-&lt;p&gt;美银证券首席投资策略师Michael Hartnett亲手搭建的全球宽度法则（Global Breadth Rule），本周三发出了2022年10月以来的首个逆向&amp;quot;买入&amp;quot;信号——全球91%的股指同时跌破50日和200日均线，突破该指标88%的触发阈值。&lt;/p&gt;
-&lt;p&gt;美银全球宽度法则的运作逻辑直截了当——统计MSCI全球指数所有成分国指数，当同时跌破50日和200日均线的比例超过88%，即发出逆向买入信号。理论前提是：&lt;strong&gt;当几乎所有市场同时超卖，卖盘已近乎无差别抛售，动能接近耗尽。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这是该指标2001年以来的第25次触发，也是四年多来的首次。&lt;/strong&gt;前24次信号中，18次在随后一个月内全球股市持平或上涨，1个月胜率75%，4个月胜率升至79%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;成功时的平均收益：&lt;/strong&gt;一个月4.6%，四个月9.4%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;截至本周五，此次信号触发后三天涨幅已达5.9%，周五标普500报收7301点，突破了当日最大期权到期节点7250点。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;此次三日暴涨的直接驱动力，主要来自市场内部机制：&lt;strong&gt;史上规模第二大的养老金年末再平衡操作、期权经销商空头伽马敞口接近2019年以来峰值、商品交易顾问（CTA）空头仓位逼近极限，叠加7.6万亿美元的创纪录期权到期，共同点燃了这轮行情。&lt;/strong&gt;高盛的Cullen Morgan也指出，标普500三天内抹去了六个月的跌幅，市场双向波动性极高，行情可信度存疑。&lt;/p&gt;
-&lt;p&gt;这份胜率数据背后有两处关键细节。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;第一，失手时损失不小。&lt;/strong&gt;2008年7月4日和8月8日，该信号连续两次触发买入，四个月后全球股市分别下跌38.3%和35.6%。2009年2月信号再发，买入者一个月内先亏13.3%，才等来四个月16.7%的回报。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第二，信号往往扎堆出现，而第一个通常不是底部。&lt;/strong&gt;以2022年为例，信号在5月9日、6月13日、9月22日和10月7日四度触发，只有最后一次标志着真正的市场低点。最先买入者，四个月后仍亏损0.4%；第二次买入者，四个月后亏5.6%。而本次周二触发的信号，正是当前这轮序列中的第一个。&lt;/p&gt;
-&lt;/blockquote&gt;
-Hartnett为何不买账：价格已跌透，空头人心未散
-&lt;p&gt;在确认买入信号触发后，Hartnett随即在报告中陈述了他不打算顺势做多的理由。核心在于：&lt;strong&gt;市场价格层面的超卖已经到位，但投资者仓位、企业盈利预期和政策面均未出现足以支撑持续反弹的信号。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他的“定位-盈利-政策”（Positioning、Profits、Policy）三维框架涵盖11项具体指标，目前仅有宽度法则这一项满足买入条件，另外10项均未达标。&lt;/p&gt;
-&lt;p&gt;具体看他的11项核心指标：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;基金经理现金持仓3.5%，仍偏高但未极端恐慌；股票超配比例升至净51%；仅4%的基金经理预期&amp;quot;硬着陆&amp;quot;；初请失业金人数回到1969年以来低位。美联储方面，1月加息概率被定价至约87%，高盛预计美联储&amp;quot;看跌期权&amp;quot;推迟至春季之后方才生效。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;这组数据指向同一个结论：&lt;strong&gt;仓位没有真正恐慌，盈利预期没有被下调，政策面没有出现逼迫空头认输的理由。&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;此外，五项逆向指标中，买入信号只亮了一盏灯，基金经理现金水平和新兴市场资金流入指标均发出卖出信号，另外两项中性。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;美银牛熊指标本周从6.0降至5.6，拖累因素包括垃圾债和次级银行债利差走阔、高收益债与新兴市场债券净流出以及市场宽度转弱。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;分项数据内部的裂口相当鲜明：&lt;strong&gt;市场宽度（价格端）处于历史第12百分位，而股票资金流和基金经理仓位双双位于第97百分位。&lt;/strong&gt;Hartnett称之为他的指标与他本人判断之间的核心矛盾——价格已经跌到位，但做多的筹码还没有被充分消化。&lt;/p&gt;
-四大关键日期：从小镇投票到银行财报
-&lt;p&gt;&lt;strong&gt;1月4日——Hartnett称为AI行业的“全民公投”。&lt;/strong&gt;马萨诸塞州Sutton镇（人口不足1万）将召开特别市镇会议，就一个总投资约170亿美元、容量达900兆瓦的数据中心建设计划投票表决。该项目建成后将跻身全美第四大数据中心。此次投票的两项提案，分别是暂停建设至2028年8月的禁令，以及对所有分区实施永久性禁止。&lt;/p&gt;
-&lt;p&gt;Hartnett的判断：推动AI基础设施扩张的阻力不一定来自国会，几千名小镇居民在中学体育馆里举手，同样足以左右价值千亿美元的产业议题。每一次这类投票的结果，都在累积成影响AI算力建设进度的变量清单。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1月8日和13日——美联储的最后两份关键数据。&lt;/strong&gt;12月非农就业（1月8日）与CPI（1月13日）是1月27日美联储会议前的最后两块重要参考。当前市场对1月加息的隐含概率已接近87%，这两份数据能否改变这一定价，将直接影响1月底前市场的走向。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1月14日——银行财报季开幕。&lt;/strong&gt;KBW银行指数目前已从历史高点下跌约25%，处于熊市，价格恰好回落至2022年的前高附近——这一位置在技术上本应从阻力转为支撑。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Hartnett认为，若支撑未能守住，“本轮调整只是AI仓位出清”的叙事将难以成立。摩根大通的Nikolaos Panigirtzoglou估算，周期性股票定价中已隐含46%的衰退概率，而垃圾债仅定价了15%，两个市场不可能同时正确，&lt;strong&gt;1月将给出答案。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Hartnett给本次信号加了一个他搭建这套体系25年来从未用过的问号。他在报告中自问：&lt;strong&gt;“一个连发出买入信号的人自己都不信的信号，究竟值多少钱？”&lt;/strong&gt;市场给出了一个初步答案——三天5.9%。&lt;/p&gt;
-&lt;p&gt;但根据他自己的历史记录，&lt;strong&gt;真正的考验是接下来能否守住7377点，而那很可能要等到1月的四个关键节点逐一过关之后&lt;/strong&gt;，才能见分晓。&lt;/p&gt;
-美元：强势暂歇，非终结
-&lt;p&gt;美元自9月以来累计上涨8%，Hartnett将这轮升势归因于市场对美联储&amp;quot;在经济放缓中仍坚持紧缩&amp;quot;预期的持续强化。&lt;strong&gt;当前DXY已是2022年11月以来最超买的水平，仓位位于第99百分位，七连周上涨，站上106关口。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美银资产收益率对比表显示，在其追踪的14类主要资产中，美元是唯一仍高于200日均线的品种。全年收益率排行：原油+41.4%，美元+7.9%，美国股票+5.1%（含周五约+6.7%），现金+3.6%，全球股票-0.1%，各类债券全线告负，黄金-14.4%，比特币-47.6%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Hartnett对美元强势的判断是暂歇而非终结，&lt;strong&gt;依据是美联储仍是当前全球最具说服力的鹰派央行。&lt;/strong&gt;欧洲央行已将利率升至2.75%，日本央行升至31年高位，但两种货币均未因此走强；英国央行面对3.6%的通胀，在加息概率高达80%的情况下，仍以5比4投票按兵不动。这一对比之下，美联储的鹰派立场依然相对突出，美元强势的基本逻辑尚未动摇。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？</title><link>https://wallstreetcn.com/articles/3788523</link><guid>b0522955523c39874bd2d4c29879af7b0f9eff8d4ed7c30782eae98005f7db3e</guid><pubDate>Sun, 20 Dec 2026 03:11:45 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic在公告最后敦促所有前沿开发者披露其发布的模型可能如何加速AI研究，以及他们正在采取哪些措施应对风险，并表示支持涵盖所有前沿开发者的法律。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？</title><link>https://wallstreetcn.com/articles/3788523</link><guid>b0522955523c39874bd2d4c29879af7b0f9eff8d4ed7c30782eae98005f7db3e</guid><pubDate>Sun, 20 Dec 2026 03:11:45 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。&lt;/p&gt;
 &lt;p&gt;见闻财经日历提醒下周重点关注：&lt;/p&gt;
@@ -142,7 +94,55 @@ Hartnett为何不买账：价格已跌透，空头人心未散
 &lt;p&gt;12月31日09:30　中国公布12月官方制造业、非制造业PMI，前值49.4%、49.7%。&lt;/p&gt;
 &lt;p&gt;1月1日 小汽车、摩托车、游艇等消费税由生产（进口）环节后移至零售环节征收，医疗保障法同日施行。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;1月4日01:00　美国第120届国会开幕（美东1月3日正午），&lt;/strong&gt;民主党公布头100小时议程：撤销医疗补助削减、推动结束伊朗战争、废除关税。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同</title><link>https://wallstreetcn.com/articles/3788519</link><guid>9cb1a4341e343232e6692250e69924236c1e3b35a3a06af813a0c10b9aaf8077</guid><pubDate>Sun, 20 Dec 2026 01:47:30 GMT</pubDate><description>&lt;p&gt;一篇预测2027年AI能力将再次跃升十倍的长文，正在硅谷科技圈快速扩散。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日</title><link>https://wallstreetcn.com/articles/3788527</link><guid>69f614d9b70e25c568ae463c93c0840949a9523d140ec5adcf091e1057a573d4</guid><pubDate>Sun, 20 Dec 2026 05:33:23 GMT</pubDate><description>&lt;p&gt;全球股市大面积跌破关键均线触发罕见技术性买入信号，推动基准股指快速反弹。然而，美银策略师Michael Hartnett对本轮上涨的持续性&lt;strong&gt;持怀疑态度&lt;/strong&gt;，指出市场缺乏真正的投资者投降特征，&lt;strong&gt;后续走势将取决于1月初的四个关键数据与事件节点。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美银的全球广度规则于本周二触发逆向买入信号，&lt;strong&gt;全球91%的股指跌破50日和200日移动均线，突破了该指标88%的触发阈值&lt;/strong&gt;。信号发出后，标普500指数在随后的三个交易日内上涨5.9%，于周五收于7301点。创纪录的期权到期与养老金调仓放大了这一波段的涨幅。&lt;/p&gt;
+&lt;p&gt;历史数据显示该信号触发后一个月内股市上涨的概率达75%，Hartnett依然维持&lt;strong&gt;防御性立场&lt;/strong&gt;。他评估标普500指数很难有效突破7377点的200日移动均线，当前的仓位分布、盈利预期和货币政策均不支持市场已经触及坚实底部的判断。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;展望1月初，Hartnett圈出了四个关键观察节点：&lt;/strong&gt;1月4日，马萨诸塞州Sutton小镇将就一个170亿美元、全美第四大数据中心建设项目举行特别市镇会议投票，Hartnett称之为AI行业的“&lt;strong&gt;全民公投&lt;/strong&gt;”；1月8日和13日，12月非农就业与CPI数据相继公布，这是1月27日美联储会议前的最后两块重要拼图；1月14日，大型银行第四季度财报季正式开启。&lt;/p&gt;
+信号本身：75%胜率背后，失手时代价惨烈
+&lt;p&gt;美银证券首席投资策略师Michael Hartnett亲手搭建的全球宽度法则（Global Breadth Rule），本周三发出了2022年10月以来的首个逆向&amp;quot;买入&amp;quot;信号——全球91%的股指同时跌破50日和200日均线，突破该指标88%的触发阈值。&lt;/p&gt;
+&lt;p&gt;美银全球宽度法则的运作逻辑直截了当——统计MSCI全球指数所有成分国指数，当同时跌破50日和200日均线的比例超过88%，即发出逆向买入信号。理论前提是：&lt;strong&gt;当几乎所有市场同时超卖，卖盘已近乎无差别抛售，动能接近耗尽。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这是该指标2001年以来的第25次触发，也是四年多来的首次。&lt;/strong&gt;前24次信号中，18次在随后一个月内全球股市持平或上涨，1个月胜率75%，4个月胜率升至79%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;成功时的平均收益：&lt;/strong&gt;一个月4.6%，四个月9.4%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;截至本周五，此次信号触发后三天涨幅已达5.9%，周五标普500报收7301点，突破了当日最大期权到期节点7250点。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;此次三日暴涨的直接驱动力，主要来自市场内部机制：&lt;strong&gt;史上规模第二大的养老金年末再平衡操作、期权经销商空头伽马敞口接近2019年以来峰值、商品交易顾问（CTA）空头仓位逼近极限，叠加7.6万亿美元的创纪录期权到期，共同点燃了这轮行情。&lt;/strong&gt;高盛的Cullen Morgan也指出，标普500三天内抹去了六个月的跌幅，市场双向波动性极高，行情可信度存疑。&lt;/p&gt;
+&lt;p&gt;这份胜率数据背后有两处关键细节。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;第一，失手时损失不小。&lt;/strong&gt;2008年7月4日和8月8日，该信号连续两次触发买入，四个月后全球股市分别下跌38.3%和35.6%。2009年2月信号再发，买入者一个月内先亏13.3%，才等来四个月16.7%的回报。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第二，信号往往扎堆出现，而第一个通常不是底部。&lt;/strong&gt;以2022年为例，信号在5月9日、6月13日、9月22日和10月7日四度触发，只有最后一次标志着真正的市场低点。最先买入者，四个月后仍亏损0.4%；第二次买入者，四个月后亏5.6%。而本次周二触发的信号，正是当前这轮序列中的第一个。&lt;/p&gt;
+&lt;/blockquote&gt;
+Hartnett为何不买账：价格已跌透，空头人心未散
+&lt;p&gt;在确认买入信号触发后，Hartnett随即在报告中陈述了他不打算顺势做多的理由。核心在于：&lt;strong&gt;市场价格层面的超卖已经到位，但投资者仓位、企业盈利预期和政策面均未出现足以支撑持续反弹的信号。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;他的“定位-盈利-政策”（Positioning、Profits、Policy）三维框架涵盖11项具体指标，目前仅有宽度法则这一项满足买入条件，另外10项均未达标。&lt;/p&gt;
+&lt;p&gt;具体看他的11项核心指标：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;基金经理现金持仓3.5%，仍偏高但未极端恐慌；股票超配比例升至净51%；仅4%的基金经理预期&amp;quot;硬着陆&amp;quot;；初请失业金人数回到1969年以来低位。美联储方面，1月加息概率被定价至约87%，高盛预计美联储&amp;quot;看跌期权&amp;quot;推迟至春季之后方才生效。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;这组数据指向同一个结论：&lt;strong&gt;仓位没有真正恐慌，盈利预期没有被下调，政策面没有出现逼迫空头认输的理由。&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;此外，五项逆向指标中，买入信号只亮了一盏灯，基金经理现金水平和新兴市场资金流入指标均发出卖出信号，另外两项中性。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;美银牛熊指标本周从6.0降至5.6，拖累因素包括垃圾债和次级银行债利差走阔、高收益债与新兴市场债券净流出以及市场宽度转弱。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;分项数据内部的裂口相当鲜明：&lt;strong&gt;市场宽度（价格端）处于历史第12百分位，而股票资金流和基金经理仓位双双位于第97百分位。&lt;/strong&gt;Hartnett称之为他的指标与他本人判断之间的核心矛盾——价格已经跌到位，但做多的筹码还没有被充分消化。&lt;/p&gt;
+四大关键日期：从小镇投票到银行财报
+&lt;p&gt;&lt;strong&gt;1月4日——Hartnett称为AI行业的“全民公投”。&lt;/strong&gt;马萨诸塞州Sutton镇（人口不足1万）将召开特别市镇会议，就一个总投资约170亿美元、容量达900兆瓦的数据中心建设计划投票表决。该项目建成后将跻身全美第四大数据中心。此次投票的两项提案，分别是暂停建设至2028年8月的禁令，以及对所有分区实施永久性禁止。&lt;/p&gt;
+&lt;p&gt;Hartnett的判断：推动AI基础设施扩张的阻力不一定来自国会，几千名小镇居民在中学体育馆里举手，同样足以左右价值千亿美元的产业议题。每一次这类投票的结果，都在累积成影响AI算力建设进度的变量清单。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1月8日和13日——美联储的最后两份关键数据。&lt;/strong&gt;12月非农就业（1月8日）与CPI（1月13日）是1月27日美联储会议前的最后两块重要参考。当前市场对1月加息的隐含概率已接近87%，这两份数据能否改变这一定价，将直接影响1月底前市场的走向。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1月14日——银行财报季开幕。&lt;/strong&gt;KBW银行指数目前已从历史高点下跌约25%，处于熊市，价格恰好回落至2022年的前高附近——这一位置在技术上本应从阻力转为支撑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Hartnett认为，若支撑未能守住，“本轮调整只是AI仓位出清”的叙事将难以成立。摩根大通的Nikolaos Panigirtzoglou估算，周期性股票定价中已隐含46%的衰退概率，而垃圾债仅定价了15%，两个市场不可能同时正确，&lt;strong&gt;1月将给出答案。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Hartnett给本次信号加了一个他搭建这套体系25年来从未用过的问号。他在报告中自问：&lt;strong&gt;“一个连发出买入信号的人自己都不信的信号，究竟值多少钱？”&lt;/strong&gt;市场给出了一个初步答案——三天5.9%。&lt;/p&gt;
+&lt;p&gt;但根据他自己的历史记录，&lt;strong&gt;真正的考验是接下来能否守住7377点，而那很可能要等到1月的四个关键节点逐一过关之后&lt;/strong&gt;，才能见分晓。&lt;/p&gt;
+美元：强势暂歇，非终结
+&lt;p&gt;美元自9月以来累计上涨8%，Hartnett将这轮升势归因于市场对美联储&amp;quot;在经济放缓中仍坚持紧缩&amp;quot;预期的持续强化。&lt;strong&gt;当前DXY已是2022年11月以来最超买的水平，仓位位于第99百分位，七连周上涨，站上106关口。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美银资产收益率对比表显示，在其追踪的14类主要资产中，美元是唯一仍高于200日均线的品种。全年收益率排行：原油+41.4%，美元+7.9%，美国股票+5.1%（含周五约+6.7%），现金+3.6%，全球股票-0.1%，各类债券全线告负，黄金-14.4%，比特币-47.6%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Hartnett对美元强势的判断是暂歇而非终结，&lt;strong&gt;依据是美联储仍是当前全球最具说服力的鹰派央行。&lt;/strong&gt;欧洲央行已将利率升至2.75%，日本央行升至31年高位，但两种货币均未因此走强；英国央行面对3.6%的通胀，在加息概率高达80%的情况下，仍以5比4投票按兵不动。这一对比之下，美联储的鹰派立场依然相对突出，美元强势的基本逻辑尚未动摇。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同</title><link>https://wallstreetcn.com/articles/3788519</link><guid>9cb1a4341e343232e6692250e69924236c1e3b35a3a06af813a0c10b9aaf8077</guid><pubDate>Sun, 20 Dec 2026 01:47:30 GMT</pubDate><description>&lt;p&gt;一篇预测2027年AI能力将再次跃升十倍的长文，正在硅谷科技圈快速扩散。&lt;/p&gt;
 &lt;p&gt;近日，硅谷知名投资人、连续创业者Elad Gil近日发布博文《AI 10X in 2027》。他判断，AI能力在指数增长，但人类对AI的认知和应用还停留在线性速度，这道落差到2027年只会更宽。按他的估计，前沿AI实验室领先旧金山湾区其他AI公司约半年，旧金山湾区AI公司又领先其他科技公司约半年，而科技行业整体比普通大众早至少一年。&lt;strong&gt;金钱正在直接转化为智能&lt;/strong&gt;，买Token就能驱动智能体完成人类团队才能完成的工作，大规模资本将在更多行业加速聚合与扩张。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;Elad Gil提出，同样生活在2027年的人类，实际上可能处于三个完全不同的技术现实，大多数人甚至还没意识到这道鸿沟有多宽。&lt;/p&gt;
@@ -252,6 +252,45 @@ Hartnett为何不买账：价格已跌透，空头人心未散
 &lt;p&gt;这使得美团在用户入口日益分散的情况下，仍有机会维持对商家供给和交易环节的组织能力。&lt;/p&gt;
 &lt;p&gt;从这个角度看，美团布局AI浏览器，除了在本地生活之外寻找新的收入来源，也有机会将自身的业务范围拓展至网页操作、信息处理等更为通用的AI应用场景。随着越来越多的桌面Agent需要调用浏览器完成任务，为这些智能体提供工具，也可能成为Tabbit的一项新生意。&lt;/p&gt;
 &lt;p&gt;而随着桌面Agent逐渐接手更多工作，留给独立AI浏览器建立用户习惯的时间，可能比美团预想的更短。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 油价为何大跌？高盛：市场定价已从“地缘风险升级”转向“大规模预期过剩”</title><link>https://wallstreetcn.com/articles/3788528</link><guid>1423ec5943750d44ca3fceb7b53dea5077806192b6cbb3aeb0cdb3627f683346</guid><pubDate>Sun, 20 Dec 2026 06:50:39 GMT</pubDate><description>&lt;p&gt;油价自11月初以来震荡走低，高盛认为，定价主线已经从地缘冲突升级的风险，切换到对2027年大规模供应过剩的预期。&lt;/p&gt;
+&lt;p&gt;据追风交易台消息，高盛在12月18日发布的研报中测算，全球油市10月可能处于约130万桶/日的大幅过剩，11月重新收紧至大致平衡，12月初步数据指向约80万桶/日的&lt;strong&gt;温和过剩&lt;/strong&gt;。基准情形下，高盛预计&lt;strong&gt;布伦特原油到2027年底将跌至每桶70多美元的上端区间&lt;/strong&gt;，明显低于现货价格，但2027年上半年的市场定价仍存在净上行风险。&lt;/p&gt;
+&lt;p&gt;高盛认为，库存数据本身还存在修订问题。海上原油量的初步数据大多显示去库，两周后的修订却常转为累库，最近28天的全球可见库存变动就从-170万桶/日上修至+20万桶/日。因此，该行称，判断过剩是否成立，先要修正数据口径。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;当前价格已经计入了相当充分的过剩预期，且高盛估算布伦特原油的风险溢价已接近零，即市场价格与基于现货库存水平估算的公允价值之间的差距几乎消失，而全球可见库存的绝对水平仍低。&lt;/strong&gt;该行在报告中提示，&lt;strong&gt;一旦过剩未能兑现，或伊朗相关地缘紧张重燃，价格存在反弹风险。&lt;/strong&gt;&lt;/p&gt;
+三种方法交叉测算月度平衡
+&lt;p&gt;高盛将月度平衡定义为全球原油产量减去消费量，用三条路径分别估算。&lt;/p&gt;
+&lt;p&gt;第一条路径跟踪全球可见库存的变动，包括已落地陆上库存和海上原油量的报告变动，再加上对海上原油量预期上修的调整，并在简化假设下认定不可见库存月度间持平。据估算，2025年末全球约110亿桶原油库存中，略低于四分之一属于不可见部分。&lt;/p&gt;
+&lt;p&gt;第二条路径用过去一个月新发布的数据调整高盛自身的供需平衡表，重点在中东产量的最新信息。&lt;/p&gt;
+&lt;p&gt;第三条路径取IEA、EIA、S&amp;amp;P Global与Energy Aspects四家外部机构平衡估计的平均值。&lt;/p&gt;
+&lt;p&gt;三种方法按权重合成，库存法占50%，两个平衡法各占25%。&lt;/p&gt;
+10月大幅过剩，11月重回平衡，12月初步数据指向温和过剩
+&lt;p&gt;&lt;strong&gt;三种方法一致指向10月处于过剩，加权平均约130万桶/日。&lt;/strong&gt;当月全球可见库存大部分时间在累积，海上原油量增加160万桶/日，超过陆上库存100万桶/日的去化幅度。四家外部机构测得的过剩都在200万桶/日左右或更高，高盛经新数据调整后的平衡约为170万桶/日，落在两类方法之间。&lt;/p&gt;
+&lt;p&gt;11月各方法均显示环比收紧，加权平均指向市场大致平衡，但估计的不确定性很高。当月全球可见库存显著去化110万桶/日，主要来自中东出口下降带动的海上原油量大幅减少。高盛与部分外部机构对当月的估计仍是过剩，各家读数的区间超过100万桶/日。&lt;/p&gt;
+&lt;p&gt;12月的数据仍是初步值。高盛的加权平均估计显示，当月过剩约80万桶/日，幅度弱于10月。计入海上原油量300万桶/日的预期上修之后，估算的全球可见库存月初至今累计增加100万桶/日。高盛与外部机构对当月的过剩预测都低于100万桶/日。&lt;/p&gt;
+海上原油数据先报去库，后修累库
+&lt;p&gt;海上原油量的数据修订存在系统性方向。&lt;strong&gt;自7月中旬以来的样本中，初步数据显示近90%的日子在去库，修订后的估计却有超过一半的日子转为累库。&lt;/strong&gt;高盛指出，上修主要由波斯湾出口的修正推动，部分“黑暗穿越”（dark crossings）运输在被探测到之后才计入报告数据。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;这类修订足以改变市场状态的表观读数。最新28天的全球可见库存变动，初始读数为-170万桶/日，修订后变为+20万桶/日。高盛对海上原油量最近两周的预期上修，按其滚动8周均值估算，并考虑最近2至3天数据修订幅度偏高的特点。&lt;/p&gt;
+&lt;p&gt;陆上库存的修订没有一致方向，高盛将其报告变动视为最终值。该行观察IEA数据发现，经合组织陆上库存在市场过剩时倾向于被上修，在短缺时倾向于被下修。&lt;/p&gt;
+布伦特看向70美元上端，短期仍有净上行风险
+&lt;p&gt;基准情形下，高盛预计随着中东供应进一步调整、全球库存回升，&lt;strong&gt;布伦特原油到2027年底将跌至每桶70多美元的上端区间，明显低于现货价格。&lt;/strong&gt;不过，该行认为近期市场定价仍存在净上行风险，理由有三：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;其一，市场是否真正处于过剩仍不确定。11月的供需大体平衡，12月数据尚未定稿。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;其二，市场已经充分计入2027年的大幅过剩。高盛估算的布伦特风险溢价接近零，而支撑公允价值的现货库存水平依然偏低，10月累库之后近月基本持平。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;其三，&lt;strong&gt;伊朗相关地缘紧张的风险仍然存在，包括2027年二季度起的时间窗口。&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;报告提到，伊朗冬季与3月19日美国联邦拨款期限之后，这类风险可能上升。伊朗国内持续的经济压力可能抬升风险，若美国燃油价格仍远低于2026年的高点，压力会更大。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+
+
+
 &lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”</title><link>https://wallstreetcn.com/articles/3788521</link><guid>f386a8a3ae9f9a5b3e7a427f98ed2259a415347c628af76363c97027c7034670</guid><pubDate>Sun, 20 Dec 2026 02:54:04 GMT</pubDate><description>&lt;p&gt;美国人工智能监管的政治风向正在转向。&lt;/p&gt;
 &lt;p&gt;据《华尔街日报》12月19日报道，在民主党掌控众议院和参议院的局面下，OpenAI与Anthropic两家公司负责人多年来要求&lt;strong&gt;国会正视AI风险、尽快立法的呼吁，正接近得到回应&lt;/strong&gt;。特朗普在佛罗里达举行的二十国集团峰会期间表示，&lt;strong&gt;AI可能需要一些监管&lt;/strong&gt;，这与一年前他支持基本不干预的立场相比变化明显。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;本周的密集表态给出了具体日程。&lt;/strong&gt;即将出任众议院议长的Hakeem Jeffries发布本党监管AI的路线图；将执掌众议院能源和商业委员会的Frank Pallone宣布将举行先进AI公司CEO的听证会，&lt;strong&gt;称“大型科技公司自我监管的日子已经结束”&lt;/strong&gt;；参议院方面，即将出任情报委员会主席的Mark Warner计划用60天密集安排听证、简报和起草工作，制定“真正的AI护栏”。OpenAI 首席执行官Sam Altman周二已在国会山会见包括Warner、Pallone在内的议员。&lt;/p&gt;
