@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 20 Dec 2026 07:59:22 GMT</lastBuildDate><item><title>[华尔街见闻] “是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒</title><link>https://wallstreetcn.com/articles/3788522</link><guid>a3ae0d69831bdeda581102f96f5208d2bab2e40edd5747268d32a9b368118af2</guid><pubDate>Sun, 20 Dec 2026 03:27:01 GMT</pubDate><description>&lt;p&gt;Anthropic宣布其下一代Claude Opus模型将拒绝协助外部用户的大型语言模型预训练研究，而公司内部研究模型不受任何限制。这一“对外封禁、对内豁免”的政策被批评者称为“&lt;strong&gt;拉上梯子&lt;/strong&gt;”，在AI开发者、研究者和投资者群体中迅速引发大规模抵制。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 20 Dec 2026 08:59:18 GMT</lastBuildDate><item><title>[华尔街见闻] “是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒</title><link>https://wallstreetcn.com/articles/3788522</link><guid>a3ae0d69831bdeda581102f96f5208d2bab2e40edd5747268d32a9b368118af2</guid><pubDate>Sun, 20 Dec 2026 03:27:01 GMT</pubDate><description>&lt;p&gt;Anthropic宣布其下一代Claude Opus模型将拒绝协助外部用户的大型语言模型预训练研究，而公司内部研究模型不受任何限制。这一“对外封禁、对内豁免”的政策被批评者称为“&lt;strong&gt;拉上梯子&lt;/strong&gt;”，在AI开发者、研究者和投资者群体中迅速引发大规模抵制。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;抗议活动已在社交媒体上汇聚成#DeClaude标签，并迅速蔓延。&lt;/strong&gt;AI研究先驱Yann LeCun（杨立昆）的一句“&lt;strong&gt;T&lt;/strong&gt;&lt;strong&gt;ime to declaude”成为导火索&lt;/strong&gt;，e/acc创始人Guillaume Verdon（@BeffJezos）随即跟进宣布“是时候#declaude了”。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -31,7 +31,64 @@
 &lt;p&gt;此次封禁并非Anthropic首次对模型能力进行人为限制。公司披露，自Claude Fable 5.2以来，已改变了发布模型的训练方式，以减缓其在LLM研究方面的改进速度。Anthropic称这些改变限制的是模型所知的内容，而非其行为方式。&lt;/p&gt;
 &lt;p&gt;McCandlish承认，&lt;strong&gt;Anthropic在今年6月曾“启动了一项安全措施，在不告知用户的情况下削弱了Claude的响应”。&lt;/strong&gt;公司后来将其改为明显回退到早期模型，McCandlish坦言“隐形触发安全措施是错误的选择”。&lt;/p&gt;
 &lt;p&gt;本月早些时候，Anthropic禁止Claude参与密码破解工作，遭到200多名密码学家的反对。&lt;strong&gt;公司还将其下一次预训练运行推迟了至少六周&lt;/strong&gt;，并正在测试一项为期14天的等待期，然后再将新的前沿模型用于能力研究。&lt;/p&gt;
-&lt;p&gt;Anthropic在公告最后敦促所有前沿开发者披露其发布的模型可能如何加速AI研究，以及他们正在采取哪些措施应对风险，并表示支持涵盖所有前沿开发者的法律。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？</title><link>https://wallstreetcn.com/articles/3788523</link><guid>b0522955523c39874bd2d4c29879af7b0f9eff8d4ed7c30782eae98005f7db3e</guid><pubDate>Sun, 20 Dec 2026 03:11:45 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic在公告最后敦促所有前沿开发者披露其发布的模型可能如何加速AI研究，以及他们正在采取哪些措施应对风险，并表示支持涵盖所有前沿开发者的法律。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”</title><link>https://wallstreetcn.com/articles/3788530</link><guid>e15e00debfbb499dfbd0ecf9914a826b7fdb5d21ce4df96828f1f1d7123ce00f</guid><pubDate>Sun, 20 Dec 2026 08:18:32 GMT</pubDate><description>&lt;p&gt;野村证券策略师Naka Matsuzawa在12月18日发布的宏观策略周报中对2027年全球投资环境给出的概括是“大风暴前的平静”。该行认为，2027年中期前后市场会进入一段相对温和的“金发姑娘”状态，市场环境相对温和。真正的大风暴预计出现在2028年，科技周期、货币政策与信贷周期、政治周期三股力量同时转向、共同削弱经济，构成一场“完美风暴”。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“这里的风暴，指的是科技周期、货币政策与信贷周期、政治周期三者同时削弱经济的一场完美风暴。”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;报告同时提出，美联储若在2027年初暂停加息，可能避免信贷危机立即发生，并令始于2020年的本轮信贷扩张再延续约一年至一年半。报告同时提示，若主要央行在2027年初继续过度收紧，严重冲击也可能提前到来。&lt;/p&gt;
+&lt;p&gt;Matsuzawa认为，&lt;strong&gt;2026年下半年由科技股主导的市场动荡更像一次“彩排”，2027年春季到秋季的市场环境相对温和，投资者要在这段时间里获取收益，同时提防那场完美风暴提前到来。&lt;/strong&gt;&lt;/p&gt;
+2027年年中或出现“金发姑娘”窗口
+&lt;p&gt;野村对2027年的完整表述是“重大风暴前的平静”。该行认为，2027年全球经济大部分时间将暂时进入“金发姑娘”状态，&lt;strong&gt;即增长并未明显失速、通胀压力有所缓和。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;报告列出的支撑因素包括，大宗商品价格回落、2026年下半年收益率上升及股票和信贷市场走弱带来的金融条件收紧、上半年AI监管不确定性等。该行还认为，若出现规模较小的金融冲击，反而可能增加这一情景出现的可能性。&lt;/p&gt;
+&lt;p&gt;但该机构预计，2027年全球经济大幅放缓的概率有限，除非发生高度意外的外部冲击。报告称，作为AI相关投资焦点的许多数据中心建设项目已获得批准，相关投资仍可能对经济形成支撑。&lt;/p&gt;
+&lt;p&gt;野村将2027年划分为不同阶段。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;年初至3月，市场主题可能集中于美国终端利率、过度紧缩导致经济陷入衰退的风险、AI投资与融资忧虑等，债券或走强，股票可能承压。&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;3月至10月，若美联储暂停加息，股票可能回升，美元趋弱、日元趋强。&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;年末以后，若AI应用效果逐步显现、实际收入和消费改善，市场可能重新讨论美联储恢复加息的可能。&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;从全年看，野村的组合是债券持平至上涨、股票上涨、美元偏弱且日元偏强。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+美联储是否暂停加息，关系到信贷周期走向
+
+&lt;p&gt;货币政策与信贷周期方面，Matsuzawa预计美国和欧洲将于2027年3月暂停加息，而货币政策是判断2027年投资环境的主要变量。&lt;/p&gt;
+&lt;p&gt;报告估算，&lt;strong&gt;始于2020年的当前信贷周期正处于第三轮、也是最后一轮信贷扩张的50%至60%位置。若美联储暂停加息，信贷周期可能推进至约70%的位置，距离顶部仍有约一年至一年半时间。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;报告写道，“美联储暂停加息将把信贷周期推进至约70%，距离顶部还有一年至一年半。”按照其判断，每一轮信贷扩张通常持续三至四年；当加息引发风险资本撤离、企业和银行融资难度上升时，信贷周期将进入收缩阶段。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;报告将持续加息列为风险情景。若美联储继续收紧，信贷周期可能在2027年内见顶&lt;/strong&gt;，银行股下跌、收益率曲线倒挂和信用利差扩大可能同步出现，并可能引发信贷危机。&lt;/p&gt;
+&lt;p&gt;该行认为，银行股相对表现是其识别信贷收缩风险时关注的领先指标。报告提到，20世纪90年代互联网泡沫破裂、2000年代全球金融危机，以及2023年硅谷银行冲击发生前，银行股相对表现均出现了接近一年的持续走弱。目前银行股已再度走弱，后续关键在于，当美国和欧洲暂停加息的预期增强后，这种趋势是否延续。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+工资通胀比AI通胀更影响货币政策空间
+&lt;p&gt;野村认为，2027年通胀的决定性因素，可能不是AI需求推高半导体价格，而是劳动力市场收紧后工资和消费的加速。&lt;/p&gt;
+&lt;p&gt;报告称&lt;strong&gt;，“最重要的因素不是由AI需求直接产生的通胀，而是更广泛劳动力市场的紧张，以及由此带来的工资和消费加速。”&lt;/strong&gt;美国失业率已降至4.0%，接近过去经济周期见顶时3.5%至4.0%的区间。若2027年初后失业率继续下降，美联储将更难在年初暂停加息。&lt;/p&gt;
+&lt;p&gt;AI也可能带来相反的效果。野村认为，若AI应用提高企业生产率、替代部分劳动力，经济增长对就业增长的依赖可能下降；企业也可能把生产率提升转化为更低价格，从而抑制通胀。这种情况或延长“金发姑娘”环境，并使AI热潮继续升温。&lt;/p&gt;
+&lt;p&gt;但报告提到，AI提升生产率和压低通胀的效果可能需要时间才能充分显现。&lt;/p&gt;
+
+科技周期方面：AI热潮的终点，或取决于非科技行业采用速度
+
+&lt;p&gt;对于AI热潮的持续性，野村将风险更多指向&lt;strong&gt;AI在科技行业以外的应用进度。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;报告认为，企业要有效使用AI，可能需要调整组织结构、重构用工安排并加强网络安全，这些工作需要较长时间和较大投入。与此同时，货币紧缩可能先削弱非科技企业和家庭的经营及财务状况，进而拖慢全社会采用AI的速度。&lt;/p&gt;
+&lt;p&gt;融资和首次公开募股同样是市场需要追踪的变量。野村称，若受美联储加息或营收、盈利不及预期影响，大型AI企业IPO延期，可能对AI热潮形成冲击。超大规模云服务商的信用利差若持续扩大，也可能增加融资与资本开支难度。&lt;/p&gt;
+&lt;p&gt;报告还提到，部分新云计算公司已因融资困难而暂时暂停数据中心建设。市场后续将关注个别运营商的失败和重组，是被视为行业整合的一部分，还是被解读为更大范围信贷收缩的信号。&lt;/p&gt;
+政治周期方面，2027年并非中美对抗加剧的主场景
+&lt;p&gt;Matsuzawa提到，媒体报道显示中美双方在2026年12月峰会上重申了“合作”，但2028年美国总统大选临近时，对华更鹰派的立场可能获得两党支持而浮现。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;AI开发本身的监管争议也大概率要到2028年才成为大选核心议题。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;他同时指出，若出现AI相关关键基础设施中断或网络恐怖主义等标志性事件，这一评估可能改变。&lt;/p&gt;
+
+资金流向方面，日本与欧美政策分化或带动资金回流
+
+&lt;p&gt;该机构的基准情景是，美国和欧洲在3月前后暂停加息，日本央行则在3月加息后保持紧缩倾向，并可能在下半年再次加息。日本政策利率将在年中或下半年升至2.00%左右，货币政策正常化完成将逐步进入市场视野。&lt;/p&gt;
+&lt;p&gt;报告认为，日元估值偏低、食品消费税下调可能引发企业择机涨价、工资增长加快，以及服务价格可能补涨，均可能支持日本继续收紧政策。&lt;/p&gt;
+&lt;p&gt;野村称，美国和欧洲暂停加息，是日本得以继续加息的条件之一。若欧美继续大幅加息并造成经济过度收紧，日本进一步加息所面临的外部环境也会恶化。&lt;/p&gt;
+&lt;p&gt;在资金流向方面，野村预计，政策分化以及日本接近中性利率水平，可能推动投资资本更明显回流日本。报告数据显示，自美伊战争以来，流入日本市场的海外资金主要集中在债券，股票累计净流入约4000亿日元，债券累计净流入约9.3万亿日元。&lt;/p&gt;
+&lt;p&gt;野村认为，AI相关担忧若缓和，有助于推动资金流入日本股票；同时，预算资金配置及具体投资项目的形成，也是吸引资金的重要条件。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+
+
+
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？</title><link>https://wallstreetcn.com/articles/3788523</link><guid>b0522955523c39874bd2d4c29879af7b0f9eff8d4ed7c30782eae98005f7db3e</guid><pubDate>Sun, 20 Dec 2026 03:11:45 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间：&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。&lt;/p&gt;
 &lt;p&gt;见闻财经日历提醒下周重点关注：&lt;/p&gt;
@@ -94,55 +151,73 @@
 &lt;p&gt;12月31日09:30　中国公布12月官方制造业、非制造业PMI，前值49.4%、49.7%。&lt;/p&gt;
 &lt;p&gt;1月1日 小汽车、摩托车、游艇等消费税由生产（进口）环节后移至零售环节征收，医疗保障法同日施行。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;1月4日01:00　美国第120届国会开幕（美东1月3日正午），&lt;/strong&gt;民主党公布头100小时议程：撤销医疗补助削减、推动结束伊朗战争、废除关税。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日</title><link>https://wallstreetcn.com/articles/3788527</link><guid>69f614d9b70e25c568ae463c93c0840949a9523d140ec5adcf091e1057a573d4</guid><pubDate>Sun, 20 Dec 2026 05:33:23 GMT</pubDate><description>&lt;p&gt;全球股市大面积跌破关键均线触发罕见技术性买入信号，推动基准股指快速反弹。然而，美银策略师Michael Hartnett对本轮上涨的持续性&lt;strong&gt;持怀疑态度&lt;/strong&gt;，指出市场缺乏真正的投资者投降特征，&lt;strong&gt;后续走势将取决于1月初的四个关键数据与事件节点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美银的全球广度规则于本周二触发逆向买入信号，&lt;strong&gt;全球91%的股指跌破50日和200日移动均线，突破了该指标88%的触发阈值&lt;/strong&gt;。信号发出后，标普500指数在随后的三个交易日内上涨5.9%，于周五收于7301点。创纪录的期权到期与养老金调仓放大了这一波段的涨幅。&lt;/p&gt;
-&lt;p&gt;历史数据显示该信号触发后一个月内股市上涨的概率达75%，Hartnett依然维持&lt;strong&gt;防御性立场&lt;/strong&gt;。他评估标普500指数很难有效突破7377点的200日移动均线，当前的仓位分布、盈利预期和货币政策均不支持市场已经触及坚实底部的判断。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;展望1月初，Hartnett圈出了四个关键观察节点：&lt;/strong&gt;1月4日，马萨诸塞州Sutton小镇将就一个170亿美元、全美第四大数据中心建设项目举行特别市镇会议投票，Hartnett称之为AI行业的“&lt;strong&gt;全民公投&lt;/strong&gt;”；1月8日和13日，12月非农就业与CPI数据相继公布，这是1月27日美联储会议前的最后两块重要拼图；1月14日，大型银行第四季度财报季正式开启。&lt;/p&gt;
-信号本身：75%胜率背后，失手时代价惨烈
-&lt;p&gt;美银证券首席投资策略师Michael Hartnett亲手搭建的全球宽度法则（Global Breadth Rule），本周三发出了2022年10月以来的首个逆向&amp;quot;买入&amp;quot;信号——全球91%的股指同时跌破50日和200日均线，突破该指标88%的触发阈值。&lt;/p&gt;
-&lt;p&gt;美银全球宽度法则的运作逻辑直截了当——统计MSCI全球指数所有成分国指数，当同时跌破50日和200日均线的比例超过88%，即发出逆向买入信号。理论前提是：&lt;strong&gt;当几乎所有市场同时超卖，卖盘已近乎无差别抛售，动能接近耗尽。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这是该指标2001年以来的第25次触发，也是四年多来的首次。&lt;/strong&gt;前24次信号中，18次在随后一个月内全球股市持平或上涨，1个月胜率75%，4个月胜率升至79%。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！</title><link>https://wallstreetcn.com/articles/3788531</link><guid>f5bffec342e2e05f75696cc33e686d32d2b31ba6a9c94757f1e6c1fd44778567</guid><pubDate>Sun, 20 Dec 2026 07:43:07 GMT</pubDate><description>&lt;p&gt;OpenAI 12月20日宣告，&lt;strong&gt;已经证明了有理数域上所有椭圆曲线的BSD秩猜想。这一猜想是克雷数学研究所2000年公布的七大千禧年大奖难题之一，&lt;/strong&gt;困扰数学界超过60年&lt;strong&gt;。论文长达896页，署名为OpenAI，未列出作者名单，尚未经过同行评审。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;CEO Sam Altman当天在社交平台公布了这一结果。与主论文同时发布的还有另外三篇数论论文，四篇合计2569页，并同步公开了配套的Lean形式化证明代码。&lt;strong&gt;自年初以来，AI已在七大千禧年难题中的五个上取得进展，覆盖纳维-斯托克斯方程、霍奇猜想、杨-米尔斯理论、黎曼猜想与BSD猜想。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;按照OpenAI的说法，此次宣称解决的是BSD猜想中的秩相等部分：对有理数域上的每一条椭圆曲线E，其有理点群E(Q)的秩，等于对应L函数在s=1处零点的阶数。此前已知结果主要限于解析秩为0和1的低秩情形，一般情形悬置近四十年。&lt;strong&gt;论文同时给出了一个保证可终止的算法，能够计算任意有理数域上椭圆曲线的秩，并找出生成其自由部分的一组有理点。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，&lt;strong&gt;宣称与认可之间仍有距离。&lt;/strong&gt;OpenAI将四篇手稿发布在GitHub的openai/math代码仓库，并同步发布在alphaXiv上，仓库说明这些成果来自一个名称未公开的内部模型，并将其定性为“原始研究数据，而非打磨过的学术论文”。&lt;/p&gt;
+&lt;p&gt;另外，提交此次更新的贡献者表示，只比对了定理陈述与解答内容，并未在本地运行Lean或Comparator；GitHub页面上的通过标记来自管理拉取请求的自动化流程，并非对数学证明本身的核验。截至目前，&lt;strong&gt;克雷数学研究所官网仍将BSD猜想列为未解决问题，目前尚无公开的独立复跑或同行评审结果。&lt;/strong&gt;&lt;/p&gt;
+896页论文宣称覆盖全部秩情形，此前领域停滞近四十年
+&lt;p&gt;OpenAI科学家Dan Roberts将此次发布称为千禧年级别的更新。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;成功时的平均收益：&lt;/strong&gt;一个月4.6%，四个月9.4%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;BSD猜想的源头可以追溯到1958年。&lt;/strong&gt;据alphaxiv公布的论文说明，当年Bryan Birch和Peter Swinnerton-Dyer在剑桥的一台早期计算机上运行实验，通过计算椭圆曲线方程模不同素数时的解，预测曲线拥有多少个彼此独立的有理解，并由此发现了一种显著的规律。&lt;/p&gt;
+&lt;p&gt;椭圆曲线是形如y²=x³+ax+b的方程，具有一种奇特的几何性质：过曲线上两个有理点画一条直线，通常会与曲线相交于第三个有理点，将该点关于水平轴反射，就得到数学家所称的两个点的和。重复这一过程，有时可以生成无穷多个有理解。1922年，Louis Mordell证明，给定椭圆曲线上的每个有理解都可由有限个起始点生成，无限阶独立生成元的个数称为秩。即使只知道秩是零还是正数，也能判断一条曲线有有限个还是无穷多个有理解。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;截至本周五，此次信号触发后三天涨幅已达5.9%，周五标普500报收7301点，突破了当日最大期权到期节点7250点。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;此次三日暴涨的直接驱动力，主要来自市场内部机制：&lt;strong&gt;史上规模第二大的养老金年末再平衡操作、期权经销商空头伽马敞口接近2019年以来峰值、商品交易顾问（CTA）空头仓位逼近极限，叠加7.6万亿美元的创纪录期权到期，共同点燃了这轮行情。&lt;/strong&gt;高盛的Cullen Morgan也指出，标普500三天内抹去了六个月的跌幅，市场双向波动性极高，行情可信度存疑。&lt;/p&gt;
-&lt;p&gt;这份胜率数据背后有两处关键细节。&lt;/p&gt;
+&lt;p&gt;Birch和Swinnerton-Dyer据此提出猜想：这个秩可以从一个称为L函数的数学对象中读出，该函数在s=1处的零点阶数应等于曲线的秩。这条等式把代数求方程解与函数分析两个原本分开的数学领域连在了一起。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;证明链条上的每一次推进都耗时漫长。&lt;/strong&gt;几十年来，数学家甚至无法证明L函数在s=1处对每条有理数域上的椭圆曲线都有良好定义，这一突破源自Andrew Wiles在1994年对费马大定理的研究及其2001年的后续推广，Wiles本人撰写了这一猜想的千禧年大奖官方说明。Benedict Gross、Don Zagier和Victor Kolyvagin在20世纪80年代的工作确立了解析秩为零和一的关键结果，一般情形此后近四十年没有进展。&lt;strong&gt;OpenAI的论文声称给出了所有秩情形的证明。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;传统方法依赖计算L函数在s=1处的函数值和一阶导数，一旦秩达到2及以上，这两个值全部变为零，公式两边退化成0=0，原有工具失效。此次的证明改走了一条新路：模型放弃了求导数的老路，改用一套算术张量几何工具，这套工具最早来自其11月下旬对矩阵乘法问题的研究，只隔25天便跨界推进到纯数论，并结合此前刚证出的扩展黎曼假设向高秩难关发起冲击。&lt;/p&gt;
+&lt;p&gt;896页的主论文分为上下两卷，从正反两个方向分别证明一个不等式：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;第一，失手时损失不小。&lt;/strong&gt;2008年7月4日和8月8日，该信号连续两次触发买入，四个月后全球股市分别下跌38.3%和35.6%。2009年2月信号再发，买入者一个月内先亏13.3%，才等来四个月16.7%的回报。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第二，信号往往扎堆出现，而第一个通常不是底部。&lt;/strong&gt;以2022年为例，信号在5月9日、6月13日、9月22日和10月7日四度触发，只有最后一次标志着真正的市场低点。最先买入者，四个月后仍亏损0.4%；第二次买入者，四个月后亏5.6%。而本次周二触发的信号，正是当前这轮序列中的第一个。&lt;/p&gt;
+&lt;p&gt;上卷&lt;strong&gt;（第13至505页）&lt;/strong&gt;从已知的有理数解出发做几何平移估算，证明代数秩不超过解析秩；&lt;/p&gt;
+&lt;p&gt;下卷&lt;strong&gt;（第506至888页）&lt;/strong&gt;从函数归零的条件出发，在曲线上构造并还原出对应数量的独立有理点，证明解析秩不超过代数秩。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;两个数字互相不大于对方，只能相等。&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
-Hartnett为何不买账：价格已跌透，空头人心未散
-&lt;p&gt;在确认买入信号触发后，Hartnett随即在报告中陈述了他不打算顺势做多的理由。核心在于：&lt;strong&gt;市场价格层面的超卖已经到位，但投资者仓位、企业盈利预期和政策面均未出现足以支撑持续反弹的信号。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他的“定位-盈利-政策”（Positioning、Profits、Policy）三维框架涵盖11项具体指标，目前仅有宽度法则这一项满足买入条件，另外10项均未达标。&lt;/p&gt;
-&lt;p&gt;具体看他的11项核心指标：&lt;/p&gt;
+&lt;p&gt;至此，OpenAI宣称，&lt;strong&gt;无论秩是2、3，还是更高，这个等式都成立&lt;/strong&gt;，覆盖有理数域上的所有椭圆曲线。&lt;/p&gt;
+&lt;p&gt;论文引言也明确说明了本次证明的边界。主论文解决的是克雷官方原题要求的&lt;strong&gt;「秩相等」&lt;/strong&gt;，而完整BSD公式中一般高秩情形的&lt;strong&gt;首项精确系数，目前仍有待后续确定&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;论文还触及一个应用层面的问题。&lt;/strong&gt;BSD猜想可以通过一个看似简单的几何问题来理解：给定一个正整数，能否找到一个三边均为有理数的直角三角形，其面积恰好等于这个整数。面积6容易找到，边长3、4、5即可，换成157或数十位长的整数，问题立刻变得棘手，这就是数学史上著名的“同余数问题”。&lt;/p&gt;
+&lt;p&gt;1983年，数学家Tunnell提出了一个判定同余数的方法，但该方法要成为完整判据，仍依赖BSD秩猜想成立。&lt;strong&gt;新论文第891页专门处理了这一应用，补上了Tunnell判据缺失的关键一环。&lt;/strong&gt;&lt;/p&gt;
+&lt;strong&gt;连发4篇论文，2.36万个Lean文件待核验&lt;/strong&gt;
+&lt;p&gt;896页的BSD证明只是OpenAI此次发布的一部分。&lt;strong&gt;同日放出的另外三篇数论手稿，针对的同样是长期未解的重要猜想。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;第二篇长达606页，宣称证明任意数域上阿贝尔簇的Tate–Shafarevich群有限性，这是完整BSD猜想中的重要一环，此次作为一项独立成果给出；Lean同时证明，对每个素数p，p-准Selmer余秩等于Mordell–Weil秩。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;第三篇长达988页，研究有理数域椭圆曲线及其对称幂的黎曼猜想，Lean在秩的论证过程中证明了这条椭圆曲线版的黎曼假设，第三篇向更高对称幂的扩展不在此次形式化范围内。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;第四篇共79页，证明正特征下除子的Tate猜想，并推导出全局函数域上的完整BSD公式，包括秩等于s=1处零点阶数、首项系数取到预测值，以及Tate–Shafarevich群连同其特征p下的p-准部分均为有限；第四篇向有限生成域上任意维光滑固有簇的扩展在此次范围之外。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;四篇论文合计2569页，&lt;strong&gt;提交了376万行源代码。&lt;/strong&gt;面对如此庞大的推导，若完全依靠人工逐页审阅，往往需要数月甚至数年。OpenAI随论文同步公开了&lt;strong&gt;2.36万个Lean形式化证明源文件&lt;/strong&gt;，但官方合并记录注明，由于代码规模巨大，&lt;strong&gt;提交者暂未在本地完整跑完校验程序，仓库审查状态仍标为待核验。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;论文中还包含Lean形式化文件和一个Comparator定理陈述，而贡献者只比对了定理陈述与解答内容，未在本地运行Lean或Comparator。&lt;strong&gt;下一阶段，全球数学界将迎来一场规模庞大的验证工作。&lt;/strong&gt;&lt;/p&gt;
+从NS方程到黎曼猜想，年内五大千禧年难题被触及
+&lt;p&gt;2000年，克雷数学研究所公布七大千禧年大奖难题，每题奖金100万美元。此后二十余年，只有俄国数学家Perelman证明的庞加莱猜想获得正式认可。&lt;/p&gt;
+&lt;p&gt;今年的局面明显不同。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;基金经理现金持仓3.5%，仍偏高但未极端恐慌；股票超配比例升至净51%；仅4%的基金经理预期&amp;quot;硬着陆&amp;quot;；初请失业金人数回到1969年以来低位。美联储方面，1月加息概率被定价至约87%，高盛预计美联储&amp;quot;看跌期权&amp;quot;推迟至春季之后方才生效。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;这组数据指向同一个结论：&lt;strong&gt;仓位没有真正恐慌，盈利预期没有被下调，政策面没有出现逼迫空头认输的理由。&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;9月&lt;/strong&gt;，OpenAI向纳维-斯托克斯方程发起冲击，部署了约1万个并行AI代理，分成不同小组探索不同研究路径，过程中交换约270万条消息，消耗约1300亿输出token，在约88小时内找到解。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;10月&lt;/strong&gt;，OpenAI在霍奇猜想和杨-米尔斯理论上取得部分突破，其中杨-米尔斯理论的存在性部分在11月9日获得由诺贝尔物理学奖得主David Gross担任主席的独立委员会背书，但质量间隙仍未证明。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;10月26&lt;/strong&gt;日，OpenAI公布了对指数时间假设（ETH）的反驳证明；11月23日又给出VP与VNP不相等的证明，这些结果没有直接回答P是否等于NP，但显示AI已进入计算复杂性理论的前沿。&lt;/li&gt;
+&lt;/ul&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;此外，五项逆向指标中，买入信号只亮了一盏灯，基金经理现金水平和新兴市场资金流入指标均发出卖出信号，另外两项中性。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;黎曼猜想的进展来自OpenAI的竞争对手。&lt;/strong&gt;&lt;a href="https://wallstreetcn.com/articles/3786421"&gt;华尔街见闻文章&lt;/a&gt;写道，11月20日，Anthropic数学家Levent Alpöge发布声明，称自己与AI模型Claude合作，找到了黎曼猜想及广义黎曼猜想的证明方法，并同步公布超过1700万行Lean形式化代码；他与Claude生成的文字版证明超过25万页，因篇幅过长、难以阅读而未公开。&lt;/p&gt;
+&lt;p&gt;华尔街见闻文章还提到，麻省理工学院数学家Andrew Sutherland在独立完成相关Lean代码编译后称这确实是一个历史性时刻；数学家Elliot Glazer初步检查发现Lean文件中形式化的命题确实是广义黎曼猜想，并估计Lean自身存在漏洞的概率远低于1%；罗格斯大学数学系主任Alex Kontorovich也表示，随着更多细节浮现，他对证明成功的可能性更有信心。2006年菲尔兹奖得主陶哲轩在个人博客发文称，初步分析显示这份证明似乎综合运用了朗兰兹纲领和算术几何领域的现代研究成果，验证工作预计还需要一段时间。&lt;/p&gt;
+&lt;p&gt;值得注意的是，&lt;strong&gt;黎曼猜想的证明已通过Lean形式化验证，克雷研究所12月4日声明称这是一个具有巨大历史意义的时刻，同时指出严谨的人类理解仍需经历艰难过程。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;算上此次的BSD猜想，短短三个多月里，&lt;strong&gt;七大难题已有五座迎来AI的正面冲击。&lt;/strong&gt;剩余问题中，市场注意力已转向P与NP问题。这一问题关乎计算机科学的底层逻辑：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;美银牛熊指标本周从6.0降至5.6，拖累因素包括垃圾债和次级银行债利差走阔、高收益债与新兴市场债券净流出以及市场宽度转弱。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;如果一个问题的答案可以容易验证，它能否也被高效求解。&lt;/p&gt;
+&lt;p&gt;若P=NP成立，当前一大类难以高效求解的问题在理论上将存在多项式时间算法，对计算机科学、工业生产、密码学乃至科学研究本身都可能产生深远影响。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;分项数据内部的裂口相当鲜明：&lt;strong&gt;市场宽度（价格端）处于历史第12百分位，而股票资金流和基金经理仓位双双位于第97百分位。&lt;/strong&gt;Hartnett称之为他的指标与他本人判断之间的核心矛盾——价格已经跌到位，但做多的筹码还没有被充分消化。&lt;/p&gt;
-四大关键日期：从小镇投票到银行财报
-&lt;p&gt;&lt;strong&gt;1月4日——Hartnett称为AI行业的“全民公投”。&lt;/strong&gt;马萨诸塞州Sutton镇（人口不足1万）将召开特别市镇会议，就一个总投资约170亿美元、容量达900兆瓦的数据中心建设计划投票表决。该项目建成后将跻身全美第四大数据中心。此次投票的两项提案，分别是暂停建设至2028年8月的禁令，以及对所有分区实施永久性禁止。&lt;/p&gt;
-&lt;p&gt;Hartnett的判断：推动AI基础设施扩张的阻力不一定来自国会，几千名小镇居民在中学体育馆里举手，同样足以左右价值千亿美元的产业议题。每一次这类投票的结果，都在累积成影响AI算力建设进度的变量清单。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1月8日和13日——美联储的最后两份关键数据。&lt;/strong&gt;12月非农就业（1月8日）与CPI（1月13日）是1月27日美联储会议前的最后两块重要参考。当前市场对1月加息的隐含概率已接近87%，这两份数据能否改变这一定价，将直接影响1月底前市场的走向。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1月14日——银行财报季开幕。&lt;/strong&gt;KBW银行指数目前已从历史高点下跌约25%，处于熊市，价格恰好回落至2022年的前高附近——这一位置在技术上本应从阻力转为支撑。&lt;/p&gt;
+学界反应：新工具、新流程与新问题并存
+&lt;p&gt;论文发布后，多位研究者在社交平台作出反应。Jared Duker Lichtman写道，OpenAI发布了BSD的解答，如果你担心事情正在放缓，现在不必担心了。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Hartnett认为，若支撑未能守住，“本轮调整只是AI仓位出清”的叙事将难以成立。摩根大通的Nikolaos Panigirtzoglou估算，周期性股票定价中已隐含46%的衰退概率，而垃圾债仅定价了15%，两个市场不可能同时正确，&lt;strong&gt;1月将给出答案。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Hartnett给本次信号加了一个他搭建这套体系25年来从未用过的问号。他在报告中自问：&lt;strong&gt;“一个连发出买入信号的人自己都不信的信号，究竟值多少钱？”&lt;/strong&gt;市场给出了一个初步答案——三天5.9%。&lt;/p&gt;
-&lt;p&gt;但根据他自己的历史记录，&lt;strong&gt;真正的考验是接下来能否守住7377点，而那很可能要等到1月的四个关键节点逐一过关之后&lt;/strong&gt;，才能见分晓。&lt;/p&gt;
-美元：强势暂歇，非终结
-&lt;p&gt;美元自9月以来累计上涨8%，Hartnett将这轮升势归因于市场对美联储&amp;quot;在经济放缓中仍坚持紧缩&amp;quot;预期的持续强化。&lt;strong&gt;当前DXY已是2022年11月以来最超买的水平，仓位位于第99百分位，七连周上涨，站上106关口。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美银资产收益率对比表显示，在其追踪的14类主要资产中，美元是唯一仍高于200日均线的品种。全年收益率排行：原油+41.4%，美元+7.9%，美国股票+5.1%（含周五约+6.7%），现金+3.6%，全球股票-0.1%，各类债券全线告负，黄金-14.4%，比特币-47.6%。&lt;/p&gt;
+&lt;p&gt;Alexander Gamburd调侃称，来得正是时候，传言OpenAI总部前将出现自发的示威人群，主要是BSD和P/NP阵营的人，口号是“不要落下任何一个千禧年难题”。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Hartnett对美元强势的判断是暂歇而非终结，&lt;strong&gt;依据是美联储仍是当前全球最具说服力的鹰派央行。&lt;/strong&gt;欧洲央行已将利率升至2.75%，日本央行升至31年高位，但两种货币均未因此走强；英国央行面对3.6%的通胀，在加息概率高达80%的情况下，仍以5比4投票按兵不动。这一对比之下，美联储的鹰派立场依然相对突出，美元强势的基本逻辑尚未动摇。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同</title><link>https://wallstreetcn.com/articles/3788519</link><guid>9cb1a4341e343232e6692250e69924236c1e3b35a3a06af813a0c10b9aaf8077</guid><pubDate>Sun, 20 Dec 2026 01:47:30 GMT</pubDate><description>&lt;p&gt;一篇预测2027年AI能力将再次跃升十倍的长文，正在硅谷科技圈快速扩散。&lt;/p&gt;
+&lt;p&gt;OpenAI研究员、沃顿商学院教授Weijie Su则感叹，距离2026年结束只剩最后12天。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;依照克雷数学研究所现行规则，解答必须同时在合格学术期刊上发表、发表后至少满两年，并获得全球数学界普遍认可，研究所也不接受直接提交。&lt;strong&gt;截至目前，研究所官网仍将BSD猜想列为未解决问题。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;即便最终验证通过，此次论文覆盖的也只是千禧年大奖难题正式陈述中的BSD秩猜想部分，完整的BSD公式仍留有研究空间。&lt;/strong&gt;论文未给出一般情形下L函数展开首项非零系数的取值，OpenAI另一篇10月7日的论文只在Selmer群余秩为0或1时给出了完整公式。&lt;/p&gt;
+&lt;p&gt;此外，黎曼猜想一侧，虽然证明已通过形式化验证，但人类数学家完全理解其内容、厘清其数学意义的工作仍在继续。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;AI生成的研究成果已经具备严肃的数学价值，却尚未经过人类数学界的充分验证，这些结果的实际影响仍需时间检验。&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同</title><link>https://wallstreetcn.com/articles/3788519</link><guid>9cb1a4341e343232e6692250e69924236c1e3b35a3a06af813a0c10b9aaf8077</guid><pubDate>Sun, 20 Dec 2026 01:47:30 GMT</pubDate><description>&lt;p&gt;一篇预测2027年AI能力将再次跃升十倍的长文，正在硅谷科技圈快速扩散。&lt;/p&gt;
 &lt;p&gt;近日，硅谷知名投资人、连续创业者Elad Gil近日发布博文《AI 10X in 2027》。他判断，AI能力在指数增长，但人类对AI的认知和应用还停留在线性速度，这道落差到2027年只会更宽。按他的估计，前沿AI实验室领先旧金山湾区其他AI公司约半年，旧金山湾区AI公司又领先其他科技公司约半年，而科技行业整体比普通大众早至少一年。&lt;strong&gt;金钱正在直接转化为智能&lt;/strong&gt;，买Token就能驱动智能体完成人类团队才能完成的工作，大规模资本将在更多行业加速聚合与扩张。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;Elad Gil提出，同样生活在2027年的人类，实际上可能处于三个完全不同的技术现实，大多数人甚至还没意识到这道鸿沟有多宽。&lt;/p&gt;
@@ -195,7 +270,55 @@ Hartnett为何不买账：价格已跌透，空头人心未散
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;质疑声也同样存在。&lt;strong&gt;Bluesky用户Greg Linden提出直接反对：&lt;/strong&gt;他没有看到足够证据证明AI能力仍在指数级增长，部分能力或已进入平台期，进一步提升越来越难。由于Elad Gil的几乎所有宏观预测都建立在AI能力持续快速增长这一前提上，这是对整篇文章最根本的挑战。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;另有网友概括了过去三年的情绪变化：&lt;/strong&gt;2025年担心软件工程师的岗位被自动化，2026年震惊于数学家的工作也开始受到冲击，2027年可能只剩随缘，因为没人知道自己的工作还能撑多久。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美团何以继续押注AI浏览器</title><link>https://wallstreetcn.com/articles/3788524</link><guid>2b9bce8fcb4327e1aec2c87c1cf7e1a2cb2a7ad452daca3a3eca5bc87de5ee32</guid><pubDate>Sun, 20 Dec 2026 03:02:49 GMT</pubDate><description>&lt;p&gt;今年7月，OpenAI宣布将停运独立AI浏览器Atlas。五个月后，美团把自己的AI浏览器做到了第二代。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;另有网友概括了过去三年的情绪变化：&lt;/strong&gt;2025年担心软件工程师的岗位被自动化，2026年震惊于数学家的工作也开始受到冲击，2027年可能只剩随缘，因为没人知道自己的工作还能撑多久。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日</title><link>https://wallstreetcn.com/articles/3788527</link><guid>69f614d9b70e25c568ae463c93c0840949a9523d140ec5adcf091e1057a573d4</guid><pubDate>Sun, 20 Dec 2026 05:33:23 GMT</pubDate><description>&lt;p&gt;全球股市大面积跌破关键均线触发罕见技术性买入信号，推动基准股指快速反弹。然而，美银策略师Michael Hartnett对本轮上涨的持续性&lt;strong&gt;持怀疑态度&lt;/strong&gt;，指出市场缺乏真正的投资者投降特征，&lt;strong&gt;后续走势将取决于1月初的四个关键数据与事件节点。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美银的全球广度规则于本周二触发逆向买入信号，&lt;strong&gt;全球91%的股指跌破50日和200日移动均线，突破了该指标88%的触发阈值&lt;/strong&gt;。信号发出后，标普500指数在随后的三个交易日内上涨5.9%，于周五收于7301点。创纪录的期权到期与养老金调仓放大了这一波段的涨幅。&lt;/p&gt;
+&lt;p&gt;历史数据显示该信号触发后一个月内股市上涨的概率达75%，Hartnett依然维持&lt;strong&gt;防御性立场&lt;/strong&gt;。他评估标普500指数很难有效突破7377点的200日移动均线，当前的仓位分布、盈利预期和货币政策均不支持市场已经触及坚实底部的判断。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;展望1月初，Hartnett圈出了四个关键观察节点：&lt;/strong&gt;1月4日，马萨诸塞州Sutton小镇将就一个170亿美元、全美第四大数据中心建设项目举行特别市镇会议投票，Hartnett称之为AI行业的“&lt;strong&gt;全民公投&lt;/strong&gt;”；1月8日和13日，12月非农就业与CPI数据相继公布，这是1月27日美联储会议前的最后两块重要拼图；1月14日，大型银行第四季度财报季正式开启。&lt;/p&gt;
+信号本身：75%胜率背后，失手时代价惨烈
+&lt;p&gt;美银证券首席投资策略师Michael Hartnett亲手搭建的全球宽度法则（Global Breadth Rule），本周三发出了2022年10月以来的首个逆向&amp;quot;买入&amp;quot;信号——全球91%的股指同时跌破50日和200日均线，突破该指标88%的触发阈值。&lt;/p&gt;
+&lt;p&gt;美银全球宽度法则的运作逻辑直截了当——统计MSCI全球指数所有成分国指数，当同时跌破50日和200日均线的比例超过88%，即发出逆向买入信号。理论前提是：&lt;strong&gt;当几乎所有市场同时超卖，卖盘已近乎无差别抛售，动能接近耗尽。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这是该指标2001年以来的第25次触发，也是四年多来的首次。&lt;/strong&gt;前24次信号中，18次在随后一个月内全球股市持平或上涨，1个月胜率75%，4个月胜率升至79%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;成功时的平均收益：&lt;/strong&gt;一个月4.6%，四个月9.4%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;截至本周五，此次信号触发后三天涨幅已达5.9%，周五标普500报收7301点，突破了当日最大期权到期节点7250点。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;此次三日暴涨的直接驱动力，主要来自市场内部机制：&lt;strong&gt;史上规模第二大的养老金年末再平衡操作、期权经销商空头伽马敞口接近2019年以来峰值、商品交易顾问（CTA）空头仓位逼近极限，叠加7.6万亿美元的创纪录期权到期，共同点燃了这轮行情。&lt;/strong&gt;高盛的Cullen Morgan也指出，标普500三天内抹去了六个月的跌幅，市场双向波动性极高，行情可信度存疑。&lt;/p&gt;
+&lt;p&gt;这份胜率数据背后有两处关键细节。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;第一，失手时损失不小。&lt;/strong&gt;2008年7月4日和8月8日，该信号连续两次触发买入，四个月后全球股市分别下跌38.3%和35.6%。2009年2月信号再发，买入者一个月内先亏13.3%，才等来四个月16.7%的回报。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第二，信号往往扎堆出现，而第一个通常不是底部。&lt;/strong&gt;以2022年为例，信号在5月9日、6月13日、9月22日和10月7日四度触发，只有最后一次标志着真正的市场低点。最先买入者，四个月后仍亏损0.4%；第二次买入者，四个月后亏5.6%。而本次周二触发的信号，正是当前这轮序列中的第一个。&lt;/p&gt;
+&lt;/blockquote&gt;
+Hartnett为何不买账：价格已跌透，空头人心未散
+&lt;p&gt;在确认买入信号触发后，Hartnett随即在报告中陈述了他不打算顺势做多的理由。核心在于：&lt;strong&gt;市场价格层面的超卖已经到位，但投资者仓位、企业盈利预期和政策面均未出现足以支撑持续反弹的信号。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;他的“定位-盈利-政策”（Positioning、Profits、Policy）三维框架涵盖11项具体指标，目前仅有宽度法则这一项满足买入条件，另外10项均未达标。&lt;/p&gt;
+&lt;p&gt;具体看他的11项核心指标：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;基金经理现金持仓3.5%，仍偏高但未极端恐慌；股票超配比例升至净51%；仅4%的基金经理预期&amp;quot;硬着陆&amp;quot;；初请失业金人数回到1969年以来低位。美联储方面，1月加息概率被定价至约87%，高盛预计美联储&amp;quot;看跌期权&amp;quot;推迟至春季之后方才生效。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;这组数据指向同一个结论：&lt;strong&gt;仓位没有真正恐慌，盈利预期没有被下调，政策面没有出现逼迫空头认输的理由。&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;此外，五项逆向指标中，买入信号只亮了一盏灯，基金经理现金水平和新兴市场资金流入指标均发出卖出信号，另外两项中性。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;美银牛熊指标本周从6.0降至5.6，拖累因素包括垃圾债和次级银行债利差走阔、高收益债与新兴市场债券净流出以及市场宽度转弱。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;分项数据内部的裂口相当鲜明：&lt;strong&gt;市场宽度（价格端）处于历史第12百分位，而股票资金流和基金经理仓位双双位于第97百分位。&lt;/strong&gt;Hartnett称之为他的指标与他本人判断之间的核心矛盾——价格已经跌到位，但做多的筹码还没有被充分消化。&lt;/p&gt;
+四大关键日期：从小镇投票到银行财报
+&lt;p&gt;&lt;strong&gt;1月4日——Hartnett称为AI行业的“全民公投”。&lt;/strong&gt;马萨诸塞州Sutton镇（人口不足1万）将召开特别市镇会议，就一个总投资约170亿美元、容量达900兆瓦的数据中心建设计划投票表决。该项目建成后将跻身全美第四大数据中心。此次投票的两项提案，分别是暂停建设至2028年8月的禁令，以及对所有分区实施永久性禁止。&lt;/p&gt;
+&lt;p&gt;Hartnett的判断：推动AI基础设施扩张的阻力不一定来自国会，几千名小镇居民在中学体育馆里举手，同样足以左右价值千亿美元的产业议题。每一次这类投票的结果，都在累积成影响AI算力建设进度的变量清单。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1月8日和13日——美联储的最后两份关键数据。&lt;/strong&gt;12月非农就业（1月8日）与CPI（1月13日）是1月27日美联储会议前的最后两块重要参考。当前市场对1月加息的隐含概率已接近87%，这两份数据能否改变这一定价，将直接影响1月底前市场的走向。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1月14日——银行财报季开幕。&lt;/strong&gt;KBW银行指数目前已从历史高点下跌约25%，处于熊市，价格恰好回落至2022年的前高附近——这一位置在技术上本应从阻力转为支撑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Hartnett认为，若支撑未能守住，“本轮调整只是AI仓位出清”的叙事将难以成立。摩根大通的Nikolaos Panigirtzoglou估算，周期性股票定价中已隐含46%的衰退概率，而垃圾债仅定价了15%，两个市场不可能同时正确，&lt;strong&gt;1月将给出答案。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Hartnett给本次信号加了一个他搭建这套体系25年来从未用过的问号。他在报告中自问：&lt;strong&gt;“一个连发出买入信号的人自己都不信的信号，究竟值多少钱？”&lt;/strong&gt;市场给出了一个初步答案——三天5.9%。&lt;/p&gt;
+&lt;p&gt;但根据他自己的历史记录，&lt;strong&gt;真正的考验是接下来能否守住7377点，而那很可能要等到1月的四个关键节点逐一过关之后&lt;/strong&gt;，才能见分晓。&lt;/p&gt;
+美元：强势暂歇，非终结
+&lt;p&gt;美元自9月以来累计上涨8%，Hartnett将这轮升势归因于市场对美联储&amp;quot;在经济放缓中仍坚持紧缩&amp;quot;预期的持续强化。&lt;strong&gt;当前DXY已是2022年11月以来最超买的水平，仓位位于第99百分位，七连周上涨，站上106关口。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;美银资产收益率对比表显示，在其追踪的14类主要资产中，美元是唯一仍高于200日均线的品种。全年收益率排行：原油+41.4%，美元+7.9%，美国股票+5.1%（含周五约+6.7%），现金+3.6%，全球股票-0.1%，各类债券全线告负，黄金-14.4%，比特币-47.6%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Hartnett对美元强势的判断是暂歇而非终结，&lt;strong&gt;依据是美联储仍是当前全球最具说服力的鹰派央行。&lt;/strong&gt;欧洲央行已将利率升至2.75%，日本央行升至31年高位，但两种货币均未因此走强；英国央行面对3.6%的通胀，在加息概率高达80%的情况下，仍以5比4投票按兵不动。这一对比之下，美联储的鹰派立场依然相对突出，美元强势的基本逻辑尚未动摇。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美团何以继续押注AI浏览器</title><link>https://wallstreetcn.com/articles/3788524</link><guid>2b9bce8fcb4327e1aec2c87c1cf7e1a2cb2a7ad452daca3a3eca5bc87de5ee32</guid><pubDate>Sun, 20 Dec 2026 03:02:49 GMT</pubDate><description>&lt;p&gt;今年7月，OpenAI宣布将停运独立AI浏览器Atlas。五个月后，美团把自己的AI浏览器做到了第二代。&lt;/p&gt;
 &lt;p&gt;近日，美团宣布旗下AI浏览器Tabbit 2.0正式上线，同时启用中文名“页问”。新版本增加了本地任务模式和应用搭建功能，用户可以直接通过浏览器处理电脑中的文件、运行代码，甚至生成一款桌面应用。&lt;/p&gt;
 &lt;p&gt;从今年3月开启公测，到6月推出正式版，再到如今迭代至2.0，美团用大半年时间，持续打磨着一款与其主营业务相距甚远的产品。&lt;/p&gt;
 &lt;p&gt;这期间，电脑端已经成为AI应用增长较快的市场。&lt;/p&gt;
