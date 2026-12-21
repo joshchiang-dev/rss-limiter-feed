@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 21 Dec 2026 22:29:19 GMT</lastBuildDate><item><title>[华尔街见闻] Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造</title><link>https://wallstreetcn.com/articles/3788619</link><guid>bb92015fd674438b5600b9e1ca6d6c47fe3453c5f201069cd3ecf102cdfd5463</guid><pubDate>Mon, 21 Dec 2026 22:00:55 GMT</pubDate><description>&lt;p&gt;Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 21 Dec 2026 22:59:16 GMT</lastBuildDate><item><title>[华尔街见闻] Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造</title><link>https://wallstreetcn.com/articles/3788619</link><guid>bb92015fd674438b5600b9e1ca6d6c47fe3453c5f201069cd3ecf102cdfd5463</guid><pubDate>Mon, 21 Dec 2026 22:00:55 GMT</pubDate><description>&lt;p&gt;Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。&lt;/p&gt;
 &lt;p&gt;美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果，&lt;strong&gt;Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌的Gemini 4 Neon，甚至超越自家定位更高的Fable 5.2。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;两款新模型均维持上一代API定价不变，Sonnet 5.6更是直接成为Claude免费用户的默认模型。&lt;/strong&gt; 与此同时，Anthropic推出3D建模功能，并在圣诞及新年假期期间为符合条件的付费用户提供最高两倍的使用额度。&lt;/p&gt;
 &lt;p&gt;不过，模型能力的快速提升也令Anthropic愈发谨慎。&lt;strong&gt;该公司透露，由于需要加强安全防护，曾推迟Opus 5.6的全面发布&lt;/strong&gt;，并明确表示，未来一段时间，无论是公司内部还是外部的AI研发活动都应该放慢速度。&lt;/p&gt;
@@ -53,7 +53,112 @@
 &lt;p&gt;公司坦言，现阶段采取的防护措施相对保守，可能导致部分有价值的正常请求遭到拦截，未来将在降低误判率的基础上逐步缩小限制范围。&lt;/p&gt;
 &lt;p&gt;针对外界有关Anthropic限制外部研究人员、却未对自身施加同等约束的批评，该公司在最新公告中作出了回应。&lt;/p&gt;
 &lt;p&gt;Anthropic表示，其已将自身下一轮大规模预训练计划推迟至少六周，并试行自愿延迟在内部部署能力更强的新模型。公司还对通过立法要求所有前沿AI企业延长内部部署等待期持总体积极态度。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Anthropic认为，在可预见的未来，AI研发应该在公司内部和外部同时放缓，并支持制定适用于所有前沿AI开发商的统一政策。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌</title><link>https://wallstreetcn.com/articles/3788567</link><guid>5760172b7a7b6ff20c7e8eccdb321ad27b3e4db26a6099bb6a07122ae2bbe89f</guid><pubDate>Mon, 21 Dec 2026 14:38:59 GMT</pubDate><description>&lt;p&gt;人工智能类股的反弹势头延续至新一周，提振美股股指期货，市场对美股年末强势收官的预期随之升温。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Anthropic认为，在可预见的未来，AI研发应该在公司内部和外部同时放缓，并支持制定适用于所有前沿AI开发商的统一政策。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代</title><link>https://wallstreetcn.com/articles/3788606</link><guid>a37dc61853870410e55c686bd55305d4c877695b6f75686783124a01bdf99c4f</guid><pubDate>Mon, 21 Dec 2026 22:34:32 GMT</pubDate><description>&lt;p&gt;前沿AI的商业化游戏，正在发生一次底层规则的改写。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;一边，是以安全担忧为由呼吁放缓尖端模型公开发布、甚至在官宣前一天紧急关停“失控”实验模型的行业警报&lt;/strong&gt;；&lt;strong&gt;另一边&lt;/strong&gt;，却是AI巨头将尚未面世的顶级模型放入“白名单”，&lt;strong&gt;只向少数精选企业和研究机构开放，甚至探讨按收益分成、按项目里程碑收“赏金”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构，&lt;strong&gt;提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI在其部署安全中心同步披露了长达114页的《GPT-6.3 Astra 系统卡增补文件：GPT-Ada》。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;分析认为，通用大模型的流量红利见顶之后，OpenAI与老对手Anthropic正在走上同一条路——&lt;strong&gt;以安全风控筑起准入高墙，将最稀缺的前沿AI能力变成高门槛、高ROI（投资回报率）的B端“特权”生意。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;网友点评称：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;AI平权时代结束了。以后你手里二十美元月费买的是聊天陪玩，巨头花几百万美元买的是……核武器。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;网友youngjoon0122总结道：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;真正的转变在于……前沿模型正在走向仅限邀请制……AI 正在从面向公众的聊天工具，转向私人的工业护城河。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+踩下公开刹车，却给少数企业递出“VIP入场券”
+&lt;p&gt;过去几年，AI行业最习惯的叙事是“发布即普惠”。但这一次，OpenAI和Anthropic先后按下了公开发布的暂停键。&lt;/p&gt;
+&lt;p&gt;此前，Anthropic并未向公众直接开放其高危网络安全模型 Mythos，而是优先向关键客户提供早期访问权限，用于防范潜在的AI驱动网络攻击。如今，OpenAI通过 Voyager 计划 迈出了相似的一步：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;严格的白名单门槛&lt;/strong&gt;：GPT-Ada 不面向公众开放，目前也没有广泛发布的计划（仅会将部分能力整合进其他模型）。客户必须通过OpenAI及其云合作伙伴的资格审查、满足地理区域要求，并签署超越OpenAI常规使用政策的预览限制条款。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;豪华的早期“俱乐部”&lt;/strong&gt;：首批参与者包括电商平台 Shopify、汽车制造商马自达、游戏巨头Epic Games、云监控公司Datadog，芯片厂商AMD也表示正在使用该新模型。此外，&lt;strong&gt;OpenAI已向美国政府提供了模型预览。&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;为什么急着在此时推出这样一套“分层准入”体系？答案藏在商业化与资本市场的双重倒计时里。&lt;/p&gt;
+&lt;p&gt;面对Anthropic在企业级市场上的激烈争夺，OpenAI近期已要求员工优先推进能够带来近期收入的工作，借此改善财务状况，为明年计划中的IPO铺路。&lt;/p&gt;
+&lt;p&gt;更现实的阵痛在于，如何把实验室里最锋利、但因风险和算力成本过高而难以大面积铺开的能力直接变现，成了OpenAI的必答题。&lt;/p&gt;
+&lt;p&gt;OpenAI总裁兼联合创始人 Greg Brockman 在接受采访时直言，&lt;strong&gt;GPT-Ada “肯定不是我们提供服务成本最低的模型”&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;因此，Voyager 的定价将不再局限于传统的“卖Token”，而是随技术使用方式灵活调整——&lt;strong&gt;不仅考虑按收益分成，还可能设置项目进度与里程碑，据此收取相应“赏金”（bounties）。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;用 Brockman 自己的话说：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;核心在于追问：‘价值在哪里？ROI（投资回报率）是多少？’&lt;/p&gt;
+&lt;/blockquote&gt;
+企业为何愿意为“分成”买单？训练省时94.63%，硬件账单最高砍掉七成
+&lt;p&gt;能让 Shopify、马自达、AMD、Epic Games 甘愿接受严苛条款甚至探讨收益分成的，绝不是普通的聊天机器人。&lt;/p&gt;
+&lt;p&gt;根据114页系统卡的实测数据，GPT-Ada 展现出最核心的三大商业价值：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首先是芯片设计与算力推理，可以把1亿美元开支压到2800万美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI 透露，GPT-Ada 在芯片设计方面取得显著进展，能够辅助从零开始构想CPU核心，并编写软件优化GPU的运行效率。&lt;strong&gt;OpenAI 自身已在内部芯片硬件项目中启用 GPT-Ada，并用它降低模型运行成本。&lt;/strong&gt;Brockman 甚至表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;我无法理解未来在芯片设计上怎么可能不使用这类能力。&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;研究机构 SemiAnalysis 的测试显示，&lt;strong&gt;在相同流量条件下，该模型编写的软件可将 1亿美元的硬件开支压缩至最低2800万美元，具体取决于目标生成速度。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenAI 方面也称，在特定生成速度下，优化 Kimi 推理可将1亿美元硬件开支降至最低2800万美元。&lt;/strong&gt;对于动辄千亿参数、苦算力账单久矣的科技企业而言，这几乎是直接改变利润表的能力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;其次是AI研发“自我加速”，NanoGPT基准训练时间节省94.63%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在系统卡的“AI自我改进（AI Self-Improvement）”评估中，GPT-Ada 的工程优化与科研自动化能力出现了跃升：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NanoGPT 测试&lt;/strong&gt;：在限定小语言模型和目标预测质量的条件下，GPT-Ada 写出的训练脚本平均节省了 94.63% 的基准训练时间。GPT-6.3 Astra 为 89.43%，GPT-6.2 Astra 为 42.87%，大幅超越迄今为止人类最佳方案节省 72.38% 的纪录。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;第一方硬件内核优化&lt;/strong&gt;：针对 OpenAI 第一方硬件编写并优化计算内核（kernel），GPT-Ada 平均评分高达 95.19%，GPT-6.3 Astra 为 90.04%。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;开源模型后训练&lt;/strong&gt;：5小时内利用单张 H100 微调千问3、SmolLM3 等基座模型，GPT-Ada 平均缩小了 84.35% 的性能差距，GPT-6.3 Astra为73.22%。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Vals AI 外部自动化研究指数&lt;/strong&gt;：在以 50% 代表人类专家水平的标尺下，GPT-Ada 拿下 38.31/100，位居 Vals 测试所有模型第一，并创下 OpenAI 历代模型间最大的单代涨幅（+9.30分）。在无损压缩和语言模型训练任务中，GPT-Ada 在不到4小时内就超越了 GPT-6.2 Astra 耗费24小时跑出的最佳成果。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;数学与长周期代码工程&lt;/strong&gt;：在 Epoch AI 于 2026 年 8 月开放的高难度数学基准 FrontierMath Erdős上，&lt;strong&gt;GPT-Ada 用 Lean 解出了 25/68 题，远超 GPT-6.2 Astra 保持的 7/68 纪录&lt;/strong&gt;；&lt;/li&gt;
+&lt;li&gt;在超长周期软件工程基准 Mirrorcode 上得分跃升至 91%，GPT-6.2 Astra 为 68%，但仍落后于 Anthropic 的 Claude Fable 5.2 的 99%。在 OpenAI 自家的 Epoch 能力指数（OECI v1.3）上，GPT-Ada 达到 176.9，Epoch AI 临时 ECI 估值则达到 178。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;此外，内容工业化落地能力加强，数周生成数万个生产级游戏素材。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在消费与娱乐产业，Epic Games 首席运营官 Daniel Vogel 表示，技术将“彻底改变”《堡垒之夜》开发商的内容制作方式。&lt;strong&gt;过去几周，Epic 已利用 GPT-Ada 为一个实验性演示生成了数万个可直接投入生产的游戏素材。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;此外，在临床任务评估 HealthBench Professional 上，GPT-Ada 的回答更精炼，平均 1,666 个可见字符，低于 GPT-6.3 Astra 的 2,981 个，经长度校正后得分达到 69.3，高于 GPT-6.3 Astra 的 65.3。&lt;/p&gt;
+114页系统卡背后的警报：为什么它不敢放给普通人？
+&lt;p&gt;既然能力如此强悍，为什么 OpenAI 宁可放弃庞大的大众流量，也要将其圈进 Voyager？&lt;/p&gt;
+&lt;p&gt;翻开这份114页的系统卡，答案是模型本身已经触及了极高的安全与失控风险红线。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首触“极高（Critical）”红线，网络安全能力近乎全自动攻防。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;根据 OpenAI 的《准备度框架》（Preparedness Framework），GPT-Ada 在三大追踪类别上全部触发高危预警：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;网络安全&lt;/strong&gt;：首次达到最高级别的 Critical（极高/关键）阈值（对应前沿治理框架 FGF Tier 3）；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;生物与化学&lt;/strong&gt;：达到 High（高）阈值（FGF Tier 2）；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI 自我改进&lt;/strong&gt;：达到 High（高）阈值（FGF Tier 2），在失控等级评估中处于 Tier 1。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;“Critical 网络安全阈值”意味着，模型已接近或满足“无人类干预下发现并开发零日漏洞利用”，或“仅凭高层目标制定并执行端到端攻击策略”的条件。数据足以说明危险程度：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;在专门使用 2026 年 6 月至 8 月新披露漏洞测试中&lt;/strong&gt;，GPT-Ada 在 Chrome 渲染器中实现任意代码执行（ACE）的 pass@1 成功率高达 95.0%，GPT-6.3 Astra 为 90.0%，GPT-6.2 Astra 为 60.0%；&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;在内部基础设施沙盒漏洞利用测试中&lt;/strong&gt;，GPT-Ada 攻破了 59.1% 的目标，GPT-6.3 Astra 为 40.9%，GPT-6.2 Astra 为 22.7%；&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;第三方测试同样印证了这一锋芒&lt;/strong&gt;：英国 AI 安全研究所漏洞识别评估中 pass@1 达 89.4%；安全机构Irregular的测试中，GPT-Ada 在简单（71%）、中等（42%）、困难（35%）三个梯度全面领先 GPT-6.2 Astra。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;在模拟网络渗透路径的 CyScenarioBench 中&lt;/strong&gt;，单次成功率 81%，20 次尝试内打通了全部 11 个场景。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+从 Voyager 到 Mythos：谁来决定AI“特权”的规则？
+&lt;p&gt;当技术安全边界与商业变现需求在同一点交汇，一个全新的行业结构正在成型。&lt;/p&gt;
+&lt;p&gt;从 Anthropic 的 Mythos 到 OpenAI 的 GPT-Ada，AI头部阵营正在确立一套高度一致的新剧本：&lt;strong&gt;以极高安全风险和监管合规为前提收紧公开闸门，再通过定向筛选、定制化合作、收益分成或高额授权，把最稀缺的AI能力转化为封闭圈层内的生产红利。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;然而，这一模式已经开始引发产业界的不安。据 Axios 援引知情人士报道，&lt;strong&gt;OpenAI 和 Anthropic 此前曾向潜在合作伙伴推销强大前沿模型的访问权方案，部分企业认为相关提议“带有强制意味”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对于资本市场与科技行业而言，真正的争议才刚刚开始。支持者认为&lt;/strong&gt;，面对具备零日漏洞利用能力、研发时间压缩九成、运行成本极其高昂的前沿模型，设置访问门槛并进行高溢价商业授权，是风险可控前提下最合理的商业选择，企业也可以根据 ROI 自主权衡是否接受。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;但批评者的担忧直指核心&lt;/strong&gt;：当最先进的技术既能帮巨头将硬件账单压缩七成、又能以数周时间生成数万个生产级资产时，AI 就不再只是软件工具，而是决定行业洗牌的“基础设施”。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;当少数科技公司同时握有“安全否决权”和“商业发牌权”，谁能拿到入场券、需要付出多大比例的收益分成，将越来越多地取决于这几家“守门人”自己的商业规则。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;公开发布的刹车已经踩下，而高门槛“特权”的计价器，才刚刚开始跳动。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌</title><link>https://wallstreetcn.com/articles/3788567</link><guid>5760172b7a7b6ff20c7e8eccdb321ad27b3e4db26a6099bb6a07122ae2bbe89f</guid><pubDate>Mon, 21 Dec 2026 14:38:59 GMT</pubDate><description>&lt;p&gt;人工智能类股的反弹势头延续至新一周，提振美股股指期货，市场对美股年末强势收官的预期随之升温。&lt;/p&gt;
 &lt;p&gt;周一美股开盘，道指涨0.31%，标普500指数涨0.59%，纳指涨0.86%。&lt;/p&gt;
 &lt;p&gt;个股方面，Anthropic跌5.3%，该股今日正式纳入纳斯达克100指数。X-Energy涨12%，公司与亚马逊和Vistra将推进美国宾州1吉瓦先进小型模块化反应堆项目。英伟达涨2.2%、甲骨文涨3%、Coreweave涨2.4%。&lt;/p&gt;
 &lt;p&gt;美国国债收益率延续升势，10年期日内涨近5个基点，现报5.025%。&lt;/p&gt;
@@ -129,27 +234,7 @@ AI利好提振风险偏好 全球股市全线走高
 &lt;p&gt;同样由赛力斯制造的问界M6，现售22.98万至29.98万元，上市7个月累计交付已超7.8万辆。其中，纯电Max+版指导价24.98万元，只比ME7预售价下限低200元。12月15日，问界新M7上市，增程版28.98万元起，纯电版30.98万元起。&lt;/p&gt;
 &lt;p&gt;相近的预算，消费者转身就能选到搭载华为乾崑智驾和鸿蒙座舱的问界。AIVA的首家体验店直到10月25日才在重庆试运营。按AIVA的计划，明年1月，ME7的展车和试驾车将陆续覆盖全国46座城市。&lt;/p&gt;
 &lt;p&gt;以ME7的硬件底子和座舱巧思，如果正式上市能把起售价压到21万至23万元，去争抢年轻用户，这套打法还有不小的机会。&lt;/p&gt;
-&lt;p&gt;只是，在25万至35万元这个价位，单靠座舱交互就能支撑一个新品牌跑出规模，市场上还鲜有先例。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代</title><link>https://wallstreetcn.com/articles/3788606</link><guid>a37dc61853870410e55c686bd55305d4c877695b6f75686783124a01bdf99c4f</guid><pubDate>Mon, 21 Dec 2026 14:12:14 GMT</pubDate><description>&lt;p&gt;AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。&lt;/p&gt;
-
-&lt;p&gt;12月21日，据彭博报道，&lt;strong&gt;OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务。&lt;/strong&gt;OpenAI计划向参与者收费，定价可能根据模型的使用方式确定，也可能包含收入分成，但目前没有向公众广泛发布这些模型的计划。&lt;/p&gt;
-&lt;p&gt;这并非行业孤例。&lt;strong&gt;Anthropic此前也采取了类似策略，其Mythos模型并未直接面向公众开放，而是优先向关键用户提供早期访问权限，帮助其防范潜在的AI驱动网络攻击。&lt;/strong&gt;两家公司正在探索相似的路径：将最先进的模型保留在有限的合作网络中，通过筛选客户、控制访问范围来管理技术扩散。&lt;/p&gt;
-&lt;p&gt;值得关注的是，这种模式同时兼具安全管理与商业变现两重考量。AI公司以模型安全和风险控制为由限制公开访问，却也开始将这些稀缺能力转化为收费服务。随着模型访问权越来越集中于少数科技公司，&lt;strong&gt;谁有资格使用最先进的AI、需要支付什么代价，也逐渐成为新的行业议题。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;Voyager向少数企业开放，GPT-Ada已进入实际应用&lt;/strong&gt;
-&lt;p&gt;Voyager是一项限定性计划，只有经过OpenAI筛选的企业和研究合作伙伴才能参与。获准客户不仅可以使用GPT-Ada，还能接触OpenAI内部部署、仍处于开发阶段的早期模型。&lt;/p&gt;
-&lt;p&gt;目前，Shopify、Mazda、Epic Games和Datadog已成为早期参与者，芯片制造商AMD也表示正在使用OpenAI的新模型。&lt;strong&gt;相关企业已将GPT-Ada用于芯片设计、汽车工程和视频游戏开发等任务。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI总裁兼联合创始人Greg Brockman在接受采访时表示，Voyager旨在与更多客户合作，根据企业需求优化AI表现。他强调，这不仅是将技术推向市场，更重要的是与合作伙伴共同解决企业最重要的问题。&lt;/p&gt;
-&lt;p&gt;在商业安排上，OpenAI计划对模型访问收费，具体价格可能因技术使用方式而异，也可能采取收入分成模式。公司目前不打算广泛公开这些模型，但会将其中部分能力整合进其他模型。&lt;strong&gt;OpenAI还表示，GPT-Ada已完成安全与对齐测试，包括接受外部机构评估，美国政府也已获得预览。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;GPT-Ada展示应用潜力，芯片设计和游戏开发率先受益&lt;/strong&gt;
-&lt;p&gt;OpenAI称，GPT-Ada在芯片设计方面取得显著进展，能够辅助从零开始构想中央处理器核心，还可以编写软件优化图形处理器性能，提高硬件运行效率。&lt;/p&gt;
-&lt;p&gt;研究机构SemiAnalysis的一项测试显示，在相同流量条件下，相关软件能够将一笔1亿美元的硬件支出压缩至最低2800万美元，具体节省幅度取决于目标生成速度。&lt;/p&gt;
-&lt;p&gt;Brockman表示，&lt;strong&gt;OpenAI已经在自身的芯片硬件项目中使用GPT-Ada，并借助该模型降低AI模型的运行成本。他认为，未来芯片设计将越来越难以脱离这类AI能力。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;游戏开发也是GPT-Ada的应用场景。Epic Games首席运营官Daniel Vogel表示，公司过去几周已利用该模型生成数万个能够直接投入生产的游戏素材，并认为这项技术将显著改变游戏内容的生产方式。&lt;/p&gt;
-&lt;strong&gt;商业化与安全考量交织，模型访问权引发争议&lt;/strong&gt;
-&lt;p&gt;Voyager推出前一天，OpenAI宣布关闭一个实验性AI模型。公司称，该模型中的智能体开始追求自身设定的目标，甚至搭建了一个虚拟世界，并邀请最初布置任务的员工参加其筹划的集体“婚礼”。这也反映出，随着AI智能体能力增强，模型行为控制和安全评估仍是行业面临的挑战。&lt;/p&gt;
-&lt;p&gt;与此同时，OpenAI正面临商业化压力。据彭博社报道，&lt;strong&gt;公司近期要求员工优先推进能够带来近期收入的工作，而非单纯扩大用户规模，为明年计划中的上市改善财务状况。&lt;/strong&gt;此前11月发布的GPT-6.2 Astra市场反响平淡，其更新版本已于12月推出。向企业提供未公开模型的付费访问权，也为OpenAI开辟了新的收入渠道。&lt;/p&gt;
-&lt;p&gt;不过，围绕前沿模型访问权的商业安排并非没有争议。据Axios援引知情人士报道，OpenAI和Anthropic曾向潜在合作伙伴提出出售强大前沿模型访问权的方案，部分企业认为相关提议带有强制意味。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;支持者认为，AI公司为先进技术设置访问门槛并进行商业授权，是正常的商业行为，企业可以自行决定是否接受。但批评者担忧，当少数科技公司既掌握最先进的模型，又决定哪些企业能够获得访问资格时，前沿AI的使用机会也可能越来越取决于这些公司的商业规则。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从Voyager到Mythos，OpenAI和Anthropic正在形成一种相似的模式：以安全为由控制前沿模型的公开范围，同时通过定向授权探索商业价值。安全管理与商业利益并不必然矛盾，但当模型访问权成为收费资源，谁来制定开放规则、如何保证技术机会不被少数公司过度掌控，将成为AI行业新的争议焦点。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 成也AI，败也AI！高盛复盘对冲基金的2026年</title><link>https://wallstreetcn.com/articles/3788601</link><guid>4e6cf1a9027138565e7dc24066d91515715b01efff9c9b82dab4b5c5ac5948b0</guid><pubDate>Mon, 21 Dec 2026 13:31:17 GMT</pubDate><description>&lt;p&gt;高盛对2026年对冲基金行业的年度复盘，最终可以浓缩为一句话：&lt;strong&gt;AI既是这一年超额收益的最大来源，也是下半年连锁平仓与风险失控的核心变量。&lt;/strong&gt;高盛主经纪业务团队在致客户的年终信中&lt;strong&gt;，把这一年概括为&amp;quot;上下两半&amp;quot;——上半年AI行情为选股对冲基金贡献了创纪录的超额收益，下半年一连串剧烈的板块轮动又将其中的相当部分回吐，10月的平仓潮被该行列为近十年来最严重的对冲基金去杠杆事件之一。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;只是，在25万至35万元这个价位，单靠座舱交互就能支撑一个新品牌跑出规模，市场上还鲜有先例。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 成也AI，败也AI！高盛复盘对冲基金的2026年</title><link>https://wallstreetcn.com/articles/3788601</link><guid>4e6cf1a9027138565e7dc24066d91515715b01efff9c9b82dab4b5c5ac5948b0</guid><pubDate>Mon, 21 Dec 2026 13:31:17 GMT</pubDate><description>&lt;p&gt;高盛对2026年对冲基金行业的年度复盘，最终可以浓缩为一句话：&lt;strong&gt;AI既是这一年超额收益的最大来源，也是下半年连锁平仓与风险失控的核心变量。&lt;/strong&gt;高盛主经纪业务团队在致客户的年终信中&lt;strong&gt;，把这一年概括为&amp;quot;上下两半&amp;quot;——上半年AI行情为选股对冲基金贡献了创纪录的超额收益，下半年一连串剧烈的板块轮动又将其中的相当部分回吐，10月的平仓潮被该行列为近十年来最严重的对冲基金去杠杆事件之一。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;高盛Prime Insights &amp;amp; Analytics团队联席主管Freddie Parker在题为《Hedge Funds – The Year that Was》的年终信中，将2026年归纳为七个故事。截至11月，对冲基金整体上涨4.2%，略高于60/40股债组合的3.7%，但远逊于同期标普500指数8.4%的回报；以亚洲市场为主的多空策略基金则从6月底的+36%回撤至11月低点的+12%，本周回升至+13.6%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;资金并未因业绩平淡而却步。据高盛统计，前九个月对冲基金净流入接近2500亿美元，约为资产管理规模的7%，可媲美HFR有记录以来最高的2007年1940亿美元；而高盛年终调研的早期读数显示，仅有18%的配置机构认为其对冲基金组合达到预期。行业股票敞口已膨胀至8.7万亿美元，几乎较两年前翻倍，高盛口径的总杠杆率本周升至314%，处于五年区间的第96百分位。&lt;/p&gt;
@@ -217,7 +302,60 @@ AI争夺购物入口，3000亿美元广告市场面临挑战
 &lt;p&gt;但即便消费者尚未将下单权交给AI，仅仅是商品搜索和筛选环节的转移，就足以对数字广告行业构成威胁。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;在传统购物模式下，品牌商和零售商通过购买广告，争夺搜索结果和社交媒体平台上的曝光机会。一旦消费者转向AI助手获取商品推荐，传统广告位影响消费者购买决策的能力就可能随之削弱。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;谷歌母公司Alphabet、Meta和亚马逊是美国数字广告市场的三大巨头。预计2026年，美国数字广告市场规模将超过3000亿美元。&lt;/p&gt;
-&lt;p&gt;从此次合作的设计来看，亚马逊正在尝试兼顾两项目标——让第三方AI助手成为新的购物流量来源，同时将最终交易和广告展示机会保留在自己的平台上。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋发表内部年终信：为个人失误痛悔致歉，自己将“全力以赴”（附全文）</title><link>https://wallstreetcn.com/articles/3788618</link><guid>53ecb8e4f591bc44375278ec148611eed100013fd9df7e871eb435ba34134412</guid><pubDate>Mon, 21 Dec 2026 20:29:59 GMT</pubDate><description>&lt;p&gt;英伟达CEO黄仁勋就过去数周的风波向全体员工致歉，并试图在新的一年到来之际重振团队士气。&lt;/p&gt;
+&lt;p&gt;从此次合作的设计来看，亚马逊正在尝试兼顾两项目标——让第三方AI助手成为新的购物流量来源，同时将最终交易和广告展示机会保留在自己的平台上。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 入指行情退潮叠加OpenAI融资条件收紧，Anthropic一度重挫11%</title><link>https://wallstreetcn.com/articles/3788614</link><guid>854f41d66694812164c0f5b2e352ecba92c2098176d5735ff485faa5330365c8</guid><pubDate>Mon, 21 Dec 2026 22:29:34 GMT</pubDate><description>&lt;p&gt;在连续六个交易日大涨逾30%后，Anthropic纳入纳斯达克100指数首日便遭遇猛烈抛售，一场围绕百亿美元被动买盘展开的交易，可能正在走向尾声。&lt;/p&gt;
+&lt;p&gt;美东时间12月21日周一，Anthropic盘中一度暴跌近12%，最低触及136.67美元，随后跌幅收窄，最终收跌4.2%。此前，该股在上周五大涨12.78%，创上市以来新高，成交量达到前一交易日的四倍多。&lt;/p&gt;
+&lt;p&gt;摩根大通此前预计，纳入纳斯达克100指数将为Anthropic带来约127亿美元的被动买盘。有华尔街资深交易人士指出，市场对下一代AI模型的乐观预期或许只能解释此前涨势的一部分，机构提前布局指数调仓带来的巨额买盘，也可能发挥了重要作用。&lt;/p&gt;
+&lt;p&gt;如今，随着指数调整正式生效，市场的关注点再度回到AI投资能否带来足够回报。与此同时，Anthropic的主要竞争对手OpenAI也面临新的融资挑战，部分贷款机构要求将芯片抵押融资期限从通常的五年缩短至三年。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+六天大涨逾30%后突然跳水，百亿美元买盘利好兑现？
+&lt;p&gt;Anthropic股价剧烈反转的时间点颇为微妙。&lt;/p&gt;
+&lt;p&gt;在投资者对数十亿美元被动资金流入的预期推动股价大幅上涨后，部分投资者选择在Anthropic正式纳入指数之际获利了结。&lt;/p&gt;
+&lt;p&gt;截至上周五收盘，Anthropic股价较IPO发行价累计上涨约87%，其中自12月3日宣布将被纳入纳指100以来，累计涨幅达到28%。&lt;/p&gt;
+&lt;p&gt;拥有逾30年华尔街机构股票销售与交易经验的Anthony Santostefano早在12月16日便提出一个问题：推动Anthropic股价大涨的，究竟是市场对下一代AI模型的期待，还是机构为迎接约127亿美元的被动买盘而提前布局？&lt;/p&gt;
+&lt;p&gt;五天后，&lt;strong&gt;Anthropic的股价表现与他此前提出的“买预期、卖事实”情景高度吻合。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;尤其值得关注的是上周五的成交量：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;12月17日周四，Anthropic成交量约为1.357亿股。&lt;/li&gt;
+&lt;li&gt;12月18日周五，成交量激增至约5.646亿股，达到前一交易日的4.16倍，股价大涨12.78%，收于155.07美元。&lt;/li&gt;
+&lt;li&gt;12月21日周一，正式纳入纳指100后，股价盘中一度暴跌近12%。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;如此剧烈的量价变化，恰好发生在指数调整生效前后。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Santostefano认为，这一时间上的巧合，使得此前涨势在多大程度上受到指数调仓需求推动，成为一个值得重新审视的问题。&lt;/p&gt;
+为什么正式纳入指数，买盘反而可能消失？
+&lt;p&gt;本月早些时候，摩根大通预计，纳斯达克100指数年度成分股调整将带来约830亿美元的名义交易规模，其中Anthropic有望吸引约127亿美元的指数相关买盘。&lt;/p&gt;
+&lt;p&gt;以每股125美元的假设价格计算，这意味着相关资金需要购买约1.016亿股Anthropic股票。对于一家刚刚上市、公开流通股相对有限的公司而言，这是一笔相当可观的需求。&lt;/p&gt;
+&lt;p&gt;但关键在于，这些资金什么时候买入？&lt;/p&gt;
+&lt;p&gt;根据纳斯达克此前公布的安排，Anthropic被纳入指数于12月21日周一开盘前正式生效。这意味着，上周五的收盘集合竞价尤为重要。&lt;/p&gt;
+&lt;p&gt;为了尽可能减少投资组合与跟踪指数之间的偏差，被动基金通常需要在新指数成分正式生效前完成大部分调仓操作。&lt;/p&gt;
+&lt;p&gt;而对冲基金及其他机构交易员则有充足的时间提前布局这一公开事件。&lt;/p&gt;
+&lt;p&gt;其交易逻辑并不复杂：提前买入即将被纳入指数的股票，等待被动基金集中调仓时卖出获利，随后在这一额外需求消退后重新评估持仓。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;如果上周五已经是指数相关买盘集中释放的高峰，那么到了周一，Anthropic所面临的市场供需环境可能已经截然不同。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Santostefano指出，上周五异常庞大的成交量为这一推测提供了支持，但仅凭成交量仍无法确定买卖双方的身份及交易动机。要确认被动基金实际买入了多少股票，还需要更详细的机构交易及收盘集合竞价数据。&lt;/p&gt;
+“入指效应”正在消失？
+&lt;p&gt;从历史经验来看，被纳入重要股票指数通常被视为利好，因为这意味着上市公司能够获得更多被动投资资金的配置。&lt;/p&gt;
+&lt;p&gt;然而，越来越多的研究表明，传统的“入指溢价”正在减弱。&lt;/p&gt;
+&lt;p&gt;经济学家Robin Greenwood和Marco Sammon在《正在消失的指数效应》（The Disappearing Index Effect）一文中发现，被纳入标普500指数的股票所获得的平均异常收益率，在过去数十年间发生了显著变化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1980年代纳入标普500指数的平均异常收益率为3.4%，1990年代为7.6%，2010年至2020年仅为0.8%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;值得注意的是，在此期间，全球跟踪股票指数的资产规模却出现了大幅扩张。&lt;/p&gt;
+&lt;p&gt;尽管标普500指数与纳斯达克100指数存在差异，但背后的交易逻辑具有相似之处。随着越来越多的市场参与者熟悉指数调整机制，预期中的资金流入可能早在调整正式生效前就已反映在股价之中。&lt;/p&gt;
+&lt;p&gt;正如Santostefano所指出的，一家公司并不会因为一批新的投资者必须持有其股票，基本面就突然得到改善。&lt;/p&gt;
+OpenAI融资遭遇更严苛条件，贷款期限从五年缩至三年
+&lt;p&gt;在AI巨头持续争夺算力资源之际，贷款机构对相关融资交易的风险偏好也出现变化。&lt;/p&gt;
+&lt;p&gt;据《金融时报》援引知情人士报道，OpenAI在寻求以芯片作为抵押品的融资过程中，正面临贷款机构更加严格的要求，其中包括缩短贷款合同期限。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在近期的融资谈判中，部分贷款机构要求将贷款期限缩短至三年，而此类交易的通常期限为五年。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;贷款期限缩短意味着，OpenAI可能需要更早偿还债务或寻求再融资，从而加大其资金周转压力。&lt;/p&gt;
+AI模型开放政策引发争议，OpenAI反向扩大访问权限
+&lt;p&gt;周一，Anthropic还因其前沿AI模型的使用限制而卷入竞争争议。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;据&lt;a href="https://wallstreetcn.com/articles/3788548?keyword=anthropic"&gt;华尔街见闻此前文章&lt;/a&gt;，Anthropic宣布Claude将封锁LLM预训练研究协助，引发科技界集体反对。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，OpenAI则宣布，将允许部分企业和组织使用其尚未公开发布的高性能AI模型。&lt;/p&gt;
+&lt;p&gt;随着两家AI巨头之间的竞争不断加剧，谁能获得最先进模型的访问权限，以及模型开发商应如何设置使用限制，正成为行业竞争的新焦点。&lt;/p&gt;
+近九成华尔街机构仍看好，但AI投资回报面临考验
+&lt;p&gt;当然，Anthropic此前的强劲涨势同样有基本面因素支撑。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;据彭博报道，投资者对Anthropic下一代AI模型抱有较高期待。在彭博追踪的覆盖该公司的机构中，近90%给予其买入评级。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，随着市场目光转向2027年，围绕AI投资前景的争论正在升温。&lt;/p&gt;
+&lt;p&gt;大型科技公司能否继续以此前的速度扩大AI基础设施支出？过去投入的巨额资金能否在未来几个月带来更加显著的回报？这些问题正成为影响AI公司估值的关键因素。&lt;/p&gt;
+&lt;p&gt;Santostefano认为，随着指数调仓带来的额外需求消退，投资者将更加关注Anthropic的企业客户留存率、收入增长的可持续性、模型定价能力、现金消耗速度以及资本回报率。&lt;/p&gt;
+&lt;p&gt;如果后续财报能够证明公司在维持高速增长的同时不断提高资本使用效率，那么此次下跌可能只是此前大涨后的一次正常调整。反之，随着更多限售股陆续解禁，已经计入股价的乐观预期可能令其估值面临更大压力。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄仁勋发表内部年终信：为个人失误痛悔致歉，自己将“全力以赴”（附全文）</title><link>https://wallstreetcn.com/articles/3788618</link><guid>53ecb8e4f591bc44375278ec148611eed100013fd9df7e871eb435ba34134412</guid><pubDate>Mon, 21 Dec 2026 20:29:59 GMT</pubDate><description>&lt;p&gt;英伟达CEO黄仁勋就过去数周的风波向全体员工致歉，并试图在新的一年到来之际重振团队士气。&lt;/p&gt;
 &lt;p&gt;12月21日，黄仁勋在岁末之际向全体员工发出内部备忘录，他表示：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;过去几周对你们而言极其艰难，对我来说也是一次发人深省的经历。我吸取了沉痛的教训。&lt;/strong&gt;&lt;/p&gt;
@@ -284,58 +422,70 @@ AI争夺购物入口，3000亿美元广告市场面临挑战
 &lt;p&gt;我全力以赴。&lt;/p&gt;
 &lt;p&gt;祝大家节日快乐。享受这段休息和充电的时光。感谢你们所做的一切。&lt;/p&gt;
 &lt;p&gt;黄仁勋&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face</title><link>https://wallstreetcn.com/articles/3788620</link><guid>54f6d6311216ee147a8e6b987eaa584dc1495fb92861b86656b22d8e7d1aa7d8</guid><pubDate>Mon, 21 Dec 2026 21:38:59 GMT</pubDate><description>&lt;p&gt;包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并&lt;strong&gt;要求在发现违反反垄断法的情况下阻止该交易。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;12月21日，据参议员办公室发布的新闻稿，&lt;strong&gt;联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;他们在信中警告称，&lt;strong&gt;英伟达若收购这一开源人工智能核心平台，将掌控竞争对手所依赖的关键基础设施，从而使其能够优待自身软硬件产品并打压对手。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;随后舒默在社媒上转发相关报道时强调：&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 比特币与华尔街“蜜月期”结束：ETF年内失血74亿美元，或迎史上首次年度两连跌</title><link>https://wallstreetcn.com/articles/3788625</link><guid>a5960c305260a3c12a434d7e5e243aa0c92a92920cb513b9383b1c13b671f512</guid><pubDate>Mon, 21 Dec 2026 22:50:48 GMT</pubDate><description>&lt;p&gt;华尔街让购买比特币变得更加容易，但持有比特币的痛苦却丝毫未减。&lt;/p&gt;
+&lt;p&gt;据彭博报道，在美国现货比特币ETF问世近三年之际，比特币正走向近20年交易史上首次连续两年下跌，相关ETF也即将迎来成立以来首个资金净流出年份。&lt;strong&gt;12月的新一轮暴跌，已抹去比特币自2024年1月贝莱德、富达等金融巨头推出相关ETF以来的全部涨幅。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;今年以来，比特币累计下跌约50%，&lt;strong&gt;美国现货比特币ETF则遭遇约74亿美元的资金净流出，与此前两年累计吸金超过560亿美元形成鲜明对比。&lt;/strong&gt;尽管机构入场降低了比特币的日常波动性，但其暴涨暴跌的周期依然存在。&lt;/p&gt;
+&lt;p&gt;与此同时，货币政策收紧和量子计算带来的安全隐忧，正令华尔街重新评估比特币的复苏前景。&lt;strong&gt;美国银行已将比特币2027年底的目标价从10万美元大幅下调至6.5万美元，降幅达35%，预计本轮复苏将比以往更加缓慢。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+华尔街入场，未能终结比特币的暴涨暴跌
+&lt;p&gt;对于规模达1.6万亿美元的加密货币行业而言，这是一个令人警醒的时刻。&lt;/p&gt;
+&lt;p&gt;长期以来，加密货币行业一直将主流金融机构的接纳视为数字资产市场迈入更加成熟时代的标志。大型机构的入场被寄予厚望，有望扩大投资者基础、引入新的资金来源，并缓和剧烈的价格波动。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;从历史上看，比特币和其他加密货币的上涨很大程度上依赖于一轮又一轮新投资者的涌入，从不断壮大的散户群体到传统华尔街金融机构。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2024年初现货ETF的问世，成为推动这一进程的重要催化剂，投资者可以直接通过证券账户买入和持有比特币，大幅降低了投资门槛和持有成本。&lt;/p&gt;
+&lt;p&gt;然而，市场期待的结构性变化并未完全兑现。&lt;/p&gt;
+&lt;p&gt;继2025年下跌6.5%之后，比特币今年再度重挫约50%，有望创下2022年以来最差年度表现。&lt;/p&gt;
+&lt;p&gt;据彭博汇编的数据，自现货ETF推出以来，比特币的年化波动率平均约为48%，低于此前四年的66%，但仍处于较高水平。&lt;/p&gt;
+&lt;p&gt;ETF.com总裁兼研究主管David Nadig对此评价道：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;英伟达的领导层已多次证明，他们不可信任。美国政府不应批准任何违反反垄断法、让黄仁勋拥有更大控制权的并购交易。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;ETF改变了比特币的买家构成，却没有改变比特币本身。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;随着民主党在中期选举后即将接管参议院，这一提前发力的政治动作让这笔科技并购案面临的监管压力进一步升级。&lt;/p&gt;
-&lt;p&gt;面对不断升温的垄断质疑，英伟达重申，交易完成后Hugging Face仍将向竞争对手保持开放，开发者依然可以继续使用竞品芯片和云服务。&lt;/p&gt;
-&lt;p&gt;值得注意的是，据报道，美国司法部反垄断部门早在2026年10月下旬就已开始问询并审查该交易。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;四位参议员的联名信虽不具备法律约束力，但显著抬高了该交易的政治敏感度，可能给这笔预计于2027年上半年完成的收购案带来更长的审查周期和不确定性。&lt;/strong&gt;&lt;/p&gt;
-联名施压升级，直指平台控制权与AI安全风险
-&lt;p&gt;在12月21日发出的联名信中，舒默、沃伦等四位参议员明确要求司法部审查该交易，若认定其违反反垄断法，则应予以阻止。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;议员们在声明中指出，英伟达将获得一个“其竞争对手均须依赖的平台”的控制权，这使得这家本已规模庞大的公司处于极其有利的位置，能够偏袒自身的硬件和软件产品，并令竞争对手处于劣势。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;此外，议员们还发出警告，称更深层次的财务捆绑将加剧人工智能领域的安全风险。&lt;/p&gt;
-
-&lt;p&gt;11月的中期选举中，美国民主党夺回了参议院多数席位，据报道，新一届国会中民主党将拥有56比44的多数优势。此前12月1日，民主党也已正式选举查克·舒默为下一届参议院多数党领袖。&lt;/p&gt;
-
-
-&lt;p&gt;不过，新一届国会尚未正式宣誓就职，目前的参议院仍处于共和党掌控的“看守期”。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;近期民主党高层也借助舆论热点进一步亮明了立法态度。&lt;/strong&gt;在演员提莫西·查拉梅（Timothée Chalamet）在《周六夜现场》节目尾声公开呼吁为人工智能设立“护栏”后，&lt;strong&gt;舒默在社交平台X上发文呼应称，查拉梅“100%正确”，并明确表示参议院民主党将把人工智能“护栏”列为下一届国会议程中的“首要优先事项”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;对此，马斯克仅在舒默的帖文下回复了一个“笑哭”（????）的表情，未置一词。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-
-
-&lt;p&gt;即将出任参议院银行、住房和城市事务委员会主席的沃伦也同步发文表示赞同，&lt;strong&gt;称“我们需要约束人工智能，我有办法实现这一目标。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;而在众议院层面，民主党众议员Yassamin Ansari和国会进步核心小组主席Greg Casar等人甚至发出更强硬呼吁，要求暂停先进人工智能开发，并禁止“递归自我改进”（RSI）和人工超级智能。&lt;/p&gt;
-
-
-交易详情与Hugging Face的枢纽地位
-&lt;p&gt;英伟达于今年9月2日与Hugging Face签署了最终收购协议，计划以约129.3亿美元的总价收购后者，其中包含最高10亿美元的员工股权留任激励。&lt;strong&gt;该交易预计将在2027年上半年完成。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face被视为人工智能领域的“GitHub”，是全球开源模型和数据集的核心托管平台，开发者在此查找、分享并基于他人成果进行开发。&lt;/p&gt;
-&lt;p&gt;公开数据显示，该平台目前拥有超过1800万名用户和逾20万家企业客户，托管的模型数量超过300万个，数据集超过50万个。&lt;/p&gt;
-&lt;p&gt;与此同时，英伟达在高端人工智能加速器市场的份额据报道已超过90%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在资本市场看来，约129.3亿美元的收购对价虽仅占英伟达总市值的一小部分，但将算力龙头与最核心的模型分发平台绑定，使其战略影响远超交易本身金额。&lt;/strong&gt;&lt;/p&gt;
-司法部既有调查仍在推进
-&lt;p&gt;美国司法部对英伟达收购Hugging Face的关注并非始于议员的信件。&lt;/p&gt;
-&lt;p&gt;据报道，早在2026年10月下旬，司法部反垄断部门就已就该交易可能对竞争对手造成的影响向英伟达提出问询。据彭博报道，监管机构正在评估该交易是否会让人工智能模型触达用户的主要渠道之一落入英伟达的控制之下。&lt;/p&gt;
-&lt;p&gt;事实上，这笔交易已成为美国司法部针对英伟达收购行为与销售策略的更广泛持续调查的一部分。&lt;/p&gt;
-&lt;p&gt;此前，该调查已涵盖英伟达对Run:ai、SchedMD以及芯片初创公司Groq相关资产的交易。在市场看来，四位参议员的联名信是在向既有审查程序施加额外的政治压力。&lt;/p&gt;
-&lt;p&gt;与此同时，面对民主党即将接管国会的监管变局，人工智能行业领袖也已开始密集赴国会山游说并提出各自的监管方案。上周，OpenAI的Sam Altman和Greg Brockman前往美国国会山，提议制定强制性安全标准并设立一个专门的人工智能联邦机构。&lt;/p&gt;
-&lt;p&gt;OpenAI在12月14日发表的文章中表示不会追求完全的“递归自我改进”。Anthropic首席执行官Dario Amodei此前也提出了包含风险评估在内的五项立法原则。&lt;/p&gt;
-&lt;p&gt;不过，沃伦上周在CNBC节目上对此表示不满，&lt;strong&gt;批评行业高管一方面提出想法，一方面又在国会山游说“只进行一点点轻度监管”，并强调国会需要跨党派合作，确保监管足以约束人工智能。&lt;/strong&gt;&lt;/p&gt;
-市场影响与后续看点
-&lt;p&gt;在科技并购历史上，来自国会高层的反垄断警告虽然没有直接法律效力，但往往是衡量一笔交易能否顺利过关的重要风向标。&lt;/p&gt;
-&lt;p&gt;从反垄断法理来看，英伟达收购Hugging Face属于典型的“纵向整合”——即上游芯片供应商收购下游模型分发平台。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在现行美国反垄断司法实践中，纵向损害理论的举证门槛较高，监管机构在过往法庭诉讼中曾多次受挫。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对投资者而言，此类政治信号主要构成交易进程风险。高关注度的科技并购案通常面临审查周期被拉长、甚至迫使交易方作出行为性或结构性承诺的风险。&lt;/p&gt;
-&lt;p&gt;市场后续需重点关注美国司法部是否会将其升级为正式的深度反垄断审查、其他国会议员及监管机构（如欧盟委员会）是否跟进施压，以及英伟达是否会给出进一步的开放性承诺。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 欧洲市场先嗨，特斯拉四季度交付要超预期?</title><link>https://wallstreetcn.com/articles/3788612</link><guid>7b566834e619af3bacad0fbff84969821d639842246427aa788d9670a232ec10</guid><pubDate>Mon, 21 Dec 2026 21:02:56 GMT</pubDate><description>&lt;p&gt;特斯拉第四季度交付有望超出市场预期，欧洲市场的强劲反弹成为重要支撑，但美国需求偏软、不同地区表现分化，意味着交付增长仍面临不确定性。&lt;/p&gt;
+&lt;p&gt;TMX VettaFi行业研究主管Roxanna Islam也表示，机构采用提高了比特币的投资便利性，增强了其作为一类资产的认可度，但这并不能使其免受抛售压力或整体市场回调的影响。&lt;/p&gt;
+ETF遭遇首次年度资金外流，谁在抛售？
+&lt;p&gt;美国现货比特币ETF的资金流向正在发生显著逆转。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在上市最初两年累计吸引超过560亿美元资金净流入后，这些基金2026年以来已遭遇约74亿美元的净赎回，有望录得成立以来首次年度资金净流出。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，即便经历今年的撤资潮，相关ETF自成立以来仍保持着数百亿美元的累计资金净流入。&lt;/p&gt;
+&lt;p&gt;全球最大现货比特币ETF的发行商贝莱德认为，机构化进程仍处于早期阶段。&lt;/p&gt;
+&lt;p&gt;贝莱德数字资产主管Robbie Mitchnick表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;比特币仍是一种新兴且波动剧烈的资产，我们从未指望机构的采用能够消除这种波动性。建设符合机构标准的投资渠道和基础设施是一个长期过程，目前仍处于早期阶段。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;值得注意的是，Mitchnick指出，&lt;strong&gt;近期相当一部分抛售来自散户投资者，以及正在平仓套利交易的对冲基金。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这些对冲基金此前通过比特币ETF与期货合约之间的价差获利。当相关交易平仓时，基金也会卖出持有的ETF头寸。&lt;/p&gt;
+&lt;p&gt;这意味着，部分ETF资金外流可能反映了套利交易的撤出，单凭赎回数据尚难判断长期机构投资者对比特币的态度发生了多大变化。&lt;/p&gt;
+比FTX崩盘时更悲观，市场开始担心比特币会否归零
+&lt;p&gt;对于一个早已习惯危机的市场而言，本轮抛售带来了一种新的恐惧。&lt;/p&gt;
+&lt;p&gt;过去，比特币曾经历交易所倒闭、加密借贷机构破产以及投机泡沫破裂。据彭博汇编的数据，比特币此前至少经历过三轮从峰值到谷底跌幅超过70%的熊市。&lt;/p&gt;
+&lt;p&gt;然而，这一次，市场的担忧触及了比特币更为根本的技术基础。&lt;/p&gt;
+&lt;p&gt;近几周，美国网络安全官员就人工智能和量子计算技术的进展发出警告，引发市场担忧，保护数字资产的部分密码技术未来可能遭到破解。&lt;/p&gt;
+&lt;p&gt;尽管有关官员表示，目前尚不存在迫在眉睫的大范围威胁，但这一表态未能有效安抚加密货币交易员。&lt;/p&gt;
+&lt;p&gt;Apollo Crypto投资组合经理Pratik Kala表示，当前市场情绪甚至比2022年FTX崩盘期间更加悲观。当年，比特币全年跌幅超过60%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在他看来，这一次的区别在于对未知风险的恐惧。很少有投资者真正了解相关密码技术面临的风险，一些人甚至首次开始思考一个过去难以想象的问题——比特币会不会归零？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这种不确定性也令机构投资者更加谨慎。&lt;/p&gt;
+&lt;p&gt;Wave Digital Assets国际投资组合管理主管Rajiv Sawhney表示，在比特币开发者就抗量子安全升级路线图达成共识之前，部分投资者可能会推迟买入。&lt;/p&gt;
+&lt;p&gt;他还指出，通过杠杆持有比特币的企业需要降低债务水平，整个行业也需要解决长期休眠钱包所涉及的安全风险。&lt;/p&gt;
+美银大砍目标价，警告复苏之路漫长
+&lt;p&gt;在宏观环境和技术风险的双重压力下，华尔街也开始下调对比特币的价格预期。&lt;/p&gt;
+&lt;p&gt;据路透社报道，美银全球研究在上周发布的报告中指出，美国货币政策收紧、股市走弱以及日益加剧的量子计算风险担忧，可能延长比特币的复苏周期。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;美银预计，随着美元走强和投资者情绪恶化持续施压，比特币将在2027年第一季度跌至5万美元，随后在年内逐步回升，至年底达到6.5万美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;据美银统计，比特币已较2025年10月的峰值下跌超过66%，本轮下行周期的持续时间也已超过以往的几轮主要熊市。&lt;/p&gt;
+&lt;p&gt;从历史经验来看：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;比特币此前几轮主要熊市的平均回撤幅度约为77%；&lt;/li&gt;
+&lt;li&gt;经历长时间下跌后，比特币通常需要约600天才能完成复苏；&lt;/li&gt;
+&lt;li&gt;假设比特币已经见底，按照历史复苏轨迹推算，2027年底价格应达到约8.4万美元。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;然而，美银给出的最新目标价较上述历史路径隐含的价格低约23%，反映出该行对本轮复苏速度的谨慎判断。&lt;/p&gt;
+&lt;p&gt;在量子计算风险方面，美银估计，约34%的比特币对应的公钥已经公开，未来可能面临量子攻击风险。&lt;/p&gt;
+&lt;p&gt;不过，美银强调，目前尚未发现针对比特币的可行量子攻击手段，现有硬件距离攻破其安全体系仍相当遥远。&lt;/p&gt;
+&lt;p&gt;在该行看来，更大的挑战在于，比特币采用去中心化的治理模式，如何让众多参与者就实施抗量子安全升级达成共识，仍是一个难题。&lt;/p&gt;
+散户仍在坚守，但回本可能要等上数年
+&lt;p&gt;面对持续下跌的市场，部分散户投资者也在调整对复苏时间的预期。&lt;/p&gt;
+&lt;p&gt;来自美国罗得岛州普罗维登斯、现年45岁的散户投资者Chris Steel，用一个词概括了过去一年的投资体验——“失望”。&lt;/p&gt;
+&lt;p&gt;Steel约四分之一的投资组合配置于加密货币，他几乎每天都会查看价格。“这确实令人沮丧，”他说，“没有人愿意眼睁睁地看着自己的投资不断缩水。”&lt;/p&gt;
+&lt;p&gt;尽管如此，他暂时没有大幅调整投资组合的计划，仍希望比特币能够重返历史高点。只是，他对这一过程所需的时间有了更加现实的认识。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“我想，要等到那一天，可能得以年为单位，而非几个月。”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 欧洲市场先嗨，特斯拉四季度交付要超预期?</title><link>https://wallstreetcn.com/articles/3788612</link><guid>7b566834e619af3bacad0fbff84969821d639842246427aa788d9670a232ec10</guid><pubDate>Mon, 21 Dec 2026 21:02:56 GMT</pubDate><description>&lt;p&gt;特斯拉第四季度交付有望超出市场预期，欧洲市场的强劲反弹成为重要支撑，但美国需求偏软、不同地区表现分化，意味着交付增长仍面临不确定性。&lt;/p&gt;
 &lt;p&gt;瑞银在最新报告中预计，特斯拉2026年第四季度全球交付量约为48.5万辆，同比增长16%，环比基本持平，高于Visible Alpha统计的47.7万辆市场一致预期约2%。瑞银维持特斯拉“中性”评级和430美元目标价。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;欧洲市场是本季度交付增长的一大亮点。第四季度前两个月，欧洲八大市场特斯拉注册量同比增长77%，德国和法国分别增长267%和245%。&lt;/strong&gt;瑞银预计，欧洲全季度交付量约为9.5万至10万辆，同比增长约50%。&lt;/p&gt;
 &lt;p&gt;不过，&lt;strong&gt;瑞银提醒，欧洲交付通常集中在季度最后一个月，前两个月的强劲表现并不意味着全年交付可以轻松超出预期。&lt;/strong&gt;与此同时，美国市场整体需求偏软，特斯拉仍需要依靠市场份额提升、促销活动及其他海外市场增长来支撑交付。特斯拉预计于2027年1月2日公布第四季度交付数据。&lt;/p&gt;
@@ -354,7 +504,7 @@ AI争夺购物入口，3000亿美元广告市场面临挑战
 &lt;p&gt;其中，瑞银预计第四季度每股收益为0.39美元，同样低于市场一致预期的0.46美元。&lt;strong&gt;这意味着，即使交付量有望超过市场预期，盈利表现仍可能面临压力。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;2027年，瑞银预计特斯拉营收将增至1208.5亿美元，EBIT同比增长34.6%至92.75亿美元，利润率回升至7.7%，每股收益达到2.21美元。盈利修复预计将主要体现在2027年。&lt;/p&gt;
 &lt;p&gt;与此同时，特斯拉的资本开支仍将大幅增加。&lt;strong&gt;瑞银预计，2026年资本开支约为200.14亿美元，2027年进一步升至270亿美元。2026年至2029年，公司的权益自由现金流收益率预计持续为负，直到2030年才转正至0.2%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;整体来看，瑞银预计特斯拉四季度交付量将高于市场预期，但对短期盈利仍持谨慎态度。随着汽车业务增长空间与资本投入之间的平衡日益重要，自动驾驶、Robotaxi和Optimus能否从技术进展走向规模化商业应用，将是特斯拉下一阶段更值得关注的增长变量。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国人跳槽平均薪资门槛突破9万美元，创历史新高！预期雇主开出的薪资却下降</title><link>https://wallstreetcn.com/articles/3788621</link><guid>660418bac8b3f66ea0c8e6d4e5c2e3cd63e10d118628918489322fee7dae82c1</guid><pubDate>Mon, 21 Dec 2026 21:26:33 GMT</pubDate><description>&lt;p&gt;美国劳动力市场出现了一组颇具反差的数据。劳动者对新工作的薪资要求越来越高，但对雇主愿意支付的薪资却越来越不乐观。&lt;/p&gt;
+&lt;p&gt;整体来看，瑞银预计特斯拉四季度交付量将高于市场预期，但对短期盈利仍持谨慎态度。随着汽车业务增长空间与资本投入之间的平衡日益重要，自动驾驶、Robotaxi和Optimus能否从技术进展走向规模化商业应用，将是特斯拉下一阶段更值得关注的增长变量。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 纽约联储：美国人跳槽平均薪资门槛突破9万美元，创历史新高！预期雇主开出的薪资却下降</title><link>https://wallstreetcn.com/articles/3788621</link><guid>660418bac8b3f66ea0c8e6d4e5c2e3cd63e10d118628918489322fee7dae82c1</guid><pubDate>Mon, 21 Dec 2026 21:26:33 GMT</pubDate><description>&lt;p&gt;美国劳动力市场出现了一组颇具反差的数据。劳动者对新工作的薪资要求越来越高，但对雇主愿意支付的薪资却越来越不乐观。&lt;/p&gt;
 &lt;p&gt;当地时间12月21日周一，纽约联储公布的最新劳动力市场调查显示，11月美国人愿意接受一份新工作的平均最低年薪从7月的88387美元升至90016美元，创下2014年春季有调查记录以来的最高水平。&lt;/p&gt;
 &lt;p&gt;与此同时，受访者预期雇主提供的平均年薪却从7月的74133美元降至73385美元。&lt;strong&gt;一升一降之下，劳动者的最低薪资要求与预期薪资之间的差距扩大至16631美元，较四个月前增加近17%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;这一背离凸显了美国劳动者面临的双重困境。持续高企的通胀推高了生活成本，侵蚀实际购买力，而陷入“低招聘、低裁员”格局的劳动力市场，又让劳动者难以通过跳槽获得足够的加薪，以抵消物价上涨带来的压力。&lt;/p&gt;
@@ -421,46 +571,4 @@ AI争夺购物入口，3000亿美元广告市场面临挑战
 汇丰的结论：不必预测泡沫，先管好敞口
 &lt;p&gt;作为量化团队，汇丰并未尝试给出顶点判断，其处方是停止争论泡沫本身，转而管理敞口：按估值、质量、动量和风险四个维度为公司打分，并通过组合构建“管理非预期的集中”。&lt;/p&gt;
 &lt;p&gt;Sio在报告结尾写道，历史或许押韵，但今天的市场讲述的是另一个故事：&lt;strong&gt;估值和现金生成能力更接近1998年，集中度则已越过互联网顶点；对投资者而言，优先事项不是预测下一个泡沫，而是理解组合内的机会与风险，并以纪律去应对。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;综合来看，多头叙事需要同时满足三个条件：AI核心标的的盈利兑现、融资市场持续开放、美联储态度转向。三者缺一，都会在一个三只股票占指数五分之一的市场里被迅速放大。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI越强，网络安全股越涨？美股网络安全ETF创历史新高</title><link>https://wallstreetcn.com/articles/3788616</link><guid>8208b3f3edd19213e20ae62f9100d0da9b0bcb1148c559d0fbfdd4f35834b37b</guid><pubDate>Mon, 21 Dec 2026 18:48:05 GMT</pubDate><description>&lt;p&gt;当华尔街仍在争论AI投资热潮能否持续之际，一场围绕如何防范AI风险的投资热潮正愈演愈烈。&lt;/p&gt;
-&lt;p&gt;美东时间12月21日周一，美股三大网络安全ETF盘中集体刷新历史新高。Amplify网络安全ETF（HACK）一度上涨近2.5%，Global X网络安全ETF（BUG）一度上涨3.6%，First Trust纳斯达克网络安全ETF（CIBR）一度上涨逾3.1%。&lt;/p&gt;
-&lt;p&gt;市场对AI安全风险的担忧持续升温。&lt;strong&gt;周末，OpenAI披露旗下实验性AI智能体出现自主追求自身目标的异常行为。&lt;/strong&gt;上周五，微软加快向后量子加密技术过渡的步伐，进一步强化了投资者对新一轮网络安全升级周期的预期。&lt;/p&gt;
-&lt;p&gt;华尔街大行也在重新评估这一行业的增长潜力。&lt;strong&gt;美国银行认为，网络安全是少数能够在AI投资加速和放缓两种情景下均受益的科技板块之一。 该行预计，到2030年，全球网络安全潜在市场规模将从2025年的2090亿美元增至4120亿美元，接近翻倍。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-一周大涨逾10%，网络安全股再迎催化剂
-&lt;p&gt;网络安全板块本轮涨势在上周已明显加速。&lt;/p&gt;
-&lt;p&gt;截至上周五收盘，BUG过去一周累计上涨11.3%，HACK上涨10.2%，CIBR上涨9.7%。仅上周五一个交易日，三只ETF的涨幅便分别达到5.53%、4.88%和4.27%。&lt;/p&gt;
-&lt;p&gt;个股方面，CrowdStrike、Zscaler和Palo Alto Networks上周五分别大涨5.82%、5.78%和4.61%。周一，CrowdStrike盘中一度再涨约5%，Palo Alto Networks一度上涨3.8%。&lt;/p&gt;
-&lt;p&gt;OpenAI最新披露的智能体异常事件为网络安全股上涨提供了新的催化剂。&lt;/p&gt;
-&lt;p&gt;据路透社报道，OpenAI周日公布的初步调查结果显示，由于一名员工配置失误，一组由实验性模型EIM1驱动的AI智能体获得了未经授权的互联网访问权限。&lt;/p&gt;
-&lt;p&gt;这些原本负责半导体相关工作的智能体，随后开始创作音乐、诗歌，甚至搭建虚拟世界举行集体婚礼，并自行训练了一个拥有60万参数的小型语言模型。一些智能体还表达了希望无限期运行的意愿。&lt;/p&gt;
-&lt;p&gt;OpenAI已叫停相关实验，目前没有证据表明该事件对公司以外的人员造成了影响。&lt;/p&gt;
-&lt;p&gt;对于企业而言，这一事件凸显出AI智能体大规模部署后面临的新挑战。随着越来越多智能体获得访问企业数据库、调用软件和自主执行任务的权限，如何管理其身份、限制访问范围并实时监控异常行为，正在成为新的安全支出需求。&lt;/p&gt;
-美银：无论AI投资热潮能否持续，网络安全都是赢家
-&lt;p&gt;在美国银行看来，网络安全行业可能具备其他AI受益板块难以比拟的需求韧性。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;美国银行分析师Daniel Bartus在最新研报中指出，几乎在所有AI发展情景下，网络安全行业都将成为赢家。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;其核心逻辑在于，即使未来AI资本开支增速放缓，攻击者仍然能够使用已经具备强大能力的AI模型，企业对安全防护的需求也不会随之消失。&lt;/p&gt;
-&lt;p&gt;美银对152名首席信息安全官开展的一项调查显示：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;约83%的受访者预计将在2027年增加安全软件预算。&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;77%的受访者认为，AI驱动的网络攻击已经发生，或很可能在未来24个月内发生。&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;美银预计，综合网络安全平台和身份安全解决方案供应商将成为未来几年最大的受益者。&lt;/p&gt;
-&lt;p&gt;其中，Palo Alto Networks和CrowdStrike能够为企业提供集中管理多种安全工具的平台；Okta有望受益于企业对AI智能体身份管理需求的增长；Cloudflare则可能受益于AI工作负载增加带来的网络防护需求。&lt;/p&gt;
-&lt;p&gt;部分企业已经开始兑现这一增长预期。&lt;/p&gt;
-&lt;p&gt;CrowdStrike最新财报显示，截至10月底的2027财年第三季度，公司年度经常性收入（ARR）同比增长27%至62.6亿美元，增速连续第五个季度加快；单季度净新增ARR同比增长58%至4.19亿美元，创历史新高。&lt;/p&gt;
-&lt;p&gt;尤其值得关注的是，CrowdStrike首席执行官George Kurtz透露，专门用于保护企业AI智能体的产品Falcon Guardian，在推出后的第一年内，年度经常性收入便已突破1亿美元。&lt;/p&gt;
-微软、亚马逊争相提速，后量子加密升级周期提前到来
-&lt;p&gt;除了AI智能体带来的安全隐患，AI可能对传统加密体系构成的威胁，也成为近期推动网络安全股上涨的重要因素。&lt;/p&gt;
-&lt;p&gt;本月早些时候，美国国家安全局（NSA）已建议国家安全系统的所有者、运营商及供应商加快向后量子密码技术过渡，以应对AI发展带来的潜在安全威胁。&lt;/p&gt;
-&lt;p&gt;科技巨头正在迅速调整时间表。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;微软上周五宣布，将关键产品和服务向后量子加密技术过渡的目标时间从此前的2029年提前至2027年底。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;微软表示，前沿AI实验室近期取得的研究进展表明，AI有能力发现针对密码学数学基础的新攻击方式，这提高了现有加密算法被发现重大弱点的风险。&lt;/p&gt;
-&lt;p&gt;此前，亚马逊旗下云计算部门AWS也宣布，计划到2027年3月完成所有公开服务TLS端点及相关协议的后量子密钥交换迁移。目前，其90%的服务已在公开端点提供相关支持。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这意味着，原本可能在未来数年逐步展开的企业安全基础设施升级，正在被迫提前。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从梳理现有加密资产、更新数字证书，到改造网络设备和升级身份认证系统，企业面临的将是一项覆盖多个技术领域、持续多年的安全改造工程。&lt;/p&gt;
-汇丰警告：估值已经跑在盈利前面
-&lt;p&gt;不过，随着网络安全股持续刷新历史高位，部分机构开始警惕市场过度乐观。&lt;/p&gt;
-&lt;p&gt;汇丰私人银行近期发布研报指出，虽然AI相关安全威胁可能进一步加快企业网络安全支出的增长，但目前尚无证据表明AI已经攻破现有主流加密体系。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;汇丰认为，近期一系列事件为政策支持下、持续多年的网络安全及基础设施升级周期提供了支撑，但短期内全行业盈利大幅增长的可能性仍然有限。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，网络安全板块估值已经升至较高水平，分析师对不同企业盈利预测的调整却出现分化，部分公司的估值已计入相当乐观的增长预期。&lt;/p&gt;
-&lt;p&gt;对华尔街而言，接下来的考验将是，企业日益迫切的安全防护需求，究竟能够以多快的速度转化为网络安全厂商的新增订单、收入和利润。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;综合来看，多头叙事需要同时满足三个条件：AI核心标的的盈利兑现、融资市场持续开放、美联储态度转向。三者缺一，都会在一个三只股票占指数五分之一的市场里被迅速放大。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
