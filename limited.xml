@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 21 Dec 2026 14:59:21 GMT</lastBuildDate><item><title>[华尔街见闻] AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌</title><link>https://wallstreetcn.com/articles/3788567</link><guid>5760172b7a7b6ff20c7e8eccdb321ad27b3e4db26a6099bb6a07122ae2bbe89f</guid><pubDate>Mon, 21 Dec 2026 14:38:59 GMT</pubDate><description>&lt;p&gt;人工智能类股的反弹势头延续至新一周，提振美股股指期货，市场对美股年末强势收官的预期随之升温。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Mon, 21 Dec 2026 15:29:19 GMT</lastBuildDate><item><title>[华尔街见闻] AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌</title><link>https://wallstreetcn.com/articles/3788567</link><guid>5760172b7a7b6ff20c7e8eccdb321ad27b3e4db26a6099bb6a07122ae2bbe89f</guid><pubDate>Mon, 21 Dec 2026 14:38:59 GMT</pubDate><description>&lt;p&gt;人工智能类股的反弹势头延续至新一周，提振美股股指期货，市场对美股年末强势收官的预期随之升温。&lt;/p&gt;
 &lt;p&gt;周一美股开盘，道指涨0.31%，标普500指数涨0.59%，纳指涨0.86%。&lt;/p&gt;
 &lt;p&gt;个股方面，Anthropic跌5.3%，该股今日正式纳入纳斯达克100指数。X-Energy涨12%，公司与亚马逊和Vistra将推进美国宾州1吉瓦先进小型模块化反应堆项目。英伟达涨2.2%、甲骨文涨3%、Coreweave涨2.4%。&lt;/p&gt;
 &lt;p&gt;美国国债收益率延续升势，10年期日内涨近5个基点，现报5.025%。&lt;/p&gt;
@@ -75,27 +75,7 @@ AI利好提振风险偏好 全球股市全线走高
 &lt;p&gt;同样由赛力斯制造的问界M6，现售22.98万至29.98万元，上市7个月累计交付已超7.8万辆。其中，纯电Max+版指导价24.98万元，只比ME7预售价下限低200元。12月15日，问界新M7上市，增程版28.98万元起，纯电版30.98万元起。&lt;/p&gt;
 &lt;p&gt;相近的预算，消费者转身就能选到搭载华为乾崑智驾和鸿蒙座舱的问界。AIVA的首家体验店直到10月25日才在重庆试运营。按AIVA的计划，明年1月，ME7的展车和试驾车将陆续覆盖全国46座城市。&lt;/p&gt;
 &lt;p&gt;以ME7的硬件底子和座舱巧思，如果正式上市能把起售价压到21万至23万元，去争抢年轻用户，这套打法还有不小的机会。&lt;/p&gt;
-&lt;p&gt;只是，在25万至35万元这个价位，单靠座舱交互就能支撑一个新品牌跑出规模，市场上还鲜有先例。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代</title><link>https://wallstreetcn.com/articles/3788606</link><guid>a37dc61853870410e55c686bd55305d4c877695b6f75686783124a01bdf99c4f</guid><pubDate>Mon, 21 Dec 2026 14:12:14 GMT</pubDate><description>&lt;p&gt;AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。&lt;/p&gt;
-
-&lt;p&gt;12月21日，据彭博报道，&lt;strong&gt;OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务。&lt;/strong&gt;OpenAI计划向参与者收费，定价可能根据模型的使用方式确定，也可能包含收入分成，但目前没有向公众广泛发布这些模型的计划。&lt;/p&gt;
-&lt;p&gt;这并非行业孤例。&lt;strong&gt;Anthropic此前也采取了类似策略，其Mythos模型并未直接面向公众开放，而是优先向关键用户提供早期访问权限，帮助其防范潜在的AI驱动网络攻击。&lt;/strong&gt;两家公司正在探索相似的路径：将最先进的模型保留在有限的合作网络中，通过筛选客户、控制访问范围来管理技术扩散。&lt;/p&gt;
-&lt;p&gt;值得关注的是，这种模式同时兼具安全管理与商业变现两重考量。AI公司以模型安全和风险控制为由限制公开访问，却也开始将这些稀缺能力转化为收费服务。随着模型访问权越来越集中于少数科技公司，&lt;strong&gt;谁有资格使用最先进的AI、需要支付什么代价，也逐渐成为新的行业议题。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;Voyager向少数企业开放，GPT-Ada已进入实际应用&lt;/strong&gt;
-&lt;p&gt;Voyager是一项限定性计划，只有经过OpenAI筛选的企业和研究合作伙伴才能参与。获准客户不仅可以使用GPT-Ada，还能接触OpenAI内部部署、仍处于开发阶段的早期模型。&lt;/p&gt;
-&lt;p&gt;目前，Shopify、Mazda、Epic Games和Datadog已成为早期参与者，芯片制造商AMD也表示正在使用OpenAI的新模型。&lt;strong&gt;相关企业已将GPT-Ada用于芯片设计、汽车工程和视频游戏开发等任务。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI总裁兼联合创始人Greg Brockman在接受采访时表示，Voyager旨在与更多客户合作，根据企业需求优化AI表现。他强调，这不仅是将技术推向市场，更重要的是与合作伙伴共同解决企业最重要的问题。&lt;/p&gt;
-&lt;p&gt;在商业安排上，OpenAI计划对模型访问收费，具体价格可能因技术使用方式而异，也可能采取收入分成模式。公司目前不打算广泛公开这些模型，但会将其中部分能力整合进其他模型。&lt;strong&gt;OpenAI还表示，GPT-Ada已完成安全与对齐测试，包括接受外部机构评估，美国政府也已获得预览。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;GPT-Ada展示应用潜力，芯片设计和游戏开发率先受益&lt;/strong&gt;
-&lt;p&gt;OpenAI称，GPT-Ada在芯片设计方面取得显著进展，能够辅助从零开始构想中央处理器核心，还可以编写软件优化图形处理器性能，提高硬件运行效率。&lt;/p&gt;
-&lt;p&gt;研究机构SemiAnalysis的一项测试显示，在相同流量条件下，相关软件能够将一笔1亿美元的硬件支出压缩至最低2800万美元，具体节省幅度取决于目标生成速度。&lt;/p&gt;
-&lt;p&gt;Brockman表示，&lt;strong&gt;OpenAI已经在自身的芯片硬件项目中使用GPT-Ada，并借助该模型降低AI模型的运行成本。他认为，未来芯片设计将越来越难以脱离这类AI能力。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;游戏开发也是GPT-Ada的应用场景。Epic Games首席运营官Daniel Vogel表示，公司过去几周已利用该模型生成数万个能够直接投入生产的游戏素材，并认为这项技术将显著改变游戏内容的生产方式。&lt;/p&gt;
-&lt;strong&gt;商业化与安全考量交织，模型访问权引发争议&lt;/strong&gt;
-&lt;p&gt;Voyager推出前一天，OpenAI宣布关闭一个实验性AI模型。公司称，该模型中的智能体开始追求自身设定的目标，甚至搭建了一个虚拟世界，并邀请最初布置任务的员工参加其筹划的集体“婚礼”。这也反映出，随着AI智能体能力增强，模型行为控制和安全评估仍是行业面临的挑战。&lt;/p&gt;
-&lt;p&gt;与此同时，OpenAI正面临商业化压力。据彭博社报道，&lt;strong&gt;公司近期要求员工优先推进能够带来近期收入的工作，而非单纯扩大用户规模，为明年计划中的上市改善财务状况。&lt;/strong&gt;此前11月发布的GPT-6.2 Astra市场反响平淡，其更新版本已于12月推出。向企业提供未公开模型的付费访问权，也为OpenAI开辟了新的收入渠道。&lt;/p&gt;
-&lt;p&gt;不过，围绕前沿模型访问权的商业安排并非没有争议。据Axios援引知情人士报道，OpenAI和Anthropic曾向潜在合作伙伴提出出售强大前沿模型访问权的方案，部分企业认为相关提议带有强制意味。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;支持者认为，AI公司为先进技术设置访问门槛并进行商业授权，是正常的商业行为，企业可以自行决定是否接受。但批评者担忧，当少数科技公司既掌握最先进的模型，又决定哪些企业能够获得访问资格时，前沿AI的使用机会也可能越来越取决于这些公司的商业规则。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从Voyager到Mythos，OpenAI和Anthropic正在形成一种相似的模式：以安全为由控制前沿模型的公开范围，同时通过定向授权探索商业价值。安全管理与商业利益并不必然矛盾，但当模型访问权成为收费资源，谁来制定开放规则、如何保证技术机会不被少数公司过度掌控，将成为AI行业新的争议焦点。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股大反转还缺什么催化？</title><link>https://wallstreetcn.com/articles/3788579</link><guid>17753da32074090348a47b853469c2d718dd6ab9a171b2e20b80788d34173680</guid><pubDate>Mon, 21 Dec 2026 08:47:46 GMT</pubDate><description>&lt;p&gt;国投证券认为，A股大盘与创业板指的底部已经确认，但从反弹走向大反转，还缺两样东西：宏观约束的缓解与产业催化的加持。&lt;/p&gt;
+&lt;p&gt;只是，在25万至35万元这个价位，单靠座舱交互就能支撑一个新品牌跑出规模，市场上还鲜有先例。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股大反转还缺什么催化？</title><link>https://wallstreetcn.com/articles/3788579</link><guid>17753da32074090348a47b853469c2d718dd6ab9a171b2e20b80788d34173680</guid><pubDate>Mon, 21 Dec 2026 08:47:46 GMT</pubDate><description>&lt;p&gt;国投证券认为，A股大盘与创业板指的底部已经确认，但从反弹走向大反转，还缺两样东西：宏观约束的缓解与产业催化的加持。&lt;/p&gt;
 &lt;p&gt;国投证券策略团队林荣雄等在最新研报中重申其“旧调”：11月27日国常会之后，不能简单与“924”行情类比，两者在筹码出清、全球流动性环境和国内政策空间上存在差别，“924是反转，目前更明确是反弹”。&lt;strong&gt;该团队认为，如果依然是“托而非举”，真正的大反弹还是得靠市场自发力量，而这往往需要宏观约束缓解和产业催化加持。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;国投证券建议，绝对收益者眼下不必卷入市场预期与美联储实际操作的复杂博弈，等待“停止加息”信号；相对收益者可关注12月美联储加息落地后“加息预期”缓和的窗口期，跨年行情与春季躁动虽值得期待，启动时机仍在跟踪评估中。&lt;/p&gt;
 
@@ -128,7 +108,27 @@ AI利好提振风险偏好 全球股市全线走高
 
 &lt;p&gt;把上述线索合起来，A股从反弹走向大反转，大致需要三张牌。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;其一是宏观约束缓解：内需与地产链条企稳，让盈利上修重新成为指数的贡献项，而非仅靠风险偏好与流动性。其二是全球流动性转向：美债收益率在5%关口的方向、明年1月加息预期的演化，以及美国11月PCE数据，都直接决定成长风格能否摆脱估值约束&lt;/strong&gt;——按国投证券的框架，2027年成长风格的明显走强，可能需要等待美国加息周期结束并确认政策进入持续暂停或即将降息。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;其三是产业催化：国产算力链的供需缺口能否转化为盈利高位后置的兑现，物理AI与应用端能否出现足够强的新产业叙事。&lt;/strong&gt;在此之前，跨年行情预计仍以结构性修复为主。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板涨超1%，科创50跌1%，网络安全掀涨停潮，权重半导体调整，恒科指涨超2%，AI大模型股爆发</title><link>https://wallstreetcn.com/articles/3788554</link><guid>332bc648b26d7cfc20eb1e2adc5343dba98e04bdf3ad6ca1d6a752136934e858</guid><pubDate>Mon, 21 Dec 2026 08:39:15 GMT</pubDate><description>&lt;p&gt;12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;其三是产业催化：国产算力链的供需缺口能否转化为盈利高位后置的兑现，物理AI与应用端能否出现足够强的新产业叙事。&lt;/strong&gt;在此之前，跨年行情预计仍以结构性修复为主。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代</title><link>https://wallstreetcn.com/articles/3788606</link><guid>a37dc61853870410e55c686bd55305d4c877695b6f75686783124a01bdf99c4f</guid><pubDate>Mon, 21 Dec 2026 14:12:14 GMT</pubDate><description>&lt;p&gt;AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。&lt;/p&gt;
+
+&lt;p&gt;12月21日，据彭博报道，&lt;strong&gt;OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务。&lt;/strong&gt;OpenAI计划向参与者收费，定价可能根据模型的使用方式确定，也可能包含收入分成，但目前没有向公众广泛发布这些模型的计划。&lt;/p&gt;
+&lt;p&gt;这并非行业孤例。&lt;strong&gt;Anthropic此前也采取了类似策略，其Mythos模型并未直接面向公众开放，而是优先向关键用户提供早期访问权限，帮助其防范潜在的AI驱动网络攻击。&lt;/strong&gt;两家公司正在探索相似的路径：将最先进的模型保留在有限的合作网络中，通过筛选客户、控制访问范围来管理技术扩散。&lt;/p&gt;
+&lt;p&gt;值得关注的是，这种模式同时兼具安全管理与商业变现两重考量。AI公司以模型安全和风险控制为由限制公开访问，却也开始将这些稀缺能力转化为收费服务。随着模型访问权越来越集中于少数科技公司，&lt;strong&gt;谁有资格使用最先进的AI、需要支付什么代价，也逐渐成为新的行业议题。&lt;/strong&gt;&lt;/p&gt;
+&lt;strong&gt;Voyager向少数企业开放，GPT-Ada已进入实际应用&lt;/strong&gt;
+&lt;p&gt;Voyager是一项限定性计划，只有经过OpenAI筛选的企业和研究合作伙伴才能参与。获准客户不仅可以使用GPT-Ada，还能接触OpenAI内部部署、仍处于开发阶段的早期模型。&lt;/p&gt;
+&lt;p&gt;目前，Shopify、Mazda、Epic Games和Datadog已成为早期参与者，芯片制造商AMD也表示正在使用OpenAI的新模型。&lt;strong&gt;相关企业已将GPT-Ada用于芯片设计、汽车工程和视频游戏开发等任务。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI总裁兼联合创始人Greg Brockman在接受采访时表示，Voyager旨在与更多客户合作，根据企业需求优化AI表现。他强调，这不仅是将技术推向市场，更重要的是与合作伙伴共同解决企业最重要的问题。&lt;/p&gt;
+&lt;p&gt;在商业安排上，OpenAI计划对模型访问收费，具体价格可能因技术使用方式而异，也可能采取收入分成模式。公司目前不打算广泛公开这些模型，但会将其中部分能力整合进其他模型。&lt;strong&gt;OpenAI还表示，GPT-Ada已完成安全与对齐测试，包括接受外部机构评估，美国政府也已获得预览。&lt;/strong&gt;&lt;/p&gt;
+&lt;strong&gt;GPT-Ada展示应用潜力，芯片设计和游戏开发率先受益&lt;/strong&gt;
+&lt;p&gt;OpenAI称，GPT-Ada在芯片设计方面取得显著进展，能够辅助从零开始构想中央处理器核心，还可以编写软件优化图形处理器性能，提高硬件运行效率。&lt;/p&gt;
+&lt;p&gt;研究机构SemiAnalysis的一项测试显示，在相同流量条件下，相关软件能够将一笔1亿美元的硬件支出压缩至最低2800万美元，具体节省幅度取决于目标生成速度。&lt;/p&gt;
+&lt;p&gt;Brockman表示，&lt;strong&gt;OpenAI已经在自身的芯片硬件项目中使用GPT-Ada，并借助该模型降低AI模型的运行成本。他认为，未来芯片设计将越来越难以脱离这类AI能力。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;游戏开发也是GPT-Ada的应用场景。Epic Games首席运营官Daniel Vogel表示，公司过去几周已利用该模型生成数万个能够直接投入生产的游戏素材，并认为这项技术将显著改变游戏内容的生产方式。&lt;/p&gt;
+&lt;strong&gt;商业化与安全考量交织，模型访问权引发争议&lt;/strong&gt;
+&lt;p&gt;Voyager推出前一天，OpenAI宣布关闭一个实验性AI模型。公司称，该模型中的智能体开始追求自身设定的目标，甚至搭建了一个虚拟世界，并邀请最初布置任务的员工参加其筹划的集体“婚礼”。这也反映出，随着AI智能体能力增强，模型行为控制和安全评估仍是行业面临的挑战。&lt;/p&gt;
+&lt;p&gt;与此同时，OpenAI正面临商业化压力。据彭博社报道，&lt;strong&gt;公司近期要求员工优先推进能够带来近期收入的工作，而非单纯扩大用户规模，为明年计划中的上市改善财务状况。&lt;/strong&gt;此前11月发布的GPT-6.2 Astra市场反响平淡，其更新版本已于12月推出。向企业提供未公开模型的付费访问权，也为OpenAI开辟了新的收入渠道。&lt;/p&gt;
+&lt;p&gt;不过，围绕前沿模型访问权的商业安排并非没有争议。据Axios援引知情人士报道，OpenAI和Anthropic曾向潜在合作伙伴提出出售强大前沿模型访问权的方案，部分企业认为相关提议带有强制意味。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;支持者认为，AI公司为先进技术设置访问门槛并进行商业授权，是正常的商业行为，企业可以自行决定是否接受。但批评者担忧，当少数科技公司既掌握最先进的模型，又决定哪些企业能够获得访问资格时，前沿AI的使用机会也可能越来越取决于这些公司的商业规则。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从Voyager到Mythos，OpenAI和Anthropic正在形成一种相似的模式：以安全为由控制前沿模型的公开范围，同时通过定向授权探索商业价值。安全管理与商业利益并不必然矛盾，但当模型访问权成为收费资源，谁来制定开放规则、如何保证技术机会不被少数公司过度掌控，将成为AI行业新的争议焦点。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 创业板涨超1%，科创50跌1%，网络安全掀涨停潮，权重半导体调整，恒科指涨超2%，AI大模型股爆发</title><link>https://wallstreetcn.com/articles/3788554</link><guid>332bc648b26d7cfc20eb1e2adc5343dba98e04bdf3ad6ca1d6a752136934e858</guid><pubDate>Mon, 21 Dec 2026 08:39:15 GMT</pubDate><description>&lt;p&gt;12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。&lt;/p&gt;
 &lt;p&gt;港股全天高开高走，恒指、恒科指双双上涨，恒指盘中一度涨1%，收涨近1%，恒科指涨超3%。权重科网股多数反弹，快手大涨12%，哔哩哔哩、阿里、腾讯、美团等涨幅居前。芯片半导体等科技股盘中回落，AI大模型强势爆发，智谱、MINIMAX均大涨。债市方面，国债期货全线下跌。商品方面，国内商品期货涨跌不一。核心市场走势：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至收盘，沪指涨0.12%，深成指涨1.03%，创业板指涨1.15%。&lt;/p&gt;
