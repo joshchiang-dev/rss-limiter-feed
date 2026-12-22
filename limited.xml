@@ -1,40 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 22 Dec 2026 21:29:16 GMT</lastBuildDate><item><title>[华尔街见闻] GPT-Ada绕过CUDA，撼动英伟达最强护城河？</title><link>https://wallstreetcn.com/articles/3788672</link><guid>4acf7fa8004a8d8cff4cade83f3e043a9fd10990d63e9a1c8f2fcb8bf4e5502f</guid><pubDate>Tue, 22 Dec 2026 09:45:00 GMT</pubDate><description>&lt;p&gt;英伟达最难被竞争对手复制的优势，可能正在迎来一次新的考验。&lt;/p&gt;
-&lt;p&gt;过去，AI芯片竞争不只是比谁的GPU算力更强。&lt;strong&gt;英伟达真正难以撼动的优势，还在于围绕GPU建立的CUDA软件生态：开发工具、编译器、底层算子库以及庞大的开发者群体。客户一旦围绕CUDA搭建起开发和部署体系，转向其他芯片就意味着重新适配软件、优化算子，承担时间和工程成本。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这也是AMD等竞争对手长期面临的难题。即使硬件性能和价格具有吸引力，软件生态的差距仍可能阻碍客户大规模迁移。&lt;/p&gt;
-&lt;p&gt;但OpenAI新模型GPT-Ada带来了一个新的变量：&lt;strong&gt;如果AI智能体可以直接编写GPU内核、重构底层代码，并自动优化多GPU之间的任务调度，那么芯片厂商之间的软件适配成本就可能大幅下降。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;SemiAnalysis的最新测试显示，经过GPT-Ada优化，&lt;strong&gt;AMD MI355X在特定推理任务中的单位成本性能达到英伟达GB300公开方案的2.09倍。&lt;/strong&gt;这可能动摇英伟达长期依赖CUDA建立的软件壁垒。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;图片来源：SemiAnalysis&lt;/p&gt;
-&lt;p&gt;OpenAI还给出了一个更具冲击力的成本估算：在处理相同流量的情况下，&lt;strong&gt;GPT-Ada优化后的软件有望将所需硬件支出从1亿美元降至最低2800万美元，意味着硬件成本最高可降低72%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这意味着，CUDA过去赖以构筑的部分迁移壁垒，开始面临新的挑战。&lt;/p&gt;
-&lt;strong&gt;GPT-Ada重写底层代码，AMD芯片跑出更高性价比&lt;/strong&gt;
-&lt;p&gt;这次引发市场关注的，是SemiAnalysis在12月21日发布的一组测试。&lt;/p&gt;
-&lt;p&gt;在月之暗面的Kimi K3.1 Pro模型上，OpenAI让GPT-Ada优化AMD Instinct MI355X和英伟达GB300 NVL72的推理代码。SemiAnalysis随后使用自家的AgentX 1.0基准进行了测试和验证。&lt;/p&gt;
-&lt;p&gt;结果显示，在每用户交互速度达到571 tokens/s的测试条件下，经过GPT-Ada优化的AMD MI355X，每美元总拥有成本（TCO）所能提供的性能，达到最佳公开GB300 NVL72方案的2.09倍。SemiAnalysis的成本模型显示，MI355X每块GPU每小时成本为1.50美元，低于GB300的2.31美元。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;图片来自SemiAnalysis，比较的是Kimi K3.1 Pro在不同GPU方案上的每美元TCO性能与用户交互速度。2.09倍是特定测试条件下的结果，并非所有工作负载的普遍结论。&lt;/p&gt;
-&lt;p&gt;更值得关注的是，GPT-Ada并没有只帮助AMD优化软件。&lt;/p&gt;
-&lt;p&gt;在英伟达自己的硬件上，GPT-Ada同样展示了显著的性能提升。SemiAnalysis称，&lt;strong&gt;在每用户500 tokens/s的交互速度下，优化后的GB300 NVL72单GPU吞吐量达到最佳公开GB300方案的4.64倍；在单位成本性能上，则达到最佳公开Vera Rubin NVL72方案的2.14倍。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;图片来源：SemiAnalysis&lt;/p&gt;
-&lt;p&gt;这意味着，AI智能体不仅可能帮助竞争对手缩小软件差距，也可能让英伟达自己的现有硬件释放出更多性能。软件优化能力本身，正在成为新的竞争变量。&lt;/p&gt;
-&lt;p&gt;OpenAI还给出了一个更具冲击力的成本估算：&lt;strong&gt;在处理相同流量的情况下，GPT-Ada编写的软件有望将原本1亿美元的硬件支出降至最低2800万美元，降幅达到72%。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;AI正在降低芯片竞争的软件门槛&lt;/strong&gt;
-&lt;p&gt;这组结果的关键，不是AMD某一款GPU在单项测试中超过了英伟达，而是实现性能提升的方式发生了变化。&lt;/p&gt;
-&lt;p&gt;按照OpenAI披露的过程，每个平台只需要一名工程师向Codex开放GPU访问权限，并给出简单的优化提示。随后，GPT-Ada协调多个智能体并行开展实验，重写GPU内核代码，并调整不同GPU之间的任务调度方式。&lt;/p&gt;
-&lt;p&gt;过去，这类工作高度依赖经验丰富的底层软件工程师。GPU内核优化不仅需要理解模型计算过程，还要熟悉硬件架构、内存访问、并行计算和通信调度。即便芯片本身具备竞争力，竞争对手也可能需要投入大量时间和工程资源，才能让软件真正发挥硬件性能。&lt;/p&gt;
-&lt;p&gt;而AI智能体正在改变这一过程&lt;strong&gt;：它可以反复生成代码、运行测试、分析性能瓶颈，再根据结果调整方案。原本需要工程师长期积累的部分优化工作，开始具备自动化的可能。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这并不是孤立现象。AMD此前已经推出MOAT项目，利用AI智能体帮助开发者将CUDA项目迁移至自家的ROCm软件平台。截至2026年11月底，该项目已完成127个CUDA项目迁移，并提交119个上游代码合并请求。虽然这并不意味着所有CUDA程序都能无缝迁移，但说明AI辅助软件适配正在从概念走向实际工程。&lt;/p&gt;
-&lt;p&gt;对AMD而言，这可能带来一个重要变化：&lt;strong&gt;未来争夺客户时，不必完全依靠自身从头建设一个与CUDA同等规模的软件生态，也可能借助AI工具更快地适配已有应用、缩短客户迁移周期。&lt;/strong&gt;&lt;/p&gt;
-&lt;strong&gt;英伟达真正面临的考验，是硬件溢价能否持续&lt;/strong&gt;
-&lt;p&gt;CUDA之所以构成英伟达最深的护城河，是因为它不只是一个编程工具。&lt;/p&gt;
-&lt;p&gt;英伟达围绕CUDA建立了包含编译器、开发工具、GPU加速库、运行环境和开发者生态在内的软件体系。大量AI框架、模型和应用都已经围绕这一平台进行优化。英伟达在年报中也将庞大的软件栈、开发者基础和客户装机规模视为平台竞争优势的重要组成部分。&lt;/p&gt;
-&lt;p&gt;GPT-Ada这次展示的能力，并不能简单等同于CUDA已经被取代。它针对的是特定模型的推理任务，距离覆盖更复杂的训练流程、不同模型架构和大规模生产环境，还有相当距离。&lt;/p&gt;
-&lt;p&gt;然而，&lt;strong&gt;如果AI智能体能够持续降低底层软件开发和优化成本，客户选择GPU时，就可能不再像过去那样高度依赖CUDA生态。&lt;/strong&gt;AMD、云厂商自研芯片以及其他专用加速器，都有机会借助AI工具改善软件适配能力。芯片竞争的评价标准也可能从单纯比较峰值算力，进一步转向真实工作负载下的吞吐量、交互速度和单位成本。&lt;/p&gt;
-&lt;p&gt;这对英伟达的影响，最终可能体现为客户议价能力的变化：当替代芯片更容易适配，客户就拥有更多选择，英伟达依靠软硬件一体化生态维持高溢价的能力也可能受到考验。&lt;/p&gt;
-&lt;p&gt;当然，英伟达并非只能被动应对。GPT-Ada已经证明，同样的AI优化能力也可以用于英伟达GPU。OpenAI还表示，正在训练下一代模型，为AMD MI455X和英伟达Vera Rubin平台编写GPU内核。未来的竞争，很可能演变成芯片厂商之间围绕硬件、软件和AI优化能力展开的新一轮竞赛。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;因此，GPT-Ada真正撼动的不是CUDA今天的地位，而是CUDA未来还能否维持同样高的不可替代性。&lt;/strong&gt;当AI开始帮助竞争对手跨越软件开发门槛，英伟达最深的护城河或许仍然存在，但它所能提供的竞争优势和定价溢价，已经出现了值得重新评估的变量。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 又一省级农商行获批筹建！农信社改革多点开花、纵深推进</title><link>https://wallstreetcn.com/articles/3788679</link><guid>bd736c039bad895a213f2021d8f448a7f5c1e16bde2f88dff88c9c0dce080f38</guid><pubDate>Tue, 22 Dec 2026 10:10:44 GMT</pubDate><description>&lt;p&gt;农信社改革，在 2026 年迎来一波集中落地潮。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 22 Dec 2026 21:59:15 GMT</lastBuildDate><item><title>[华尔街见闻] 又一省级农商行获批筹建！农信社改革多点开花、纵深推进</title><link>https://wallstreetcn.com/articles/3788679</link><guid>bd736c039bad895a213f2021d8f448a7f5c1e16bde2f88dff88c9c0dce080f38</guid><pubDate>Tue, 22 Dec 2026 10:10:44 GMT</pubDate><description>&lt;p&gt;农信社改革，在 2026 年迎来一波集中落地潮。&lt;/p&gt;
 &lt;p&gt;12月18日，国家金融监管总局对外公示，同意筹建黑龙江农村商业银行。这也是继甘肃、宁夏、云南之后，今年第四个省级统一法人改革模式的案例，&lt;strong&gt;黑龙江农信的整合改革，就此迈出关键一步。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;放眼全国，农信改革正在多地同步推进，不同省份根据自身情况选择差异化路径。虽然方案各有不同，但改革目标一致：推动农信机构提质增效，积极化解存量风险，夯实资本实力，推动金融服务持续扎根县域和一线、为三农提供更多金融支持和服务。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -632,36 +597,80 @@ Anthropic冲高回落，AI交易的脆弱样本
 本周焦点：数据密集发布，锚定美联储政策预期
 &lt;p&gt;科技板块之外，股市后市走向取决于通胀能否充分降温，从而限制货币政策进一步收紧。目前美国核心通胀高于3%，美债收益率徘徊在5%附近，本周一批美国经济数据将直接塑造市场对美联储2027年政策的预期。&lt;/p&gt;
 &lt;p&gt;美国世界大型企业联合会的年末最后一份消费者信心调查将于周二公布，揭示家庭如何应对持续的价格压力。周三将迎来消费者支出，耐用品订单以及第三季度经济增长数据的更新。美联储青睐的通胀指标预计将显示上月潜在价格压力有所放缓。&lt;/p&gt;
-&lt;p&gt;Glenmede的Jason Pride与Michael Reynolds在报告中写道，美联储可以在不放弃抗通胀立场的情况下保持耐心，价格压力仍然高企，但加快加息节奏的理由并不充分。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高</title><link>https://wallstreetcn.com/articles/3788705</link><guid>3bc4c41447fcc915048afbb198055cf024d96e19cae7b732b5a8ca8034b63bcd</guid><pubDate>Tue, 22 Dec 2026 18:45:57 GMT</pubDate><description>&lt;p&gt;中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。&lt;/p&gt;
-&lt;p&gt;当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示，&lt;strong&gt;美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;尽管近期汽油价格回落，失业率也处于低位，&lt;strong&gt;但高昂的生活成本和企业招聘疲软仍令美国家庭感到不安。&lt;/strong&gt;临近新年，金融市场新一轮动荡也给消费者信心蒙上阴影。&lt;/p&gt;
-&lt;p&gt;与此同时，超过三分之二的受访者预计未来一年利率将进一步上升，看好美股未来一年走势的消费者比例则降至今年3月以来最低水平。随着借贷成本上升和就业前景恶化，美国消费增长明年或将面临更大压力。&lt;/p&gt;
-中期选举行情昙花一现，中等收入家庭信心降幅最大
-&lt;p&gt;过去几个月，随着美国政府政策不断变化以及国内政治分歧加剧，消费者信心经历了剧烈波动。&lt;/p&gt;
-&lt;p&gt;今年9月，美国消费者信心一度跌至逾十年来最低水平。随后，受民主党在11月中期选举中大获全胜提振，消费者信心跃升至近两年来最高水平。然而，这轮反弹仅维持了一个月。&lt;/p&gt;
-&lt;p&gt;世界大型企业联合会高级经济学家Fergus McCormick在声明中表示：&lt;/p&gt;
+&lt;p&gt;Glenmede的Jason Pride与Michael Reynolds在报告中写道，美联储可以在不放弃抗通胀立场的情况下保持耐心，价格压力仍然高企，但加快加息节奏的理由并不充分。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮起火，油价大涨4%</title><link>https://wallstreetcn.com/articles/3788702</link><guid>5f45b26cdd27f013a4e4d607857b1fea77259ff63725e85dc611df60d29e602b</guid><pubDate>Tue, 22 Dec 2026 16:25:37 GMT</pubDate><description>&lt;p&gt;中东战火再度波及能源基础设施，沙特与也门胡塞武装冲突升级，霍尔木兹海峡又传出多艘油轮遇袭消息，国际油价从数月低点强势反弹，升至近三周高位。&lt;/p&gt;
+&lt;p&gt;12月22日周二，据央视新闻报道，也门胡塞武装发表声明称，为回应沙特主导的联军实施的袭击，胡塞武装对沙特发动了三轮军事行动，目标包括天然气处理厂、沙特阿美公司以及吉赞港。&lt;/p&gt;
+&lt;p&gt;据路透社报道，伊朗伊斯兰革命卫队称，四艘油轮在霍尔木兹海峡遭爆炸物袭击后起火。中东能源生产和运输面临的双重风险，重新点燃了市场对原油供应中断的担忧。&lt;/p&gt;
+&lt;p&gt;布伦特原油期货盘中一度大涨4%，截至发稿上涨3.2%，WTI原油期货上涨3%。就在上周，两大国际原油基准还一度跌至今年8月初以来的最低水平。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+胡塞武装称发动三轮袭击，沙特天然气厂燃起大火
+&lt;p&gt;据央视新闻报道，胡塞武装称，第一轮行动针对沙特东部地区的奥斯曼尼亚天然气处理厂，引发大规模火灾；第二轮行动针对沙特首都利雅得的沙特阿美公司；第三轮行动针对吉赞港，对港口造成重大损失。&lt;/p&gt;
+&lt;p&gt;此次袭击发生之际，沙特主导的多国联军与胡塞武装之间的军事冲突进一步升级。&lt;/p&gt;
+&lt;p&gt;央视新闻报道，沙特主导的多国联军发言人图尔基·马利基22日表示，沙特防空系统拦截并摧毁了胡塞武装向利雅得地区发射的两架无人机，以及向沙特东部发射的一枚弹道导弹。&lt;/p&gt;
+&lt;p&gt;马利基还表示，联军部队对也门塔伊兹的胡塞武装补给点和人员集结地实施了集中空袭。&lt;/p&gt;
+&lt;p&gt;另据胡塞武装方面消息，当地时间22日中午，沙特主导的联军袭击了也门萨那省班尼·哈里斯区一处营地，造成至少17人死亡、30人受伤。&lt;/p&gt;
+霍尔木兹海峡传出四艘油轮起火，海湾航运风险加剧
+&lt;p&gt;在沙特能源设施面临袭击威胁的同时，中东地区的海上石油运输安全形势也在迅速恶化。&lt;/p&gt;
+&lt;p&gt;据路透社报道，伊朗官方媒体援引伊斯兰革命卫队的消息称，四艘油轮在霍尔木兹海峡遭爆炸物袭击后起火。&lt;/p&gt;
+&lt;p&gt;KCM Trade首席市场分析师Tim Waterer表示：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;消费者信心几乎完全逆转了11月的上涨势头。这可能反映了股市下跌、美联储释放的利率进一步上升信号、持续的通胀压力，以及消费者对就业增长放缓的感受。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;近期伊朗针对航运的袭击有所增加，令市场更加谨慎。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;调查显示，&lt;strong&gt;不同政治立场的消费者信心均出现下滑，其中独立选民的信心降幅最大，不过民主党支持者的信心仍明显高于选举前水平。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从收入群体来看，年收入在7.5万至15万美元之间的家庭信心恶化最为明显。&lt;/p&gt;
-&lt;p&gt;反映消费者对当前经济状况评价的现状指数，以及衡量未来六个月经济前景的预期指数双双回落，向选举前的水平靠拢。&lt;/p&gt;
-超三分之二消费者预计利率走高，看涨美股比例创九个月新低
-&lt;p&gt;金融市场波动和美联储持续收紧货币政策，正在影响美国家庭对未来的判断。&lt;/p&gt;
-&lt;p&gt;调查显示，仅有48%的受访者预计未来12个月股市将上涨，这一比例创今年3月以来最低水平。&lt;/p&gt;
-&lt;p&gt;与此同时，&lt;strong&gt;超过三分之二的受访者预计，未来12个月利率将进一步上升。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美联储于12月实施了今年以来的第二次加息。为遏制通胀，预计美联储官员将在2027年继续提高借贷成本。&lt;/p&gt;
-&lt;p&gt;对于已经承受高昂生活成本压力的美国家庭而言，利率进一步走高的预期也正在削弱其消费意愿。&lt;/p&gt;
-低失业率难掩就业市场疲软，明年消费增长或放缓
-&lt;p&gt;就业市场是拖累消费者信心的另一大因素。&lt;/p&gt;
-&lt;p&gt;世界大型企业联合会调查显示，&lt;strong&gt;12月认为就业机会充足的消费者比例回落至26.3%，认为工作难找的消费者比例则升至20.4%。两者之间的差值收窄至5.9个百分点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这一指标被称为劳动力市场差值，是经济学家密切关注的衡量就业市场松紧程度的指标。&lt;/p&gt;
-&lt;p&gt;本月早些时候公布的美国政府就业报告显示，尽管11月失业率降至近两年来最低水平，但美国雇主当月却净削减了就业岗位。&lt;/p&gt;
-&lt;p&gt;这表明，随着劳动力规模萎缩，美国就业市场仍处于“低招聘、低裁员”的状态，低失业率并未转化为更多的就业机会。&lt;/p&gt;
-&lt;p&gt;彭博经济研究经济学家Eliza Winger表示：&lt;/p&gt;
+&lt;p&gt;周二早些时候，一艘悬挂巴拿马国旗的油轮OPHELIA1在伊拉克巴士拉港遭不明投射物击中。伊拉克军方还证实，另一艘油轮MT TRIDENT 9当天在伊拉克领海遭无人机袭击，驾驶台右侧被击中。&lt;/p&gt;
+&lt;p&gt;英国海上贸易行动办公室（UKMTO）则援引一艘油轮延迟提交的报告称，该船周日在沙特吉赞石油码头停靠期间遭投射物击中。&lt;/p&gt;
+&lt;p&gt;与此同时，伊朗与美国之间的紧张局势也在升温。周一，多名伊朗革命卫队成员在伊拉克遇袭身亡，伊朗将此次袭击归咎于美国，并誓言采取报复行动。&lt;/p&gt;
+地缘风险盖过供应回升，布油迈向五连涨
+&lt;p&gt;就在国际油价大幅拉升前数小时，市场仍在权衡中东航运风险与沙特原油供应回升的影响。&lt;/p&gt;
+&lt;p&gt;联合组织数据倡议（JODI）周一公布的数据显示，沙特10月原油出口量环比大增16.5%，达到627万桶/日，创今年2月以来最高水平。&lt;/p&gt;
+&lt;p&gt;然而，随着沙特能源设施及海湾地区油轮接连传出遇袭消息，供应中断风险迅速盖过了原油出口回升带来的利空。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 较巅峰跌65%后，比特币空头预计币价还会大跌超七成</title><link>https://wallstreetcn.com/articles/3788707</link><guid>c300ff6575e72914470465ecfc4c7955f4ddf67b3b239ba097bcaad744b5df2e</guid><pubDate>Tue, 22 Dec 2026 19:53:00 GMT</pubDate><description>&lt;p&gt;自2025年10月创下历史高点以来，比特币市值已蒸发近三分之二。但加密货币市场的种种迹象表明，投资者正为进一步下跌做准备。&lt;/p&gt;
+&lt;p&gt;周二，比特币价格横盘震荡于4.5万美元附近，较去年10月创下的历史新高12.6万美元，已经暴跌65%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;资金外流与恐慌情绪正在蔓延。&lt;a href="https://wallstreetcn.com/articles/3788625"&gt;华尔街见闻提及&lt;/a&gt;，投资者正从比特币ETF中撤出数十亿美元。期权市场的看跌期权持仓指标逼近纪录高位，而加密货币恐惧与贪婪指数已跌至7，释放出“极度恐惧”的信号。&lt;/p&gt;
+&lt;p&gt;与此同时，过去30天内已有约65亿美元押注比特币上涨的杠杆多头头寸遭到清算。&lt;/p&gt;
+&lt;p&gt;彭博行业研究策略师 Mike McGlone 提出了市场中最为悲观的预测之一。&lt;strong&gt;他认为，比特币可能跌至10,000美元，较当前水平再跌约75%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，极度悲观的市场预期也伴随着自身的风险。&lt;strong&gt;随着投资者情绪降至冰点，相对较小的利好消息就可能引发比特币价格大幅反弹。&lt;/strong&gt;&lt;/p&gt;
+ETF资金逆转，抛压风险未除
+&lt;p&gt;曾长期被视为比特币价格支撑的现货ETF，如今正面临逆风。&lt;/p&gt;
+&lt;p&gt;2024年现货比特币ETF的推出曾吸引大量买盘，形成推动价格上涨的良性循环。但据10x Research的 Markus Thielen 在周五的报告中指出，&lt;strong&gt;这一飞轮效应近期已开始反向运转。在过去33个交易日内，现货比特币ETF已流出价值85亿美元的比特币。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Thielen 认为，另一个令人担忧的问题在于，随着价格下跌，ETF投资者的撤离速度相对较慢，导致许多投资者目前处于大幅亏损状态。他表示，&lt;strong&gt;在美联储释放出降息或利率宽松信号之前，这种亏损状况可能会引发进一步的抛售。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;衍生品和情绪指标同样反映出市场的防御姿态。&lt;/p&gt;
+&lt;p&gt;据彭博汇编的数据显示，贝莱德旗下 iShares Bitcoin Trust 的期权市场上，看跌期权与看涨期权的未平仓合约比率正徘徊在纪录高位附近。这意味着用于防范下跌风险的看跌期权数量，已与押注上涨的看涨期权大致相当。&lt;/p&gt;
+&lt;p&gt;此外，据Coinglass汇编的数据，过去30天内约有65亿美元的比特币看涨杠杆押注被抹去；CoinMarketCap的数据则显示，加密货币恐惧与贪婪指数已降至11（极度恐惧）。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+供需失衡与宏观避险成主要诱因
+&lt;p&gt;彭博Mike McGlone 的看空立场早于当前的市场恐慌。事实上，推动这位长期比特币多头转空的契机，正是加密货币行业最大的政治胜利之一。&lt;/p&gt;
+&lt;p&gt;McGlone 表示：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;12月消费者信心下降证实了我们的判断，即11月选举后的提振作用不会持续太久。通胀预期回落和收入前景稳定提供了一些安慰，但消费者对劳动力市场的看法恶化，以及对借贷成本上升的预期，正在抑制消费意愿。这与我们对2027年消费增长将放缓的预测一致。&lt;/p&gt;
+&lt;p&gt;让我改变立场的是特朗普当选。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;值得注意的是，美国两大消费者信心调查在12月出现明显分化。&lt;/p&gt;
-&lt;p&gt;与世界大型企业联合会数据形成鲜明对比的是，受消费者对家庭财务状况和经济前景愈发乐观推动，密歇根大学12月消费者信心指数升至10个月来最高水平。&lt;/p&gt;
-&lt;p&gt;世界大型企业联合会本次调查的时间为12月1日至16日。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;他认为：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;特朗普与市场达成了一场&lt;strong&gt;透支未来的交易&lt;/strong&gt;，在短期内将价格推升至令人眩目的高位，但随着投资者变得更加谨慎，或转向人工智能等其他热门领域，这种涨势逐渐消退。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;他指出，比特币也是市场避险情绪升温的受害者，这种情绪正在打击股市以及铜等大宗商品。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;但 McGlone 预计，数字资产的跌幅可能超过几乎所有其他市场领域，部分原因在于其“近乎无限的供应”与“现实应用场景的匮乏”。&lt;/p&gt;
+&lt;p&gt;尽管比特币本身有2100万枚的供应上限，但投资者不乏对其价格进行投机的渠道。仅比特币衍生品的日交易量就是现货市场的10倍以上，而其他加密资产的供应几乎没有上限。&lt;/p&gt;
+&lt;p&gt;他说：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;经济学的供需规律正在比特币等数字资产上发挥作用。&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+极端预测引发历史对比
+&lt;p&gt;随着比特币在2025年10月飙升至126,000美元的历史新高，McGlone 的看空言论曾遭到加密货币支持者的大量嘲笑。&lt;/p&gt;
+&lt;p&gt;即便在经历了近几个月的剧烈下跌后，要跌至10,000美元、约等于比特币在2019年至2020年间的平均交易价格，从历史标准来看也将是一次非同寻常的崩盘。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;若真跌至该价位，比特币较其峰值的跌幅将超过90%，这将超过2013年至2015年间84%的跌幅，以及2021年至2022年间77%的跌幅。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;McGlone 过去也曾做出过类似的激进预测，结果喜忧参半：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;2020年10月，当比特币在10,000美元附近徘徊时，他曾撰文称其有望在2025年前达到100,000美元，而比特币最终在2024年12月实现了这一目标。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;几年前，他还曾预测比特币将从10,000美元跌至1,000美元，但实际底部在3,000美元左右。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;他曾表示，比特币的历史就是在价格中不断增加零，又不断去掉零。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;面对当前局势，即便是一些最坚定的比特币布道者也不愿猜测其未来走势。长期持有者 Anthony Pompliano 表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;不知道比特币会走向何方。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;但他重申，自己始终在寻找“有吸引力的价格”进行买入。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
