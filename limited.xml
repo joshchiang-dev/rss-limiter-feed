@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 23 Dec 2026 04:29:14 GMT</lastBuildDate><item><title>[华尔街见闻] 牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断</title><link>https://wallstreetcn.com/articles/3788733</link><guid>fe9be5b719a8763249e6dde330bfa1d2159b2cfaf3bbf775bc39eb963f5c4427</guid><pubDate>Wed, 23 Dec 2026 04:00:02 GMT</pubDate><description>&lt;p&gt;高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 23 Dec 2026 04:59:26 GMT</lastBuildDate><item><title>[华尔街见闻] 牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断</title><link>https://wallstreetcn.com/articles/3788733</link><guid>fe9be5b719a8763249e6dde330bfa1d2159b2cfaf3bbf775bc39eb963f5c4427</guid><pubDate>Wed, 23 Dec 2026 04:00:02 GMT</pubDate><description>&lt;p&gt;高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。&lt;/p&gt;
 &lt;p&gt;他给出的第一条判断是，&lt;strong&gt;网络安全催生的“数字信任”开支不可削减，而这正是AI资本开支一年来一直缺少的付费客户。&lt;/strong&gt;与此同时，他强调可以“非常看好AI”，但不必“非常看好AI资本开支股”：递归式自我改进带来的效率提升，最终会压低供应商的利润率。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;估值分化已经走到极端位置。&lt;/strong&gt;信息技术板块远期市盈率为13.2倍，新兴市场科技仅为6.3倍；标普500一年已实现相关性降至10%，创20年新低。据彭博数据，Micron市净率从年内约14倍降至4.9倍，Nvidia从2024年近70倍的峰值降至12.5倍。&lt;/p&gt;
 &lt;p&gt;在利率方面，Wilson认为债券的组合逻辑重新成立，原因是美债刚经历了有记录以来最差的五年滚动回报，实际收益率处于数十年高位，他还称2027年美国增长预测从2.7%下调至2.0%。&lt;/p&gt;
@@ -303,25 +303,7 @@ CTA已满仓做空，谁还有子弹
 &lt;p&gt;TD Cowen还提到一个更边缘的资金来源：对加密加密技术被攻破的担忧，已推动资金“从加密资产流入黄金”，而这“可能只是开始”。但按高盛的统计，这部分资金流已经消退。&lt;/p&gt;
 5000美元需要三个条件同时成立
 &lt;p&gt;TD Cowen列出了自身预测的前提：&lt;strong&gt;油价企稳、工资增速不加快、通胀趋势回落至3%以下。&lt;/strong&gt;这些条件并不轻松：WTI原油在82美元附近，霍尔木兹周边油轮遇袭。&lt;/p&gt;
-&lt;p&gt;预测本身也有内部矛盾。该行称2027年通胀将“高得令人不安”，却预计年底整体CPI为2.0%、核心PCE为2.6%。如果通胀真的回到2.0%，美联储降息是因为它赢了，而对黄金来说，一个赢了的美联储远不如一个被迫转向的美联储有吸引力。UBS的情景设置说明了这一差异：基准情形为5000美元，但在对股票有利的情形下仅为3800美元，几乎不比当前水平高；该行最高的5500美元，对应的是AI泡沫破裂的情形。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术</title><link>https://wallstreetcn.com/articles/3788725</link><guid>c32a5d036200e4e6be2336b25a86dd34e82f0cf2c685efea02212b6e7867c780</guid><pubDate>Wed, 23 Dec 2026 01:56:55 GMT</pubDate><description>&lt;p&gt;OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。&lt;/p&gt;
-&lt;p&gt;据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三方评估机构Epoch AI的测试显示，该模型在不写出“思维过程”的情况下，推理能力大幅领先于市场现有产品。&lt;/p&gt;
-&lt;p&gt;这一发现将外界视线引向一种名为“循环Transformer”（loop transformers）的秘密技术，而该技术的广泛使用，正让AI安全研究者感到不安。&lt;/p&gt;
-不写出“思考过程”的推理，“循环Transformer”技术？
-&lt;p&gt;“循环Transformer”是一种由谷歌率先开创的模型开发技术，OpenAI等多家实验室今年已开始采用。其核心在于让模型面对复杂问题时“想得更深”，同时减少对外输出的推理步骤，即通常所说的&lt;strong&gt;“思维链”（chain of thought）。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Epoch AI的评估显示，GPT-Ada相较于OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2以及谷歌的Gemini 4 Neon，在不输出思维链的情况下能完成更大量的推理工作。&lt;/p&gt;
-&lt;p&gt;目前尚不清楚造成上述评测结果的具体原因。OpenAI发言人对The Information表示，无法就模型架构置评。从过往情况看，OpenAI过去对旗下模型（如Astra AI）使用循环变换器有所克制，但Ada的测评结果表明，它能比此前的模型更充分地利用这一技术。&lt;/p&gt;
-&lt;p&gt;值得关注的技术线索来自GPT-Ada的系统卡。第三方评估机构Epoch AI在其中一项评测中发现，与OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2、谷歌的Gemini 4 Neon等模型相比，GPT-Ada在不写出“思维过程”（即思维链）的情况下完成了更多推理。&lt;/p&gt;
-&lt;p&gt;Palazzolo写道，这正是安全研究者忧虑的地方。查阅模型的思维链，是各大实验室目前确保AI行为合规的主要手段之一。一旦模型不再写出推理过程，这扇窗口便随之收窄。&lt;/p&gt;
-&lt;p&gt;不过将Ada限于小范围客户，或许有助于OpenAI在更广泛测试循环变换器的同时寻求某种折中。&lt;/p&gt;
-早期测试者反馈与管控背景
-&lt;p&gt;据报道，Ada的早期测试者表示，该模型在芯片设计和优化现有模型在芯片上的运行表现两个方向均取得了明显进展。&lt;/p&gt;
-&lt;p&gt;在模型本身之外，据一位了解相关情况的知情人士透露，Ada同属今年早些时候在数学领域取得重要发现的那批模型。&lt;/p&gt;
-&lt;p&gt;报道还指出，大型实验室逐渐收紧对最先进模型的公开访问，并非新趋势，此前已有OpenAI Daybreak和Anthropic的&amp;quot;网络验证计划&amp;quot;（Cyber Verification Program）等先例，GPT-5.6的分阶段发布也曾涉及政府介入。&lt;/p&gt;
-Voyager计划：只向VIP客户开发最先进模型
-&lt;p&gt;此次GPT-Ada访问渠道，是OpenAI周一通过官方博客宣布的新计划“Voyager”——允许特定付费客户接触其最新模型能力。同日，OpenAI还向部分客户开放了GPT-6.2 Cyber，称其为目前最强的软件安全漏洞发现和修复模型。&lt;/p&gt;
-&lt;p&gt;在商业逻辑上，研发前沿AI能力成本高昂，与付费客户合作有助于找出哪些功能最受市场认可，进而在日后面向大规模用户时做针对性优化。测试客户据报道也愿意为抢在竞争对手前体验新模型支付溢价。&lt;/p&gt;
-&lt;p&gt;此外，Anthropic周一发布了Claude Opus 5.6和Claude Sonnet 5.6，新版本限制了其他开发者调用这些模型训练自有模型的权限，同时更新了“Claude宪法”——该文件是Anthropic为其模型制定的道德框架。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会</title><link>https://wallstreetcn.com/articles/3788642</link><guid>936e285af9b9bd479af8b4c910112714e412b084ffe259794483504b27e378c9</guid><pubDate>Wed, 23 Dec 2026 03:10:19 GMT</pubDate><description>&lt;p&gt;12月19日，华尔街见闻和中欧国际工商学院EMBA联合主办，宁波银行特约呈现的第九届「Alpha峰会」如期举行。赤兔研究创始人刘迪凡接受了华尔街见闻的专访。&lt;/p&gt;
+&lt;p&gt;预测本身也有内部矛盾。该行称2027年通胀将“高得令人不安”，却预计年底整体CPI为2.0%、核心PCE为2.6%。如果通胀真的回到2.0%，美联储降息是因为它赢了，而对黄金来说，一个赢了的美联储远不如一个被迫转向的美联储有吸引力。UBS的情景设置说明了这一差异：基准情形为5000美元，但在对股票有利的情形下仅为3800美元，几乎不比当前水平高；该行最高的5500美元，对应的是AI泡沫破裂的情形。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会</title><link>https://wallstreetcn.com/articles/3788642</link><guid>936e285af9b9bd479af8b4c910112714e412b084ffe259794483504b27e378c9</guid><pubDate>Wed, 23 Dec 2026 03:10:19 GMT</pubDate><description>&lt;p&gt;12月19日，华尔街见闻和中欧国际工商学院EMBA联合主办，宁波银行特约呈现的第九届「Alpha峰会」如期举行。赤兔研究创始人刘迪凡接受了华尔街见闻的专访。&lt;/p&gt;
 &lt;p&gt;他认为AI硬件牛市正走向周期收尾，主动机构在AI浪潮里的真实收获仍停留在流程提效，而美股在2027年初大概率还要经历一轮预期下修与再定价。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;精彩观点：&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
@@ -451,7 +433,25 @@ FOF “头牌”上桌
 &lt;p&gt;主动权益产品数量有限，仅 5 只，包括普通股票型 1 只、偏股混合型 4 只，更多指向金融、医疗、成长等细分方向。&lt;/p&gt;
 &lt;p&gt;稳健配置型产品同样布局完整，涵盖 FOF、固收 + 以及中长期封闭债，其中 FOF 共计 3 只，偏债混合及二级债基等 “固收 +” 产品 4 只，另有 3 只 63 个月封闭运作的中长期纯债基金。&lt;/p&gt;
 &lt;p&gt;整体来看，这批新发基金兼顾不同的投资需求，既有瞄准行业机会的主题产品，也有不少追求收益平稳的理财选择。&lt;/p&gt;
-&lt;p&gt;而近一个月，A股维持震荡格局，大盘涨跌幅度有限，不同行业之间走势差距很大，板块轮动较快。此时募集稳健类产品，或许定位也在于此，不用追求短期暴涨，可以用来充当个人或家庭投资里的 “压舱部分”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 对话玄元投资杨夏：靠举债支撑的AI上半场已结束，2027年要看谁来“买单”</title><link>https://wallstreetcn.com/articles/3788683</link><guid>3590da106a63caa8ba312bca825a0dc0377d94520d681e85d90e78e85ef3d969</guid><pubDate>Wed, 23 Dec 2026 02:05:35 GMT</pubDate><description>&lt;p&gt;在过去几年间，玄元投资的主观投资负责人杨夏，成为了不少年会和大型论坛的座上宾。这一方面，得益于玄元在过去几年每年都能“押对”市场主线的良好纪录，同时也是对该团队常年深耕自上而下和行业研究的认可。&lt;/p&gt;
+&lt;p&gt;而近一个月，A股维持震荡格局，大盘涨跌幅度有限，不同行业之间走势差距很大，板块轮动较快。此时募集稳健类产品，或许定位也在于此，不用追求短期暴涨，可以用来充当个人或家庭投资里的 “压舱部分”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术</title><link>https://wallstreetcn.com/articles/3788725</link><guid>c32a5d036200e4e6be2336b25a86dd34e82f0cf2c685efea02212b6e7867c780</guid><pubDate>Wed, 23 Dec 2026 01:56:55 GMT</pubDate><description>&lt;p&gt;OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。&lt;/p&gt;
+&lt;p&gt;据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三方评估机构Epoch AI的测试显示，该模型在不写出“思维过程”的情况下，推理能力大幅领先于市场现有产品。&lt;/p&gt;
+&lt;p&gt;这一发现将外界视线引向一种名为“循环Transformer”（loop transformers）的秘密技术，而该技术的广泛使用，正让AI安全研究者感到不安。&lt;/p&gt;
+不写出“思考过程”的推理，“循环Transformer”技术？
+&lt;p&gt;“循环Transformer”是一种由谷歌率先开创的模型开发技术，OpenAI等多家实验室今年已开始采用。其核心在于让模型面对复杂问题时“想得更深”，同时减少对外输出的推理步骤，即通常所说的&lt;strong&gt;“思维链”（chain of thought）。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Epoch AI的评估显示，GPT-Ada相较于OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2以及谷歌的Gemini 4 Neon，在不输出思维链的情况下能完成更大量的推理工作。&lt;/p&gt;
+&lt;p&gt;目前尚不清楚造成上述评测结果的具体原因。OpenAI发言人对The Information表示，无法就模型架构置评。从过往情况看，OpenAI过去对旗下模型（如Astra AI）使用循环变换器有所克制，但Ada的测评结果表明，它能比此前的模型更充分地利用这一技术。&lt;/p&gt;
+&lt;p&gt;值得关注的技术线索来自GPT-Ada的系统卡。第三方评估机构Epoch AI在其中一项评测中发现，与OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2、谷歌的Gemini 4 Neon等模型相比，GPT-Ada在不写出“思维过程”（即思维链）的情况下完成了更多推理。&lt;/p&gt;
+&lt;p&gt;Palazzolo写道，这正是安全研究者忧虑的地方。查阅模型的思维链，是各大实验室目前确保AI行为合规的主要手段之一。一旦模型不再写出推理过程，这扇窗口便随之收窄。&lt;/p&gt;
+&lt;p&gt;不过将Ada限于小范围客户，或许有助于OpenAI在更广泛测试循环变换器的同时寻求某种折中。&lt;/p&gt;
+早期测试者反馈与管控背景
+&lt;p&gt;据报道，Ada的早期测试者表示，该模型在芯片设计和优化现有模型在芯片上的运行表现两个方向均取得了明显进展。&lt;/p&gt;
+&lt;p&gt;在模型本身之外，据一位了解相关情况的知情人士透露，Ada同属今年早些时候在数学领域取得重要发现的那批模型。&lt;/p&gt;
+&lt;p&gt;报道还指出，大型实验室逐渐收紧对最先进模型的公开访问，并非新趋势，此前已有OpenAI Daybreak和Anthropic的&amp;quot;网络验证计划&amp;quot;（Cyber Verification Program）等先例，GPT-5.6的分阶段发布也曾涉及政府介入。&lt;/p&gt;
+Voyager计划：只向VIP客户开发最先进模型
+&lt;p&gt;此次GPT-Ada访问渠道，是OpenAI周一通过官方博客宣布的新计划“Voyager”——允许特定付费客户接触其最新模型能力。同日，OpenAI还向部分客户开放了GPT-6.2 Cyber，称其为目前最强的软件安全漏洞发现和修复模型。&lt;/p&gt;
+&lt;p&gt;在商业逻辑上，研发前沿AI能力成本高昂，与付费客户合作有助于找出哪些功能最受市场认可，进而在日后面向大规模用户时做针对性优化。测试客户据报道也愿意为抢在竞争对手前体验新模型支付溢价。&lt;/p&gt;
+&lt;p&gt;此外，Anthropic周一发布了Claude Opus 5.6和Claude Sonnet 5.6，新版本限制了其他开发者调用这些模型训练自有模型的权限，同时更新了“Claude宪法”——该文件是Anthropic为其模型制定的道德框架。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 对话玄元投资杨夏：靠举债支撑的AI上半场已结束，2027年要看谁来“买单”</title><link>https://wallstreetcn.com/articles/3788683</link><guid>3590da106a63caa8ba312bca825a0dc0377d94520d681e85d90e78e85ef3d969</guid><pubDate>Wed, 23 Dec 2026 02:05:35 GMT</pubDate><description>&lt;p&gt;在过去几年间，玄元投资的主观投资负责人杨夏，成为了不少年会和大型论坛的座上宾。这一方面，得益于玄元在过去几年每年都能“押对”市场主线的良好纪录，同时也是对该团队常年深耕自上而下和行业研究的认可。&lt;/p&gt;
 &lt;p&gt;在2026年成功捕捉AI机会也成功“逃顶”后，杨夏日前在相关场合再次对2027年的宏观、市场和行业做出预判。&lt;/p&gt;
 &lt;p&gt;他会延续此前的高胜率么？他判断的2027年主要投资逻辑是什么？2027年的机会在AI、成长、消费抑或什么方面？2027年最值的警惕的挑战又是什么?&lt;/p&gt;
 &lt;p&gt;以下是我们同杨夏的深度对话内容节选。在此次对话中，杨夏给宏观和市场布局给出了明确的逻辑定调和观测体系，也提出了对AI、消费、总量各个行业的最新看法。值得仔细阅读。&lt;/p&gt;
