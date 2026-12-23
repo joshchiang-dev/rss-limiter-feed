@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 23 Dec 2026 06:59:19 GMT</lastBuildDate><item><title>[华尔街见闻] 牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断</title><link>https://wallstreetcn.com/articles/3788733</link><guid>fe9be5b719a8763249e6dde330bfa1d2159b2cfaf3bbf775bc39eb963f5c4427</guid><pubDate>Wed, 23 Dec 2026 04:00:02 GMT</pubDate><description>&lt;p&gt;高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 23 Dec 2026 07:29:36 GMT</lastBuildDate><item><title>[华尔街见闻] 牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断</title><link>https://wallstreetcn.com/articles/3788733</link><guid>fe9be5b719a8763249e6dde330bfa1d2159b2cfaf3bbf775bc39eb963f5c4427</guid><pubDate>Wed, 23 Dec 2026 04:00:02 GMT</pubDate><description>&lt;p&gt;高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。&lt;/p&gt;
 &lt;p&gt;他给出的第一条判断是，&lt;strong&gt;网络安全催生的“数字信任”开支不可削减，而这正是AI资本开支一年来一直缺少的付费客户。&lt;/strong&gt;与此同时，他强调可以“非常看好AI”，但不必“非常看好AI资本开支股”：递归式自我改进带来的效率提升，最终会压低供应商的利润率。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;估值分化已经走到极端位置。&lt;/strong&gt;信息技术板块远期市盈率为13.2倍，新兴市场科技仅为6.3倍；标普500一年已实现相关性降至10%，创20年新低。据彭博数据，Micron市净率从年内约14倍降至4.9倍，Nvidia从2024年近70倍的峰值降至12.5倍。&lt;/p&gt;
 &lt;p&gt;在利率方面，Wilson认为债券的组合逻辑重新成立，原因是美债刚经历了有记录以来最差的五年滚动回报，实际收益率处于数十年高位，他还称2027年美国增长预测从2.7%下调至2.0%。&lt;/p&gt;
@@ -294,7 +294,25 @@
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;香港恒生指数开盘涨0.86%，恒生科技指数涨1.03%。翰森制药涨2.3%，宁德时代涨2.1%，网易涨2.1%，迅策涨2.8%，MINIMAX-W涨2.1%，智谱跌1.3%，优必选跌0.6%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 港股便宜归便宜，反转还要等什么？</title><link>https://wallstreetcn.com/articles/3788741</link><guid>51eff8c4ead96e74184762b25a6464f13018cf8dce9475611197064b1a667b41</guid><pubDate>Wed, 23 Dec 2026 06:22:41 GMT</pubDate><description>&lt;p&gt;港股23日迎来反弹，恒指一度涨超2%，权重科网股集体走强。重科网股集体反弹，腾讯涨近5%，小米、京东、美团、阿里涨幅居前；此前京东宣布向追觅科技注资，帮助其恢复经营连续性。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术</title><link>https://wallstreetcn.com/articles/3788725</link><guid>c32a5d036200e4e6be2336b25a86dd34e82f0cf2c685efea02212b6e7867c780</guid><pubDate>Wed, 23 Dec 2026 01:56:55 GMT</pubDate><description>&lt;p&gt;OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。&lt;/p&gt;
+&lt;p&gt;据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三方评估机构Epoch AI的测试显示，该模型在不写出“思维过程”的情况下，推理能力大幅领先于市场现有产品。&lt;/p&gt;
+&lt;p&gt;这一发现将外界视线引向一种名为“循环Transformer”（loop transformers）的秘密技术，而该技术的广泛使用，正让AI安全研究者感到不安。&lt;/p&gt;
+不写出“思考过程”的推理，“循环Transformer”技术？
+&lt;p&gt;“循环Transformer”是一种由谷歌率先开创的模型开发技术，OpenAI等多家实验室今年已开始采用。其核心在于让模型面对复杂问题时“想得更深”，同时减少对外输出的推理步骤，即通常所说的&lt;strong&gt;“思维链”（chain of thought）。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Epoch AI的评估显示，GPT-Ada相较于OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2以及谷歌的Gemini 4 Neon，在不输出思维链的情况下能完成更大量的推理工作。&lt;/p&gt;
+&lt;p&gt;目前尚不清楚造成上述评测结果的具体原因。OpenAI发言人对The Information表示，无法就模型架构置评。从过往情况看，OpenAI过去对旗下模型（如Astra AI）使用循环变换器有所克制，但Ada的测评结果表明，它能比此前的模型更充分地利用这一技术。&lt;/p&gt;
+&lt;p&gt;值得关注的技术线索来自GPT-Ada的系统卡。第三方评估机构Epoch AI在其中一项评测中发现，与OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2、谷歌的Gemini 4 Neon等模型相比，GPT-Ada在不写出“思维过程”（即思维链）的情况下完成了更多推理。&lt;/p&gt;
+&lt;p&gt;Palazzolo写道，这正是安全研究者忧虑的地方。查阅模型的思维链，是各大实验室目前确保AI行为合规的主要手段之一。一旦模型不再写出推理过程，这扇窗口便随之收窄。&lt;/p&gt;
+&lt;p&gt;不过将Ada限于小范围客户，或许有助于OpenAI在更广泛测试循环变换器的同时寻求某种折中。&lt;/p&gt;
+早期测试者反馈与管控背景
+&lt;p&gt;据报道，Ada的早期测试者表示，该模型在芯片设计和优化现有模型在芯片上的运行表现两个方向均取得了明显进展。&lt;/p&gt;
+&lt;p&gt;在模型本身之外，据一位了解相关情况的知情人士透露，Ada同属今年早些时候在数学领域取得重要发现的那批模型。&lt;/p&gt;
+&lt;p&gt;报道还指出，大型实验室逐渐收紧对最先进模型的公开访问，并非新趋势，此前已有OpenAI Daybreak和Anthropic的&amp;quot;网络验证计划&amp;quot;（Cyber Verification Program）等先例，GPT-5.6的分阶段发布也曾涉及政府介入。&lt;/p&gt;
+Voyager计划：只向VIP客户开发最先进模型
+&lt;p&gt;此次GPT-Ada访问渠道，是OpenAI周一通过官方博客宣布的新计划“Voyager”——允许特定付费客户接触其最新模型能力。同日，OpenAI还向部分客户开放了GPT-6.2 Cyber，称其为目前最强的软件安全漏洞发现和修复模型。&lt;/p&gt;
+&lt;p&gt;在商业逻辑上，研发前沿AI能力成本高昂，与付费客户合作有助于找出哪些功能最受市场认可，进而在日后面向大规模用户时做针对性优化。测试客户据报道也愿意为抢在竞争对手前体验新模型支付溢价。&lt;/p&gt;
+&lt;p&gt;此外，Anthropic周一发布了Claude Opus 5.6和Claude Sonnet 5.6，新版本限制了其他开发者调用这些模型训练自有模型的权限，同时更新了“Claude宪法”——该文件是Anthropic为其模型制定的道德框架。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 港股便宜归便宜，反转还要等什么？</title><link>https://wallstreetcn.com/articles/3788741</link><guid>51eff8c4ead96e74184762b25a6464f13018cf8dce9475611197064b1a667b41</guid><pubDate>Wed, 23 Dec 2026 06:22:41 GMT</pubDate><description>&lt;p&gt;港股23日迎来反弹，恒指一度涨超2%，权重科网股集体走强。重科网股集体反弹，腾讯涨近5%，小米、京东、美团、阿里涨幅居前；此前京东宣布向追觅科技注资，帮助其恢复经营连续性。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;国联民生证券在2027年港股年度策略（题为“驭马回稳，引羊登峻”）中给出了一个更为冷静的判断：&lt;strong&gt;估值便宜本身不足以驱动重估，港股能否反转，更多取决于自身的盈利周期和美联储货币政策周期，而这两条线索在2027年都指向“方向向上、弹性有限”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;盈利是港股中期定价的锚。国联民生证券认为，港股业绩最差的时间可能已经过去，参考彭博一致预期，恒生指数2027年EPS同比增长12.3%（2026年为6.3%），恒生科技指数2027年EPS同比增长38.7%（2026年为-0.3%）。但该机构同时提示，盈利改善的弹性相对有限。&lt;/p&gt;
@@ -333,41 +351,7 @@
 配置：维持哑铃型
 
 &lt;p&gt;一端是红利底仓。截至2026年12月4日，恒生高股息指数股息率为6.0%，考虑20%分红税后仍高于10年期中美债利率和中证红利指数股息率；放眼全球，港股高股息资产的性价比也高于欧美日等发达市场。结构上优先关注分红率较稳定的银行、铁路公路和运营商，其次考虑有色金属和能源等有望持续获得价值重估的战略资源品。&lt;/p&gt;
-&lt;p&gt;另一端是α的精选。按中位数口径，2027年多数港股行业增速较2026年有所回落，软件服务、公用事业、可选消费零售和汽车及零配件等少数行业改善较多。科技板块中，随着AI交易逻辑从上游往下游转移，叠加估值较低且做空占比较高，待盈利预期确认回升后可右侧布局互联网龙头。内需链条关注超预期修复机会，如地产龙头、物管商管、社会服务、餐饮链及其他消费服务方向中基本面率先企稳的标的。先进制造方面，重视化工、机械、汽车、电气产品、船舶等领域全球份额提升的机会。创新药出海进入兑现期，关注海外关键数据陆续读出的头部Biotech与创新药收入占比持续提升的Pharma龙头。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术</title><link>https://wallstreetcn.com/articles/3788725</link><guid>c32a5d036200e4e6be2336b25a86dd34e82f0cf2c685efea02212b6e7867c780</guid><pubDate>Wed, 23 Dec 2026 01:56:55 GMT</pubDate><description>&lt;p&gt;OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。&lt;/p&gt;
-&lt;p&gt;据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三方评估机构Epoch AI的测试显示，该模型在不写出“思维过程”的情况下，推理能力大幅领先于市场现有产品。&lt;/p&gt;
-&lt;p&gt;这一发现将外界视线引向一种名为“循环Transformer”（loop transformers）的秘密技术，而该技术的广泛使用，正让AI安全研究者感到不安。&lt;/p&gt;
-不写出“思考过程”的推理，“循环Transformer”技术？
-&lt;p&gt;“循环Transformer”是一种由谷歌率先开创的模型开发技术，OpenAI等多家实验室今年已开始采用。其核心在于让模型面对复杂问题时“想得更深”，同时减少对外输出的推理步骤，即通常所说的&lt;strong&gt;“思维链”（chain of thought）。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Epoch AI的评估显示，GPT-Ada相较于OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2以及谷歌的Gemini 4 Neon，在不输出思维链的情况下能完成更大量的推理工作。&lt;/p&gt;
-&lt;p&gt;目前尚不清楚造成上述评测结果的具体原因。OpenAI发言人对The Information表示，无法就模型架构置评。从过往情况看，OpenAI过去对旗下模型（如Astra AI）使用循环变换器有所克制，但Ada的测评结果表明，它能比此前的模型更充分地利用这一技术。&lt;/p&gt;
-&lt;p&gt;值得关注的技术线索来自GPT-Ada的系统卡。第三方评估机构Epoch AI在其中一项评测中发现，与OpenAI的GPT-6.2 Astra、Anthropic的Claude Fable 5.2、谷歌的Gemini 4 Neon等模型相比，GPT-Ada在不写出“思维过程”（即思维链）的情况下完成了更多推理。&lt;/p&gt;
-&lt;p&gt;Palazzolo写道，这正是安全研究者忧虑的地方。查阅模型的思维链，是各大实验室目前确保AI行为合规的主要手段之一。一旦模型不再写出推理过程，这扇窗口便随之收窄。&lt;/p&gt;
-&lt;p&gt;不过将Ada限于小范围客户，或许有助于OpenAI在更广泛测试循环变换器的同时寻求某种折中。&lt;/p&gt;
-早期测试者反馈与管控背景
-&lt;p&gt;据报道，Ada的早期测试者表示，该模型在芯片设计和优化现有模型在芯片上的运行表现两个方向均取得了明显进展。&lt;/p&gt;
-&lt;p&gt;在模型本身之外，据一位了解相关情况的知情人士透露，Ada同属今年早些时候在数学领域取得重要发现的那批模型。&lt;/p&gt;
-&lt;p&gt;报道还指出，大型实验室逐渐收紧对最先进模型的公开访问，并非新趋势，此前已有OpenAI Daybreak和Anthropic的&amp;quot;网络验证计划&amp;quot;（Cyber Verification Program）等先例，GPT-5.6的分阶段发布也曾涉及政府介入。&lt;/p&gt;
-Voyager计划：只向VIP客户开发最先进模型
-&lt;p&gt;此次GPT-Ada访问渠道，是OpenAI周一通过官方博客宣布的新计划“Voyager”——允许特定付费客户接触其最新模型能力。同日，OpenAI还向部分客户开放了GPT-6.2 Cyber，称其为目前最强的软件安全漏洞发现和修复模型。&lt;/p&gt;
-&lt;p&gt;在商业逻辑上，研发前沿AI能力成本高昂，与付费客户合作有助于找出哪些功能最受市场认可，进而在日后面向大规模用户时做针对性优化。测试客户据报道也愿意为抢在竞争对手前体验新模型支付溢价。&lt;/p&gt;
-&lt;p&gt;此外，Anthropic周一发布了Claude Opus 5.6和Claude Sonnet 5.6，新版本限制了其他开发者调用这些模型训练自有模型的权限，同时更新了“Claude宪法”——该文件是Anthropic为其模型制定的道德框架。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向</title><link>https://wallstreetcn.com/articles/3788738</link><guid>e1cc0177a80fc20de742df66d07116e0d102c000486ddc94ecae02b55a5efad8</guid><pubDate>Wed, 23 Dec 2026 04:01:06 GMT</pubDate><description>&lt;p&gt;金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。&lt;strong&gt;真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，预计金价将在2027年底前后“向每盎司5000美元迈进”，较当前水平约有38%的空间。&lt;/p&gt;
-&lt;p&gt;TD Cowen给出的路径是：美联储1月和3月各加息一次，将政策利率推至4.50%–4.75%，并称“风险偏向进一步紧缩”；随后经济增长从2.8%放缓至2.1%，消费者支出在下半年走弱，失业率升至4.4%。该行警告，&lt;strong&gt;美联储过度紧缩的风险很高，这可能带来股市与经济走弱、利息支出螺旋式上升以及对财政主导的担忧，最终迫使美联储在通胀完全回到正常水平之前就提前转向。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对投资者而言，方向清楚，时点存疑。高盛期货策略师Robert Quinn指出，该行三项动量信号目前仍全部为负，“动量转向仍未出现”，并提醒美联储的加息周期在历史上曾压过类似的技术性顺风。TD Cowen商品策略师Bart Melek与Ryan McKay说得更直接：上行的时点、而非方向，才是主要问题，第一季度可能先让多头受伤。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-目标价并不新鲜，分歧在路径
-&lt;p&gt;5000美元并非TD Cowen独有，UBS和SocGen同样给出了这一水平，这也是该行目标价本身最缺乏信息量的部分。真正值得投资者注意的是它设想的顺序：&lt;strong&gt;先被鹰派立场打压，再重新上涨”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;按这一框架，债券的处理方式是逢弱买入。TD Cowen认为10年期美债公允价值在4.50%至5.25%之间，2027年底收益率为4.90%，并倾向于在该区间上沿附近做多；当前收益率约5.02%，已接近其“偏贵”的一端。该行汇率团队同时判断美元将与美联储同步在第一季度末见顶。若这一判断成立，压制金价的两大因素将在数周内先后解除。&lt;/p&gt;
-CTA已满仓做空，谁还有子弹
-&lt;p&gt;TD Cowen认为，价格之外的另一半逻辑在于，谁还能继续卖出黄金。Melek与McKay写道：&lt;strong&gt;“激进的加息路径已经被定价，投机性期货头寸也已被洗出，CTA处于最大空头。”&lt;/strong&gt;这些趋势跟随者“有充足的资金重新做多”，该行认为它们将成为推动金价再度显著站上4000美元的关键力量。&lt;/p&gt;
-&lt;p&gt;高盛期货部门认同这一格局，但对时点更谨慎。Quinn测算，最近的触发条件要求金价较上周五收盘上涨约5%，约合3860美元，而当日金价走势相反。随着美元走强，投机性多头已大幅萎缩。&lt;/p&gt;
-央行与实物买盘仍在
-&lt;p&gt;杠杆资金离场时，金价没有跌得更深，原因在于仍有买家接盘。TD Cowen指出：“近期市场动荡中，杠杆资金减持了黄金，但实物需求依然稳健，ETF流出非常有限，央行在逢低买入。”该行引用世界黄金协会的调查称，45%的央行希望持有更多黄金。&lt;/p&gt;
-&lt;p&gt;TD Cowen还提到一个更边缘的资金来源：对加密加密技术被攻破的担忧，已推动资金“从加密资产流入黄金”，而这“可能只是开始”。但按高盛的统计，这部分资金流已经消退。&lt;/p&gt;
-5000美元需要三个条件同时成立
-&lt;p&gt;TD Cowen列出了自身预测的前提：&lt;strong&gt;油价企稳、工资增速不加快、通胀趋势回落至3%以下。&lt;/strong&gt;这些条件并不轻松：WTI原油在82美元附近，霍尔木兹周边油轮遇袭。&lt;/p&gt;
-&lt;p&gt;预测本身也有内部矛盾。该行称2027年通胀将“高得令人不安”，却预计年底整体CPI为2.0%、核心PCE为2.6%。如果通胀真的回到2.0%，美联储降息是因为它赢了，而对黄金来说，一个赢了的美联储远不如一个被迫转向的美联储有吸引力。UBS的情景设置说明了这一差异：基准情形为5000美元，但在对股票有利的情形下仅为3800美元，几乎不比当前水平高；该行最高的5500美元，对应的是AI泡沫破裂的情形。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会</title><link>https://wallstreetcn.com/articles/3788642</link><guid>936e285af9b9bd479af8b4c910112714e412b084ffe259794483504b27e378c9</guid><pubDate>Wed, 23 Dec 2026 03:10:19 GMT</pubDate><description>&lt;p&gt;12月19日，华尔街见闻和中欧国际工商学院EMBA联合主办，宁波银行特约呈现的第九届「Alpha峰会」如期举行。赤兔研究创始人刘迪凡接受了华尔街见闻的专访。&lt;/p&gt;
+&lt;p&gt;另一端是α的精选。按中位数口径，2027年多数港股行业增速较2026年有所回落，软件服务、公用事业、可选消费零售和汽车及零配件等少数行业改善较多。科技板块中，随着AI交易逻辑从上游往下游转移，叠加估值较低且做空占比较高，待盈利预期确认回升后可右侧布局互联网龙头。内需链条关注超预期修复机会，如地产龙头、物管商管、社会服务、餐饮链及其他消费服务方向中基本面率先企稳的标的。先进制造方面，重视化工、机械、汽车、电气产品、船舶等领域全球份额提升的机会。创新药出海进入兑现期，关注海外关键数据陆续读出的头部Biotech与创新药收入占比持续提升的Pharma龙头。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会</title><link>https://wallstreetcn.com/articles/3788642</link><guid>936e285af9b9bd479af8b4c910112714e412b084ffe259794483504b27e378c9</guid><pubDate>Wed, 23 Dec 2026 03:10:19 GMT</pubDate><description>&lt;p&gt;12月19日，华尔街见闻和中欧国际工商学院EMBA联合主办，宁波银行特约呈现的第九届「Alpha峰会」如期举行。赤兔研究创始人刘迪凡接受了华尔街见闻的专访。&lt;/p&gt;
 &lt;p&gt;他认为AI硬件牛市正走向周期收尾，主动机构在AI浪潮里的真实收获仍停留在流程提效，而美股在2027年初大概率还要经历一轮预期下修与再定价。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;精彩观点：&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
@@ -514,7 +498,23 @@ FOF “头牌”上桌
 &lt;p&gt;主动权益产品数量有限，仅 5 只，包括普通股票型 1 只、偏股混合型 4 只，更多指向金融、医疗、成长等细分方向。&lt;/p&gt;
 &lt;p&gt;稳健配置型产品同样布局完整，涵盖 FOF、固收 + 以及中长期封闭债，其中 FOF 共计 3 只，偏债混合及二级债基等 “固收 +” 产品 4 只，另有 3 只 63 个月封闭运作的中长期纯债基金。&lt;/p&gt;
 &lt;p&gt;整体来看，这批新发基金兼顾不同的投资需求，既有瞄准行业机会的主题产品，也有不少追求收益平稳的理财选择。&lt;/p&gt;
-&lt;p&gt;而近一个月，A股维持震荡格局，大盘涨跌幅度有限，不同行业之间走势差距很大，板块轮动较快。此时募集稳健类产品，或许定位也在于此，不用追求短期暴涨，可以用来充当个人或家庭投资里的 “压舱部分”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步</title><link>https://wallstreetcn.com/articles/3788709</link><guid>8ebeb05a457b9ff9a6f66be355ef9ca275806eae4a7f457752b08a8507ef22cb</guid><pubDate>Tue, 22 Dec 2026 21:00:18 GMT</pubDate><description>&lt;p&gt;12月22日，OpenAI对既有的金融服务版ChatGPT进行了一次重磅升级。&lt;/p&gt;
+&lt;p&gt;而近一个月，A股维持震荡格局，大盘涨跌幅度有限，不同行业之间走势差距很大，板块轮动较快。此时募集稳健类产品，或许定位也在于此，不用追求短期暴涨，可以用来充当个人或家庭投资里的 “压舱部分”。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向</title><link>https://wallstreetcn.com/articles/3788738</link><guid>e1cc0177a80fc20de742df66d07116e0d102c000486ddc94ecae02b55a5efad8</guid><pubDate>Wed, 23 Dec 2026 04:01:06 GMT</pubDate><description>&lt;p&gt;金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。&lt;strong&gt;真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，预计金价将在2027年底前后“向每盎司5000美元迈进”，较当前水平约有38%的空间。&lt;/p&gt;
+&lt;p&gt;TD Cowen给出的路径是：美联储1月和3月各加息一次，将政策利率推至4.50%–4.75%，并称“风险偏向进一步紧缩”；随后经济增长从2.8%放缓至2.1%，消费者支出在下半年走弱，失业率升至4.4%。该行警告，&lt;strong&gt;美联储过度紧缩的风险很高，这可能带来股市与经济走弱、利息支出螺旋式上升以及对财政主导的担忧，最终迫使美联储在通胀完全回到正常水平之前就提前转向。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对投资者而言，方向清楚，时点存疑。高盛期货策略师Robert Quinn指出，该行三项动量信号目前仍全部为负，“动量转向仍未出现”，并提醒美联储的加息周期在历史上曾压过类似的技术性顺风。TD Cowen商品策略师Bart Melek与Ryan McKay说得更直接：上行的时点、而非方向，才是主要问题，第一季度可能先让多头受伤。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+目标价并不新鲜，分歧在路径
+&lt;p&gt;5000美元并非TD Cowen独有，UBS和SocGen同样给出了这一水平，这也是该行目标价本身最缺乏信息量的部分。真正值得投资者注意的是它设想的顺序：&lt;strong&gt;先被鹰派立场打压，再重新上涨”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;按这一框架，债券的处理方式是逢弱买入。TD Cowen认为10年期美债公允价值在4.50%至5.25%之间，2027年底收益率为4.90%，并倾向于在该区间上沿附近做多；当前收益率约5.02%，已接近其“偏贵”的一端。该行汇率团队同时判断美元将与美联储同步在第一季度末见顶。若这一判断成立，压制金价的两大因素将在数周内先后解除。&lt;/p&gt;
+CTA已满仓做空，谁还有子弹
+&lt;p&gt;TD Cowen认为，价格之外的另一半逻辑在于，谁还能继续卖出黄金。Melek与McKay写道：&lt;strong&gt;“激进的加息路径已经被定价，投机性期货头寸也已被洗出，CTA处于最大空头。”&lt;/strong&gt;这些趋势跟随者“有充足的资金重新做多”，该行认为它们将成为推动金价再度显著站上4000美元的关键力量。&lt;/p&gt;
+&lt;p&gt;高盛期货部门认同这一格局，但对时点更谨慎。Quinn测算，最近的触发条件要求金价较上周五收盘上涨约5%，约合3860美元，而当日金价走势相反。随着美元走强，投机性多头已大幅萎缩。&lt;/p&gt;
+央行与实物买盘仍在
+&lt;p&gt;杠杆资金离场时，金价没有跌得更深，原因在于仍有买家接盘。TD Cowen指出：“近期市场动荡中，杠杆资金减持了黄金，但实物需求依然稳健，ETF流出非常有限，央行在逢低买入。”该行引用世界黄金协会的调查称，45%的央行希望持有更多黄金。&lt;/p&gt;
+&lt;p&gt;TD Cowen还提到一个更边缘的资金来源：对加密加密技术被攻破的担忧，已推动资金“从加密资产流入黄金”，而这“可能只是开始”。但按高盛的统计，这部分资金流已经消退。&lt;/p&gt;
+5000美元需要三个条件同时成立
+&lt;p&gt;TD Cowen列出了自身预测的前提：&lt;strong&gt;油价企稳、工资增速不加快、通胀趋势回落至3%以下。&lt;/strong&gt;这些条件并不轻松：WTI原油在82美元附近，霍尔木兹周边油轮遇袭。&lt;/p&gt;
+&lt;p&gt;预测本身也有内部矛盾。该行称2027年通胀将“高得令人不安”，却预计年底整体CPI为2.0%、核心PCE为2.6%。如果通胀真的回到2.0%，美联储降息是因为它赢了，而对黄金来说，一个赢了的美联储远不如一个被迫转向的美联储有吸引力。UBS的情景设置说明了这一差异：基准情形为5000美元，但在对股票有利的情形下仅为3800美元，几乎不比当前水平高；该行最高的5500美元，对应的是AI泡沫破裂的情形。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步</title><link>https://wallstreetcn.com/articles/3788709</link><guid>8ebeb05a457b9ff9a6f66be355ef9ca275806eae4a7f457752b08a8507ef22cb</guid><pubDate>Tue, 22 Dec 2026 21:00:18 GMT</pubDate><description>&lt;p&gt;12月22日，OpenAI对既有的金融服务版ChatGPT进行了一次重磅升级。&lt;/p&gt;
 &lt;p&gt;OpenAI此前就已经推出过面向银行、资管和投资机构的金融专属版本，也接通了部分基础数据源和Office插件。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;但这一次，它直接换装了本月初刚发布的GPT-6.3 Astra模型，重建了金融搜索索引，并一口气补齐了公司筛选器、邮件端对比工具以及LSEG一致预期、Grata私营公司数据库等核心拼图。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
