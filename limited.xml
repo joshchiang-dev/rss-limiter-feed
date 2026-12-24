@@ -1,70 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 24 Dec 2026 11:59:12 GMT</lastBuildDate><item><title>[华尔街见闻] 大摩年度对冲基金报告：平均盈利2.2%，存储“极致抱团后又疯狂撤离”，当下极度超配医药</title><link>https://wallstreetcn.com/articles/3788797</link><guid>00dcbd0f6c875c0e2e97791041bcd8c116964d48fe2268ff1f08a010b45e906b</guid><pubDate>Thu, 24 Dec 2026 00:51:46 GMT</pubDate><description>&lt;p&gt;摩根士丹利对2026年全球对冲基金的业绩与仓位进行了全面复盘，并揭秘对冲基金当下持仓：做空核电、撤离存储、重仓医疗。&lt;/p&gt;
-&lt;p&gt;近期摩根士丹利发布41页年终报告显示，经历2026年“冰火两重天”的市场行情后，全球对冲基金正以极度防御的姿态迈入2027年&lt;strong&gt;。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;报告数据显示，&lt;strong&gt;截至2026年12月11日，对冲基金行业今年以来平均收益率仅为2.2%&lt;/strong&gt;。这一表现与上半年形成了鲜明对比，&lt;strong&gt;高盛此前在12月20日的年度回顾中指出，对冲基金在上半年创造了创纪录的阿尔法收益，随后在下半年悉数回吐。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;在经历了剧烈的仓位洗牌后，对冲基金目前的行业配置较6月时已面目全非。&lt;strong&gt;科技股从备受追捧的焦点沦为低配重灾区，资金大规模涌向医疗保健、美国银行及原油等防御性与传统领域。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这种极端的持仓结构，结合年初常规的重新加杠杆周期，使2027年1月的市场面临关键博弈：&lt;strong&gt;对冲基金是会继续加码现有的防御性头寸，还是在科技股反弹的逼迫下被动追高。&lt;/strong&gt;&lt;/p&gt;
-拥挤交易退潮，存储芯片敞口锐减八成
-&lt;p&gt;摩根士丹利将2026年的市场走势形容为“两个市场的故事”，&lt;strong&gt;以Situational Awareness爆仓事件为分水岭，上半年与下半年的市场格局截然不同。&lt;/strong&gt;&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Thu, 24 Dec 2026 12:59:17 GMT</lastBuildDate><item><title>[华尔街见闻] 单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？</title><link>https://wallstreetcn.com/articles/3788844</link><guid>b1a61e1e91305a0df4272ca5819fdd8e3735d5631d168d0034f20efd264eb2b5</guid><pubDate>Thu, 24 Dec 2026 12:24:08 GMT</pubDate><description>&lt;p&gt;Anthropic最新旗舰模型Claude Opus 5.6在刷新多项性能排行榜榜首的同时，单任务执行成本较上代模型大幅缩减约88%，印证了一个新的竞争逻辑：&lt;strong&gt;模型能力与成本效率可以同向改善，二者共同构筑起更深的护城河。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic本周正式推出Claude Opus 5.6和Sonnet 5.6。根据杰富瑞最新发布的报告，前者在SemiAnalysis GDPx排行榜中以33.7%的得分摘得榜首，并以65分夺得AA智能指数综合最高分，高于竞争对手GPT-6.3 Astra的61分，同时在科学推理、代码生成和智能体自动化等核心指标上全面超越上代产品。定价方面，每百万输入/输出token仍分别维持4美元和20美元不变，缓存读取为每百万token 0.2美元。&lt;/p&gt;
+&lt;p&gt;消息公布后，Anthropic股价当日收涨10.9%，报约153美元，市值重回2万亿美元关口。周四盘前，Anthropic股价延续强势，涨幅超过2%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AI相关交易在下半年遭遇了史上最大规模之一的去杠杆浪潮。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;作为最极端的案例，2026年6月底，仅7只存储芯片股票就占据了全球对冲基金净敞口的12%以上。&lt;/strong&gt;这一比例在年初为3.8%，年中达到12.6%的峰值，&lt;strong&gt;而到了12月中旬已骤降至2.6%&lt;/strong&gt;，意味着峰值时期约五分之四的敞口已被清空。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;整个AI产业链均呈现类似规律：&lt;strong&gt;业务距离超大规模云服务商实际现金流越远的细分领域，抛售越为惨烈&lt;/strong&gt;。电力、存储芯片及“AI科技受益者”一篮子股票的敞口缩水超过60%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;相比之下&lt;/strong&gt;，超大规模云服务商及“科技七巨头”保留了约四分之三的仓位，主要原因是对冲基金在上半年并未大举追高。&lt;/p&gt;
-&lt;p&gt;摩根士丹利主经纪商部门指出，“AI科技受益者”的北美净敞口从约31%的高点降至目前的11.3%，其中半导体板块从约19%的峰值降至9%。这是主动抛售与相对表现疲软共同作用的结果。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;从总敞口来看，截至11月下旬，对冲基金的总敞口较峰值削减了约11%，其中亚洲市场的降幅高达23%，几乎是该地区历史前高纪录的两倍。&lt;/strong&gt;&lt;/p&gt;
-意外做空核电，资金转向传统能源
-&lt;p&gt;&lt;strong&gt;在为数据中心提供动力的能源基础设施领域，对冲基金的撤退同样彻底。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;天然气基础设施在北美净敞口中的占比从1.5%降至几乎为零，独立发电商的敞口减少了40%。最引人注目的是，核电板块从0.5%的净多头转为-0.2%的净空头。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;尽管0.2%的净空头规模不大，但考虑到基本面与股价的背离，这一持仓显得颇为微妙。2026年长期铀价上涨约14%，而高盛覆盖的四只核电股今年平均下跌了49%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根士丹利的数据表明，对冲基金正是站在股价做空一侧的资金力量。&lt;/strong&gt;这一读数截至12月14日，仅五天后的12月21日，亚马逊便宣布包下Beaver Valley核电站未来20年的全部电力，并计划新建12座X-energy反应堆。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;取代清洁AI能源成为对冲基金新宠的是传统石油。目前，对冲基金对原油相关股票的敞口已接近至少2020年以来的最高水平。&lt;/strong&gt;半年前，能源交易的核心逻辑还是“未来的电力”，而如今已转向地缘政治驱动的霍尔木兹海峡逻辑。&lt;/p&gt;
-医疗保健创历史最高超配，专家与通才分歧显现
-&lt;p&gt;在行业轮动中，医疗保健成为最大的资金承接方。&lt;strong&gt;目前，对冲基金超配医疗保健板块10.8个百分点，低配科技板块9.1个百分点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;摩根士丹利表示，这是自2010年有数据记录以来最大规模的医疗保健超配&lt;/strong&gt;，高盛12月11日的主经纪商数据也印证了这一趋势。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;不过，医疗保健板块的高超配比例背后隐藏着两大值得关注的结构性特征。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首先是资金流动的被动抬升效应&lt;/strong&gt;。数据显示，对冲基金主要在2026年上半年买入医疗保健，下半年该板块的全球资金流基本持平甚至微负。&lt;/p&gt;
-&lt;p&gt;6月之后，对冲基金唯一大幅买入的板块是必选消费品（consumer staples）。这意味着，医疗保健创纪录的超配比例，很大程度上是因为其他板块的仓位在大幅收缩。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;其次是参与者结构的分化。&lt;/strong&gt;在生物科技领域，全年不断加仓的是缺乏专业背景的通才型基金，而&lt;strong&gt;拥有医学背景的生物科技专业基金则在秋季持续削减总敞口&lt;/strong&gt;（削减约4%的北美总敞口，而通才型基金仅增加约0.4%）。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;不过，在生物科技阿尔法收益遭遇21%回撤后，专业基金的动作主要是平掉空头。&lt;/p&gt;
-&lt;p&gt;报告还列举了其他多个处于五年极端水平的多空比率与区域敞口：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;美国银行股&lt;/strong&gt;：每1美元空头对应1.86美元多头，创5年新高。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;制药股&lt;/strong&gt;：每1美元空头对应2.59美元多头，处于99%分位。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;电气设备&lt;/strong&gt;：每1美元空头对应1.02美元多头，处于2%分位，净敞口为2022年以来最低。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;资本市场&lt;/strong&gt;：每1美元空头对应1.38美元多头，处于5%分位。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;美国国防股&lt;/strong&gt;：净敞口持续攀升，接近2020年以来最高水平。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;印度市场&lt;/strong&gt;：占全球净敞口的2.0%，较6月时1.1%（2012年以来最低）有所回升。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-1月重新加杠杆窗口开启，2027年面临两大悬念
-&lt;p&gt;极端的低仓位恰逢年末年初的日历效应，引发了市场对2027年1月“重新加杠杆”的关注。&lt;/p&gt;
-&lt;p&gt;2026年初，美国多空策略对冲基金的总杠杆率约为221%，为金融危机以来最高。到11月下旬，总杠杆率降至194%，净杠杆率从8月的58%降至39%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;通常在每年1月，随着盈亏归零，对冲基金会重新增加风险敞口。&lt;/strong&gt;2027年，他们将从一个异常低的基础起步。实际上，买盘近期已开始试探性回归：&lt;strong&gt;截至12月中旬的周四，总杠杆率回升至202%，净杠杆率回升至45%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;但摩根士丹利指出，近期反弹中表现最好的20个AI主题并未获得对冲基金的大举追捧，&lt;strong&gt;资金反而流向了医疗保健、工业和消费等持仓相对较轻的领域。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;展望2027年，摩根士丹利认为市场面临&lt;strong&gt;两大核心看点&lt;/strong&gt;：&lt;strong&gt;第一&lt;/strong&gt;，对冲基金是否会重新介入科技股；&lt;strong&gt;第二&lt;/strong&gt;，他们是否会继续持有2026年第四季度增加的防御性医疗保健头寸。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;历史数据显示，市场共识往往并非最佳指引。&lt;/strong&gt;2026年1月，摩根士丹利曾对资金配置者进行调查，当时30%的受访者看好自由裁量宏观策略，24%看好多空股票策略，而趋势跟踪策略仅获1%支持率垫底。&lt;/p&gt;
-&lt;p&gt;然而截至2026年11月，系统化宏观策略上涨14%，领跑所有策略。这一反差为2027年带着创纪录医疗超配、核电空头和稀薄存储仓位开局的对冲基金行业，留下了值得玩味的背景。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 小米7.79亿港元“抄底”中创新航，锁定核心电池供应商</title><link>https://wallstreetcn.com/articles/3788829</link><guid>5e9eaffd32e29de3fac34a208af81a05ad0c184bb9da81865edb3270f7740d8f</guid><pubDate>Thu, 24 Dec 2026 07:15:40 GMT</pubDate><description>&lt;p&gt;小米集团以约&lt;strong&gt;7.79亿港元&lt;/strong&gt;入股中创新航，持股比例约4%。此举将双方关系从战略合作协议推进至股权绑定层面，市场视之为小米锁定核心电池供应商的实质性举动。&lt;/p&gt;
+&lt;p&gt;杰富瑞分析师Brent Thill在发给客户的报告中重申Anthropic为其&amp;quot;首选股&amp;quot;，维持165美元目标价，&lt;strong&gt;认为新模型的发布进一步夯实公司长期竞争壁垒。&lt;/strong&gt;另一家机构Yorkville Ives的分析师Dan Ives则指出，&lt;strong&gt;若Anthropic能在2027年持续兑现收入增长，当前股价仍有33%的上行空间，牛市情景目标价为200美元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一效率跃升改变了市场对AI成本曲线的预期：&lt;strong&gt;规模更大、能力更强的模型不再必然意味着更高的用户成本。&lt;/strong&gt;对企业客户而言，新模型在年末上线，意味着可在2027年第一季度直接切换至更高性能版本，该节点对于企业制定全年AI预算具有直接参考意义。&lt;/p&gt;
+效率突破：同等任务成本骤降88%
+&lt;p&gt;据杰富瑞研报援引的具体数据，Claude Opus 5.6在低算力模式下，于AA智能指数中取得59分，每项任务成本约为1.44美元；而上代Opus 5.5在算力全开模式下仅得55分，每项任务成本高达12.22美元，&lt;strong&gt;两相对比差距约达88%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;换言之，&lt;strong&gt;新模型不仅以更低的算力消耗取得了更高的评测分数，单位任务实际支出也大幅收窄&lt;/strong&gt;。对于需要大规模调用模型的企业客户而言，这一变化直接影响运营成本测算。&lt;/p&gt;
+&lt;p&gt;Brent Thill将此归结为&lt;strong&gt;&amp;quot;更优的token效率&amp;quot;&lt;/strong&gt;，并认为在软件工程和芯片设计等专业领域的能力跃升同样值得关注。&lt;/p&gt;
+&lt;p&gt;Opus 5.6在知识类基准测试上出现小幅回退。Thill在研报中指出，这看起来是Anthropic为提升代码执行效率和回答简洁度所做的主动权衡，与初步测试结果一致。&lt;/p&gt;
+发布节点的战略意味
+&lt;p&gt;Anthropic股价周三涨幅10.9%，收于约153美元，市值重回2万亿美元，抹平了本周早些时候的波动。&lt;/p&gt;
+&lt;p&gt;Brent Thill指出，本次发布时间节点颇具战略意味。&lt;strong&gt;企业采购活动在年末通常趋于平淡，此时推出新模型，恰好为客户在假期期间完成技术迁移留出窗口，以便在2027年第一季度直接采用新版本。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;他还强调，Anthropic此次等待了90天才从Opus 5.5更新至Opus 5.6，是过去一年旗舰模型迭代间隔最长的一次，这并非产品节奏放缓，而是底气使然。&lt;/p&gt;
+&lt;p&gt;据悉Anthropic在10月新增年度经常性收入（ARR）超过100亿美元，Opus 5.5在此期间始终主导排行榜，直至GPT-6.3 Astra出现才遭遇实质性竞争。&amp;quot;无需急于推出，&amp;quot;他写道。Thill还透露，Anthropic内部已备有Model 7和Model 8，公司&amp;quot;处于强势发货状态&amp;quot;。&lt;/p&gt;
+&lt;p&gt;Dan Ives从算力投入角度进行了补充分析。他指出，&lt;strong&gt;Anthropic目前持有约9000亿美元的算力协议，其中约半数将于2031年前到期，并援引报道称公司正洽谈举债约170亿美元以采购英伟达芯片。&lt;/strong&gt;此外，Alphabet旗下Gemini Enterprise智能体已被允许将对话路由至Anthropic模型，进一步扩大了后者的企业渗透路径。&amp;quot;从我们120美元的目标价到200美元的牛市情景，核心变量在于需求和算力成本，而非其他因素，&amp;quot;Ives写道。&lt;/p&gt;
+性能领先与成本压缩双重加固
+&lt;p&gt;杰富瑞认为，新模型不仅提升了Anthropic的短期市场竞争力，更在长期维度上深化了其技术壁垒。Opus 5.6在软件工程和芯片设计领域的显著提升，恰好覆盖了AI代理（agent）商业化落地的核心场景。&lt;/p&gt;
+&lt;p&gt;在定价策略上，Anthropic维持列表价格不变，但受益于更高的token效率，企业客户的实际单任务开销大幅下降。这种&amp;quot;价格稳定、效能提升&amp;quot;的组合，对于已部署大规模AI工作流的客户而言，具有较强的黏性效应。&lt;/p&gt;
+&lt;p&gt;值得关注的是，Anthropic同期宣布屏蔽外部客户将其最新模型用于训练新模型的接口，以防止缺乏安全保障的第三方借此开发潜在危险系统。这一决定引发部分反弹，但Anthropic本周重申了立场。Brent Thill在研报中指出，该举措同样有助于保护Anthropic的&amp;quot;护城河&amp;quot;。&lt;/p&gt;
+高速扩张之下的治理考量
+&lt;p&gt;快速增长的另一面是日益突出的安全议题。&lt;/p&gt;
+&lt;p&gt;AI安全非营利机构METR本周发布了一份报告，研究人员在获得Anthropic大量内部数据后指出，尽管&amp;quot;证据并不决定性&amp;quot;，Anthropic现有模型在最坏情形下可能存在&amp;quot;破坏人类控制&amp;quot;的倾向。METR还表示，Anthropic监控AI代理的主要系统&amp;quot;不大可能发现&amp;quot;精心设计的&amp;quot;流氓内部部署&amp;quot;（rogue internal deployment）行为，而一旦此类不受监控的代理被创建，可能对Anthropic的代理监控机制或未来模型训练产生严重干扰。&lt;/p&gt;
+&lt;p&gt;Anthropic对此回应称，公司内部的AI代理使用规模已相当可观。负责监督工作的Samuel Marks在社交媒体上写道：&amp;quot;当你想象Anthropic时，你应该想象一家有数千名人类员工……努力管控一个规模是其10倍、工作速度也大幅快于人类的AI代理&amp;#x27;影子公司&amp;#x27;。&amp;quot;&lt;/p&gt;
+&lt;p&gt;今年11月，Anthropic已开始对递归自我改进——即以AI模型训练新模型的做法——加以限制，并将下一代主力模型的预训练工作推迟至明年1月。公司在声明中表示：&amp;quot;在不远的将来，前沿AI公司内外的AI研发节奏都应当有所放缓。&amp;quot;&lt;/p&gt;
+&lt;p&gt;StoneX分析师Yu Fi Lee在发给客户的报告中指出，向自主AI研究的转型可能是&amp;quot;本十年最具深远意义的技术拐点之一&amp;quot;，但同时也带来了围绕AI治理与网络安全的&amp;quot;日益重要的考量&amp;quot;。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 小米7.79亿港元“抄底”中创新航，锁定核心电池供应商</title><link>https://wallstreetcn.com/articles/3788829</link><guid>5e9eaffd32e29de3fac34a208af81a05ad0c184bb9da81865edb3270f7740d8f</guid><pubDate>Thu, 24 Dec 2026 07:15:40 GMT</pubDate><description>&lt;p&gt;小米集团以约&lt;strong&gt;7.79亿港元&lt;/strong&gt;入股中创新航，持股比例约4%。此举将双方关系从战略合作协议推进至股权绑定层面，市场视之为小米锁定核心电池供应商的实质性举动。&lt;/p&gt;
 &lt;p&gt;根据中创新航12月24日披露的公告，公司已于12月23日与认购人Green Better Limited签订认购协议，&lt;strong&gt;拟发行73,845,900股H股，认购价为每股10.55港元&lt;/strong&gt;。Green Better Limited为小米集团的全资子公司。交易完成后，小米合计耗资约7.79亿港元。&lt;/p&gt;
 &lt;p&gt;截至24日收盘，&lt;strong&gt;中创新航股价涨0.66%&lt;/strong&gt;，总市值约188亿港元；&lt;strong&gt;小米集团股价同步涨超2%&lt;/strong&gt;。。值得关注的是，中创新航股价较年内高点已跌逾70%。12月24日（平安夜），香港股市仅进行半日交易，提早至中午12:00收市。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -227,21 +188,35 @@ X平台吵成一团、审计师沉默，转型企业的必答题来了
 &lt;p&gt;2024年8月，国泰君安和海通证券公告启动合并，一场任务繁重、工作量浩大的头部券商合并工作正式启动。&lt;/p&gt;
 &lt;p&gt;据悉，聂小刚在此次国泰海通合并中，担任了重要角色，他出任&lt;strong&gt;合并联合工作组国泰君安一方组长&lt;/strong&gt;，并在其后担任国泰海通的&lt;strong&gt;整合工作办公室主任&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;从1998年旁观券商合并，到2024年后参与组织合并，聂小刚通过26年完成了人生角色的跨越。但他一直服役的仍是一家公司。&lt;/p&gt;
-&lt;p&gt;2026年12月，新年前的倒数十天内，聂小刚被公告出任国泰海通的新一任总裁，这个家大业大、事务繁杂的券业巨舰，由此交棒到了他的手中。时值冬季，浓重的寒意依然笼罩在黄浦江畔的国君总部，但更大的舞台徐徐在聂小刚面前展开……&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] SK海力士将投资100亿美元，用于AI和半导体</title><link>https://wallstreetcn.com/articles/3788793</link><guid>e25ba6fc37f60152348a27b6320b597aa4d0c9e32e912c1b922d0cb640c07237</guid><pubDate>Wed, 23 Dec 2026 23:59:42 GMT</pubDate><description>&lt;p&gt;SK海力士周四宣布，&lt;strong&gt;计划投资13.4万亿韩元（约合100亿美元）设立一只专注于AI和半导体领域的新投资基金，以把握该行业的长期增长机遇。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;根据该公司周四提交的监管文件，&lt;strong&gt;这笔资金将在2027年1月至12月期间，通过外部基金以间接投资的方式进行配置。投资款项将以现金形式按季度分期支付。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;SK海力士表示，此次投资旨在把握AI产业的增长机会，并提高投资回报。&lt;/strong&gt;截至目前，SK海力士尚未披露该基金的更多具体细节。&lt;/p&gt;
-&lt;p&gt;值得注意的是，这并非SK海力士首次拿出100亿美元布局AI。今年以来，公司已经公布了另一项100亿美元的美国AI战略投资计划，同时持续扩大半导体产能，并与英伟达深化下一代高带宽内存合作。&lt;/p&gt;
-投资架构与出资节奏
-&lt;p&gt;据SK海力士周四发布的公司公告，这笔总额13.4万亿韩元（100亿美元）的投资将通过设立一只外部基金以间接方式完成。&lt;/p&gt;
-&lt;p&gt;在资金拨付安排上，SK海力士选择了平滑现金流的方式。公司规定，出资周期覆盖2027年全年，即从2027年1月持续至12月，&lt;strong&gt;期间所有出资均采用现金形式按季度分批注入。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;SK海力士在监管文件中将此举定性为面向未来的长期布局，核心目标包含两个维度：一是获取AI行业长期增长带来的发展红利，二是借此提高公司的整体投资回报率。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;市场正等待该公司在2027年资金正式拨付前释放进一步的运作细则。&lt;/p&gt;
-今年已启动另一项100亿美元美国AI投资计划
-&lt;p&gt;&lt;strong&gt;SK海力士今年已经启动另一项规模同样达到100亿美元的AI投资布局。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;根据SK海力士今年提交的监管文件，公司已在美国设立专门的战略投资实体，计划投入100亿美元，寻找具备前沿AI技术的创新企业。该实体于2026年3月成立，资金计划根据投资机会，在2030年前逐步部署。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;与此次面向AI和半导体领域的外部基金不同，此前美国投资实体的初期重点是AI架构和软件技术，未来再逐步扩大至整个AI生态系统。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;SK海力士此前还宣布，将通过重组旗下Solidigm业务建立美国AI解决方案公司，利用自身在存储领域的技术积累，向AI数据中心解决方案延伸。&lt;/p&gt;
-&lt;p&gt;这意味着，SK海力士正在通过不同投资渠道扩大AI布局。一方面，通过美国专门投资实体寻找AI技术和软件领域的机会；另一方面，通过最新基金参与更广泛的AI与半导体产业投资。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 圣诞节前夕AI交易延续复苏，纳指100期货小涨，Anthropic盘前强势，美元、美债持平，金涨油跌</title><link>https://wallstreetcn.com/articles/3788839</link><guid>8f1e8d382a356df00d96cbeb648e5b7b5eaa89f935367dc105d16643e6c75cbf</guid><pubDate>Thu, 24 Dec 2026 09:54:24 GMT</pubDate><description>&lt;p&gt;圣诞节前夕，美股期指延续反弹势头，人工智能股票的回暖为市场提供支撑。标普500指数有望自9月初以来首次连续两周上涨。&lt;/p&gt;
+&lt;p&gt;2026年12月，新年前的倒数十天内，聂小刚被公告出任国泰海通的新一任总裁，这个家大业大、事务繁杂的券业巨舰，由此交棒到了他的手中。时值冬季，浓重的寒意依然笼罩在黄浦江畔的国君总部，但更大的舞台徐徐在聂小刚面前展开……&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”</title><link>https://wallstreetcn.com/articles/3788846</link><guid>0edb5b1b093d32f76cc8205e671144fb27546b2b7e06c6f2e69413d84c0c643d</guid><pubDate>Thu, 24 Dec 2026 12:55:22 GMT</pubDate><description>&lt;p&gt;为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以&amp;quot;买书—切脊—扫描—销毁&amp;quot;的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;韩国出版协会12月24日发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。&lt;/strong&gt;据媒体对国际货运数据库的调查，&lt;strong&gt;Anthropic代号&amp;quot;巴拿马计划&amp;quot;（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这股采购潮背后，是美国法院在版权诉讼中确立的合理使用规则——合法购买的纸质书经数字化用于AI训练被裁定为合理使用，而从盗版网站获取电子书则不受此保护。这一判决实质上为科技公司大规模扫描纸质书提供了法律依据，并在行业内迅速引发效仿：Meta亦启动了代号&amp;quot;Project Vellum&amp;quot;的类似计划，截至2025年10月据称已购买或订购239万册图书。&lt;/p&gt;
+&lt;p&gt;对全球出版市场而言，上述采购行为已开始扰动供应链秩序。&lt;strong&gt;从德国古旧书店到日本东京神保町的二手书摊，来自身份不明买家的批量订单频繁出现；稀缺出版物一旦遭到破坏性扫描，将永久退出实体流通市场。&lt;/strong&gt;&lt;/p&gt;
+
+&amp;quot;巴拿马计划&amp;quot;：从谈判桌转向批量采购
+
+&lt;p&gt;Anthropic大规模购买纸质书的策略，源于其在训练多代大语言模型后得出的一项判断：利用图书进行训练是开发世界一流大模型最具成本效益的方式。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2024年2月，Anthropic聘请了曾主导谷歌图书扫描项目对外合作的Tom Turvey，赋予其一项颇具野心的任务——在尽量规避法律和商业障碍的前提下，获取&amp;quot;全世界所有的图书&amp;quot;。&lt;/strong&gt;Tom Turvey最初与大型出版商接洽版权许可，但磋商未能推进，随后转向图书发行商和零售商，寻求批量采购。Anthropic为此投入数百万美元，购入数百万册图书，其中不乏二手书。&lt;/p&gt;
+&lt;p&gt;据媒体对进出口及航运数据库ImportKey和Panjiva的调查，该计划已在东亚三地落地：韩国图书发行商Woongjin Booxen分七批向美国出口165.69吨图书，估计约41.4万册，相当于将韩国六至七年间出版的每种新书各购一本；日本Nippan旗下子公司Nippan IPS分八批出口122.16吨图书；中国台湾联合发行股份有限公司则分16批出口563.14吨，三地合计31批，重约851吨。&lt;/p&gt;
+&lt;p&gt;上述运输记录中的买方均为美国二手书商Better World Books（BWB），由其受Anthropic委托负责采购和运输；另一家名为Datamation的公司承担切除书脊、扫描书页并将数字化资料交付Anthropic的工作。图书运抵后，纸质原件最终被销毁。不过，现有航运记录尚无法确认上述图书是否全部用于Anthropic的AI训练项目。&lt;/p&gt;
+
+版权判决重塑数据获取策略
+
+&lt;p&gt;推动科技公司转向纸质书的，是一场版权诉讼所确立的法律边界。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此前，Anthropic曾从多个盗版网站下载数百万册电子书，并将部分内容用于训练大语言模型，随后引发美国作家的集体诉讼。&lt;/strong&gt;2025年6月，美国加利福尼亚州北区联邦地区法院在巴茨诉Anthropic案中裁定，对于合法购买的纸质书，以数字副本替代原件且不对外传播的数字化行为构成合理使用；但从盗版网站下载电子书并建立永久性通用资料库的行为，不受合理使用原则保护。Anthropic随后同意支付15亿美元达成和解，协议于今年7月获法院最终批准。&lt;/p&gt;
+&lt;p&gt;这一判决迅速成为行业的行动参照。据报道，Meta一份内部演示文稿中有一页以颇为直白的方式概括了该公司对上述判决的理解：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;&amp;quot;用盗版网站上的图书训练AI，不行。买下图书，切掉书脊，扫描书页，可以。&amp;quot;&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Meta的图书扫描项目代号&amp;quot;Project Vellum&amp;quot;，截至2025年10月据称已购买或订购239万册图书，其中123万册已完成扫描。内部文件还显示，Meta及其扫描承包商买下或预订了两家供应商未来两个月的全部新增扫描仪库存，采购活动已开始影响全球扫描仪供应。针对出版商的版权指控，Meta发言人回应称，法院已在Anthropic等案件中认定相关做法构成合理使用，合理使用原则是推动AI技术发展的重要法律框架。&lt;/p&gt;
+
+二手书市场承压，稀缺文献面临消亡风险
+
+&lt;p&gt;随着AI企业对训练数据的需求持续扩张，尚未数字化的出版物和专业性较强的图书日益受到追捧，二手书市场正在感受到这股压力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Meta内部文件显示，该公司制定了一份优先采购的&amp;quot;黄金名单&amp;quot;，涵盖科学、技术、工程和数学（STEM）领域的教材及教育类图书，并曾考虑批量收购小型连锁书店的库存及私人藏书。&lt;/strong&gt;据报道，今年以来，德国一些古旧书店突然在凌晨时段收到大额订单；日本东京神保町的二手书店，以及韩国多家二手书店，也陆续收到来自身份不明买家的批量采购询价。韩国首尔书宝库一名负责人推测，在大量利用新出版图书训练模型后，AI企业可能正加紧搜寻年代更早的出版物。&lt;/p&gt;
+&lt;p&gt;韩国出版协会的调查揭示了供应链上一个结构性漏洞：从出版商到发行商再到海外采购商，图书在多次转手过程中，任何环节都难以核实最终买家的购买意图。&lt;strong&gt;调查显示，仅有28.6%的收到相关订单的出版社在当时意识到这些订单可能与AI训练有关；主要零售商Kyobo Book Centre、Aladin、Youngpoong Bookstore和YES24均曾收到此类大批量购书请求，但买方均未披露身份。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;针对这一趋势，韩国出版协会表示，业界倾向于建立公平补偿框架，而非直接限制AI相关图书交易。调查中，62.8%的受访者呼吁建立标准合同与许可制度，以规范图书用作AI训练数据的授权使用并保障合理报酬。&lt;/p&gt;
+&lt;p&gt;从更长远的角度看，业界的担忧指向稀缺资源的不可逆流失。美国俄勒冈州波特兰珍本书商Scott Brown指出，AI企业最渴求的恰恰是那些从未被数字化的图书，而这些书往往极为难觅。他举例说，若一本书在市场上仅剩五册，而SpaceX、谷歌、Meta、Anthropic和OpenAI各购入一册，这本书在流通市场上就将绝迹。对于存量有限的出版物，经破坏性扫描后，纸质原件将无法重新进入流通，而数字副本则可能长期留存在科技公司的内部数据库中。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 圣诞节前夕AI交易延续复苏，纳指100期货小涨，Anthropic盘前强势，美元、美债持平，金涨油跌</title><link>https://wallstreetcn.com/articles/3788839</link><guid>8f1e8d382a356df00d96cbeb648e5b7b5eaa89f935367dc105d16643e6c75cbf</guid><pubDate>Thu, 24 Dec 2026 09:54:24 GMT</pubDate><description>&lt;p&gt;圣诞节前夕，美股期指延续反弹势头，人工智能股票的回暖为市场提供支撑。标普500指数有望自9月初以来首次连续两周上涨。&lt;/p&gt;
 &lt;p&gt;周四，标普500指数期货上涨0.2%，显示市场涨势有望延续。此前，标普500指数已于周三升至12月3日以来最高水平。美股盘前，Anthropic涨超2.7%，现报157美元，超过此前盘中最高价155.99美元。美国股市周四将于美东时间下午1点提前收盘。&lt;/p&gt;
 &lt;p&gt;其他市场方面，布伦特原油价格回落至每桶90美元下方；美国国债和美元汇率则基本持平。&lt;/p&gt;
 &lt;p&gt;Natixis IM的Mabrouk Chetouane表示：“投资者现在普遍认为，宏观经济和地缘政治环境将在2027年有所改善。今年充满了不确定性。一切看起来都很黯淡，但企业盈利最终扭转了局面。”&lt;/p&gt;
