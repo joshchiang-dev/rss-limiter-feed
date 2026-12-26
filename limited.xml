@@ -1,5 +1,59 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 26 Dec 2026 02:59:22 GMT</lastBuildDate><item><title>[华尔街见闻] 全球最大数据中心悬了！软银无限期暂停SB Energy IPO，危及“星际之门”核心项目资金链</title><link>https://wallstreetcn.com/articles/3788964</link><guid>80be3149511d0eedd4818cb08765f5c5f2e7b6989a4325b1a6c39b8e71303ca0</guid><pubDate>Sat, 26 Dec 2026 02:35:27 GMT</pubDate><description>&lt;p&gt;软银旗下SB Energy上市搁浅，使俄亥俄州超大型数据中心的融资缺口进一步暴露，这一OpenAI“星际之门”核心项目能否如期建成，正面临资金、担保、租约和电力的多重考验。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 26 Dec 2026 03:59:17 GMT</lastBuildDate><item><title>[华尔街见闻] 明年美国电力行业会如何？盯着SpaceX就行了</title><link>https://wallstreetcn.com/articles/3788965</link><guid>06f26301a589d6bc0fe55f823abe24922a9d3d4c83dcc687d9b0e18d3227a99e</guid><pubDate>Sat, 26 Dec 2026 03:33:20 GMT</pubDate><description>&lt;p&gt;2027年美国电力与工业板块的最大变量，可能是一家公司的采购单。SpaceX能否兑现算力扩张计划并持续买电，将左右设备订单、价格走势和市场对AI交易的信心。&lt;/p&gt;
+&lt;p&gt;Jefferies在12月24日发布的研报中预计，&lt;strong&gt;SpaceX明年将新增约10 GW数据中心设施负荷，约占全市场27 GW新增规模的37%。该行认为，SpaceX是近期最值得关注的单一电力买家，其目标能否落地，是相关板块估值重估的关键。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;最新动向显示采购仍在加码。一份空气许可申请显示，SpaceX是德州一个约3.5 GW燃气轮机项目的主要客户。若公司继续推进对Bloom Energy（BE）等供应商的采购，GE Vernova（GEV）等设备商，以及Kodiak Gas Services（KGS）、Williams（WMB）等表后（BTM）电力开发商有望受益。&lt;/p&gt;
+&lt;p&gt;风险同样集中。如果SpaceX放慢下单，今年持续上涨的发电设备价格可能降温。Jefferies认为，融资并非主要障碍，真正的问题是算力需求和回报能否支撑公司继续扩张。&lt;/p&gt;
+
+一家公司，逾三分之一的新增市场
+
+&lt;p&gt;按Jefferies模型，SpaceX地面算力的关键IT负载将从2026年底的2.6 GW增至2027年底的10.5 GW，到2030年底达到28.5 GW。&lt;strong&gt;按1.3倍PUE折算，2027年新增设施负荷约10 GW，2028年起每年约7.8 GW。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;公司管理层的目标更为进取，即2027年关键IT负载达到约13 GW，高于Jefferies的预测。&lt;/p&gt;
+&lt;p&gt;SpaceX的建设速度也突出。Colossus 1仅用122天建成。Colossus 2已拥有1.8 GW在运电力容量，并在感恩节期间接入田纳西河谷管理局（TVA）电网，增加近1 GW电力。该项目正从临时燃机转向可中断电网供电，并以电池作为支撑。&lt;/p&gt;
+&lt;p&gt;项目储备仍在扩大。亚利桑那州Cochise县已批准一个6 GW、500亿美元的园区，首期1.5 GW计划于4月开工。不过，Jefferies指出，该选址面临一些地方反对声音，需要密切关注。&lt;/p&gt;
+
+超20 GW电力储备，采购未必到顶
+
+&lt;p&gt;Jefferies梳理德州环境质量委员会（TCEQ）文件、行业渠道信息和公司公告后认为，SpaceX的电力容量储备至少为20 GW，其测算总量为21.4 GW，涵盖主用和备用电源。其中包括6 GW（24 GWh）的Megapack储能系统。&lt;/p&gt;
+&lt;p&gt;由于相当一部分容量可能用于冗余和备用，该行预计SpaceX仍需追加采购，才能满足算力目标。&lt;/p&gt;
+&lt;p&gt;德州项目是最新例证。一份日期为11月9日、由Recycled Resources LLC提交的空气许可申请，拟授权在Kleberg县Bishop附近部署最多129台临时燃气轮机，单台最长驻场24个月。据Public Citizen披露，公开记录显示SpaceX支付了许可费用。&lt;/p&gt;
+&lt;p&gt;该项目总容量约3.5 GW，设备来自三菱重工、GE、FTAI和卡特彼勒旗下Solar。其中包括50台FTAI Mod-1机组，合计约1.2 GW。这部分容量未必全部是现有储备之外的新增量。&lt;/p&gt;
+
+设备价格的关键推手
+
+&lt;p&gt;Jefferies认为，SpaceX可能是发电设备二级市场的最大买家，今年涡轮设备涨价至少部分源于其密集采购。渠道调研显示，SpaceX近期承接了GEV的部分产能档期，并采购二手GE航改型燃机，支撑了价格。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这一局面可能变化。鉴于已公布的采购规模较大，该行推测现有订单可能覆盖2027年以后的部分需求。SpaceX的电力订单节奏仍有可能放缓，进而缓和设备通胀。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;储能是另一条线索。特斯拉Megapack最近一个季度涨价30%至40%，并设定了最低采购量要求。Jefferies认为，这正在造成实际的订单分流，特斯拉则将相应产品转投SpaceX项目。&lt;/p&gt;
+&lt;p&gt;SpaceX也在向上游延伸。公司正着手自制涡轮叶片和导叶，管理层称此举可能使其比竞争对手提早12至18个月获得燃机。特斯拉与SpaceX还在建设年产200 GW的太阳能产能。&lt;/p&gt;
+&lt;p&gt;并非所有设备商都已进入清单。尽管SpaceX高度重视供电速度，Jefferies尚未看到Innio或Wartsila等公司的往复式发动机出现在其采购名单中。&lt;/p&gt;
+
+Bloom Energy迎来窗口期
+
+&lt;p&gt;&lt;strong&gt;BE是潜在受益者之一。&lt;/strong&gt;Jefferies认为，SpaceX的选择印证了德州空气许可简易审批路径的可行性，可能吸引其他开发商效仿。BE的氮氧化物排放低于每兆瓦时0.01磅，支持30至90天的加速审查。该行预计监管决定将在明年2月中旬前作出，未来60天是重要观察期。&lt;/p&gt;
+&lt;p&gt;需要注意的是，TCEQ申请文件并不等于确定订单。BE股价已回吐此前交易消息带来的涨幅，Jefferies认为这可能反映了市场对SpaceX后续执行、融资和许可限制的疑虑，以及对甲骨文的担忧。&lt;/p&gt;
+&lt;p&gt;如果订单落地，投资者焦点可能转向BE的扩产和技术执行能力。该行预计，公司可能随第四季度业绩公布扩产细节。Jefferies目前对BE的评级为“持有”。&lt;/p&gt;
+&lt;p&gt;表后供电也面临压力。德州电网运营商ERCOT的“Batch Zero”在基准负荷下核实了73 GW大型负荷，超出投资者预期，对包括BE在内的表后供电逻辑不利。&lt;/p&gt;
+
+现金流能覆盖大部分投资
+
+&lt;p&gt;Jefferies测算，2027年至2030年，SpaceX需投入约1.5万亿美元资本开支，以新增约26 GW关键IT算力。同期经营现金流约1.2万亿美元，外部融资需求约4300亿美元，相当于资本开支的28%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;收入端的假设同样激进。&lt;strong&gt;该行预计，SpaceX的超级智能（SI）业务收入将从2026年的270亿美元增至2030年的5370亿美元，来源包括对外出租算力、Grok及企业软件，以及X平台广告。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;目前已披露的大型合同全面爬坡后，年化收入约630亿美元，客户包括谷歌和Reflection AI等。但Jefferies模型中，2027年至2030年有5330亿美元收入来自尚未签订的未来合同。&lt;/p&gt;
+&lt;p&gt;这使得剩余算力的签约情况尤为重要。管理层称，AI基础设施投资目前的回收期不到一年。然而GPU现货价格仍在波动，新增需求能否抵消降价压力，将决定回报能否持续。&lt;/p&gt;
+
+Anthropic自建算力，带来另一重需求
+
+&lt;p&gt;SpaceX之外，前沿AI实验室转向自建，也在扩大电力需求。Anthropic希望到2031年拥有一半以上的基础设施。Jefferies预计，其直接掌控的算力（含租赁和自有）占算力支出的比例，将从2027年的18%升至2031年的56%，相应支出从220亿美元增至3060亿美元。&lt;/p&gt;
+&lt;p&gt;该行认为，这利好独立发电商和表后开发商，包括NRG、Vistra（VST）、KGS和WMB。&lt;/p&gt;
+&lt;p&gt;需求方面，Anthropic的年度经常性收入在10月达到约810亿美元。Jefferies认为降价属于正常商业行为，客户支出和token用量增长足以抵消价格下降。&lt;/p&gt;
+&lt;p&gt;资金压力仍不可忽视。Anthropic约有8950亿美元算力承诺，Jefferies预计其2027年自由现金流为负590亿美元，2030年才转正。该行认为，计入IPO后的2590亿美元流动性，足以覆盖到2029财年约1060亿美元的现金消耗。&lt;/p&gt;
+
+分歧焦点：AI投资能否赚回来
+
+&lt;p&gt;并非所有投资者都认同乐观判断。Jefferies亚洲科技团队称，亚洲投资者对AI投资回报仍明显偏空。&lt;/p&gt;
+&lt;p&gt;其测算显示，到2027年底，美国AI累计资本开支约3万亿美元，而2027年行业AI收入约6000亿美元。即使按20%的正常化净利润率计算，利润也仅1200亿美元，对应4%的回报率，低于资本成本。收入高度集中、模型差异收窄和客户切换容易，也是主要担忧。&lt;/p&gt;
+&lt;p&gt;对电力行业投资者而言，2027年需要跟踪三个信号：SpaceX是否继续下单，剩余算力能否签约，以及GPU价格能否支撑回报。Jefferies认为，需求仍是这场争论的核心。&lt;/p&gt;
+&lt;p&gt;Jefferies给予SpaceX“买入”评级，目标价210美元。值得注意的是，该行与Anthropic、FTAI及Kodiak Gas Services存在投行业务关系，研报披露其可能存在利益冲突。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球最大数据中心悬了！软银无限期暂停SB Energy IPO，危及“星际之门”核心项目资金链</title><link>https://wallstreetcn.com/articles/3788964</link><guid>80be3149511d0eedd4818cb08765f5c5f2e7b6989a4325b1a6c39b8e71303ca0</guid><pubDate>Sat, 26 Dec 2026 02:35:27 GMT</pubDate><description>&lt;p&gt;软银旗下SB Energy上市搁浅，使俄亥俄州超大型数据中心的融资缺口进一步暴露，这一OpenAI“星际之门”核心项目能否如期建成，正面临资金、担保、租约和电力的多重考验。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;据彭博报道，软银已无限期暂停SB Energy的IPO，孙正义的副手们正在制定预案，以应对俄亥俄项目可能出现的数年延误。SB Energy则表示，将分阶段出资建设园区，首期仍有望在2028年投运，公司希望在市场条件成熟时上市。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;影响不止于募资本身。英伟达承诺的部分投资和一笔最高30亿美元的信贷额度均与IPO挂钩。招股书显示，部分租约的融资等关键节点最早将在2027年到期，若未按时完成，租赁双方均可终止相应租约。&lt;/p&gt;
 &lt;p&gt;对投资者而言，风险正向软银的资产负债表和AI基建融资市场传导。软银债务违约保险成本本月升至2009年以来最高，其股价周五盘中一度下跌3.7%，收盘下跌1.7%，但全周仍累计上涨5.2%。&lt;/p&gt;
@@ -199,46 +253,7 @@ Grok 4.8调整架构，循环模型表现远超传统架构
 &lt;p&gt;美联储加息了两次，而不是像我们预期的那样降息两次。&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;&lt;strong&gt;展望1月，市场多空双方均有依据。看多者认为，对冲基金处于一年低位的净杠杆率构成了潜在买盘，新增空头在经历逼空后可能再次成为上涨燃料，若标普500指数突破7466点，将触发量化趋势资金入场，且高盛年底跨式期权隐含约77点的波动空间。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;此外，1月通常是基金重新增加风险敞口的时期。不过，高利率、高通胀与极低信用保护成本之间的背离仍构成显著风险。市场将密切关注美联储会议纪要，以及1月27日的政策动向，以检验此轮年末反弹能否经受住利率与宏观现实的考验。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 抢在新国会调查前，阿联酋退出特朗普家族加密货币公司</title><link>https://wallstreetcn.com/articles/3788959</link><guid>2d10412ff50abfc732a99a978b082f4d5aa3381212c76d60a94075f22a5bcd32</guid><pubDate>Sat, 26 Dec 2026 00:41:20 GMT</pubDate><description>&lt;p&gt;阿联酋王室突然将其秘密持有的特朗普家族加密公司World Liberty Financial的49%股权全部捐出，距离民主党重新掌控国会并获得传票权仅剩不到两周。&lt;/p&gt;
-&lt;p&gt;12月23日周三，据《华尔街日报》报道，&lt;strong&gt;阿联酋王室已决定退出对World Liberty Financial的投资，不再持有该公司49%的股权。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这笔交易的幕后支持者是阿联酋国家安全顾问、总统之弟Sheikh Tahnoon bin Zayed Al Nahyan。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;受市场剧烈波动影响，这部分股权目前的估值据估计已跌至约1.3亿美元。&lt;/strong&gt;该笔交易最初达成于2025年1月，就在特朗普宣誓就职前四天，阿联酋方面当时同意出资5亿美元秘密购入。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;接手这笔股权的是一家美国慈善信托基金，由退休多年的前参议员Tom Harkin监管。阿联酋方面称，退出此项投资是出于维护美阿关系的考虑。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;不过，这笔交易引发的“政治利益交换”争议并未就此平息——外界质疑阿联酋当初重金入股，意在换取美国对先进AI芯片的出口放行。&lt;/p&gt;
-&lt;p&gt;随着民主党即将掌控国会调查大权，相关议员直言此次捐赠只是“公关噱头”，针对该公司及银行牌照的审查仍将继续，市场面临的政治与监管风险依然存在。&lt;/p&gt;
-传票大限前的紧急剥离
-&lt;p&gt;&lt;strong&gt;此次股权转让的时间点极为敏感。&lt;/strong&gt;即将担任参议院常设调查小组委员会主席的民主党参议员Richard Blumenthal称，这一交接是一个“伎俩”，并表示“这种‘捐赠’的公关噱头不会分散我们的注意力”。&lt;/p&gt;
-&lt;p&gt;在11月5日致World Liberty联合创始人Zach Witkoff的一封信中，&lt;strong&gt;Richard Blumenthal指出该公司在18个月内未提供任何一份合规文件，并设定了1月4日的最后期限，否则委员会将考虑采取“替代措施以强制合规”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sheikh Tahnoon在截止日期前12天放弃了这些股权。&lt;/strong&gt;与此同时，即将出任众议院监督委员会主席的Robert Garcia已要求特朗普的儿子们保留所有与World Liberty相关的记录。&lt;/p&gt;
-&lt;p&gt;2015年卸任的&lt;strong&gt;Tom Harkin表示，自己是通过一名艾奥瓦州的朋友被联系上的，与阿联酋或World Liberty均无任何关联，且不会收取任何报酬。&lt;/strong&gt;他表示：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;我认为这笔投资当初就不应该进行，但捐赠者决定退出，并将剩余价值捐给美国慈善机构。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;根据安排，一旦股权出售，所得款项将分配给四家机构&lt;/strong&gt;：佛罗里达州的比肯学院（Beacon College）、加利福尼亚州的巴克衰老研究所（Buck Institute for Research on Aging）、洛杉矶的艾奥瓦号战舰博物馆（Battleship IOWA Museum）以及位于得梅因的德雷克大学（Drake University）。&lt;/p&gt;
-&lt;p&gt;其中，德雷克大学是以Tom Harkin命名的政策研究中心所在地；比肯学院则曾在2017年邀请他发表毕业演讲，并宣布授予其荣誉学位。&lt;/p&gt;
-股权暴跌与特朗普家族套现
-&lt;p&gt;在退出之前，这笔阿联酋资金在加密市场承受了惨重损失。据《福布斯》本月估计，该部分49%的股权价值已蒸发74%，原始的5亿美元投资目前仅剩约1.3亿美元。&lt;/p&gt;
-&lt;p&gt;引发估值崩盘的直接导火索是11月下旬的极端行情。当时，World Liberty的代币在一天内暴跌超过50%，其发行的USD1稳定币也一度脱锚，跌至94美分。截至目前，该代币价格较2025年的高点已下跌超过98%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;尽管外部投资者损失惨重，但特朗普家族已在交易初期锁定了可观收益。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;据《福布斯》测算，在阿联酋的这笔收购中，特朗普本人税前获利约2.6亿美元，他的三个儿子则分得了另外约1亿美元。此前披露的财务文件显示，特朗普在2025年的加密货币相关收入高达14亿美元。&lt;/p&gt;
-芯片交易引发的合规拷问
-&lt;p&gt;在过去一年中，民主党人持续追问阿联酋方面究竟通过这5亿美元换取了什么。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;交易签署四个月后的2025年5月，特朗普政府同意允许阿联酋每年获得最多50万枚先进AI芯片，其中约五分之一分配给Sheikh Tahnoon控制的AI公司G42。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;2025年11月，美国商务部批准了首批发货；今年7月，商务部更进一步允许G42在无需许可证的情况下接收先进芯片，这一豁免期将于明年4月到期，除非G42转变为美国公司。&lt;/p&gt;
-&lt;p&gt;在上周的参议院银行委员会听证会上，民主党参议员Tina Smith询问商务部长卢特尼克，特朗普是否曾要求他执行与阿联酋的芯片协议。Howard Lutnick回答称：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;当然。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;今年6月，五名民主党参议员在一封要求举行听证会的信中梳理了这一时间线，称据报道买家向与特朗普及其特使Steve Witkoff家族相关的实体预付了2.18亿美元。&lt;strong&gt;参议员Chris Murphy早在2月就曾直言，这是“公然、赤裸裸的腐败”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;对此，World Liberty回应称，公司“从未承诺、提供或暗示投资者将获得接触政府官员的机会”，特朗普政府也否认存在任何不当行为。&lt;/p&gt;
-&lt;p&gt;特朗普本人在2月曾表示，他并不知道这笔投资，称：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;我的儿子们在处理——我的家人在处理这件事，我想他们会从不同的人那里获得投资。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;World Liberty对此次分手保持了友好姿态，称：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;很高兴能与来自阿联酋的杰出机构投资者群体共事。&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等</title><link>https://wallstreetcn.com/articles/3788951</link><guid>e900dfd1cd2041b77e8533d3c2cd72790c0effee5389b37169378618be83cbdd</guid><pubDate>Fri, 25 Dec 2026 20:08:42 GMT</pubDate><description>&lt;p&gt;中星微技术股份有限公司（以下简称“中星微”）科创板IPO首发申请正式获得上交所受理，标志着这家源自“星光中国芯工程”的感知AI企业迈出登陆A股市场的关键一步。&lt;/p&gt;
+&lt;p&gt;此外，1月通常是基金重新增加风险敞口的时期。不过，高利率、高通胀与极低信用保护成本之间的背离仍构成显著风险。市场将密切关注美联储会议纪要，以及1月27日的政策动向，以检验此轮年末反弹能否经受住利率与宏观现实的考验。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等</title><link>https://wallstreetcn.com/articles/3788951</link><guid>e900dfd1cd2041b77e8533d3c2cd72790c0effee5389b37169378618be83cbdd</guid><pubDate>Fri, 25 Dec 2026 20:08:42 GMT</pubDate><description>&lt;p&gt;中星微技术股份有限公司（以下简称“中星微”）科创板IPO首发申请正式获得上交所受理，标志着这家源自“星光中国芯工程”的感知AI企业迈出登陆A股市场的关键一步。&lt;/p&gt;
 &lt;p&gt;12月25日，据上交所官网披露，中星微首次公开发行股票并在科创板上市的审核状态变更为“已受理”，本次发行的保荐机构为中国银河证券，公司拟募集资金38.5亿元。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;此次募资将重点投向新一代分布式AI产品研发与协同创新项目、面向AGI(通用人工智能)的智能算法、多核异构XPU芯片架构与可信数字感知技术研发以及补充流动资金。其中，前两项核心研发项目将获得资金倾斜，为公司拓展智算等新兴场景提供资源支撑。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;作为具备深厚技术积淀与国资背景的芯片企业，中星微的上市进程将直接影响投资者对国产感知AI底层芯片，及物理AI安全底座赛道的估值预期。&lt;/p&gt;
@@ -374,7 +389,46 @@ AI推理走向分工，GPU仍有不可替代的优势
 &lt;p&gt;为了缓解产能压力，台积电正在推进面板级封装技术CoPoS。目前相关试验产线已经安装，瑞穗预计最早可能于2028年下半年投入生产。&lt;/p&gt;
 &lt;p&gt;英特尔的EMIB-T技术则有望成为另一项潜在替代方案，联发科版本的TPU v9可能成为首批大规模采用这一技术的产品之一。&lt;/p&gt;
 &lt;p&gt;不过，瑞穗指出，英特尔EMIB技术仍面临良率挑战，其大规模量产能力尚待验证。&lt;/p&gt;
-&lt;p&gt;随着谷歌、OpenAI、Meta等科技巨头同时推进多代自研芯片，AI产业对先进封装产能的争夺或将进一步加剧。而这也意味着，在下一阶段的AI算力竞争中，芯片设计能力之外，先进封装和网络互联能力将变得愈发重要。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包</title><link>https://wallstreetcn.com/articles/3788956</link><guid>1e90c89f73302dba275c57134cc6a251373685e661d1908dcf9c714cb9d49a6d</guid><pubDate>Fri, 25 Dec 2026 22:42:04 GMT</pubDate><description>&lt;p&gt;圣诞节当天，美国加密货币交易所Coinbase遭遇资金盗窃事件，一笔高达8600万美元的异常资金流出引发市场关注。&lt;/p&gt;
+&lt;p&gt;随着谷歌、OpenAI、Meta等科技巨头同时推进多代自研芯片，AI产业对先进封装产能的争夺或将进一步加剧。而这也意味着，在下一阶段的AI算力竞争中，芯片设计能力之外，先进封装和网络互联能力将变得愈发重要。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 抢在新国会调查前，阿联酋退出特朗普家族加密货币公司</title><link>https://wallstreetcn.com/articles/3788959</link><guid>2d10412ff50abfc732a99a978b082f4d5aa3381212c76d60a94075f22a5bcd32</guid><pubDate>Sat, 26 Dec 2026 00:41:20 GMT</pubDate><description>&lt;p&gt;阿联酋王室突然将其秘密持有的特朗普家族加密公司World Liberty Financial的49%股权全部捐出，距离民主党重新掌控国会并获得传票权仅剩不到两周。&lt;/p&gt;
+&lt;p&gt;12月23日周三，据《华尔街日报》报道，&lt;strong&gt;阿联酋王室已决定退出对World Liberty Financial的投资，不再持有该公司49%的股权。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这笔交易的幕后支持者是阿联酋国家安全顾问、总统之弟Sheikh Tahnoon bin Zayed Al Nahyan。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;受市场剧烈波动影响，这部分股权目前的估值据估计已跌至约1.3亿美元。&lt;/strong&gt;该笔交易最初达成于2025年1月，就在特朗普宣誓就职前四天，阿联酋方面当时同意出资5亿美元秘密购入。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;接手这笔股权的是一家美国慈善信托基金，由退休多年的前参议员Tom Harkin监管。阿联酋方面称，退出此项投资是出于维护美阿关系的考虑。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，这笔交易引发的“政治利益交换”争议并未就此平息——外界质疑阿联酋当初重金入股，意在换取美国对先进AI芯片的出口放行。&lt;/p&gt;
+&lt;p&gt;随着民主党即将掌控国会调查大权，相关议员直言此次捐赠只是“公关噱头”，针对该公司及银行牌照的审查仍将继续，市场面临的政治与监管风险依然存在。&lt;/p&gt;
+传票大限前的紧急剥离
+&lt;p&gt;&lt;strong&gt;此次股权转让的时间点极为敏感。&lt;/strong&gt;即将担任参议院常设调查小组委员会主席的民主党参议员Richard Blumenthal称，这一交接是一个“伎俩”，并表示“这种‘捐赠’的公关噱头不会分散我们的注意力”。&lt;/p&gt;
+&lt;p&gt;在11月5日致World Liberty联合创始人Zach Witkoff的一封信中，&lt;strong&gt;Richard Blumenthal指出该公司在18个月内未提供任何一份合规文件，并设定了1月4日的最后期限，否则委员会将考虑采取“替代措施以强制合规”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sheikh Tahnoon在截止日期前12天放弃了这些股权。&lt;/strong&gt;与此同时，即将出任众议院监督委员会主席的Robert Garcia已要求特朗普的儿子们保留所有与World Liberty相关的记录。&lt;/p&gt;
+&lt;p&gt;2015年卸任的&lt;strong&gt;Tom Harkin表示，自己是通过一名艾奥瓦州的朋友被联系上的，与阿联酋或World Liberty均无任何关联，且不会收取任何报酬。&lt;/strong&gt;他表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我认为这笔投资当初就不应该进行，但捐赠者决定退出，并将剩余价值捐给美国慈善机构。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;根据安排，一旦股权出售，所得款项将分配给四家机构&lt;/strong&gt;：佛罗里达州的比肯学院（Beacon College）、加利福尼亚州的巴克衰老研究所（Buck Institute for Research on Aging）、洛杉矶的艾奥瓦号战舰博物馆（Battleship IOWA Museum）以及位于得梅因的德雷克大学（Drake University）。&lt;/p&gt;
+&lt;p&gt;其中，德雷克大学是以Tom Harkin命名的政策研究中心所在地；比肯学院则曾在2017年邀请他发表毕业演讲，并宣布授予其荣誉学位。&lt;/p&gt;
+股权暴跌与特朗普家族套现
+&lt;p&gt;在退出之前，这笔阿联酋资金在加密市场承受了惨重损失。据《福布斯》本月估计，该部分49%的股权价值已蒸发74%，原始的5亿美元投资目前仅剩约1.3亿美元。&lt;/p&gt;
+&lt;p&gt;引发估值崩盘的直接导火索是11月下旬的极端行情。当时，World Liberty的代币在一天内暴跌超过50%，其发行的USD1稳定币也一度脱锚，跌至94美分。截至目前，该代币价格较2025年的高点已下跌超过98%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;尽管外部投资者损失惨重，但特朗普家族已在交易初期锁定了可观收益。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;据《福布斯》测算，在阿联酋的这笔收购中，特朗普本人税前获利约2.6亿美元，他的三个儿子则分得了另外约1亿美元。此前披露的财务文件显示，特朗普在2025年的加密货币相关收入高达14亿美元。&lt;/p&gt;
+芯片交易引发的合规拷问
+&lt;p&gt;在过去一年中，民主党人持续追问阿联酋方面究竟通过这5亿美元换取了什么。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;交易签署四个月后的2025年5月，特朗普政府同意允许阿联酋每年获得最多50万枚先进AI芯片，其中约五分之一分配给Sheikh Tahnoon控制的AI公司G42。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2025年11月，美国商务部批准了首批发货；今年7月，商务部更进一步允许G42在无需许可证的情况下接收先进芯片，这一豁免期将于明年4月到期，除非G42转变为美国公司。&lt;/p&gt;
+&lt;p&gt;在上周的参议院银行委员会听证会上，民主党参议员Tina Smith询问商务部长卢特尼克，特朗普是否曾要求他执行与阿联酋的芯片协议。Howard Lutnick回答称：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;当然。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;今年6月，五名民主党参议员在一封要求举行听证会的信中梳理了这一时间线，称据报道买家向与特朗普及其特使Steve Witkoff家族相关的实体预付了2.18亿美元。&lt;strong&gt;参议员Chris Murphy早在2月就曾直言，这是“公然、赤裸裸的腐败”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对此，World Liberty回应称，公司“从未承诺、提供或暗示投资者将获得接触政府官员的机会”，特朗普政府也否认存在任何不当行为。&lt;/p&gt;
+&lt;p&gt;特朗普本人在2月曾表示，他并不知道这笔投资，称：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我的儿子们在处理——我的家人在处理这件事，我想他们会从不同的人那里获得投资。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;World Liberty对此次分手保持了友好姿态，称：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;很高兴能与来自阿联酋的杰出机构投资者群体共事。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包</title><link>https://wallstreetcn.com/articles/3788956</link><guid>1e90c89f73302dba275c57134cc6a251373685e661d1908dcf9c714cb9d49a6d</guid><pubDate>Fri, 25 Dec 2026 22:42:04 GMT</pubDate><description>&lt;p&gt;圣诞节当天，美国加密货币交易所Coinbase遭遇资金盗窃事件，一笔高达8600万美元的异常资金流出引发市场关注。&lt;/p&gt;
 &lt;p&gt;当地时间12月25日上午，Coinbase证实，攻击者利用其平台的一个漏洞窃取了公司自有资金。公司称被盗资金规模“较小”，但并未披露具体损失金额，并强调客户资金未受影响。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;然而，就在Coinbase发布声明近两个小时前，多家链上监测机构已经发现大规模资金流出。其中，Lookonchain监测到，40个可能属于同一所有者的钱包从Coinbase提取了超过8600万美元的加密资产。&lt;/p&gt;
@@ -443,105 +497,83 @@ Coinbase口中的“少量资金”，到底有多少？
 &lt;p&gt;另一份内部文件承认，“我们正在去中介化网站。”&lt;/p&gt;
 &lt;p&gt;文件还引用了一项内部测试结果，&lt;strong&gt;显示在Meta AI的回复中，仅有0.24%的回答附带了外部来源引用。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;本月早些时候，谷歌曾发布但随后迅速删除了一篇博客文章，称随着人工智能搜索的兴起、点击进入网站的读者减少，网络爬虫与出版商之间的契约正在“破裂”。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;谷歌随后就这一“编辑失误”道歉，并在声明中强调搜索业务仍为“数百万个网站带来了可观流量”。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元</title><link>https://wallstreetcn.com/articles/3788944</link><guid>4d7392ee365ece1e30db638c1894f0ea5d0c01c83f65c45aeaa3f710cecbb087</guid><pubDate>Sat, 26 Dec 2026 01:11:19 GMT</pubDate><description>&lt;p&gt;经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向宽松，叠加全球央行持续购金及黄金ETF需求回升，金价有望在2027年重拾涨势。&lt;/p&gt;
-&lt;p&gt;据英国《金融时报》对华尔街分析师进行的一项调查，&lt;strong&gt;受访分析师对2027年底金价的预测中值约为4500美元/盎司，较当前水平有约24%的上涨空间。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;其中，&lt;strong&gt;高盛预计，金价将在2027年底逐步攀升至4650美元，并于2028年底进一步涨至5600美元。美国银行、德意志银行和瑞银均预计金价将重返5000美元，渣打银行则给出了高达5100美元的目标价。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;不过，黄金的反弹之路可能并不平坦。 多数分析师预计，2027年上半年，美国利率仍将对金价构成压力，随后货币政策环境才会逐渐转为有利。期货市场目前预计，美联储将在明年上半年再加息两次，之后才会转向宽松。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;谷歌随后就这一“编辑失误”道歉，并在声明中强调搜索业务仍为“数百万个网站带来了可观流量”。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破</title><link>https://wallstreetcn.com/articles/3788966</link><guid>9854309e92482d71586894c6869f22041565fb3b652cf7d77dece6a64bf1c490</guid><pubDate>Sat, 26 Dec 2026 03:13:24 GMT</pubDate><description>&lt;p&gt;如果将时间拨回一年前，ChatGPT还是人工智能的代名词，市场担忧Anthropic过于专注编程和企业客户，讨论AI智能体（Agent）能做什么时，人们最常举的例子还是订机票和酒店。&lt;/p&gt;
+&lt;p&gt;短短一年后，AI已经能够独立承担复杂的知识工作，Anthropic前三季度营收突破300亿美元，马斯克将SpaceX带入AI基础设施的竞争，黄仁勋则经历了离职与回归的戏剧性风波。与此同时，中国大模型正以接近全球最前沿水平的技术能力，加速改变AI行业的竞争格局。&lt;/p&gt;
+&lt;p&gt;在12月25日播出的《Big Technology Podcast》圣诞特别节目中，科技媒体人Alex Kantrowitz与Margins作者Ranjan Roy回顾了2026年科技行业的一系列重大变化。两人一致将Anthropic的崛起评为年度最重要的科技事件，而黄仁勋的去留则成为这一年最令他们震惊的消息。&lt;/p&gt;
+&lt;p&gt;在Kantrowitz看来，即便考虑到人们往往容易高估近期事件的重要性，2026年在科技史上的地位依然值得给予极高的评价。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“这个说法可能会引发争议，也可能是因为这些事情刚刚发生，但我会毫不犹豫地说，2026年是科技史上影响最深远的年份之一，甚至可能就是影响最大的一年。”&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;&lt;/p&gt;
-从5500美元跌至3630美元，黄金连避险属性都丢了
-&lt;p&gt;2026年，黄金市场上演了一场惊心动魄的过山车行情。&lt;/p&gt;
-&lt;p&gt;今年1月，金价在一轮迅猛上涨行情中一度突破5500美元/盎司，创下历史新高。然而，随着美国利率不断上升，这轮涨势戛然而止。&lt;/p&gt;
-&lt;p&gt;目前，金价已跌至3630美元/盎司，较1月历史高点回落逾34%，年内累计下跌15%，势将创下2013年以来最差年度表现。&lt;/p&gt;
-&lt;p&gt;美国货币政策预期的剧烈变化令众多分析师措手不及，也让他们此前对2026年金价的预测显得过于乐观。利率和债券收益率上升，显著增加了持有黄金这一无息资产的机会成本。&lt;/p&gt;
-&lt;p&gt;更令投资者失望的是，&lt;strong&gt;黄金在今年一度失去了备受珍视的避险属性。 随着资金成本上升拖累全球市场，黄金与股票等风险资产一道下跌，未能发挥其在投资组合中传统的分散风险作用。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;不过，部分分析师认为，经历这轮大幅调整后，黄金市场已经为下一阶段的上涨创造了条件。&lt;/p&gt;
-&lt;p&gt;StoneX欧洲、中东、非洲及亚洲市场分析主管Rhona O’Connell表示：&lt;/p&gt;
+Agent元年：一年前还在讨论订机票，如今AI已经能接手整套工作
+&lt;p&gt;“我错了，你说对了。你对得太离谱了，我也错得太离谱了。”&lt;/p&gt;
+&lt;p&gt;节目开场，Kantrowitz便为自己一年前的判断认错。当时，Roy大胆预测2026年将成为AI智能体元年，Kantrowitz的第一反应是，“你简直疯了。”&lt;/p&gt;
+&lt;p&gt;Roy翻出了自己今年2月6日的节目实录。当时，他已经从软件开发领域发生的变化中，看到了AI改变更广泛知识工作的可能性。&lt;/p&gt;
+&lt;p&gt;“我当时的预测是，软件开发领域已经开始发生的事情，也会在知识工作领域发生。我们会逐渐告别那种靠拖拽来搭建智能体的方式，任何人都可以用自然语言，通过提示词搭建起一整套由智能体执行的工作流程。”&lt;/p&gt;
+&lt;p&gt;随后几个月，Claude Code在软件开发领域迅速普及，各类能够持续运行、自主执行任务的智能体产品接连涌现。即便是率先作出这一预测的Roy，年末回顾时也对变化速度感到意外。他不得不反复提醒自己，这些产品大部分都出现在过去八个月里。&lt;/p&gt;
+&lt;p&gt;“我最开心的一件事，就是我们终于不用每次举例说明什么是智能体时，都拿旅行预订来说事了。”Roy说，“还记得一年前吗？每当有人问，我们能拿智能体做什么？订酒店、订机票。现在我们早就走过那个阶段了。”&lt;/p&gt;
+&lt;p&gt;Kantrowitz最近的一次工作经历，恰好说明了这种变化。&lt;/p&gt;
+&lt;p&gt;过去，他有时会让ChatGPT检查自己撰写的文章，找出拼写和用词错误。&lt;strong&gt;最近一次，他让OpenAI的Skydive直接将已经发现的问题改掉，随后AI便在原稿中完成了全部修改。&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;我们现在已经经历了一轮非常必要的持续调整，近期这轮大规模洗盘也很重要。&lt;/p&gt;
+&lt;p&gt;“它看了一眼，就直接把所有问题都改好了。从我下达指令，到整篇文章校对完成，真的只花了一分钟。”&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;值得注意的是，StoneX是少数提前预见今年黄金市场部分压力的机构之一。早在一年前，该机构便预测2026年底金价将在3500美元左右，与当前价格相当接近。&lt;/p&gt;
-&lt;p&gt;如今，&lt;strong&gt;这家成功预判今年金价走势的机构已转向看多，预计2027年底金价将达到4700美元，较当前水平上涨约29%。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;O’Connell还指出，2027年的一大未知数是，美国民主党能否在中期选举大胜的基础上，提出有说服力的经济和政治政策。这种不确定性可能对黄金有利。&lt;/p&gt;
-高盛：央行购金托底，降息后ETF接力，2028年看至5600美元
-&lt;p&gt;在华尔街看来，未来两年黄金上涨的驱动力可能分阶段显现。&lt;/p&gt;
-&lt;p&gt;高盛分析师预计，黄金市场接下来将经历这样一个阶段：&lt;/p&gt;
+&lt;p&gt;智能体的普及也给行业带来了新的争论。对于同样一项工作，究竟应该让AI像人一样操作电脑，还是直接接入存储内容的后台系统？&lt;/p&gt;
+&lt;p&gt;Roy认为，从Token消耗和实际执行效率来看，直接接入后台系统仍然更有优势。Kantrowitz则预计，随着AI能够接手越来越多的实际工作，如何让智能体以更高效的方式完成任务，将成为两人明年重点争论的话题。&lt;/p&gt;
+Anthropic逆袭：曾被质疑押错方向，九个月收入超300亿美元
+&lt;p&gt;如果要选出一家最能代表2026年AI行业变化的公司，Kantrowitz和Roy几乎没有分歧。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;“如果把视野拉远，真正去看这一年最重要的故事，对我来说，就是Anthropic的崛起。”&lt;/strong&gt;Kantrowitz说，“早在2025年，我就一直在说，Anthropic走向何方，AI行业就走向何方。”&lt;/p&gt;
+&lt;p&gt;彼时，Anthropic还是行业内最专注于基础模型研发的公司之一。按照Kantrowitz在节目中给出的数据，Anthropic在2025年全年的营收约为40亿美元，2026年仅前三季度就实现了超过300亿美元的收入。与此同时，公司顺利完成IPO，尽管上市初期经历了一些波动，股价仍明显高于发行价。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;美联储政策利率上升将抑制私人投资者的需求，但央行结构性的购金需求将为黄金提供坚实的买盘支撑。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;“去年，即便OpenAI经历了一些动荡，我依然认为它显然处在行业最前面。但Anthropic抓住了这次机会，如今看来，它可能已经是AI行业实力最强的公司了。”&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;在此背景下，高盛预计，金价将在2027年底前“缓慢走高”至4650美元/盎司。&lt;/p&gt;
-&lt;p&gt;此后，随着美国利率下降，高盛预计黄金ETF的需求将进一步推动金价上涨，&lt;strong&gt;到2028年底达到5600美元/盎司，较当前水平上涨约54%，并有望刷新历史纪录。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;尽管今年金价大幅下挫，央行和黄金ETF的需求仍展现出韧性。&lt;/p&gt;
-&lt;p&gt;据世界黄金协会数据：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;截至12月1日，今年全球黄金ETF累计吸引近400亿美元资金流入。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;今年前三季度，全球央行黄金储备累计增加675吨。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;世界黄金协会预计，&lt;strong&gt;如果经济状况恶化，2027年金价可能反弹10%至20%；如果金融市场遭遇严重压力，涨幅还可能更大。&lt;/strong&gt;&lt;/p&gt;
-多家大行押注重返5000美元，渣打最为乐观
-&lt;p&gt;在此次调查中，多家华尔街大行预计，黄金将在明年收复今年的大部分失地。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;渣打银行&lt;/strong&gt;预计，2027年第四季度金价将达到5100美元，较当前水平上涨约40%。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;美国银行、德意志银行和瑞银&lt;/strong&gt;均预计，金价将重返5000美元，较当前水平上涨约38%。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;StoneX和高盛&lt;/strong&gt;分别预计，2027年底金价将达到4700美元和4650美元。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;即便是相对谨慎的机构，也普遍预计金价将从当前水平反弹。&lt;/p&gt;
-&lt;p&gt;其中，Peel Hunt给出了调查中较低的预测，预计明年第四季度金价为4000美元。法国外贸银行、麦格理和MKS PAMP则均预计，明年年底金价将在4100美元附近。&lt;/p&gt;
-&lt;p&gt;渣打银行全球大宗商品研究主管Suki Cooper表示，该行仍然看好黄金前景，并认为：&lt;/p&gt;
+&lt;p&gt;在Roy看来，今年2月至5月是Anthropic发展的关键时期，AI行业下半年发生的许多重大变化，都可以追溯到这几个月。而就在一年多以前，Anthropic的战略选择还受到不少质疑。&lt;/p&gt;
+&lt;p&gt;“我真想让下一代GPT或者Astra给我造一台时光机，让我回去看看今年1月是什么样子。那时候的Anthropic远没有今天这么强大。”Roy回忆道，“再往前推一年半，当时大家讨论得最多的是，他们是不是把太多精力放在了企业市场和编程上，未来真正的机会应该在消费市场。”&lt;/p&gt;
+&lt;p&gt;为什么Anthropic最终凭借这两项业务脱颖而出？&lt;/p&gt;
+&lt;p&gt;Kantrowitz回忆，在2025年年中与Anthropic首席执行官Dario Amodei的一次交谈中，&lt;strong&gt;Amodei曾向他解释，公司之所以专注企业市场，是因为企业客户通常面对更加复杂的问题，而解决这些难题有助于提升模型能力。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;“后来的确如此。而且，钱也恰好就在这里。”Kantrowitz说。Roy进一步指出，大量企业客户的涌入，为Anthropic带来了相当可观的使用量和数据，推动模型能力持续改进。&lt;/p&gt;
+&lt;p&gt;另一个关键变化发生在商业模式上。随着基础模型能力提升，Anthropic开始减少对API销售的依赖，围绕具体工作场景开发面向终端用户的产品。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;近期金价下跌在很大程度上是由流动性需求驱动的，而非市场对黄金的看法发生了结构性转变。&lt;/p&gt;
+&lt;p&gt;“回想一下今年年初，Claude自己的应用几乎没什么存在感。后来有了Claude Code、Claude Cowork、Claude Design，他们开始围绕自己的技术开发针对特定用途的应用、工作流程和使用场景。这才是真正推动他们向前发展的东西。”&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;Cooper指出，在美联储本月实施2026年第二次加息后，黄金短期前景依然脆弱。&lt;/p&gt;
-&lt;p&gt;不过，她也注意到了美联储主席凯文·沃什释放的“鸽派信号”。沃什强调，金融条件已经大幅收紧，并将当前通胀形容为“处于高位，但并未恶化”。&lt;/p&gt;
-最大变数仍是美联储，明年金价或在3000至5600美元之间剧烈波动
-&lt;p&gt;尽管华尔街普遍看好黄金明年的表现，但美国利率路径的不确定性意味着，黄金市场可能仍将面临剧烈波动。&lt;/p&gt;
-&lt;p&gt;MKS PAMP研究及金属策略主管Nicky Shiels预计，明年大部分时间金价将在4000美元上方交易。&lt;/p&gt;
-&lt;p&gt;但她同时警告，&lt;strong&gt;由于美国利率走势存在不确定性，明年金价的波动区间可能低至3000美元、高至5600美元。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;这意味着，即便从当前已经大幅回落的价格出发，黄金仍可能面临约17%的下行风险，同时也存在超过54%的上涨空间。&lt;/p&gt;
-&lt;p&gt;除了美联储，中东局势也是决定黄金走势的关键变量。多位分析师认为，中东紧张局势的缓和有望推动金价回升。&lt;/p&gt;
-&lt;p&gt;美国银行大宗商品及金属分析师Michael Widmer表示，在中东冲突引发的能源价格上涨风险消退、美国货币政策转向更加有利于黄金的方向之前，黄金面临的逆风仍将持续。&lt;/p&gt;
-&lt;p&gt;他预计，2027年黄金平均价格将达到4438美元/盎司，到第四季度则将升至5000美元。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 人工钻石价格一年暴跌30%，5000美元能买五克拉，天然钻石的机会反而来了？</title><link>https://wallstreetcn.com/articles/3788958</link><guid>b4fe6282e5f36ed136db7754b908cc000027dbc6bbadd66c4e50881ff7861934</guid><pubDate>Fri, 25 Dec 2026 23:05:01 GMT</pubDate><description>&lt;p&gt;人工培育钻石价格持续暴跌，正在改写美国消费者对“大钻戒”的定义。&lt;/p&gt;
-&lt;p&gt;曾经足以吸引所有人目光的三克拉钻戒，如今似乎已经不够大了。随着人工钻石价格不断下探，越来越多的准新娘开始将目光投向五克拉甚至更大的钻石。&lt;/p&gt;
-&lt;p&gt;据美媒报道，独立钻石行业分析师Paul Zimnisky提供的数据显示，&lt;strong&gt;过去一年，三克拉人工钻石价格暴跌30%，中位零售价仅为2400美元，而同等品质的天然钻石售价高达52500美元，是人工钻石价格近22倍。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;然而，当大颗粒、近乎完美的钻石变得触手可及时，钻石行业正面临一个新的问题：&lt;strong&gt;如果人人都能买得起大钻石，什么才能让一颗钻石显得与众不同？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-5000美元买五克拉，八至十克拉也不再罕见
-&lt;p&gt;人工钻石正在迅速改变订婚戒指市场的消费习惯。Zimnisky表示：&lt;/p&gt;
+&lt;p&gt;Kantrowitz认为，这一变化让Anthropic能够直接从模型创造的实际工作价值中获得更多收入。“他们可以为自己提供的产品收取高得多的费用，同时也让更多人能够用上这些技术。从某种意义上说，你完全可以把2026年称为Claude Code之年。”&lt;/p&gt;
+&lt;p&gt;Anthropic的崛起也让OpenAI面临一个颇为微妙的局面。尽管其技术创新仍在持续，但与一年前相比，两人都认为OpenAI相对于竞争对手的地位有所下降。&lt;/p&gt;
+&lt;p&gt;Roy尤其关注ChatGPT品牌影响力的变化。过去很长一段时间里，人们几乎习惯于用ChatGPT来指代整个生成式AI行业，就像美国消费者习惯用舒洁这一品牌来指代纸巾一样。&lt;/p&gt;
+&lt;p&gt;“ChatGPT当时甚至成了一个动词。大家谈论ChatGPT的时候，仿佛说的就是使用AI这件事，尤其是在这个行业之外。”Roy说，&lt;strong&gt;“我感觉，这种情况现在已经基本消失了。”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;不过，Kantrowitz也观察到，随着Greg Brockman接手运营和产品管理工作，过去几年频繁经历内部动荡的OpenAI，最近几个月显得更加稳定。Roy对此有所保留，在他看来，业务方向过于分散、高管流动等问题依然存在，尤其是在企业业务方面。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;近年来，三克拉人工钻石一直是最受欢迎的尺寸，但现在消费者已经开始购买大至五克拉的钻石，因为不到5000美元就能买到。&lt;/p&gt;
+&lt;p&gt;“2026年并没有完全按照他们希望的方式发展。OpenAI在2027年会怎么做，将是这家公司发展历程中最重要的篇章之一。”&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;根据婚礼服务平台The Knot发布的年度婚礼报告，&lt;strong&gt;2025年，已有61%的订婚戒指购买者选择人工钻石作为主钻。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;随着价格门槛不断降低，消费者对钻石尺寸的要求也在水涨船高。&lt;/p&gt;
-&lt;p&gt;谷歌趋势（Google Trends）数据显示，今年，三克拉钻石超越一克拉，成为谷歌上搜索量第二高的钻石尺寸，仅次于两克拉。与此同时，消费者对“五克拉人工钻石戒指”的搜索兴趣跃升了50%。&lt;/p&gt;
-&lt;p&gt;珠宝零售商Frank Darling费城展厅经理Claire Becerra表示：&lt;/p&gt;
+黄仁勋风波：年度最令人震惊的事件，行业走向改变了吗？
+&lt;p&gt;直到节目进行了将近20分钟，Kantrowitz才突然意识到，两人在讨论2026年最重要的科技事件时，竟然还没有提到黄仁勋。&lt;/p&gt;
+&lt;p&gt;“我们居然聊了快20分钟，都没有提到黄仁勋的名字？”Roy也感到意外，“我们没有把黄仁勋评为年度最重要的故事，这件事本身就足以说明，今年到底发生了多少事情。”&lt;/p&gt;
+&lt;p&gt;黄仁勋一度离开英伟达、随后重新执掌公司的经历，以及围绕美国半导体出口管制展开的讨论，成为年末全球科技行业备受关注的事件。在Kantrowitz看来，这场风波带来的震动，甚至超过了今年其他任何一条科技新闻。&lt;/p&gt;
+&lt;p&gt;“对我来说，这毫无疑问是全年最令人震惊的事件。如果考虑到今年科技行业发生的那些重大变化，黄仁勋的离开、回归，以及美国半导体出口管制的新动向，都是大事。但在我看来，它们的影响还没有达到Anthropic崛起的程度。”&lt;/p&gt;
+&lt;p&gt;Roy给出了一个判断事件重要性的标准，即它究竟在多大程度上改变了行业未来的发展方向。&lt;/p&gt;
+&lt;p&gt;他指出，黄仁勋风波所涉及的许多问题，都与过去已经发生的事情有关。截至节目播出时，黄仁勋已经回到工作岗位，AI行业的整体发展方向也没有出现根本变化。&lt;/p&gt;
+&lt;p&gt;“整个行业基本上还在按照此前的方向向前发展。这可能是今年所有科技新闻中最引人入胜的人物故事，但它还没有从根本上改变行业的发展轨迹。”Roy补充道，“它的影响或许还会延续，未来也可能给行业带来一些变化，只是目前还没有真正发生。”&lt;/p&gt;
+&lt;p&gt;Kantrowitz则认为，随着美国进一步收紧相关技术限制，全球AI行业的竞争条件已经开始发生变化。其中一个值得关注的问题，是中国AI企业未来将如何调整技术发展路线。他依然看好中国AI研究团队的创新能力。&lt;/p&gt;
+&lt;p&gt;“他们依然会有重要的成果出现。影响力能否像现在这么大，我不确定。我认为他们可能需要调整策略，但他们的研究团队太优秀了，绝不会就此停下脚步。”&lt;/p&gt;
+&lt;p&gt;事实上，在回顾2026年全球AI技术进步时，两人都将中国开放权重模型的崛起列为一项容易被低估的重要变化。Kantrowitz指出，中国AI生态系统的影响力已经引起美国科技界的广泛关注，也为大量开发者自主构建产品提供了条件。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Roy尤其提到了Kimi K3等模型的出现。“我们越聊，我越觉得，接近全球最前沿水平的开放权重模型问世，本身就是一个非常重大的事件。”&lt;/strong&gt;&lt;/p&gt;
+科技大突破：究竟是什么让AI在一年之内脱胎换骨？
+&lt;p&gt;回顾2026年，最令Kantrowitz感慨的是，人们在年初对AI能力的认识，到了年底已经很难用来描述这项技术。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;我们似乎已经忘记了，过去多大克拉的钻石就足以让人感到非常满意。即便是在十年前，通常也就是一克拉半左右，那就已经算很大了。&lt;/p&gt;
+&lt;p&gt;“今年1月，大家眼中的AI基本上还是一个挺有趣的聊天机器人，偶尔会产生幻觉，能写一点代码。到了今天，它已经开始解决千禧年数学难题，如果落到不恰当的人手里，甚至可能构成国家安全威胁。”&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;面对消费者对大颗粒钻石日益增长的需求，珠宝零售商也在调整销售策略。&lt;/p&gt;
-&lt;p&gt;同时销售人工钻石和天然钻石的美国珠宝零售商Brilliant Earth，已将其网站上的默认钻石尺寸从1.5克拉上调至2克拉。&lt;/p&gt;
-&lt;p&gt;该公司首席执行官Beth Gerstein告诉Axios，直到几年前，五克拉钻石可能都还不在公司的考虑范围内。&lt;/p&gt;
-&lt;p&gt;另一家珠宝零售商Frank Darling今年则在展厅中增加了五克拉钻石样品。该公司首席执行官Kegan Fisher透露，&lt;strong&gt;今年公司已经卖出了“一大批”八克拉、九克拉甚至十克拉的钻石。&lt;/strong&gt;&lt;/p&gt;
-当完美可以量产，消费者开始追求“不完美”
-&lt;p&gt;不过，人工钻石的普及也催生了另一种消费趋势。&lt;/p&gt;
-&lt;p&gt;随着大颗粒、无色钻石变得越来越容易获得，一些消费者开始青睐过去被视为瑕疵的特征。&lt;/p&gt;
-&lt;p&gt;天然钻石零售商The Clear Cut创始人Olivia Landau表示，&lt;strong&gt;部分消费者开始接受颜色偏暖、肉眼可见的内含物以及不完全对称的钻石。她将钻石中的内含物比作钻石的“胎记”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;与此同时，消费者也在通过更加个性化的设计，赋予钻戒独特的意义，包括在戒指上镶嵌隐藏的诞生石、刻上昵称或具有纪念意义的日期。&lt;/p&gt;
-&lt;p&gt;Brilliant Earth最近就曾与一名天体物理学家合作，为其从事分子生物学研究的未婚妻设计了一枚戒指。戒指以黄金打造出类似解构版元素周期表的造型，并用蓝宝石代表女方研究的蛋白质。&lt;/p&gt;
-&lt;p&gt;Landau表示：&lt;/p&gt;
+&lt;p&gt;技术能力的迅速提升也在资本市场留下了印记。Kantrowitz指出，SpaceX和Anthropic两家公司的大型IPO在短短几个月内先后发生，两笔交易背后都有AI需求的推动。&lt;/p&gt;
+&lt;p&gt;SpaceX的变化尤其令两人印象深刻。一年前，如果讨论这家公司的潜在IPO，投资者首先想到的很可能是星链、火箭发射，以及马斯克让人类成为跨行星物种的长期愿景。到了真正走向资本市场时，AI基础设施已经成为公司向投资者讲述的重要故事。&lt;/p&gt;
+&lt;p&gt;“这恰恰说明了AI进步得有多快，市场需求增长得有多快。以至于马斯克决定，好吧，等我走向资本市场的时候，我要告诉大家，这是一家AI基础设施公司。”Kantrowitz说。Roy则提到了SpaceX在上市前夕与Anthropic达成的算力合同，这些交易进一步加深了两家公司之间的联系。&lt;/p&gt;
+&lt;p&gt;那么，究竟是什么让AI在如此短的时间内取得了突破，以至于连一家航天公司的资本市场叙事都随之改变？&lt;/p&gt;
+&lt;p&gt;过去一年，Kantrowitz与Roy反复争论的一个问题是，AI应用能力的迅速提升，有多少来自基础模型本身的进步，又有多少来自行业围绕模型开发的工具和执行框架（Harness）。&lt;/p&gt;
+&lt;p&gt;Kantrowitz给出了明确的答案。&lt;strong&gt;“如果一定要我指出究竟是什么让这一切成为可能，我会说，关键在于模型。更好的模型让这样的飞跃成为可能。”&lt;/strong&gt;他指出，在两人刚刚开始争论这个问题时，模型的能力还不足以支撑今天已经出现的这些产品。&lt;/p&gt;
+&lt;p&gt;Roy则进一步拆解了智能体能够胜任复杂工作的几个技术条件，包括更长的上下文窗口、更持久的任务执行能力，以及在不同网站和应用程序之间理解信息、采取行动的能力。&lt;/p&gt;
+&lt;p&gt;“去年年底，你偶尔还能在推特上看到有人发帖，说自己的智能体连续运行了24小时。但真正让智能体在后台可靠地工作，自己去不同的网站，理解那里发生了什么，再采取相应的行动，这些能力大概从今年年初开始逐渐具备。”&lt;/p&gt;
+&lt;p&gt;这也解释了为什么软件开发成为最早取得突破的领域。Roy认为，代码本身就是高度结构化的思维和语言表达，GitHub上既有的代码提交、审查等协作机制，又为AI执行任务提供了天然合适的环境。随着模型和相关工具日渐成熟，这些能力开始向其他知识工作领域扩散。&lt;/p&gt;
+&lt;p&gt;在讨论的最后，Roy承认，基础模型的进步很可能确实处于这轮技术突破的核心位置。不过，在衡量模型进步时，他认为有必要把视野放到少数几家头部AI实验室之外。&lt;/p&gt;
+&lt;p&gt;“开放权重模型实际上也是推动这一切的关键力量。我们谈论模型的时候，不能只看最前沿的那些模型。今年整个模型行业的演进方式，都是其中非常重要的一部分。”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;谈及Kimi K3、GLM等中国大模型时，Roy给出了相当高的评价。&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;当完美可以被制造出来，而且变得如此容易获得时，我们就会开始渴望和珍视其他特质。&lt;/p&gt;
+&lt;p&gt;“在我看来，它们对我们今天所看到的这些变化所作的贡献，和那些最前沿的模型一样大。”&lt;/p&gt;
 &lt;/blockquote&gt;
-钻石越做越大，天然钻石反而有了机会？
-&lt;p&gt;这场订婚钻戒的“大尺寸竞赛”最终是否会触及极限？&lt;/p&gt;
-&lt;p&gt;Zimnisky预计，尺寸特别大的人工钻石可能逐渐给人一种仿珠宝时尚饰品（costume jewelry）的观感，进而促使消费者重新对较小尺寸的天然钻石产生兴趣。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;不过，接受Axios采访的珠宝商表示，目前尚未观察到消费者大规模转向小颗粒钻石的趋势。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;至少眼下，人工钻石价格持续下跌所带来的购买力提升，仍在推动美国消费者购买越来越大的钻石。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
