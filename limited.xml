@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 26 Dec 2026 10:59:12 GMT</lastBuildDate><item><title>[华尔街见闻] AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！</title><link>https://wallstreetcn.com/articles/3788972</link><guid>8e447eb646225f87f799d8c726fddd857d47eba744ab43e7474d9081d24e35cd</guid><pubDate>Sat, 26 Dec 2026 09:18:29 GMT</pubDate><description>&lt;p&gt;AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行认为，一旦AI资本开支显著降温，美国经济增速将逼近失速，美联储的政策路径可能由加息转向降息。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sat, 26 Dec 2026 11:29:16 GMT</lastBuildDate><item><title>[华尔街见闻] AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！</title><link>https://wallstreetcn.com/articles/3788972</link><guid>8e447eb646225f87f799d8c726fddd857d47eba744ab43e7474d9081d24e35cd</guid><pubDate>Sat, 26 Dec 2026 09:18:29 GMT</pubDate><description>&lt;p&gt;AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行认为，一旦AI资本开支显著降温，美国经济增速将逼近失速，美联储的政策路径可能由加息转向降息。&lt;/p&gt;
 &lt;p&gt;据追风交易台，德银首席美国经济学家Matthew Luzzetti团队在12月21日发布的报告中推演了一个“温和下行”情景：&lt;strong&gt;2027年美国实际GDP增速向1%放缓，失业率较基准预测上升约0.5个百分点，核心PCE通胀回落至2%-2.25%。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;利率影响尤为直接。德银测算，若上述情景成真，政策规则指向的利率水平将比基准情景低约100至150个基点。基准情景则是美联储在2027年初再加息两次后按兵不动。&lt;/p&gt;
 &lt;p&gt;市场已开始重新评估AI相关风险，金融条件近几个月明显收紧。德银认为，即使AI最终能够改变经济，阶段性的估值重估和金融条件收紧也可能成为常态。&lt;/p&gt;
@@ -462,25 +462,7 @@ IPO搁浅，多项资金随之受限
 &lt;p&gt;长期投资者、Comgest的Richard Kaye对彭博表示，孙正义愿意等待的时间远长于美国同行，这让部分投资者感到不耐烦，他考虑问题的时间尺度可能是数十年。&lt;/p&gt;
 &lt;p&gt;Piketon项目并未终止。OpenAI已签约，项目已经动工，并获得华盛顿支持。若首栋建筑能借助英伟达担保完成融资，后续融资难度有望降低。但原定快速建成17栋建筑的目标已面临挑战。&lt;/p&gt;
 &lt;p&gt;放眼行业，Firmus已撤回IPO，Nscale将上市推迟至2027年。对投资者而言，接下来的观察重点包括首栋建筑融资能否落实、2027年租约节点能否达成，以及配套电厂的建设进展。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元</title><link>https://wallstreetcn.com/articles/3788957</link><guid>086616ce74cb1461d1516d25c3f1356c9206d5d23500770316b21a3356b8ede0</guid><pubDate>Fri, 25 Dec 2026 23:07:39 GMT</pubDate><description>&lt;p&gt;英伟达新加坡团队宣称利用公开模型即可对标OpenAI未发布的GPT-Ada演示效果，但随附的实测文档显示，该类短片生产仍伴随着高昂的算力账单与密集的人工干预。&lt;/p&gt;
-&lt;p&gt;12月25日圣诞节当天，&lt;strong&gt;英伟达研究院新加坡团队成员Yukang Chen在社交平台X上宣布开源nano-code2video代码生成视频智能体框架，并发布了一段40秒的雨中拉力赛3D场景短片。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;据其公开表态，利用公开的GPT-6.3 Astra模型配合该框架，即可达到OpenAI在GPT-Ada发布会上展示的拉力赛画面水准，&lt;strong&gt;而这段短片的账面成本高达4,518.60美元，共调用515个智能体、消耗62.8亿Token，耗时33小时。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;共同参与并转发宣传的MIT副教授、英伟达研究负责人Song Han也明确提及该成果来自英伟达研究院新加坡团队。&lt;/p&gt;
-&lt;p&gt;然而，该项目随附的实测报告《Results》披露了更为复杂的底层数据。在展示的《Rally》、《Apollo 11》和《Concorde》三部4K长片中，&lt;strong&gt;没有任何一部是在无人工干预的单一自动化流程中完成的，且均依赖未包含在开源仓库中的外部资产。&lt;/strong&gt;&lt;/p&gt;
-40秒短片耗资逾4500美元，实测账本隐藏更多开销
-&lt;p&gt;在Yukang Chen的发帖中，这段40秒、3840×2160分辨率的雨中拉力赛短片被描述为“480 Hz轮胎物理模拟、底盘级建模且可编辑的真实Blender 3D场景”，并给出了约4,519美元的概括性成本。&lt;/p&gt;
-&lt;p&gt;但实测文档记录的《Rally》全流程明细与上述数字存在明显口径差异。根据运行日志，该片从启动到完成共耗时1,917.0分钟，约合31.95小时，其中实际保留的有效阶段仅占1,080.0分钟，其余837分钟耗费在人工暂停、返工和等待中。&lt;/p&gt;
-&lt;p&gt;工作量方面，调度器共执行614个任务，包含306次Claude会话、247次Codex会话和61个代码任务，保留版本计入375个任务。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;成本与算力同样未能完全涵盖在单一数字内。&lt;/strong&gt;文档显示，仅调度器内保留版本的Claude输入Token就达11.71亿，折合974.98美元，另有因重做而废弃的Claude开销318.81美元，以及未计入系统统计的外部监督会话约7.72亿Codex输入Token。&lt;/p&gt;
-&lt;p&gt;在硬件端，该片渲染耗时91.33个GPU小时，按集群节点记录估算的分配算力高达约360个GPU小时，整个算力池生命周期内累计分配约464个GPU小时，且上述数字均不含在调度器之外重新渲染剪辑的第二版母带所消耗的约111个GPU小时。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;此外，文档明确指出，该片在交付时仍遗留12个未解决问题，且最终存在两个母带版本：一个由调度器产出，另一个则是在评委拒绝修复方案后由人工在框架外重新渲染剪辑而成，现有记录无法确认对外展示的究竟是哪一个版本。&lt;/strong&gt;&lt;/p&gt;
-同配置方差巨大，自动化评估面临挑战
-&lt;p&gt;为了剥离偶然性并量化各模块效能，项目团队在2026年12月23日至24日期间，在配备H100 GPU的Slurm集群上使用Blender 4.5 LTS与Cycles渲染器，针对四个10秒短镜头主题进行了17次受控开发测试。这17次测试累计消耗约29亿Codex输入Token和134.3美元Claude评审费用。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;盲投评估结果揭示了一个反直觉的结论：相同配置下两次独立运行的成片质量差异，远大于不同配置开关之间的差异。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;在全帧静态图对比中，完全相同的配置重复运行，盲投得票率分别出现了85比15、5比95以及78比22的悬殊结果。与此同时，用于检验评审客观性的相同图片对照组几乎全部判定为平局，说明差异源于生成结果本身而非裁判噪音。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;文档分析认为，这种剧烈波动源于最上游的规划阶段。&lt;/strong&gt;由于主控智能体仅执行一次初始规划而不进行多方案比选，例如在机械臂测试的两次对照中，机位距离相差26厘米，规划事件数分别为11个和19个，后续所有建模与渲染阶段都在不断放大这一初始差异。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向</title><link>https://wallstreetcn.com/articles/3788969</link><guid>53d6a3e4df11dec3ccb2b9376edcbfa33b3ab68a3dfe543da3ce37ec2e412cf6</guid><pubDate>Sat, 26 Dec 2026 06:57:17 GMT</pubDate><description>&lt;p&gt;近日，人民日报接连刊发三篇文章，谈论“警惕所谓‘经济寒冬论’流感病毒”。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向</title><link>https://wallstreetcn.com/articles/3788969</link><guid>53d6a3e4df11dec3ccb2b9376edcbfa33b3ab68a3dfe543da3ce37ec2e412cf6</guid><pubDate>Sat, 26 Dec 2026 06:57:17 GMT</pubDate><description>&lt;p&gt;近日，人民日报接连刊发三篇文章，谈论“警惕所谓‘经济寒冬论’流感病毒”。&lt;/p&gt;
 &lt;p&gt;该报在评论中称，新旧动能转换带来就业结构调整，部分群体短期内难以适应，相关感受值得认真对待。同时，应防止“裁员潮”“失业潮”等说法加剧焦虑。&lt;/p&gt;
 &lt;p&gt;从总量看，就业保持稳定，并与经济增长同向而行。文章援引数据称，2026年前三季度全国城镇调查失业率平均为5.2%，城镇新增就业1052万人，完成全年目标的87.7%。&lt;/p&gt;
 &lt;p&gt;针对市场关注的技术冲击，评论认为，AI在加速替代简单、重复性工作的同时，也在催生新产业、新业态和新岗位。最终影响取决于替代效应与创造效应的综合结果。文章认为，技术变革重新定义了工作任务和岗位需求。劳动者无需过度恐慌，但应主动学习，适应“人机协同”。&lt;/p&gt;
@@ -616,4 +598,5 @@ AI主题左右资金节奏
 
 &lt;p&gt;政策面是另一项潜在催化剂。作为安倍的门生，高市早苗正推动规模达151.7万亿日元的创纪录支出计划。部分策略师认为，该计划可能吸引更多资金流入。&lt;/p&gt;
 &lt;p&gt;野村证券股票策略师Tomoharu Kurosu表示，日本内阁支持率与外资买入日股之间存在一定的相关性。他指出，目前政府的民众支持率仍然较高，海外投资者对日股也仍略微低配，净买入还有进一步增加的空间。&lt;/p&gt;
-&lt;p&gt;个股层面的机会同样受到关注。AllianceBernstein投资组合经理Justin Moreau表示，日本为主动型基金经理提供了广泛的“个股特有机会”，也有不少被低估的公司正采取行动释放价值。他表示：“我们看好日本股票。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;个股层面的机会同样受到关注。AllianceBernstein投资组合经理Justin Moreau表示，日本为主动型基金经理提供了广泛的“个股特有机会”，也有不少被低估的公司正采取行动释放价值。他表示：“我们看好日本股票。”&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！</title><link>https://wallstreetcn.com/articles/3782813</link><guid>06afadf1ec4cc80eba738e1667ed8355bea53f028238d323d1c32caaea3c9013</guid><pubDate>Sat, 26 Dec 2026 06:37:34 GMT</pubDate><description>&lt;p&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000421"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000421"&gt;&lt;/a&gt;&lt;a href="https://wallstreetcn.com/shop/item/1000421"&gt;&lt;br&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
