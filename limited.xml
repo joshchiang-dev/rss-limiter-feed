@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 27 Dec 2026 16:59:13 GMT</lastBuildDate><item><title>[华尔街见闻] 摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？</title><link>https://wallstreetcn.com/articles/3788988</link><guid>34398843968cbab83f56d7ea19f9e4d0912ec4db6af3f269a7f5fa065b38851c</guid><pubDate>Sun, 27 Dec 2026 06:09:17 GMT</pubDate><description>&lt;p&gt;AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 27 Dec 2026 17:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] 摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？</title><link>https://wallstreetcn.com/articles/3788988</link><guid>34398843968cbab83f56d7ea19f9e4d0912ec4db6af3f269a7f5fa065b38851c</guid><pubDate>Sun, 27 Dec 2026 06:09:17 GMT</pubDate><description>&lt;p&gt;AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。&lt;/p&gt;
 &lt;p&gt;摩根大通最新发布的报告显示，&lt;strong&gt;Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自由现金流转正，届时盈余约1310亿美元，但这一结果高度依赖SpaceX的贡献。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;从资本开支来看，六家公司2026年合计资本开支预计接近翻倍，达到9140亿美元；2027年将进一步增长87%，升至1.7万亿美元，2028年和2029年分别达到2.0万亿和2.1万亿美元，四年累计约4.65万亿美元。与之相对，六家公司2026年至2028年的经营现金流均不足以覆盖资本开支，资金缺口持续扩大。&lt;/p&gt;
 &lt;p&gt;这一预测建立在两大关键假设之上：算力出租收入高速增长，以及资本开支在2029年显著回落。然而，随着算力租赁价格开始下行，科技巨头能否按照预期收回巨额投资，正面临现实考验。&lt;/p&gt;
@@ -64,26 +64,7 @@
 &lt;p&gt;12月23日，Goodfire发表的一篇论文展示了相关进展。研究人员在经过修改的Inkling-2 Mini模型中，尝试为注意力机制中的查询（query）和键（key）分配独立神经元，以便更精细地追踪信息关联。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;论文中的一个示例显示，在特定句子中，移除单个查询神经元后，从“their”指向“keys”的注意力权重由63%降至9%。这为研究人员理解模型如何建立词语之间的联系提供了新的观察工具。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;其他研究方向还包括将十亿参数模型重构为可读的Python代码、研究语言模型如何通过类似“轮盘”的结构表示星期并推算次日，以及利用模型未见过的样本检验神经元解释是否有效。&lt;/p&gt;
-&lt;p&gt;AI安全竞争正在进入更深一层：不仅要判断模型给出的答案是否正确，还要弄清楚模型为什么这样回答、是否曾试图绕过规则，以及能否在作弊真正发生前识别风险。Goodfire获得2亿美元融资，也显示出能够打开模型内部黑箱、为AI智能体提供监督的技术，正成为资本关注的新赛道。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 全球房地产都在崩盘</title><link>https://wallstreetcn.com/articles/3788987</link><guid>497c8658693ea3de5222a0aa42b4554ddf7e98292db40f0e7445a6062ee3ac6d</guid><pubDate>Sun, 27 Dec 2026 05:04:23 GMT</pubDate><description>&lt;p&gt;全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。&lt;/p&gt;
-&lt;p&gt;据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示，&lt;strong&gt;今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美国、加拿大、英国和澳大利亚等多个主要市场均面临房价下行压力。第三季度，这些国家的实际房价进一步同比下跌，显示全球楼市疲软仍在延续。&lt;/p&gt;
-&lt;p&gt;对投资者而言，房地产等多类资产正面临资金成本上升带来的估值压力。&lt;strong&gt;Panmure Liberum首席经济学家Simon French预计，未来12个月全球房价仍将承压，更长期的走势则难以判断。&lt;/strong&gt;&lt;/p&gt;
-紧缩重启，全球楼市宽松周期告一段落
-&lt;p&gt;疫情后，历史性低位的房贷利率和对更大居住空间的需求，曾推动主要市场房价大幅上涨。随后，俄乌冲突加剧通胀压力，各国央行大幅加息，家庭同时承受借贷成本和生活成本上升的挤压，楼市走势迅速逆转。&lt;/p&gt;
-&lt;p&gt;发达经济体房价在2024年和2025年一度回升，但随着通胀压力再度抬头，市场复苏势头逐渐减弱。今年以来，美联储、欧洲央行、加拿大央行和英国央行等均重新收紧货币政策，以遏制通胀。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;French表示，全球金融周期的影响正在显现。资金成本上升削弱了购房负担能力，也对包括住房在内的多类资产构成下行压力。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;名义房价与实际房价的走势则出现背离。第二季度，全球名义房价同比上涨2%，但在许多国家仍跑输通胀，意味着房产的实际购买力持续缩水。&lt;/p&gt;
-&lt;p&gt;莱坊（Knight Frank）全球研究主管Liam Bailey将当前楼市下行形容为“挤压而非崩盘”。&lt;strong&gt;与2008年至2009年全球金融危机期间房价急剧下挫不同，此轮调整主要体现为通胀对房产价值的缓慢侵蚀。&lt;/strong&gt;他认为，随着多国央行再度加息，2024年和2025年支撑楼市需求的宽松周期，在可预见的未来已经结束。&lt;/p&gt;
-美国房贷利率逼近7%，成屋销售跌至低位
-&lt;p&gt;美国楼市的降温尤为明显。美国30年期固定房贷平均利率目前约为7%，高于年初的约6%，是2021年3%水平的两倍以上。融资成本高企持续压制购房需求。&lt;/p&gt;
-&lt;p&gt;第三季度，美国实际房价同比下跌1.6%，已连续第六个季度收缩。BIS数据显示，在截至2022年第一季度的三年间，美国实际房价累计上涨23%，目前则较2024年峰值低3.5%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;交易端同样疲弱。全美房地产经纪人协会数据显示，11月美国成屋销售年化总数降至349万套，为16年来低点。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Capital Economics经济学家Thomas Ryan指出，这一水平已接近全球金融危机后345万套的年化低谷，而当时美国人口比现在少3000多万，反映出当前住房交易市场的疲软程度。&lt;/p&gt;
-全球楼市下跌范围扩大，欧洲市场同样承压
-&lt;p&gt;欧洲楼市也未能幸免。在房贷报价利率上升的背景下，英国实际房价已较2022年峰值下跌11%。通胀压力和借贷成本上升，也在拖累法国、德国等欧洲大陆市场。&lt;/p&gt;
-&lt;p&gt;从全球范围看，本轮房价下跌尚未演变为全面调整，但波及范围正在扩大。&lt;strong&gt;在BIS追踪且有数据的58个市场中，有19个在第二季度录得实际房价同比下跌，为两年来波及面最广的一次。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;值得注意的是，全球名义房价仍在上涨，但通胀正在不断侵蚀其实际价值。以较长周期衡量，全球实际住宅价格仍比2019年第四季度的疫情前水平高1.9%。&lt;/p&gt;
-&lt;p&gt;这意味着，尽管全球楼市尚未回到疫情前水平，但高利率与通胀的双重挤压，正使房地产市场进入一段更漫长的调整期。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 更多央行或加入购金行列，但每家买得更少，也更看重价格</title><link>https://wallstreetcn.com/articles/3788997</link><guid>ccc4f18ed05875a5f4753808a288fea0a6971132b92ce2ce6739e7d222b36203</guid><pubDate>Sun, 27 Dec 2026 11:40:34 GMT</pubDate><description>&lt;p&gt;全球央行购金潮仍在延续，但增持逻辑正在发生变化：未来可能有更多国家加入购金行列，但随着部分先行买家逐渐接近配置目标，各国购金行为将更加分散，也更加看重价格。&lt;/p&gt;
+&lt;p&gt;AI安全竞争正在进入更深一层：不仅要判断模型给出的答案是否正确，还要弄清楚模型为什么这样回答、是否曾试图绕过规则，以及能否在作弊真正发生前识别风险。Goodfire获得2亿美元融资，也显示出能够打开模型内部黑箱、为AI智能体提供监督的技术，正成为资本关注的新赛道。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 更多央行或加入购金行列，但每家买得更少，也更看重价格</title><link>https://wallstreetcn.com/articles/3788997</link><guid>ccc4f18ed05875a5f4753808a288fea0a6971132b92ce2ce6739e7d222b36203</guid><pubDate>Sun, 27 Dec 2026 11:40:34 GMT</pubDate><description>&lt;p&gt;全球央行购金潮仍在延续，但增持逻辑正在发生变化：未来可能有更多国家加入购金行列，但随着部分先行买家逐渐接近配置目标，各国购金行为将更加分散，也更加看重价格。&lt;/p&gt;
 &lt;p&gt;东方汇理投资研究院（Amundi Investment Institute）近日发布报告指出，近期黄金回调主要受到美联储政策预期重新定价、美元走强及市场仓位拥挤等短期因素影响，中长期投资需求并未明显恶化。&lt;/p&gt;
 &lt;p&gt;报告预计，未来几年全球央行年度购金需求仍可能维持在约1000吨，但增量买家将更多来自新兴市场。与此同时，部分先行买家已经积累了较高的黄金储备，继续大规模增持的意愿可能下降。&lt;/p&gt;
 &lt;p&gt;在Amundi看来，&lt;strong&gt;全球央行购金正进入新阶段：参与国家可能增加，但单家央行的购买规模未必同步扩大，购金决策也将更加理性、更加注重价格。不过，央行需求、美元走弱及全球债务扩张等因素仍有望支撑黄金中长期走势，2027年底金价突破5000美元具备可行性。&lt;/strong&gt;&lt;/p&gt;
