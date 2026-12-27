@@ -1,2 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 27 Dec 2026 00:59:13 GMT</lastBuildDate></channel></rss>
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Sun, 27 Dec 2026 01:29:13 GMT</lastBuildDate><item><title>[华尔街见闻] 首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”</title><link>https://wallstreetcn.com/articles/3788979</link><guid>7783df69abd4aff960442303033bcb44e616c201454118301113079d92c030b8</guid><pubDate>Sun, 27 Dec 2026 01:11:15 GMT</pubDate><description>&lt;p&gt;随着AI辅助网络攻击增多，金融机构面临的网络安全风险正在上升。除了资金被盗划的直接损失，银行业还可能因加密系统和网络防御升级而承担高昂成本，企业IT预算及AI投资回报也将受到影响。&lt;/p&gt;
+&lt;p&gt;12月26日，据财新报道，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业被盗划资金达数百万元。&lt;strong&gt;最近一波攻击发生在12月24日夜间。这是自2026年9月末全球金融系统遭遇AI辅助攻击潮以来，中国大陆首个相关案例。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;与此同时，全球银行业也面临网络安全升级带来的成本压力。波士顿咨询公司（BCG）估计，如果银行被迫在较短时间内完成系统重构，相关支出可能高达250亿美元。&lt;/p&gt;
+&lt;p&gt;高盛交易员此前警告，网络安全支出将形成一笔新的“网络税”，挤压企业IT预算，并给传统软件公司和中小银行带来更大压力。&lt;/p&gt;
+50多家第三方支付机构遭攻击，资金划转链条暴露风险
+&lt;p&gt;据报道援引支付行业人士，银企直连业务的网银接口多数使用金蝶、用友等ERP系统。攻击者通过系统漏洞进入企业侧ERP和OA系统后，修改系统代码，并向银行下发划款指令。&lt;/p&gt;
+&lt;p&gt;攻击事件还涉及第三方支付机构及其代理商。据报道，两位支付行业人士表示，一家发生资金损失的企业，其银企直连接口服务由上海某第三方支付机构的代理商提供，即所谓“第四方机构”。&lt;strong&gt;其中一位人士透露，被盗划金额达到“大几百万元”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这一案例表明，资金划转链条上的安全风险并不局限于银行系统。企业ERP、OA软件、第三方支付机构及其代理服务商，都可能成为攻击者入侵的环节。随着AI工具被用于辅助网络攻击，金融机构需要防范的风险也更加复杂。&lt;/p&gt;
+最坏情形250亿美元，银行AI降本收益面临侵蚀
+&lt;p&gt;网络安全升级正在给全球银行业带来新的成本压力。美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”，银行业正准备投入数十亿美元，提前启动网络安全系统改造。&lt;/p&gt;
+&lt;p&gt;系统迁移的时间安排将直接影响成本。据&lt;a href="https://wallstreetcn.com/articles/3787462?keyword=银行业"&gt;华尔街见闻此前文章&lt;/a&gt;，&lt;strong&gt;BCG估计，如果按照原计划有序过渡，全球银行业相关成本约为120亿美元；如果被迫加快迁移和系统重构，成本可能升至250亿美元，超过有序过渡情形的一倍。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对银行而言，问题不仅在于支出规模，还在于安全升级可能侵蚀AI带来的降本收益。多位美国和欧洲银行高管表示，系统更新成本高昂。一位欧洲银行投资者认为，银行从AI获得的成本节约可能被网络安全支出完全抵消。&lt;/p&gt;
+&lt;p&gt;部分银行已经开始调整技术资源。据英国《金融时报》报道，&lt;strong&gt;汇丰银行首席信息官Stuart Riley已告知员工，将把技术团队的精力重新投向网络攻击防御。&lt;/strong&gt;不过，据报道援引知情人士，这一调整并非针对某项具体威胁。&lt;/p&gt;
+&lt;p&gt;抗量子密码迁移也增加了银行业的长期准备压力。由美国财政部和英国央行牵头的G7网络专家组此前提出，金融业应在2035年前全面迁移至抗量子加密技术。但香港金管局对银行业量子准备情况的初步评分仅为2.3分（满分10分），半数机构尚未制定正式规划；欧洲银行业管理局（EBA）数据显示，仅8%的欧盟银行制定了相关实施路线图。&lt;/p&gt;
+银行不满AI公司“制造问题再收费”，安全成本引发摩擦
+&lt;p&gt;安全风险还引发了银行与AI开发商之间的矛盾。据英国《金融时报》12月6日报道，摩根大通首席执行官Jamie Dimon上月曾将付费使用前沿AI模型防御网络威胁比作“从纵火犯手里买灭火器”。&lt;/p&gt;
+&lt;p&gt;另有两家大型银行高管私下表达了类似不满。一位长期为美国大型银行提供咨询的资深顾问称，行业正出现一种模式：&lt;strong&gt;AI制造问题，科技公司再提供收费解决方案。他还表示，网络威胁来自多个方向，最终规模和应对成本都难以判断。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI公司则强调正在采取安全措施。Anthropic首席执行官Dario Amodei表示，公司采取了“利于安全但商业代价高昂”的行动，包括推迟发布Mythos模型，以开展更多网络防御工作。该模型于4月发布，据称暴露了主流操作系统中的数千个严重漏洞，此后银行业一直保持高度警惕。&lt;/p&gt;
+高盛警告“网络税”，传统软件和中小银行承压
+&lt;p&gt;网络安全支出还可能改变企业IT预算的分配。高盛交易员Rich Privorotsky在12月4日的报告中指出，&lt;strong&gt;企业正面临双重压力：一方面，AI能力提升可能颠覆现有软件产品；另一方面，网络安全和AI相关支出又可能挤占其他IT预算。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;对于依赖年度经常性收入（ARR）的传统软件公司而言，客户采购可能趋于谨慎，厂商同时面临定价压力和客户席位缩减。预算空间有限的中小企业，原有IT采购也更容易受到挤压。&lt;/p&gt;
+&lt;p&gt;银行同样面临新增支出的压力。BTIG分析师Jonathan Krinsky此前指出，KBW银行指数（BKX）相对标普500指数的表现仅略高于两年低点。&lt;strong&gt;Privorotsky认为，如果再叠加规模难以预估的网络安全支出，银行业将面临更大压力，其中小型贷款机构受到的冲击可能最明显。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;安全风险还可能影响AI模型的发布和部署。Privorotsky提出，如果AI模型已经具备威胁现有基础密码学体系的能力，开发商和监管机构可能难以允许其完全自由发布，模型限流和部署约束或成为应对方式。&lt;/p&gt;
+&lt;p&gt;这意味着，AI能力持续进步并不必然带来应用和算力需求同步扩张。网络安全约束及其带来的额外成本，正成为AI产业商业化和相关投资逻辑中的新变量。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
