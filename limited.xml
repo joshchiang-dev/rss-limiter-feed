@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 29 Dec 2026 04:29:15 GMT</lastBuildDate><item><title>[华尔街见闻] 摩尔MUSA开发者大会：S6000算力翻三倍、C32视频生成超国际主流3.5倍、首推“十万卡级”智算集群</title><link>https://wallstreetcn.com/articles/3789100</link><guid>6b5ec27efa9e24ed62d969c3876fe0bb5fab2b40a47e8ddf71b89141e5315702</guid><pubDate>Tue, 29 Dec 2026 04:00:36 GMT</pubDate><description>&lt;p&gt;12月29日，摩尔线程在MDC 2026开发者大会上发布新一代旗舰GPU MTT S6000、数据中心级推理GPU MTT T1000，以及基于两者打造的超节点MTT C256与MTT C32，并同步推出夸娥（KUAE）十万卡级智算集群方案。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Tue, 29 Dec 2026 04:59:16 GMT</lastBuildDate><item><title>[华尔街见闻] 摩尔MUSA开发者大会：S6000算力翻三倍、C32视频生成超国际主流3.5倍、首推“十万卡级”智算集群</title><link>https://wallstreetcn.com/articles/3789100</link><guid>6b5ec27efa9e24ed62d969c3876fe0bb5fab2b40a47e8ddf71b89141e5315702</guid><pubDate>Tue, 29 Dec 2026 04:00:36 GMT</pubDate><description>&lt;p&gt;12月29日，摩尔线程在MDC 2026开发者大会上发布新一代旗舰GPU MTT S6000、数据中心级推理GPU MTT T1000，以及基于两者打造的超节点MTT C256与MTT C32，并同步推出夸娥（KUAE）十万卡级智算集群方案。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;公司称，C256在同等规模下的训练吞吐能力可达国际旗舰超节点GBXXX NXX72的106%，C32的视频生成性能为国际主流对标方案的3.5倍。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;从发布会披露的规格看，摩尔线程此次同时覆盖训练与推理两条产品线。S6000原生支持FP4至FP64全精度计算，AI算力为上一代S5000的3倍；基于该芯片的SGX6000H服务器单机集成16颗芯片，同配置下整机训练性能为上一代SGX5000的5倍。推理侧，T1000面向大语言模型、CV模型与视频生成，可组建承载更大模型参数量的超节点。&lt;/p&gt;
 &lt;p&gt;生态方面，公司公布MUSA已汇聚100万+开发者，实现Top 500 CUDA开源项目全兼容，支持1万+AI模型，并沉淀300+MUSA开源项目、1000+MUSA Skills，合作覆盖500+高校和科研机构。公司同时宣布全国产化“庐山”工程，打通从芯片设计到智算集群的全链条国产化。&lt;/p&gt;
@@ -311,7 +311,27 @@ T1000与C32超节点，视频生成性能达对标方案3.5倍
 &lt;p&gt;上证指数高开0.02%，创业板指涨0.3%。光通信、稀土、油气板块活跃。中际旭创涨2%。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;恒指高开0.75%，报22552.16点；恒生科技指数涨1.03%。智谱涨超3%，联想集团、MINIMAX、地平线机器人等涨超2%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 房贷贴息若扩大范围，楼市库存或消化得更快</title><link>https://wallstreetcn.com/articles/3789097</link><guid>40f4d671a9e8ee24532d7fc6fba9c1f3e142d08f86e9ae0fd04aef3f4b1c60a1</guid><pubDate>Tue, 29 Dec 2026 03:33:49 GMT</pubDate><description>&lt;p&gt;中泰证券认为，全国性购房贷款贴息政策能&lt;strong&gt;有效减轻微观购房负担并加速宏观楼市去化&lt;/strong&gt;，&lt;strong&gt;若适度放宽政策门槛将进一步加快库存消化&lt;/strong&gt;，但需警惕过度扩围带来的财政资金效率边际递减。&lt;/p&gt;
+&lt;p&gt;恒指高开0.75%，报22552.16点；恒生科技指数涨1.03%。智谱涨超3%，联想集团、MINIMAX、地平线机器人等涨超2%。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 蚂蚁灵波完成60亿元A轮融资内情：产业资源成为议价筹码？</title><link>https://wallstreetcn.com/articles/3789101</link><guid>4fbbb30a02ca14079ae09d838319f81f2aeb21fb9c566f146a5cc6d376973d11</guid><pubDate>Tue, 29 Dec 2026 04:01:38 GMT</pubDate><description>&lt;p&gt;成立两年的蚂蚁灵波拿下了一笔60亿元的融资。&lt;/p&gt;
+&lt;p&gt;12月29日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成60亿元A轮融资，超20家产业及财务投资机构参投，蚂蚁集团持续参投。&lt;/p&gt;
+&lt;p&gt;本轮融资资金将主要用于具身原生基础模型研发及商业化落地。&lt;/p&gt;
+&lt;p&gt;值得注意的是，同期参与蚂蚁灵波融资的投资机构，入股价格并不相同。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;据全天候科技独家获悉，蚂蚁灵波此次融资采取了三轮同时签约的方式，对应估值分别为100亿元、150亿元和200亿元，各投资机构获得的投资额度则与其同蚂蚁的关系有关。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;投资方能够提供的产业资源是影响入股价格的重要因素。能够为蚂蚁灵波提供产业支持的投资方，有机会以较低的估值入股，反之则需要接受相对更高的估值。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从此次披露的投资方名单来看，蚂蚁灵波吸引了来自通信、工业自动化、医疗器械、消费电子等多个领域的产业资本。&lt;/p&gt;
+&lt;p&gt;其中包括中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等。&lt;/p&gt;
+&lt;p&gt;深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资机构亦参与了此次融资。&lt;/p&gt;
+&lt;p&gt;对于蚂蚁灵波而言，来自投资方的产业资源既关系到模型研发所需的真实场景数据，也关系到未来的商业化进程。&lt;/p&gt;
+&lt;p&gt;成立于2024年12月的蚂蚁灵波，主要聚焦具身智能基础模型的研发，试图为不同形态的机器人打造一颗通用的“大脑”。&lt;/p&gt;
+&lt;p&gt;今年以来，蚂蚁灵波陆续推出了空间感知模型LingBot-Depth、视觉语言动作模型LingBot-VLA、世界模型LingBot-World等多款产品。&lt;/p&gt;
+&lt;p&gt;以LingBot-Depth为例，传统深度相机在面对透明玻璃、反光金属等物体时，往往难以准确判断物体与自身的距离，导致机器人抓取失败甚至发生碰撞。LingBot-Depth则可以结合彩色图像中的纹理、轮廓等信息，补全缺失的深度数据。&lt;/p&gt;
+&lt;p&gt;蚂蚁灵波的通用“大脑”也已搭载在多家机器人厂商的产品上。今年10月，在第二十六届中国国际工业博览会上，钛虎与星尘智能两款构型各异的机器人，均搭载了蚂蚁灵波的LingBot-VLA 2.0模型，分别完成了工业产线上下料和物流包裹分拣任务。&lt;/p&gt;
+&lt;p&gt;不过，要让这些机器人真正走进工厂和仓库，蚂蚁灵波仍需借助产业伙伴的力量。&lt;/p&gt;
+&lt;p&gt;以今年10月蚂蚁灵波与物流装备厂商德马科技达成的合作为例，前者负责提供自研具身基础模型及配套云端工具，后者则提供真实仓储作业数据，开放旗下输送分拣设备、穿梭车等硬件，并承担模型的现场适配、二次开发及真机验证工作。&lt;/p&gt;
+&lt;p&gt;同期，蚂蚁灵波还与隆盛科技控股子公司隆盛唯睿、德尔股份旗下机器人公司德迩象网达成合作，进一步向工业制造、汽车生产等场景延伸。&lt;/p&gt;
+&lt;p&gt;在拿下60亿元融资后，朱兴在全员信中表示：“具身智能正在从技术验证走向场景交付，基础模型和数据增长的技术范式尚未收敛，产业应用仍处于早期阶段。”&lt;/p&gt;
+&lt;p&gt;据朱兴介绍，蚂蚁灵波不会因追逐短期商业化指标而偏离技术主航道，但也要扎实搭建商业化体系，让技术进步在实际场景中得到验证。&lt;/p&gt;
+&lt;p&gt;在他看来，真正的长跑才刚刚开始。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 房贷贴息若扩大范围，楼市库存或消化得更快</title><link>https://wallstreetcn.com/articles/3789097</link><guid>40f4d671a9e8ee24532d7fc6fba9c1f3e142d08f86e9ae0fd04aef3f4b1c60a1</guid><pubDate>Tue, 29 Dec 2026 03:33:49 GMT</pubDate><description>&lt;p&gt;中泰证券认为，全国性购房贷款贴息政策能&lt;strong&gt;有效减轻微观购房负担并加速宏观楼市去化&lt;/strong&gt;，&lt;strong&gt;若适度放宽政策门槛将进一步加快库存消化&lt;/strong&gt;，但需警惕过度扩围带来的财政资金效率边际递减。&lt;/p&gt;
 &lt;p&gt;12月28日，中泰证券在最新研报中对10月1日起实施的全国性购房贷款贴息政策进行了深度拆解。报告称，该政策的核心增量在于通过财政定向补贴直接干预需求端，其对市场的实质影响可清晰划分为微观层面的购房人减负，以及宏观层面的新房与二手房库存消化。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;通过收窄房贷利率与租金收益率的利差，政策能有效撬动成交量并缩短去化周期；若未来进一步放宽面积与总价门槛，楼市库存的消化速度将进一步加快。&lt;/strong&gt;&lt;/p&gt;
@@ -351,24 +371,4 @@ T1000与C32超节点，视频生成性能达对标方案3.5倍
 &lt;blockquote&gt;
 &lt;p&gt;数据清晰显示，&lt;strong&gt;适度扩围能带来显著的去化加速，但过度放宽则面临去化边际改善趋缓与财政资金效率下降的约束&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 蚂蚁灵波完成60亿元A轮融资内情：产业资源成为议价筹码？</title><link>https://wallstreetcn.com/articles/3789101</link><guid>4fbbb30a02ca14079ae09d838319f81f2aeb21fb9c566f146a5cc6d376973d11</guid><pubDate>Tue, 29 Dec 2026 04:01:38 GMT</pubDate><description>&lt;p&gt;成立两年的蚂蚁灵波拿下了一笔60亿元的融资。&lt;/p&gt;
-&lt;p&gt;12月29日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成60亿元A轮融资，超20家产业及财务投资机构参投，蚂蚁集团持续参投。&lt;/p&gt;
-&lt;p&gt;本轮融资资金将主要用于具身原生基础模型研发及商业化落地。&lt;/p&gt;
-&lt;p&gt;值得注意的是，同期参与蚂蚁灵波融资的投资机构，入股价格并不相同。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;据全天候科技独家获悉，蚂蚁灵波此次融资采取了三轮同时签约的方式，对应估值分别为100亿元、150亿元和200亿元，各投资机构获得的投资额度则与其同蚂蚁的关系有关。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;投资方能够提供的产业资源是影响入股价格的重要因素。能够为蚂蚁灵波提供产业支持的投资方，有机会以较低的估值入股，反之则需要接受相对更高的估值。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;从此次披露的投资方名单来看，蚂蚁灵波吸引了来自通信、工业自动化、医疗器械、消费电子等多个领域的产业资本。&lt;/p&gt;
-&lt;p&gt;其中包括中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等。&lt;/p&gt;
-&lt;p&gt;深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资机构亦参与了此次融资。&lt;/p&gt;
-&lt;p&gt;对于蚂蚁灵波而言，来自投资方的产业资源既关系到模型研发所需的真实场景数据，也关系到未来的商业化进程。&lt;/p&gt;
-&lt;p&gt;成立于2024年12月的蚂蚁灵波，主要聚焦具身智能基础模型的研发，试图为不同形态的机器人打造一颗通用的“大脑”。&lt;/p&gt;
-&lt;p&gt;今年以来，蚂蚁灵波陆续推出了空间感知模型LingBot-Depth、视觉语言动作模型LingBot-VLA、世界模型LingBot-World等多款产品。&lt;/p&gt;
-&lt;p&gt;以LingBot-Depth为例，传统深度相机在面对透明玻璃、反光金属等物体时，往往难以准确判断物体与自身的距离，导致机器人抓取失败甚至发生碰撞。LingBot-Depth则可以结合彩色图像中的纹理、轮廓等信息，补全缺失的深度数据。&lt;/p&gt;
-&lt;p&gt;蚂蚁灵波的通用“大脑”也已搭载在多家机器人厂商的产品上。今年10月，在第二十六届中国国际工业博览会上，钛虎与星尘智能两款构型各异的机器人，均搭载了蚂蚁灵波的LingBot-VLA 2.0模型，分别完成了工业产线上下料和物流包裹分拣任务。&lt;/p&gt;
-&lt;p&gt;不过，要让这些机器人真正走进工厂和仓库，蚂蚁灵波仍需借助产业伙伴的力量。&lt;/p&gt;
-&lt;p&gt;以今年10月蚂蚁灵波与物流装备厂商德马科技达成的合作为例，前者负责提供自研具身基础模型及配套云端工具，后者则提供真实仓储作业数据，开放旗下输送分拣设备、穿梭车等硬件，并承担模型的现场适配、二次开发及真机验证工作。&lt;/p&gt;
-&lt;p&gt;同期，蚂蚁灵波还与隆盛科技控股子公司隆盛唯睿、德尔股份旗下机器人公司德迩象网达成合作，进一步向工业制造、汽车生产等场景延伸。&lt;/p&gt;
-&lt;p&gt;在拿下60亿元融资后，朱兴在全员信中表示：“具身智能正在从技术验证走向场景交付，基础模型和数据增长的技术范式尚未收敛，产业应用仍处于早期阶段。”&lt;/p&gt;
-&lt;p&gt;据朱兴介绍，蚂蚁灵波不会因追逐短期商业化指标而偏离技术主航道，但也要扎实搭建商业化体系，让技术进步在实际场景中得到验证。&lt;/p&gt;
-&lt;p&gt;在他看来，真正的长跑才刚刚开始。&lt;/p&gt;
-&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item></channel></rss>
