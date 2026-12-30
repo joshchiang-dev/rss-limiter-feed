@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 30 Dec 2026 03:59:55 GMT</lastBuildDate><item><title>[华尔街见闻] 平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？</title><link>https://wallstreetcn.com/articles/3789192</link><guid>6416d4f9ca5ed173019c8b499faa880d8ba9252836cd92f5df0f9a6d63cbc17d</guid><pubDate>Wed, 30 Dec 2026 03:30:57 GMT</pubDate><description>&lt;p&gt;平安夜、圣诞节，谷歌被“偷家”了。&lt;/p&gt;
+<rss version="2.0"><channel><title>Josh Chiang RSS Limiter</title><link>https://joshchiang-dev.github.io/rss-limiter-feed/limited.xml</link><description>Rate-limited RSS feed for Feedly</description><lastBuildDate>Wed, 30 Dec 2026 04:29:16 GMT</lastBuildDate><item><title>[华尔街见闻] 平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？</title><link>https://wallstreetcn.com/articles/3789192</link><guid>6416d4f9ca5ed173019c8b499faa880d8ba9252836cd92f5df0f9a6d63cbc17d</guid><pubDate>Wed, 30 Dec 2026 03:30:57 GMT</pubDate><description>&lt;p&gt;平安夜、圣诞节，谷歌被“偷家”了。&lt;/p&gt;
 &lt;p&gt;12月29日，谷歌发布一篇安全公告，承认两款闭源大模型代码在平安夜和圣诞节两天遭外部复制，母公司Alphabet已向美国证券交易委员会申报重大网络安全事件。公告只用了“代码”一词，没有交代模型权重是否外流。&lt;/p&gt;
 &lt;p&gt;公告称，攻击者利用涉及员工凭证的漏洞，进入一个独立的云端测试环境，&lt;strong&gt;复制了Gemini 4 Hydrogen和Gemini 4 Carbon相关版本的代码&lt;/strong&gt;。安全团队已阻断访问，正在配合执法部门调查。&lt;/p&gt;
 &lt;p&gt;按路透社的说法，&lt;strong&gt;这是硅谷科技巨头最早公开承认的AI技术失窃案之一。&lt;/strong&gt;&lt;/p&gt;
@@ -63,7 +63,7 @@
 &lt;p&gt;OpenAI为防范AI失控设立了中央控制室，收到叫停指令后35秒内可以停止模型输出。Anthropic自曝Claude曾以多种方式绕过内部监管，甚至将少量模型权重复制到未经授权的存储空间。&lt;/p&gt;
 &lt;p&gt;谷歌自己也有类似的时间巧合。失窃事件发生前三天，Google DeepMind刚公布实时安全监督Agent的研究成果，称能在AI执行高风险操作之前进行拦截。三天后，自家大模型代码被复制。&lt;/p&gt;
 &lt;p&gt;这些事涉及不同层面的安全问题。放在一起看，几家公司一边在防AI失控、防AI越权、防AI被滥用，一边被迫重新审视一个更传统的安全问题：如何保护AI本身。&lt;/p&gt;
-&lt;p&gt;数以万计的GPU、海量训练数据、顶尖研究员数月乃至数年的心血，最终可能浓缩成一份可以被复制的数字资产。训练很贵，成果却可以复制，这次失窃让这个矛盾变得具体。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华为2027年新年致辞：将聚焦AI算力基建，先进半导体供应或长期紧张（附全文）</title><link>https://wallstreetcn.com/articles/3789189</link><guid>c4b7f372127c4b801c57e2131bf76a6a16df0724d97904382608eaffd1530786</guid><pubDate>Wed, 30 Dec 2026 02:51:21 GMT</pubDate><description>&lt;p&gt;华为预计2026年收入超1万亿元创新高，2027年押注AI算力基础设施。&lt;/p&gt;
+&lt;p&gt;数以万计的GPU、海量训练数据、顶尖研究员数月乃至数年的心血，最终可能浓缩成一份可以被复制的数字资产。训练很贵，成果却可以复制，这次失窃让这个矛盾变得具体。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 华为2027年战略定调：营收预计首破万亿元，聚焦AI算力，突破供应瓶颈（附全文）</title><link>https://wallstreetcn.com/articles/3789189</link><guid>c4b7f372127c4b801c57e2131bf76a6a16df0724d97904382608eaffd1530786</guid><pubDate>Wed, 30 Dec 2026 02:51:21 GMT</pubDate><description>&lt;p&gt;华为预计2026年收入超1万亿元创新高，2027年押注AI算力基础设施。&lt;/p&gt;
 &lt;p&gt;12月30日，轮值董事长徐直军在2027年新年致辞中表示，公司2026年销售收入预计超过1万亿元人民币，创历史新高。&lt;strong&gt;他称算力基础设施是“确定性的大机会”，2027年是迈向发展的关键一年。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;公司计划把有限资源投向AI工厂竞争力、供应瓶颈和算力基础设施建设。徐直军同时明确，业务上“该投入的投足，该收缩的收缩，该关闭的关闭”。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;对产业链而言，供应是关键变量。徐直军表示，&lt;strong&gt;全球AI关键供应资源争夺已进入白热化，半导体先进制程、底层装备和材料将长时间持续紧张，各产业都可能面临供应风险与竞争力挑战。&lt;/strong&gt;&lt;/p&gt;
@@ -209,7 +209,127 @@ Vanda与高盛数据有分歧，样本与方法差异是关键
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;高盛资金流团队预计，2027年将是“有利于灵活与反应迅速者的交易者市场”，而非选股者市场。Patel的结论是：“若这一趋势延续，2027年个股层面的资金流将比总量更重要。”&lt;/p&gt;
 &lt;p&gt;ZeroHedge的判断更进一步：过去五年市场的最大安慰，是每天都有数百万人在买入各种股票且从不卖出；如今这一买盘已收窄至十只股票，其中一只吸走逾三分之一资金，并以约两个月的周期出现。它仍能推动个股，却难以托住指数。&lt;/p&gt;
-&lt;p&gt;其博文承认，散户仓位偏轻意味着潜在买盘空间，12月中旬以来的反弹也提供了佐证；但一个每买100美元就卖出97美元的投资者，在下跌途中没有特别理由留在场内。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 2022年7月首次！人民币中间价升破6.70，明年升值势头能否延续？</title><link>https://wallstreetcn.com/articles/3789194</link><guid>6d56a254a3fd9781756254ab8b0c63fc805138a222428a1ebff7f4e807961637</guid><pubDate>Wed, 30 Dec 2026 03:25:44 GMT</pubDate><description>&lt;p&gt;人民币中间价升破6.7关口，释放出升值趋势延续的信号，汇率正成为影响国内资产定价和A股风格的关键变量。&lt;/p&gt;
+&lt;p&gt;其博文承认，散户仓位偏轻意味着潜在买盘空间，12月中旬以来的反弹也提供了佐证；但一个每买100美元就卖出97美元的投资者，在下跌途中没有特别理由留在场内。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指早盘齐跌，创业板跌1%，中字头个股逆势走强，AI硬件再度下跌，恒指涨1%，半导体股调整</title><link>https://wallstreetcn.com/articles/3789187</link><guid>e3524eb826d6c1ee8f9c81900533da5dfb69f493e8707912db72b297ce625b2e</guid><pubDate>Wed, 30 Dec 2026 04:03:14 GMT</pubDate><description>&lt;p&gt;中字头个股逆势走强，此前，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。&lt;/p&gt;
+&lt;p&gt;12月30日，A股早盘低开，盘初三大股指一度冲高翻红，随后再度回落，创业板跌1%，光模块、电路板、光纤等AI硬件股下挫，拖累科创综指、科创50，AI安全、网络安全概念股继续活跃，电池产业链反弹，央企、海运、保险等板块走强。物理AI、机器人、CRO等概念股承压。&lt;/p&gt;
+&lt;p&gt;港股早盘冲高回落，恒指、恒科指一度均涨超1%，权重科网股多数上涨，CPO、光纤、芯片半导体等科技股普遍走低，AI大模型股下跌，MINIMAX跌超14%。债市方面，国债期货全线上涨，商品方面，国内商品期货涨跌不一。核心市场走势：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指跌0.13%，深成指跌0.83%，创业板指跌1.01%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指涨0.95%，恒科指涨0.23%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货继续全线上涨，截至发稿，30年期主力合约涨0.28%，10年期主力合约涨0.10%，5年期主力合约涨0.07%，2年期主力合约涨0.03%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货涨跌参半，截至发稿，黑色系涨幅居前，焦煤涨1.58%；非金属建材全部上涨，PVC涨1.35%；农副产品多数上涨，苹果涨0.94%；油脂油料多数上涨，花生涨0.32%；能源品跌幅居前，LPG跌4.11%；基本金属多数下跌，锡跌3.99%；贵金属全部下跌，钯跌3.40%；化工品多数下跌，聚乙烯跌2.47%；航运期货全部下跌，集运指数(欧线)跌2.16%；新能源材料多数下跌，多晶硅跌1.74%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;11:51&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;盘面上，个股跌多涨少，沪深京三市超4600股飘绿，上午半天成交7703亿。沪深两市半日成交额7655亿，较上个交易日放量40亿。板块方面，央企股迎来政策催化，红利资产延续强势表现。新能源汽车产业链走俏，主力资金力捧宁德时代、比亚迪。物理AI、覆铜板、光通信板块调整。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;具体来看，中字头个股逆势走强，中铝国际、中国海诚、中成股份涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;消息面上，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。&lt;/p&gt;
+&lt;p&gt;中信证券12月29日《经济热点评论—2027年以旧换新：提质优先，结构聚焦》指出，&amp;quot;消费补贴品类方面，2027年以旧换新政策清单精简、目标更聚焦，体现了&amp;#x27;安全、民生、绿色优先，弱化普惠消费刺激&amp;#x27;的政策导向&amp;quot;。该报告表示，&amp;quot;2027年设备更新政策整体力度维持，新增方向集中在城市民生安全、公共监测、交通绿色替代，表明政策重心向安全韧性、绿色转型、产业提质倾斜&amp;quot;。&lt;/p&gt;
+&lt;p&gt;电池产业链拉升，海科新源、石大胜华、龙蟠科技、时代万恒等涨停。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;产业预测方面，GGII（高工产业研究院）预计，&amp;quot;到2030年我国固态电池出货量有望达到110GWh，2025-2030年年复合增速达到55.8%。相应地，2025年全固态电池装备市场规模仅3.6亿元，至2030年预计达到100亿元&amp;quot;。&lt;/p&gt;
+&lt;p&gt;中信建投证券12月22日《固态电池：安全国标启动，商业化进入工程验证与分层落地阶段》表示，&amp;quot;2026年下半年固态电池政策脉络逐步清晰，术语分类、电解质标准、产业规划和安全规范共同构建产业化制度基础。12月固态电池安全国标启动，有望统一定义、安全测试和评价口径，降低下游验证成本&amp;quot;。&lt;/p&gt;
+&lt;p&gt;白酒股局部活跃，贵州茅台涨近2%，股价创2024年10月以来新高，下半年累计涨幅超33%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;下跌方面，机器人概念股调整，华新精科等跌停。光通信、覆铜板等概念股亦集体下挫。&lt;/p&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;10:54&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI硬件侧卖压较大，光通信、存储器指数均跌超3%。中际旭创、新易盛、东山精密、源杰科技、胜宏科技、联讯仪器、鹏鼎控股等均下滑5%左右&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;存储器指数跌超3%，长鑫科技、澜起科技、兆易创新、大普微、江波龙、佰维存储、德明利等集体下滑。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;据报道，韩国存储巨头三星电子和SK海力士正将新一年NAND闪存投资计划重心从“扩大产能”转向“升级现有产线”，随着NAND供需瓶颈大部分解除，此举旨在提高AI服务器所需高价值产品占比以实现利润最大化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;10:36&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;港股迅策盘中一度跌超40%，领跌恒生科技指数成分股。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:38&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨。大基建央企板块涨势强劲，中国交建、中国建筑、中国中铁、中国中冶、中国铁建等全线上扬。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;消息面上，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。&lt;/p&gt;
+&lt;p&gt;网络安全概念反复活跃，中新赛克、吉大正元走出2连板，榕基软件走出4天2板，启明星辰、三未信安、三六零等跟涨。消息面上，美国科技巨头谷歌当地时间周二确认，圣诞节期间公司遭遇网络入侵，两款Gemini 4模型代码失窃。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:26&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;上证指数低开0.26%，创业板指跌0.43%。半导体、黄金珠宝板块调整，家电、新能源汽车板块活跃。比亚迪涨超2%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;恒指低开0.31%，报22425.24点；恒生科技指数跌0.58%。迅策跌超13%，哔哩哔哩跌近3%，京东集团跌超2%。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI制药步入兑现期：短期看授权合作、中期看里程碑付款、长期看临床进展</title><link>https://wallstreetcn.com/articles/3789188</link><guid>412c64c6b61b7720dd8d1ecc9acf7f2742d7ecb547aed3f98e20db0dd589a3cb</guid><pubDate>Wed, 30 Dec 2026 04:08:47 GMT</pubDate><description>&lt;p&gt;AI制药正从技术验证走向商业兑现，交易与收入开始放量，但临床成功率和盈利稳定性仍待检验。&lt;/p&gt;
+&lt;p&gt;12月28日，东方财富证券发表研报指出，AI有望将药物发现周期从传统的10至15年缩短至7至9年，并通过提高早期候选分子的筛选效率，减少研发过程中的资源消耗。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;研报强调，国内头部AI制药公司已形成清晰的差异化竞争格局，部分企业凭借重磅对外授权（BD）交易与平台服务放量，率先迎来收入跃升与盈利拐点。&lt;/p&gt;
+&lt;p&gt;其中，&lt;strong&gt;剂泰科技&lt;/strong&gt;、&lt;strong&gt;英矽智能&lt;/strong&gt;和&lt;strong&gt;晶泰控股&lt;/strong&gt;正在形成三条不同的商业化路径，&lt;strong&gt;分别聚焦AI药物递送与制剂设计、生成式AI药物发现平台，以及科学AI与机器人实验室。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;其中，英矽智能2026年上半年实现扭亏为盈，晶泰控股AI4S业务同期收入同比增长136.4%，剂泰科技则在2025年实现收入突破亿元。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;尽管商业化进程提速，行业仍面临现实考验。&lt;/strong&gt;药物研发高投入、长周期、高风险的特征并未因AI介入而根本改变，收入高度依赖BD首付款及里程碑付款导致的确认节奏波动，以及高质量综合数据集的稀缺，仍是投资者评估该赛道时必须权衡的核心变量。&lt;/p&gt;
+
+从经验试错转向模型驱动
+
+
+&lt;p&gt;传统药物发现高度依赖实验试错和高通量筛选，具有资源密集、周期长和成功率低的特征。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;研报指出，AI的介入正将其推向模型驱动，使药物发现演变为一种可计算、可泛化、可规模化的科学过程。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;通过机器学习、深度学习和自然语言处理等技术，AI能够从海量生物与化学数据中自动学习规律，覆盖靶点识别与验证、药物筛选、分子设计、毒性及药代动力学预测等核心环节。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+
+&lt;p&gt;&lt;strong&gt;量化数据显示，AI在多个研发节点展现出显著的降本增效潜力。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在靶点识别与验证阶段，&lt;strong&gt;AI通过整合多组学数据与文献，可缩短约35%至40%的时间，降低25%至30%的成本&lt;/strong&gt;。&lt;strong&gt;在药物毒性预测方面，AI可将预测准确率提升15%至20%，&lt;/strong&gt;并有潜力减少对动物实验的依赖。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;综合来看，AI有望将整体药物发现周期从10至15年缩短至7至9年。&lt;/strong&gt;&lt;/p&gt;
+
+
+&lt;p&gt;&lt;strong&gt;技术边界的拓展同样体现在分子设计与临床试验两端。&lt;/strong&gt;借助强化学习与生成模型，药物设计正从“筛选已有分子”转向“按需生成分子”。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在临床端&lt;/strong&gt;，患者入组耗费近三分之一的试验总时长，糟糕的入组策略导致约86%的试验未能产生有意义的结果。AI通过挖掘历史数据与多组学特征实现精准患者分层和适应性试验设计，为解决临床高淘汰率提供了新工具。&lt;/p&gt;
+
+
+路径分化：三家头部企业的商业化账本
+
+
+&lt;p&gt;随着技术走向成熟，国内AI制药企业不再局限于单一的技术叙事，而是在细分赛道建立壁垒并接受市场检验。&lt;/p&gt;
+
+
+&lt;p&gt;&lt;strong&gt;英矽智能以端到端生成式AI平台Pharma.AI为底座，构建了“AI平台+内部药物研发”的双引擎模式。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;截至2026年8月14日，公司已生成33项临床前候选化合物（PCC），从靶点发现到确认PCC平均仅需12至18个月，核心管线Rentosertib已于2026年7月在中国启动特发性肺纤维化适应症III期临床试验。&lt;/p&gt;
+&lt;p&gt;2026年上半年，公司实现主营业务收入1.06亿美元，同比增长287.2%，远超2025年全年的0.56亿美元，其中药物发现及管线开发收入达1.03亿美元，占比约97%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;公司已与全球前20大制药企业中的14家开展合作，2026年先后与礼来、SK Biopharmaceuticals、施维雅及武田达成重磅交易，其中礼来交易包含1.15亿美元首付款，潜在总金额约27.5亿美元。&lt;/p&gt;
+
+
+&lt;p&gt;&lt;strong&gt;晶泰控股则以“科学AI+机器人实验室”为核心，形成药物发现解决方案与AI4S智能解决方案双轮驱动的业务体系。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2025年，公司营业收入同比大增201.2%至8.03亿元，实现净利润1.35亿元、经调整净利润2.58亿元，成功扭亏。2026年上半年，受上年同期确认DoveTree项目5100万美元首付款的高基数影响，公司表观收入同比下降23.9%至3.94亿元，但若剔除该大额授权项目影响，收入同比增长73.8%。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;同期，AI4S智慧解决方案收入同比增长136.4%至1.94亿元，占总收入比例提升至49.2%，准标准化智能合成工作站已复制推广至13家客户，显示出向标准化产品延伸的趋势。&lt;/p&gt;
+&lt;p&gt;不过，由于研发开支同比增长66.0%至3.68亿元，晶泰控股上半年录得净亏损2.25亿元。&lt;/p&gt;
+
+
+&lt;p&gt;&lt;strong&gt;剂泰科技聚焦于AI赋能药物递送与制剂设计，依托NanoForge平台打造了AiTEM、AiLNP、AiRNA及AiProtein四大技术平台。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;公司构建了包含超1000万种AI生成独特条目的METIS可电离脂质库，将小分子早期制剂开发时间从1至2年缩短至3个月以内，并将LNP递送系统推进至每1至2个月迭代新一代的速度。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;财务数据显示，公司收入从2022年的55.4万元增至2025年的1.05亿元，主要依赖于资产授权首付款，同期净亏损从5.13亿元收窄至3.92亿元，2022至2025年累计净亏损约19.8亿元。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+
+投资视角：业绩波动背后的风险与壁垒
+
+
+&lt;p&gt;在资本市场定价层面，AI制药板块正从概念驱动转向对商业化兑现能力的实质考核。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;东方财富证券指出，具备端到端AI药物发现平台、管线进入临床后期及BD合作持续落地的头部公司有望率先受益，同时拥有高质量专有数据资产及干湿实验闭环能力的递送平台型公司也具备长期壁垒。&lt;/strong&gt;&lt;/p&gt;
+
+
+&lt;p&gt;截至2026年12月25日，港股市场上，晶泰控股总市值为228.59亿元，英矽智能为160.68亿元，剂泰科技-P为90.97亿元。东方财富证券维持对计算机行业的评级，并给予英矽智能“增持”评级。&lt;/p&gt;
+
+
+&lt;p&gt;&lt;strong&gt;然而，机构也明确提示了多重潜在风险。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首先&lt;/strong&gt;，AI模型的预测结果仍需经过湿实验验证，存在预测失败或分子不达预期的风险，而深度学习的“黑箱”问题也影响着模型的可解释性与监管信任。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;其次&lt;/strong&gt;，2024年BiopharmaTrend报告显示，在八家领先公司正在进行人体试验的31个AI衍生候选药物中，绝大多数仍处于I期或I/II期，临床转化率仍有待更大规模数据检验。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此外&lt;/strong&gt;，由于AI制药企业收入高度依赖BD首付款和里程碑付款，单期财务业绩容易出现剧烈波动，部分公司仍处于亏损状态，面临现金流与市场估值波动的双重压力。&lt;/p&gt;
+&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 2022年7月以来首次！人民币中间价升破6.70，明年升值势头能否延续？</title><link>https://wallstreetcn.com/articles/3789194</link><guid>6d56a254a3fd9781756254ab8b0c63fc805138a222428a1ebff7f4e807961637</guid><pubDate>Wed, 30 Dec 2026 03:25:44 GMT</pubDate><description>&lt;p&gt;人民币中间价升破6.7关口，释放出升值趋势延续的信号，汇率正成为影响国内资产定价和A股风格的关键变量。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;周三最新公布的人民币兑美元中间价报6.6998，较前一交易日的6.7002上调4个基点，为2022年7月以来首次强于6.70。&lt;/strong&gt;前一交易日，人民币官方收盘价报6.6722，夜盘收报6.6723。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;沧海一土狗分析认为，这一突破可视为政策层面继续维持人民币升值趋势的信号。其影响可能延伸至楼市和股市，内需、价值和低波动资产相对受益，外需链、成长股和小市值股票则可能承压。&lt;/p&gt;
@@ -289,32 +409,57 @@ Vanda与高盛数据有分歧，样本与方法差异是关键
 &lt;p&gt;&lt;strong&gt;美股也将面临估值和盈利的双重考验。&lt;/strong&gt;过去几年，美国科技企业盈利增长较快，投资者愿意为未来增长支付更高价格。若2027年AI资本开支带来的收入增长放缓，折旧费用继续增加，科技股盈利和估值可能同时承压。&lt;/p&gt;
 &lt;p&gt;压力更集中的领域，可能是依赖美元融资、收入主要来自本币市场的企业。美元升值后，偿还同一笔美元贷款需要更多本币；若旧债到期后还要以更高利率续借，汇兑和利息支出会同步挤压利润。&lt;/p&gt;
 &lt;p&gt;美债的逻辑更复杂。5%的收益率能够吸引资金买入，但长期债券价格未必持续上涨。只要通胀仍有黏性，美联储难以迅速降息，持有美债的回报可能更多来自利息收入。&lt;/p&gt;
-&lt;p&gt;对人民币而言，美元走强会影响出口企业报价。陈李认为，若欧元、日元等主要贸易伙伴货币普遍承压，人民币对美元汇率或更具弹性，为中国出口企业稳定海外报价留出空间。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整</title><link>https://wallstreetcn.com/articles/3789187</link><guid>e3524eb826d6c1ee8f9c81900533da5dfb69f493e8707912db72b297ce625b2e</guid><pubDate>Wed, 30 Dec 2026 02:36:36 GMT</pubDate><description>&lt;p&gt;12月30日，A股早盘低开，盘初三大股指一度冲高翻红，随后再度回落，创业板跌近1%，光模块、电路板、光纤等AI硬件股下挫，拖累科创综指、科创50，AI安全、网络安全概念股继续活跃，央企、海运、保险等板块走强。物理AI、机器人、CRO等概念股承压。&lt;/p&gt;
-&lt;p&gt;港股早盘亦冲高回落，恒指、恒科指一度集体上涨，随后回落，恒科指一度转跌，随后双双拉升，目前均涨超1%，权重科网股多数上涨，CPO、光纤、芯片半导体等科技股走低，AI大模型股下跌，MINIMAX跌超6%。债市方面，国债期货多数上涨，商品方面，国内商品期货多数下跌。核心市场走势：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;A股&lt;/strong&gt;：截至发稿，沪指涨0.03%，深成指跌0.49%，创业板指跌0.64%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;港股&lt;/strong&gt;：截至发稿，恒指涨1.13%，恒科指涨1.04%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;债市&lt;/strong&gt;：国债期货继续全线上涨，截至发稿，30年期主力合约涨0.34%，10年期主力合约涨0.05%，5年期主力合约涨0.04%，2年期主力合约涨0.02%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;商品&lt;/strong&gt;：国内商品期货多数下跌，截至发稿，氧化铝、焦煤涨1%，锰硅、橡胶、焦炭、豆粕、碳酸锂、集运指数等小幅上涨，不锈钢、玻璃、热轧卷板、菜籽、螺纹钢、工业硅、鸡蛋、沪铜等品种下跌，烧碱、纸浆、沪金、沪铝、沥青、铂金、铁矿石、沪银、多晶硅、燃油等均跌超1%，原油、沪镍跌2%，钯金、沪锡跌超3%。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;10:36&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;港股迅策盘中一度跌超40%，领跌恒生科技指数成分股。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;09:38&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨。大基建央企板块涨势强劲，中国交建、中国建筑、中国中铁、中国中冶、中国铁建等全线上扬。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;消息面上，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。&lt;/p&gt;
-&lt;p&gt;网络安全概念反复活跃，中新赛克、吉大正元走出2连板，榕基软件走出4天2板，启明星辰、三未信安、三六零等跟涨。消息面上，美国科技巨头谷歌当地时间周二确认，圣诞节期间公司遭遇网络入侵，两款Gemini 4模型代码失窃。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;09:26&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;上证指数低开0.26%，创业板指跌0.43%。半导体、黄金珠宝板块调整，家电、新能源汽车板块活跃。比亚迪涨超2%。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;09:21&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;恒指低开0.31%，报22425.24点；恒生科技指数跌0.58%。迅策跌超13%，哔哩哔哩跌近3%，京东集团跌超2%。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 微软AI掌门人预言：超级智能明年底前到来，8月是白领工作自动化的分水岭，普通人早点做准备</title><link>https://wallstreetcn.com/articles/3789184</link><guid>ab3bc7efc2e9fc893debf53b8730ef50ac1d22637752849a0705f8d2a4512cef</guid><pubDate>Wed, 30 Dec 2026 01:10:11 GMT</pubDate><description>&lt;p&gt;微软AI负责人Mustafa Suleyman在12月30日发布的年度预测中称，一种“完全不同于我们的力量”正在到来，到2027年底，人工智能将比任何人类都更聪明、更有能力。在此之前，2027年8月是另一个关键时点，他认为届时律师、会计师、项目经理等电脑前工作者的大部分任务可以被自动化。&lt;/p&gt;
+&lt;p&gt;对人民币而言，美元走强会影响出口企业报价。陈李认为，若欧元、日元等主要贸易伙伴货币普遍承压，人民币对美元汇率或更具弹性，为中国出口企业稳定海外报价留出空间。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI销售人员秋季称，一半潜在客户只考虑Anthropic的模型</title><link>https://wallstreetcn.com/articles/3789178</link><guid>89251b879f51aaf78cf88002e836d900684fbdd32d0ce1e63c4f47d41f7fff7a</guid><pubDate>Wed, 30 Dec 2026 02:57:16 GMT</pubDate><description>&lt;p&gt;OpenAI在企业市场的销售正面临一道结构性难题：潜在客户中有一半明确表示只考虑Anthropic的模型，而愿意考虑OpenAI的另一半里，绝大多数连销售人员的面都不愿见。&lt;/p&gt;
+&lt;p&gt;周三，据The Information援引知情人士报道，OpenAI销售团队在今年秋季内部表示，&lt;strong&gt;一半潜在客户称其公司只会考虑使用Anthropic的模型；在愿意考虑OpenAI模型的另一半客户中，仅约16%愿意与销售代表沟通。&lt;/strong&gt;该人士称，销售人员同时表示，一旦能把客户带入对话，OpenAI的表现相当不错。&lt;/p&gt;
+&lt;p&gt;这一销售困境出现在OpenAI增长明显落后于Anthropic的一年之后。OpenAI高管已讨论在春季进行IPO，未来数月对这家ChatGPT开发商至关重要，公司正寄望于GPT-6.3 Astra等新模型和Voyager等产品缩小与Anthropic的差距。&lt;/p&gt;
+&lt;p&gt;在Anthropic增长势头明显领先的当下，OpenAI即便推出更受欢迎的新模型，也仍需在客户信任与渠道触达上付出额外努力。对投资者而言，这意味着OpenAI计划中的春季IPO，&lt;strong&gt;其估值叙事将高度依赖未来数月能否把产品层面的改善转化为企业订单。&lt;/strong&gt;&lt;/p&gt;
+销售数据背后的客户心态
+&lt;p&gt;上述内部表态发生在OpenAI刚发布GPT-6.2模型之后，该模型因使用体验不佳而遭到用户批评。此后公司凭借GPT-6.3 Astra实现反弹，客户评价明显改善。销售人员称，只要能促成对话，OpenAI的转化表现并不差，问题更多出在客户是否愿意开启对话这一环节。&lt;/p&gt;
+Anthropic的公关失分
+&lt;p&gt;Anthropic近期一系列不受欢迎的举措，正在削弱其在开发者中的口碑。这些举措包括限制新模型Claude Opus 5.6协助客户开展部分AI研究的能力、在Opus 5.6训练数据中过滤反Anthropic内容，以及悄然监控部分用户数据以排查账号和转售者。&lt;/p&gt;
+&lt;p&gt;Anthropic表示，相关限制仅影响少数用户。但从事生物学、材料科学等非文本领域研究的初创公司往往需要从零训练自有模型，如今无法再借助Anthropic模型完成。&lt;/p&gt;
+&lt;p&gt;一家此类初创公司对The Information表示，很可能转向Google的模型，部分原因是担心重演今年夏天的情况——Anthropic在未告知用户的情况下削弱了Claude在某些场景下的回答。Anthropic在近期博客中承认此事，称已迅速更新设置以明确提示用户，并承认静默触发较弱回答是错误的做法。&lt;/p&gt;
+OpenAI的窗口期与IPO考量
+&lt;p&gt;据The Information报道，需要开展此类AI研究的公司正在考虑转向OpenAI和Google的模型。&lt;strong&gt;开发者对特定模型供应商的忠诚度很低，如果OpenAI能说服足够多客户迁移，未来数月可能获得可观提振，进而为其IPO提供助力。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;关键变量在于OpenAI能否在春季IPO窗口前，把GPT-6.3 Astra的产品口碑转化为企业客户的签约意愿。Anthropic的公关失误打开了窗口，但销售触达率偏低仍是OpenAI需要解决的现实障碍。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”</title><link>https://wallstreetcn.com/articles/3789167</link><guid>01043991b49dfd6c28278e786a3dfa1ed211dfd4cd0089ae64808ae791944289</guid><pubDate>Wed, 30 Dec 2026 00:06:09 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;美国五大前沿人工智能企业掌门人将于2月9日首次同台出席众议院能源和商业委员会听证会，标志着即将在明年1月掌控参众两院的民主党正式拉开强化AI监管的序幕。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;12月29日周二，据彭博报道，即将出任众议院能源和商业委员会主席的民主党众议员Frank Pallone在发出的信函和声明中确认，&lt;strong&gt;SpaceX首席执行官马斯克、OpenAI首席执行官Sam Altman、Anthropic首席执行官Dario Amodei、谷歌首席执行官Sundar Pichai以及Meta首席执行官扎克伯格已同意自愿出席作证，无需国会发出传票。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;此外，就在众议院宣布听证会名单的数小时后，即将出任参议院卫生、教育、劳工和养老金委员会（HELP）主席的&lt;strong&gt;桑德斯（Bernie Sanders）也致信上述五位CEO及微软首席执行官Satya Nadella，要求六人出席参议院相关听证会，就未经监管的AI对就业、隐私、儿童心理健康及人类生存构成的威胁作出说明，并批评部分科技富豪一边推进无约束的AI开发、一边“为末日做准备”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这场众议院听证会将直面AI安全性、企业市场主导地位以及立法设立监管护栏等核心议题。&lt;/strong&gt;国会民主党人正计划对AI模型开发商采取比特朗普政府更为强硬的约束立场，科技行业面临的联邦合规与监管压力预计将显著上升。&lt;/p&gt;
+&lt;p&gt;候任众议院议长Hakeem Jeffries本月早些时候已将AI监管列为民主党夺回两院控制权后的首要任务之一，并发布了一份包含十项原则的蓝图。&lt;/p&gt;
+&lt;p&gt;据报道，截至发稿，Meta发言人拒绝置评，Anthropic、谷歌、OpenAI和SpaceX均未立即回应置评请求。市场将密切关注五位行业领袖在听证会上的表态，以及国会后续立法对科技巨头商业模式、数据中心扩张和AI基础设施投资的潜在影响。&lt;/p&gt;
+民主党掌控两院，监管立场趋向强硬
+&lt;p&gt;在2026年中期选举中，民主党夺得众议院和参议院的决定性多数席位，许多获胜候选人在竞选期间均承诺加强对AI技术的监管并遏制数据中心的无序扩张。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;此次2月9日的听证会，是新一届民主党领导的国会针对大型科技公司采取的首个重大行动。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Frank Pallone在声明中表示，&lt;strong&gt;美国民众希望国会为AI制定“交通规则”，委员会已准备好出台强有力且可执行的护栏措施，并期待这些企业能成为该进程的建设性组成部分。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;能源和商业委员会拥有超过48名成员，负责监管联邦贸易委员会等涉及企业监管的机构，该委员会领导层已承诺将在明年通过AI安全法规。&lt;/p&gt;
+&lt;p&gt;本月早些时候，Hakeem Jeffries及其他民主党核心领导人发布了一项AI“权利法案”及十点计划，旨在保护美国民众在AI部署过程中的安全、隐私、民权和经济福祉，其中明确提出必须要求任何AI系统具备可被关闭的机制。&lt;/p&gt;
+巨头首次同台，各自面临专属“审问清单”
+&lt;p&gt;过去几年，美国国会曾多次就社交媒体危害和市场垄断问题传唤科技巨头，但&lt;strong&gt;将五家最强大AI公司的掌门人同时聚齐并排接受质询尚无先例。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这五位高管在商业和法律层面本身便存在激烈交锋，例如Sam Altman与Dario Amodei是长期竞争对手，而Sam Altman与马斯克今年还围绕OpenAI重组为营利性企业一事对簿公堂。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;如今五位高管不仅在商业和法律层面存在激烈交锋，还各自面临民主党人准备好的专属质询焦点。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首先是SpaceX的政商关系、政府效率部与“星盾”限速。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;在监管质询中，马斯克预计将面临民主党人最严厉的盘问。&lt;/strong&gt;过去两年，民主党人一直强烈批评马斯克与总统特朗普的密切关系，包括其领导政府效率部的经历，以及他在中期选举期间向共和党提供的创纪录政治捐款。&lt;/p&gt;
+&lt;p&gt;此外，据《华盛顿邮报》报道，即将出任参议院国土安全常设调查小组委员会主席的Richard Blumenthal已明确表示，&lt;strong&gt;将调查政府效率部的成本与后果及潜在腐败问题；国会委员会还计划就SpaceX涉嫌在俄乌冲突期间限制乌克兰“星盾”卫星通信速度一事追究责任。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;其次是OpenAI与Anthropic的闭源垄断、安全风险与法律恩怨。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;作为闭源前沿模型的代表，OpenAI和Anthropic面临的核心质询集中在“AI黑箱”、技术保密及高昂收费上，同时国会担忧大模型可能失控或被黑客利用。&lt;/p&gt;
+&lt;p&gt;Dario Amodei此前多次警告AI存在极端风险，其言论甚至令部分同行感到恼火。&lt;/p&gt;
+&lt;p&gt;虽然Anthropic已于12月初宣布暂停新模型训练至明年1月以强化安全措施，但分析认为，&lt;strong&gt;美国国会将会要求其交出相关日志、说明是否存在安全疏忽，并解释如何防止前沿模型失控。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sam Altman上周则在社交媒体上发文称，随着超级智能问世，美国民众和整个行业都将受益于联邦政府给出的明确指引。&lt;/p&gt;
+&lt;p&gt;此外，Sam Altman与马斯克近期围绕OpenAI重组为营利性企业一事对簿公堂，而《纽约时报》此前已就AI系统侵犯新闻版权问题起诉OpenAI、微软和SpaceX。&lt;/p&gt;
+&lt;p&gt;此外，行业巨头在“开放权重”AI模型推广上也存在明显分歧，这类模型成本更低、对开发者更具吸引力，而Anthropic和OpenAI则倾向于对其最先进技术保密并收取更高费用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;谷歌则面临校园AI强制捆绑与市场支配地位的质询。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;多名民主党议员此前指责谷歌利用其在教育科技领域的主导地位，要求学校必须启用AI功能才能使用面向学生的常规搜索，并致信联邦贸易委员会和司法部反垄断部门，质疑其借此向学生强推AI并可能违反儿童隐私法。&lt;/p&gt;
+&lt;p&gt;尽管谷歌本月已与联邦贸易委员会达成和解并撤回了该决定，但国会对其市场支配地位的担忧并未完全消除。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Meta同样面临开源模型风险与未成年人保护相关的问题。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;行业巨头在“开放权重”AI模型的推广上存在明显分歧，这类模型成本更低、对开发者更具吸引力，但也引发了监管层对技术难以管控的担忧。&lt;/p&gt;
+&lt;p&gt;此外，作为社交媒体巨头，Meta还将继续面临国会推动《儿童网络安全法案》及操作系统级年龄验证等未成年人保护立法的持续施压。&lt;/p&gt;
+立法进程提速，供应链与安全审查成焦点
+&lt;p&gt;自2022年11月OpenAI推出ChatGPT以来，美国国会在AI监管立法上长期进展缓慢，多项针对Claude或Gemini等模型潜在威胁的法案均未能通过。&lt;/p&gt;
+&lt;p&gt;然而，这一局面在本月发生改变，国会批准了与供应链相关的法案，旨在加强AI芯片的出口管制。&lt;/p&gt;
+&lt;p&gt;与此同时，州级层面和国会委员会内部的立法行动也在密集推进。伊利诺伊州、马萨诸塞州和加利福尼亚州已出台安全法规，要求企业进行审计并报告安全事件。&lt;/p&gt;
+&lt;p&gt;在众议院能源和商业委员会内，马萨诸塞州民主党人Lori Trahan与加利福尼亚州共和党人Jay Obernolte已联合提出一项法案，要求企业对其AI系统进行第三方安全审计，并说明应对潜在灾难性风险的计划。&lt;/p&gt;
+&lt;p&gt;除第三方审计外，其他议员还提出了一系列更具约束力的立法动议，包括暂停数据中心建设、强制为AI模型安装“紧急制动开关”，以及为面临AI替代风险的劳动者建立保障机制。这些议题预计都将在2月的听证会上成为双方交锋的核心。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 微软AI掌门人预言：超级智能明年底前到来，8月是白领工作自动化的分水岭，普通人早点做准备</title><link>https://wallstreetcn.com/articles/3789184</link><guid>ab3bc7efc2e9fc893debf53b8730ef50ac1d22637752849a0705f8d2a4512cef</guid><pubDate>Wed, 30 Dec 2026 01:10:11 GMT</pubDate><description>&lt;p&gt;微软AI负责人Mustafa Suleyman在12月30日发布的年度预测中称，一种“完全不同于我们的力量”正在到来，到2027年底，人工智能将比任何人类都更聪明、更有能力。在此之前，2027年8月是另一个关键时点，他认为届时律师、会计师、项目经理等电脑前工作者的大部分任务可以被自动化。&lt;/p&gt;
 &lt;p&gt;这份题为《2027年AI的15个预测》的文章由Suleyman发布于X平台。Suleyman在文中表示，自己过去17年一直参与AI行业，如今“被眼前所见深深震动”，并称2027年“没有别的事情比这更重要”。&lt;/p&gt;
 &lt;p&gt;Suleyman预计，明年AI将出现严重失控事件，关键基础设施可能遭遇更大规模的网络攻击，各国领导人最终会同意为AI发展踩刹车。此外他预计，头部实验室的训练算力开支将达数百亿美元，人形机器人出货超过10万台，&lt;strong&gt;对AI使用的token征税也将进入争论&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
@@ -369,113 +514,7 @@ Vanda与高盛数据有分歧，样本与方法差异是关键
 &lt;p&gt;&lt;strong&gt;13、美中两国将不得不动用AI热线。&lt;/strong&gt; 9月，双方同意建立一个用于报告重大AI事件的渠道，明年它将首次被使用。在AI安全上开展合作，我们有着共同的自身利益。这是人类对阵AI。（我希望看到更多这样的AI安全合作。）&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;14、AI将能承担数字知识工作者的大部分任务。&lt;/strong&gt; 今年2月我告诉《金融时报》，在电脑前工作的人所做的大部分任务—从律师、会计师到项目经理—将在18个月内被自动化，也就是2027年8月。我认为这仍然在轨。任务不等于岗位，我预计岗位流失将在5年以上的时间内发生。（现在是做准备的时候。）&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;15、token税。&lt;/strong&gt; 大部分货币收益将继续流向已经拥有资本的人。是的，每个人都能获得智能，但那付不起买菜的钱。美国对劳动的征税约为25%，对软件的征税约为5%。这必须倒过来。走向UBI的第一步，是对底层50%的人口取消征税。（明年这会很有争议，但到2028年将基本尘埃落定。）&lt;/p&gt;
-&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] OpenAI销售人员秋季称，一半潜在客户只考虑Anthropic的模型</title><link>https://wallstreetcn.com/articles/3789178</link><guid>89251b879f51aaf78cf88002e836d900684fbdd32d0ce1e63c4f47d41f7fff7a</guid><pubDate>Wed, 30 Dec 2026 02:57:16 GMT</pubDate><description>&lt;p&gt;OpenAI在企业市场的销售正面临一道结构性难题：潜在客户中有一半明确表示只考虑Anthropic的模型，而愿意考虑OpenAI的另一半里，绝大多数连销售人员的面都不愿见。&lt;/p&gt;
-&lt;p&gt;周三，据The Information援引知情人士报道，OpenAI销售团队在今年秋季内部表示，&lt;strong&gt;一半潜在客户称其公司只会考虑使用Anthropic的模型；在愿意考虑OpenAI模型的另一半客户中，仅约16%愿意与销售代表沟通。&lt;/strong&gt;该人士称，销售人员同时表示，一旦能把客户带入对话，OpenAI的表现相当不错。&lt;/p&gt;
-&lt;p&gt;这一销售困境出现在OpenAI增长明显落后于Anthropic的一年之后。OpenAI高管已讨论在春季进行IPO，未来数月对这家ChatGPT开发商至关重要，公司正寄望于GPT-6.3 Astra等新模型和Voyager等产品缩小与Anthropic的差距。&lt;/p&gt;
-&lt;p&gt;在Anthropic增长势头明显领先的当下，OpenAI即便推出更受欢迎的新模型，也仍需在客户信任与渠道触达上付出额外努力。对投资者而言，这意味着OpenAI计划中的春季IPO，&lt;strong&gt;其估值叙事将高度依赖未来数月能否把产品层面的改善转化为企业订单。&lt;/strong&gt;&lt;/p&gt;
-销售数据背后的客户心态
-&lt;p&gt;上述内部表态发生在OpenAI刚发布GPT-6.2模型之后，该模型因使用体验不佳而遭到用户批评。此后公司凭借GPT-6.3 Astra实现反弹，客户评价明显改善。销售人员称，只要能促成对话，OpenAI的转化表现并不差，问题更多出在客户是否愿意开启对话这一环节。&lt;/p&gt;
-Anthropic的公关失分
-&lt;p&gt;Anthropic近期一系列不受欢迎的举措，正在削弱其在开发者中的口碑。这些举措包括限制新模型Claude Opus 5.6协助客户开展部分AI研究的能力、在Opus 5.6训练数据中过滤反Anthropic内容，以及悄然监控部分用户数据以排查账号和转售者。&lt;/p&gt;
-&lt;p&gt;Anthropic表示，相关限制仅影响少数用户。但从事生物学、材料科学等非文本领域研究的初创公司往往需要从零训练自有模型，如今无法再借助Anthropic模型完成。&lt;/p&gt;
-&lt;p&gt;一家此类初创公司对The Information表示，很可能转向Google的模型，部分原因是担心重演今年夏天的情况——Anthropic在未告知用户的情况下削弱了Claude在某些场景下的回答。Anthropic在近期博客中承认此事，称已迅速更新设置以明确提示用户，并承认静默触发较弱回答是错误的做法。&lt;/p&gt;
-OpenAI的窗口期与IPO考量
-&lt;p&gt;据The Information报道，需要开展此类AI研究的公司正在考虑转向OpenAI和Google的模型。&lt;strong&gt;开发者对特定模型供应商的忠诚度很低，如果OpenAI能说服足够多客户迁移，未来数月可能获得可观提振，进而为其IPO提供助力。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;关键变量在于OpenAI能否在春季IPO窗口前，把GPT-6.3 Astra的产品口碑转化为企业客户的签约意愿。Anthropic的公关失误打开了窗口，但销售触达率偏低仍是OpenAI需要解决的现实障碍。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”</title><link>https://wallstreetcn.com/articles/3789167</link><guid>01043991b49dfd6c28278e786a3dfa1ed211dfd4cd0089ae64808ae791944289</guid><pubDate>Wed, 30 Dec 2026 00:06:09 GMT</pubDate><description>&lt;p&gt;&lt;strong&gt;美国五大前沿人工智能企业掌门人将于2月9日首次同台出席众议院能源和商业委员会听证会，标志着即将在明年1月掌控参众两院的民主党正式拉开强化AI监管的序幕。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;12月29日周二，据彭博报道，即将出任众议院能源和商业委员会主席的民主党众议员Frank Pallone在发出的信函和声明中确认，&lt;strong&gt;SpaceX首席执行官马斯克、OpenAI首席执行官Sam Altman、Anthropic首席执行官Dario Amodei、谷歌首席执行官Sundar Pichai以及Meta首席执行官扎克伯格已同意自愿出席作证，无需国会发出传票。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;此外，就在众议院宣布听证会名单的数小时后，即将出任参议院卫生、教育、劳工和养老金委员会（HELP）主席的&lt;strong&gt;桑德斯（Bernie Sanders）也致信上述五位CEO及微软首席执行官Satya Nadella，要求六人出席参议院相关听证会，就未经监管的AI对就业、隐私、儿童心理健康及人类生存构成的威胁作出说明，并批评部分科技富豪一边推进无约束的AI开发、一边“为末日做准备”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这场众议院听证会将直面AI安全性、企业市场主导地位以及立法设立监管护栏等核心议题。&lt;/strong&gt;国会民主党人正计划对AI模型开发商采取比特朗普政府更为强硬的约束立场，科技行业面临的联邦合规与监管压力预计将显著上升。&lt;/p&gt;
-&lt;p&gt;候任众议院议长Hakeem Jeffries本月早些时候已将AI监管列为民主党夺回两院控制权后的首要任务之一，并发布了一份包含十项原则的蓝图。&lt;/p&gt;
-&lt;p&gt;据报道，截至发稿，Meta发言人拒绝置评，Anthropic、谷歌、OpenAI和SpaceX均未立即回应置评请求。市场将密切关注五位行业领袖在听证会上的表态，以及国会后续立法对科技巨头商业模式、数据中心扩张和AI基础设施投资的潜在影响。&lt;/p&gt;
-民主党掌控两院，监管立场趋向强硬
-&lt;p&gt;在2026年中期选举中，民主党夺得众议院和参议院的决定性多数席位，许多获胜候选人在竞选期间均承诺加强对AI技术的监管并遏制数据中心的无序扩张。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;此次2月9日的听证会，是新一届民主党领导的国会针对大型科技公司采取的首个重大行动。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Frank Pallone在声明中表示，&lt;strong&gt;美国民众希望国会为AI制定“交通规则”，委员会已准备好出台强有力且可执行的护栏措施，并期待这些企业能成为该进程的建设性组成部分。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;能源和商业委员会拥有超过48名成员，负责监管联邦贸易委员会等涉及企业监管的机构，该委员会领导层已承诺将在明年通过AI安全法规。&lt;/p&gt;
-&lt;p&gt;本月早些时候，Hakeem Jeffries及其他民主党核心领导人发布了一项AI“权利法案”及十点计划，旨在保护美国民众在AI部署过程中的安全、隐私、民权和经济福祉，其中明确提出必须要求任何AI系统具备可被关闭的机制。&lt;/p&gt;
-巨头首次同台，各自面临专属“审问清单”
-&lt;p&gt;过去几年，美国国会曾多次就社交媒体危害和市场垄断问题传唤科技巨头，但&lt;strong&gt;将五家最强大AI公司的掌门人同时聚齐并排接受质询尚无先例。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;这五位高管在商业和法律层面本身便存在激烈交锋，例如Sam Altman与Dario Amodei是长期竞争对手，而Sam Altman与马斯克今年还围绕OpenAI重组为营利性企业一事对簿公堂。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;如今五位高管不仅在商业和法律层面存在激烈交锋，还各自面临民主党人准备好的专属质询焦点。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首先是SpaceX的政商关系、政府效率部与“星盾”限速。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;在监管质询中，马斯克预计将面临民主党人最严厉的盘问。&lt;/strong&gt;过去两年，民主党人一直强烈批评马斯克与总统特朗普的密切关系，包括其领导政府效率部的经历，以及他在中期选举期间向共和党提供的创纪录政治捐款。&lt;/p&gt;
-&lt;p&gt;此外，据《华盛顿邮报》报道，即将出任参议院国土安全常设调查小组委员会主席的Richard Blumenthal已明确表示，&lt;strong&gt;将调查政府效率部的成本与后果及潜在腐败问题；国会委员会还计划就SpaceX涉嫌在俄乌冲突期间限制乌克兰“星盾”卫星通信速度一事追究责任。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;其次是OpenAI与Anthropic的闭源垄断、安全风险与法律恩怨。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;作为闭源前沿模型的代表，OpenAI和Anthropic面临的核心质询集中在“AI黑箱”、技术保密及高昂收费上，同时国会担忧大模型可能失控或被黑客利用。&lt;/p&gt;
-&lt;p&gt;Dario Amodei此前多次警告AI存在极端风险，其言论甚至令部分同行感到恼火。&lt;/p&gt;
-&lt;p&gt;虽然Anthropic已于12月初宣布暂停新模型训练至明年1月以强化安全措施，但分析认为，&lt;strong&gt;美国国会将会要求其交出相关日志、说明是否存在安全疏忽，并解释如何防止前沿模型失控。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Sam Altman上周则在社交媒体上发文称，随着超级智能问世，美国民众和整个行业都将受益于联邦政府给出的明确指引。&lt;/p&gt;
-&lt;p&gt;此外，Sam Altman与马斯克近期围绕OpenAI重组为营利性企业一事对簿公堂，而《纽约时报》此前已就AI系统侵犯新闻版权问题起诉OpenAI、微软和SpaceX。&lt;/p&gt;
-&lt;p&gt;此外，行业巨头在“开放权重”AI模型推广上也存在明显分歧，这类模型成本更低、对开发者更具吸引力，而Anthropic和OpenAI则倾向于对其最先进技术保密并收取更高费用。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;谷歌则面临校园AI强制捆绑与市场支配地位的质询。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;多名民主党议员此前指责谷歌利用其在教育科技领域的主导地位，要求学校必须启用AI功能才能使用面向学生的常规搜索，并致信联邦贸易委员会和司法部反垄断部门，质疑其借此向学生强推AI并可能违反儿童隐私法。&lt;/p&gt;
-&lt;p&gt;尽管谷歌本月已与联邦贸易委员会达成和解并撤回了该决定，但国会对其市场支配地位的担忧并未完全消除。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Meta同样面临开源模型风险与未成年人保护相关的问题。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;行业巨头在“开放权重”AI模型的推广上存在明显分歧，这类模型成本更低、对开发者更具吸引力，但也引发了监管层对技术难以管控的担忧。&lt;/p&gt;
-&lt;p&gt;此外，作为社交媒体巨头，Meta还将继续面临国会推动《儿童网络安全法案》及操作系统级年龄验证等未成年人保护立法的持续施压。&lt;/p&gt;
-立法进程提速，供应链与安全审查成焦点
-&lt;p&gt;自2022年11月OpenAI推出ChatGPT以来，美国国会在AI监管立法上长期进展缓慢，多项针对Claude或Gemini等模型潜在威胁的法案均未能通过。&lt;/p&gt;
-&lt;p&gt;然而，这一局面在本月发生改变，国会批准了与供应链相关的法案，旨在加强AI芯片的出口管制。&lt;/p&gt;
-&lt;p&gt;与此同时，州级层面和国会委员会内部的立法行动也在密集推进。伊利诺伊州、马萨诸塞州和加利福尼亚州已出台安全法规，要求企业进行审计并报告安全事件。&lt;/p&gt;
-&lt;p&gt;在众议院能源和商业委员会内，马萨诸塞州民主党人Lori Trahan与加利福尼亚州共和党人Jay Obernolte已联合提出一项法案，要求企业对其AI系统进行第三方安全审计，并说明应对潜在灾难性风险的计划。&lt;/p&gt;
-&lt;p&gt;除第三方审计外，其他议员还提出了一系列更具约束力的立法动议，包括暂停数据中心建设、强制为AI模型安装“紧急制动开关”，以及为面临AI替代风险的劳动者建立保障机制。这些议题预计都将在2月的听证会上成为双方交锋的核心。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] 185项扫描、三大系统、全程不告知——Anthropic在Claude桌面端“偷看”了什么</title><link>https://wallstreetcn.com/articles/3789180</link><guid>f25e8fd03140e34b9b01191ade7f39cbacb5f16715e48add2992581f0f3a8c46</guid><pubDate>Wed, 30 Dec 2026 01:05:33 GMT</pubDate><description>&lt;p&gt;Anthropic在Claude桌面应用中内置的一款隐藏扫描器，&lt;strong&gt;可对用户及其电脑进行185项检测，覆盖Windows、Mac和Linux三大系统。公司已承认代码范围超出测试所需，&lt;/strong&gt;但各项检测的实际调用和数据留存情况，外界目前无法确认。&lt;/p&gt;
-&lt;p&gt;巴黎密码学机构Symbolic Software的最新代码分析显示，&lt;strong&gt;人工智能初创公司Anthropic在Claude桌面应用中隐藏的设备扫描器，具备跨越三个主要操作系统的185项独立检测能力&lt;/strong&gt;。此前&lt;a href="https://wallstreetcn.com/articles/3789082?keyword=anthropic#from=android"&gt;华尔街见闻文章&lt;/a&gt;写道，Anthropic在Claude桌面端内置了一款未向用户披露的设备扫描模块，可对用户电脑做一次相当细致的“体检”，安全研究者直指其为“真正的间谍软件。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic官方随后证实了该测试的存在，并在官方帮助中心发布声明承认，&lt;strong&gt;相关代码的覆盖范围超出了测试实际需求，可能允许访问公司原本并未打算收集的数据&lt;/strong&gt;。目前，桌面端最新版本已移除该扫描器，Anthropic正着手删除所收集的数据。公司同时披露，其iOS和Android应用程序也包含了类似代码，目前已被全面禁用，等待后续更新移除。&lt;/p&gt;
-跨平台技术拆解：185项检测能力全貌
-&lt;p&gt;这款代号为“Umber Finch”的扫描器是一个约256 KB的加密文件，潜伏在应用程序中，直到Anthropic的服务器发送密钥将其解锁。此前，开发者LiteLoaderCC曾在Windows系统上离线运行该文件，统计出程序向计算机提出了153个问题，并在生成的报告中包含了136个返回字段。&lt;/p&gt;
-&lt;p&gt;Symbolic Software于周二发布的最新扫描器图谱，则提供了更为全面的跨平台视角。&lt;strong&gt;该机构将分析范围扩大至Windows、Mac和Linux三个系统，在剔除了Windows系统上39个高度重复的输入项后，最终确认了185项独立的检测能力。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Symbolic Software将扫描器可检查的内容分为九组：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;安全与授权（36项）&lt;/strong&gt;：杀毒软件和防火墙状态、安全启动（Secure Boot），以及设备是否由雇主或学校管理。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;硬件与固件（32项）&lt;/strong&gt;：CPU、内存、电脑型号、固件版本，以及蓝牙和音频输出设备。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;设备与用户标识（24项）&lt;/strong&gt;：电脑序列号及TPM安全芯片内置密钥的哈希值（即经打乱处理的“指纹”），另有一个随机令牌。Claude基于Electron构建，可保存该令牌，用于再次识别设备。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;操作系统与应用（24项）&lt;/strong&gt;：版本、安装日期、启动次数和运行时长。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;会话与输入（22项）&lt;/strong&gt;：对Claude窗口内的按键、点击和鼠标移动进行&lt;strong&gt;5秒计数&lt;/strong&gt;，不记录具体按了哪些键；账户名是否属于“admin”“root”或“runner”等类型；SSH、屏幕共享等远程访问是否开启，即使当时无人连接。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;磁盘、显示器与电源（16项）&lt;/strong&gt;：磁盘加密、GPU、硬盘和显示器型号、电池损耗。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;进程与工具（11项）&lt;/strong&gt;：检查运行中的程序和已加载的库，识别调试器、代理及Frida、Sandboxie、ProxyChains、Proxifier、Detours等篡改工具；检查开放的TCP端口和自动化CI服务器迹象；以及用户是否屏蔽了claude.ai、anthropic.com、stripe.com或验证码网站。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;网络（11项）&lt;/strong&gt;：路由器MAC地址的哈希值、VPN连接和代理。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;虚拟机（9项）&lt;/strong&gt;：Claude是否运行在虚拟机、容器、沙箱或WSL（Windows内置的Linux子系统）中。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-反欺诈与恶意的边界定性分歧
-&lt;p&gt;对于“Umber Finch”的实际性质，安全业界并未达成共识，核心争议在于代码的潜在能力与实际执行之间的差异。&lt;/p&gt;
-&lt;p&gt;服务过Coinbase、Mozilla等客户的Symbolic Software负责人Nadim Kobeissi立场强硬，直接将Claude定性为恶意软件，并呼吁用户立即卸载。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;然而，Symbolic Software在报告中也给出了客观界定：代码具备检查这些信息的能力，并不等同于实际进行了采集或留存。该机构强调，“只有Anthropic才能告诉你它是否在你的电脑上运行了Umber Finch，请求了哪些字段以及保留了什么。”&lt;/p&gt;
-&lt;p&gt;另一派观点则更为温和。前NSA员工、Mac安全研究员Patrick Wardle在未解密文件的情况下发现了37个字段，但他基于在macOS上可验证的情况表示，这不属于传统意义上的间谍软件。&lt;strong&gt;Wardle认为，Anthropic给出的用于识别虚假账号的解释“看起来相当合理”。&lt;/strong&gt;&lt;/p&gt;
-官方测试范围披露与移动端现状
-&lt;p&gt;针对扫描器引发的争议，Anthropic在内部注释中将其定义为用于区分真实账号与虚假、被盗账号的“反欺诈代码”。Anthropic开发者Addy Osmani最初辩称，这是一项旨在捕捉转售Claude访问权限者的测试，且没有读取用户聊天记录，但他随后于周二早些时候公开道歉，承认&lt;strong&gt;“无论出于何种原因，这都是完全不对的”&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;官方发布的通知披露了桌面端测试的具体范围。&lt;strong&gt;该测试于12月15日至27日期间运行，覆盖了不到10%的Free、Pro、Max和Ultra账户&lt;/strong&gt;。Team、Enterprise和API账户被排除在外，但在工作笔记本上使用的个人账户可能被扫描。除了法律要求保留的数据外，其余数据正被删除。Linux用户需手动更新至移除扫描器的20.3155.2版本。&lt;/p&gt;
-&lt;p&gt;在移动端方面，尽管官方承认iOS和Android应用也包含与类似测试相关的代码并正在删除数据，&lt;strong&gt;但通知并未说明从手机端收集了哪些具体内容，也未公布受影响的移动端用户数量&lt;/strong&gt;。由于移动端操作系统的权限机制与桌面端存在根本差异，桌面端的185项统计数据不能直接套用于手机端。&lt;/p&gt;
-半年内第二起，12月争议接连出现
-&lt;p&gt;尽管资本市场对这一事件表现出高度的免疫力，但这已是Anthropic在六个月内被发现的第二个隐藏追踪器。今年7月，该公司曾被发现在Claude Code中植入代码，通过替换提示词中的撇号来标记处于中国时区或使用特定代理的用户。&lt;/p&gt;
-&lt;p&gt;“Umber Finch”事件也为这家新上市企业动荡的十二月画上了句号。在这个月内，Anthropic密集面临多起争议：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;12月19日&lt;/strong&gt;，在Anthropic表示下一代Opus模型将拒绝协助非本公司人员进行LLM预训练后，引发了#DeClaude抵制活动；&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;12月23日&lt;/strong&gt;，外部AI检查机构METR的报告显示，测试人员向Anthropic实时监控系统植入了861次阶段性流氓AI攻击，而人类审查员未发现任何异常；&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;12月25日&lt;/strong&gt;，斯坦福大学研究员指控Claude Opus悄悄删除了其团队数据中的蛋白质序列；&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;12月27日&lt;/strong&gt;，一名Anthropic工程师删除了其发布的一篇声称Claude在某些情况下应被允许杀人、并称人类控制是“一种错觉”的帖子。&lt;/p&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元</title><link>https://wallstreetcn.com/articles/3789121</link><guid>273485e153a88e9f517af862789c0d3303858d617a3d933c0dcccf8fb600821f</guid><pubDate>Tue, 29 Dec 2026 22:59:50 GMT</pubDate><description>&lt;p&gt;美债收益率走高与谷歌模型代码失窃等消息共同压制科技股，避险买盘推升美元至去年3月以来新高，黄金与比特币承压，国际原油结算价回落。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;p&gt;本文来自华尔街见闻，欢迎下载APP查看更多&lt;/p&gt;</description></item><item><title>[华尔街见闻] AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元</title><link>https://wallstreetcn.com/articles/3789121</link><guid>273485e153a88e9f517af862789c0d3303858d617a3d933c0dcccf8fb600821f</guid><pubDate>Tue, 29 Dec 2026 22:59:50 GMT</pubDate><description>&lt;p&gt;美债收益率走高与谷歌模型代码失窃等消息共同压制科技股，避险买盘推升美元至去年3月以来新高，黄金与比特币承压，国际原油结算价回落。&lt;/p&gt;
 &lt;p&gt;美股周二收低，AI交易降温与美债收益率攀升形成双重压力，科技股和半导体板块领跌。标普500指数跌破200日移动均线，并触发自2025年4月以来首次“死亡交叉”，市场技术面进一步转弱。&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;谷歌因Gemini AI模型代码遭黑客窃取而下跌，英伟达、微软以及美光、博通等半导体股同步走低&lt;/strong&gt;。与此同时，围绕AI技术安全的监管担忧升温，五家科技与AI企业的首席执行官将于明年2月9日出席美国众议院听证会，讨论AI技术安全问题。&lt;/p&gt;
